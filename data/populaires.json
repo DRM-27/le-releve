@@ -1,10 +1,10 @@
 {
- "genere": "2026-11-28T13:06:23Z",
+ "genere": "2026-11-28T14:06:35Z",
  "periode_jours": 7,
  "pages": [
   {
    "path": "/",
-   "vues": 118
+   "vues": 114
   },
   {
    "path": "/en/jeux/uts-3-0-toilet-tower-defense-4778845442/",
@@ -15,19 +15,23 @@
    "vues": 8
   },
   {
-   "path": "/methode/",
-   "vues": 5
-  },
-  {
-   "path": "/es/joueurs-roblox-en-ce-moment/",
-   "vues": 5
-  },
-  {
    "path": "/explorer/",
    "vues": 5
   },
   {
+   "path": "/en/classement/",
+   "vues": 5
+  },
+  {
+   "path": "/methode/",
+   "vues": 5
+  },
+  {
    "path": "/jeux/steal-an-egg-10563114921/",
+   "vues": 5
+  },
+  {
+   "path": "/es/joueurs-roblox-en-ce-moment/",
    "vues": 5
   },
   {
@@ -39,11 +43,11 @@
    "vues": 4
   },
   {
-   "path": "/articles/2026-11-19-jailbreak-quotidien/",
+   "path": "/en/mises-a-jour/",
    "vues": 3
   },
   {
-   "path": "/en/classement/",
+   "path": "/en/joueurs-roblox-en-ce-moment/",
    "vues": 3
   },
   {
@@ -55,23 +59,15 @@
    "vues": 3
   },
   {
+   "path": "/articles/2026-11-19-jailbreak-quotidien/",
+   "vues": 3
+  },
+  {
    "path": "/en/tendances/",
    "vues": 3
   },
   {
-   "path": "/en/joueurs-roblox-en-ce-moment/",
-   "vues": 3
-  },
-  {
-   "path": "/en/mises-a-jour/",
-   "vues": 3
-  },
-  {
-   "path": "/articles/2026-11-20-shoot-arrows-for-animals-quotidien/",
-   "vues": 2
-  },
-  {
-   "path": "/articles/2026-11-23-steal-an-egg-quotidien/",
+   "path": "/jeux-roblox-les-plus-joues/",
    "vues": 2
   },
   {
@@ -79,7 +75,11 @@
    "vues": 2
   },
   {
-   "path": "/jeux-roblox-les-plus-joues/",
+   "path": "/articles/2026-11-20-shoot-arrows-for-animals-quotidien/",
+   "vues": 2
+  },
+  {
+   "path": "/en/",
    "vues": 2
   }
  ]
