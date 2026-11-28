@@ -1,5 +1,5 @@
 {
- "genere": "2026-11-28T14:36:11Z",
+ "genere": "2026-11-28T15:06:36Z",
  "periode_jours": 7,
  "pages": [
   {
@@ -15,15 +15,15 @@
    "vues": 8
   },
   {
-   "path": "/explorer/",
-   "vues": 5
-  },
-  {
    "path": "/en/classement/",
-   "vues": 5
+   "vues": 6
   },
   {
    "path": "/methode/",
+   "vues": 5
+  },
+  {
+   "path": "/explorer/",
    "vues": 5
   },
   {
@@ -35,11 +35,11 @@
    "vues": 5
   },
   {
-   "path": "/en/monetisation/",
+   "path": "/alertes/",
    "vues": 4
   },
   {
-   "path": "/alertes/",
+   "path": "/en/monetisation/",
    "vues": 4
   },
   {
@@ -51,10 +51,6 @@
    "vues": 3
   },
   {
-   "path": "/en/comparer/",
-   "vues": 3
-  },
-  {
    "path": "/source/",
    "vues": 3
   },
@@ -63,11 +59,15 @@
    "vues": 3
   },
   {
+   "path": "/en/comparer/",
+   "vues": 3
+  },
+  {
    "path": "/en/tendances/",
    "vues": 3
   },
   {
-   "path": "/jeux-roblox-les-plus-joues/",
+   "path": "/en/",
    "vues": 2
   },
   {
@@ -75,11 +75,11 @@
    "vues": 2
   },
   {
-   "path": "/articles/2026-11-20-shoot-arrows-for-animals-quotidien/",
+   "path": "/en/jeux/steal-an-egg-10563114921/",
    "vues": 2
   },
   {
-   "path": "/en/",
+   "path": "/articles/2026-11-16-steal-an-egg-quotidien/",
    "vues": 2
   }
  ]

@@ -1,6 +1,6 @@
 {
  "jour": "2026-11-27",
- "genere": "2026-11-28T14:36:14Z",
+ "genere": "2026-11-28T15:06:39Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -291,8 +291,8 @@
    "src": "data/jours/2026-11-27.csv#L3"
   },
   "top.3.nom": {
-   "v": "[3H🎉] Adopt Me!",
-   "d": "[3H🎉] Adopt Me!",
+   "v": "[2H🎉] Adopt Me!",
+   "d": "[2H🎉] Adopt Me!",
    "l": "N° 3 du jour : nom",
    "src": "data/jours/2026-11-27.csv#L4"
   },
@@ -1371,111 +1371,111 @@
    "src": "data/jours/2026-11-27.csv#L3"
   },
   "g.383310974.nom": {
-   "v": "[3H🎉] Adopt Me!",
-   "d": "[3H🎉] Adopt Me!",
-   "l": "[3H🎉] Adopt Me! : nom",
+   "v": "[2H🎉] Adopt Me!",
+   "d": "[2H🎉] Adopt Me!",
+   "l": "[2H🎉] Adopt Me! : nom",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.rang": {
    "v": 3,
    "d": "3e",
-   "l": "[3H🎉] Adopt Me! : rang au pic du jour",
+   "l": "[2H🎉] Adopt Me! : rang au pic du jour",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.pic": {
    "v": 448754,
    "d": "448 754",
-   "l": "[3H🎉] Adopt Me! : pic de joueurs simultanés relevé",
+   "l": "[2H🎉] Adopt Me! : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.heure_pic": {
    "v": "22:04",
    "d": "22 h 04",
-   "l": "[3H🎉] Adopt Me! : heure (Paris) du pic relevé",
+   "l": "[2H🎉] Adopt Me! : heure (Paris) du pic relevé",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.moy": {
    "v": 262974,
    "d": "262 974",
-   "l": "[3H🎉] Adopt Me! : moyenne des joueurs simultanés sur la journée",
+   "l": "[2H🎉] Adopt Me! : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.createur": {
    "v": "Uplift Games",
    "d": "Uplift Games",
-   "l": "[3H🎉] Adopt Me! : créateur",
+   "l": "[2H🎉] Adopt Me! : créateur",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.genre": {
    "v": "Roleplay & Avatar Sim",
    "d": "Jeu de rôle et avatar",
-   "l": "[3H🎉] Adopt Me! : genre",
+   "l": "[2H🎉] Adopt Me! : genre",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.var_veille": {
    "v": 0.5393,
    "d": "+53,9 %",
-   "l": "[3H🎉] Adopt Me! : variation de la moyenne par rapport à la veille",
+   "l": "[2H🎉] Adopt Me! : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.moy_veille": {
    "v": 170839,
    "d": "170 839",
-   "l": "[3H🎉] Adopt Me! : moyenne de la veille",
+   "l": "[2H🎉] Adopt Me! : moyenne de la veille",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.var_7j": {
    "v": 0.2307,
    "d": "+23,1 %",
-   "l": "[3H🎉] Adopt Me! : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[2H🎉] Adopt Me! : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.moy_7j": {
    "v": 213671,
    "d": "213 671",
-   "l": "[3H🎉] Adopt Me! : moyenne des 7 jours précédents",
+   "l": "[2H🎉] Adopt Me! : moyenne des 7 jours précédents",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.visites_24h": {
    "v": 8947837,
    "d": "8,95 millions",
-   "l": "[3H🎉] Adopt Me! : visites gagnées en 24 h",
+   "l": "[2H🎉] Adopt Me! : visites gagnées en 24 h",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.visites_total": {
    "v": 45523839980,
    "d": "45,52 milliards",
-   "l": "[3H🎉] Adopt Me! : visites cumulées depuis la création",
+   "l": "[2H🎉] Adopt Me! : visites cumulées depuis la création",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.note": {
    "v": 0.8642,
    "d": "86,4 %",
-   "l": "[3H🎉] Adopt Me! : part de votes positifs",
+   "l": "[2H🎉] Adopt Me! : part de votes positifs",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.rang_veille": {
    "v": 7,
    "d": "7e",
-   "l": "[3H🎉] Adopt Me! : rang la veille",
+   "l": "[2H🎉] Adopt Me! : rang la veille",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.rang_moy": {
    "v": 3,
    "d": "3e",
-   "l": "[3H🎉] Adopt Me! : rang à la moyenne du jour",
+   "l": "[2H🎉] Adopt Me! : rang à la moyenne du jour",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.releves": {
    "v": 24,
    "d": "24",
-   "l": "[3H🎉] Adopt Me! : relevés où le jeu a été mesuré",
+   "l": "[2H🎉] Adopt Me! : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[3H🎉] Adopt Me! : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[2H🎉] Adopt Me! : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.994732206.nom": {
@@ -6423,111 +6423,111 @@
    "src": "data/jours/2026-11-27.csv#L50"
   },
   "g.10155360168.nom": {
-   "v": "Illegal Soccer",
-   "d": "Illegal Soccer",
-   "l": "Illegal Soccer : nom",
+   "v": "[WINTER!] Illegal Soccer",
+   "d": "[WINTER!] Illegal Soccer",
+   "l": "[WINTER!] Illegal Soccer : nom",
    "src": "data/jours/2026-11-27.csv#L51"
   },
   "g.10155360168.rang": {
    "v": 50,
    "d": "50e",
-   "l": "Illegal Soccer : rang au pic du jour",
+   "l": "[WINTER!] Illegal Soccer : rang au pic du jour",
    "src": "data/jours/2026-11-27.csv#L51"
   },
   "g.10155360168.pic": {
    "v": 40316,
    "d": "40 316",
-   "l": "Illegal Soccer : pic de joueurs simultanés relevé",
+   "l": "[WINTER!] Illegal Soccer : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-11-27.csv#L51"
   },
   "g.10155360168.heure_pic": {
    "v": "19:04",
    "d": "19 h 04",
-   "l": "Illegal Soccer : heure (Paris) du pic relevé",
+   "l": "[WINTER!] Illegal Soccer : heure (Paris) du pic relevé",
    "src": "data/jours/2026-11-27.csv#L51"
   },
   "g.10155360168.moy": {
    "v": 29617,
    "d": "29 617",
-   "l": "Illegal Soccer : moyenne des joueurs simultanés sur la journée",
+   "l": "[WINTER!] Illegal Soccer : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-11-27.csv#L51"
   },
   "g.10155360168.createur": {
    "v": "Repotted",
    "d": "Repotted",
-   "l": "Illegal Soccer : créateur",
+   "l": "[WINTER!] Illegal Soccer : créateur",
    "src": "data/jours/2026-11-27.csv#L51"
   },
   "g.10155360168.genre": {
    "v": "Sports & Racing",
    "d": "Sport et course",
-   "l": "Illegal Soccer : genre",
+   "l": "[WINTER!] Illegal Soccer : genre",
    "src": "data/jours/2026-11-27.csv#L51"
   },
   "g.10155360168.var_veille": {
    "v": 0.0695,
    "d": "+7,0 %",
-   "l": "Illegal Soccer : variation de la moyenne par rapport à la veille",
+   "l": "[WINTER!] Illegal Soccer : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-11-27.csv#L51"
   },
   "g.10155360168.moy_veille": {
    "v": 27693,
    "d": "27 693",
-   "l": "Illegal Soccer : moyenne de la veille",
+   "l": "[WINTER!] Illegal Soccer : moyenne de la veille",
    "src": "data/jours/2026-11-27.csv#L51"
   },
   "g.10155360168.var_7j": {
    "v": 0.0514,
    "d": "+5,1 %",
-   "l": "Illegal Soccer : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[WINTER!] Illegal Soccer : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-11-27.csv#L51"
   },
   "g.10155360168.moy_7j": {
    "v": 28169,
    "d": "28 169",
-   "l": "Illegal Soccer : moyenne des 7 jours précédents",
+   "l": "[WINTER!] Illegal Soccer : moyenne des 7 jours précédents",
    "src": "data/jours/2026-11-27.csv#L51"
   },
   "g.10155360168.visites_24h": {
    "v": 3295671,
    "d": "3,3 millions",
-   "l": "Illegal Soccer : visites gagnées en 24 h",
+   "l": "[WINTER!] Illegal Soccer : visites gagnées en 24 h",
    "src": "data/jours/2026-11-27.csv#L51"
   },
   "g.10155360168.visites_total": {
    "v": 369663419,
    "d": "369,66 millions",
-   "l": "Illegal Soccer : visites cumulées depuis la création",
+   "l": "[WINTER!] Illegal Soccer : visites cumulées depuis la création",
    "src": "data/jours/2026-11-27.csv#L51"
   },
   "g.10155360168.note": {
    "v": 0.8648,
    "d": "86,5 %",
-   "l": "Illegal Soccer : part de votes positifs",
+   "l": "[WINTER!] Illegal Soccer : part de votes positifs",
    "src": "data/jours/2026-11-27.csv#L51"
   },
   "g.10155360168.rang_veille": {
    "v": 47,
    "d": "47e",
-   "l": "Illegal Soccer : rang la veille",
+   "l": "[WINTER!] Illegal Soccer : rang la veille",
    "src": "data/jours/2026-11-27.csv#L51"
   },
   "g.10155360168.rang_moy": {
    "v": 45,
    "d": "45e",
-   "l": "Illegal Soccer : rang à la moyenne du jour",
+   "l": "[WINTER!] Illegal Soccer : rang à la moyenne du jour",
    "src": "data/jours/2026-11-27.csv#L51"
   },
   "g.10155360168.releves": {
    "v": 24,
    "d": "24",
-   "l": "Illegal Soccer : relevés où le jeu a été mesuré",
+   "l": "[WINTER!] Illegal Soccer : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-11-27.csv#L51"
   },
   "g.10155360168.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "Illegal Soccer : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[WINTER!] Illegal Soccer : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-11-27.csv#L51"
   },
   "g.10774071683.nom": {
@@ -7059,111 +7059,111 @@
    "src": "data/jours/2026-11-27.csv#L56"
   },
   "g.10769464063.nom": {
-   "v": "[🧬] +1 Venom Evolution",
-   "d": "[🧬] +1 Venom Evolution",
-   "l": "[🧬] +1 Venom Evolution : nom",
+   "v": "[❄️UPD] +1 Venom Evolution",
+   "d": "[❄️UPD] +1 Venom Evolution",
+   "l": "[❄️UPD] +1 Venom Evolution : nom",
    "src": "data/jours/2026-11-27.csv#L57"
   },
   "g.10769464063.rang": {
    "v": 56,
    "d": "56e",
-   "l": "[🧬] +1 Venom Evolution : rang au pic du jour",
+   "l": "[❄️UPD] +1 Venom Evolution : rang au pic du jour",
    "src": "data/jours/2026-11-27.csv#L57"
   },
   "g.10769464063.pic": {
    "v": 37254,
    "d": "37 254",
-   "l": "[🧬] +1 Venom Evolution : pic de joueurs simultanés relevé",
+   "l": "[❄️UPD] +1 Venom Evolution : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-11-27.csv#L57"
   },
   "g.10769464063.heure_pic": {
    "v": "16:30",
    "d": "16 h 30",
-   "l": "[🧬] +1 Venom Evolution : heure (Paris) du pic relevé",
+   "l": "[❄️UPD] +1 Venom Evolution : heure (Paris) du pic relevé",
    "src": "data/jours/2026-11-27.csv#L57"
   },
   "g.10769464063.moy": {
    "v": 14006,
    "d": "14 006",
-   "l": "[🧬] +1 Venom Evolution : moyenne des joueurs simultanés sur la journée",
+   "l": "[❄️UPD] +1 Venom Evolution : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-11-27.csv#L57"
   },
   "g.10769464063.createur": {
    "v": "Bottled Potential",
    "d": "Bottled Potential",
-   "l": "[🧬] +1 Venom Evolution : créateur",
+   "l": "[❄️UPD] +1 Venom Evolution : créateur",
    "src": "data/jours/2026-11-27.csv#L57"
   },
   "g.10769464063.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[🧬] +1 Venom Evolution : genre",
+   "l": "[❄️UPD] +1 Venom Evolution : genre",
    "src": "data/jours/2026-11-27.csv#L57"
   },
   "g.10769464063.var_veille": {
    "v": 0.2032,
    "d": "+20,3 %",
-   "l": "[🧬] +1 Venom Evolution : variation de la moyenne par rapport à la veille",
+   "l": "[❄️UPD] +1 Venom Evolution : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-11-27.csv#L57"
   },
   "g.10769464063.moy_veille": {
    "v": 11641,
    "d": "11 641",
-   "l": "[🧬] +1 Venom Evolution : moyenne de la veille",
+   "l": "[❄️UPD] +1 Venom Evolution : moyenne de la veille",
    "src": "data/jours/2026-11-27.csv#L57"
   },
   "g.10769464063.var_7j": {
    "v": 0.0517,
    "d": "+5,2 %",
-   "l": "[🧬] +1 Venom Evolution : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[❄️UPD] +1 Venom Evolution : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-11-27.csv#L57"
   },
   "g.10769464063.moy_7j": {
    "v": 13318,
    "d": "13 318",
-   "l": "[🧬] +1 Venom Evolution : moyenne des 7 jours précédents",
+   "l": "[❄️UPD] +1 Venom Evolution : moyenne des 7 jours précédents",
    "src": "data/jours/2026-11-27.csv#L57"
   },
   "g.10769464063.visites_24h": {
    "v": 1080257,
    "d": "1,08 million",
-   "l": "[🧬] +1 Venom Evolution : visites gagnées en 24 h",
+   "l": "[❄️UPD] +1 Venom Evolution : visites gagnées en 24 h",
    "src": "data/jours/2026-11-27.csv#L57"
   },
   "g.10769464063.visites_total": {
    "v": 83305453,
    "d": "83,31 millions",
-   "l": "[🧬] +1 Venom Evolution : visites cumulées depuis la création",
+   "l": "[❄️UPD] +1 Venom Evolution : visites cumulées depuis la création",
    "src": "data/jours/2026-11-27.csv#L57"
   },
   "g.10769464063.note": {
    "v": 0.9663,
    "d": "96,6 %",
-   "l": "[🧬] +1 Venom Evolution : part de votes positifs",
+   "l": "[❄️UPD] +1 Venom Evolution : part de votes positifs",
    "src": "data/jours/2026-11-27.csv#L57"
   },
   "g.10769464063.rang_veille": {
    "v": 118,
    "d": "118e",
-   "l": "[🧬] +1 Venom Evolution : rang la veille",
+   "l": "[❄️UPD] +1 Venom Evolution : rang la veille",
    "src": "data/jours/2026-11-27.csv#L57"
   },
   "g.10769464063.rang_moy": {
    "v": 107,
    "d": "107e",
-   "l": "[🧬] +1 Venom Evolution : rang à la moyenne du jour",
+   "l": "[❄️UPD] +1 Venom Evolution : rang à la moyenne du jour",
    "src": "data/jours/2026-11-27.csv#L57"
   },
   "g.10769464063.releves": {
    "v": 24,
    "d": "24",
-   "l": "[🧬] +1 Venom Evolution : relevés où le jeu a été mesuré",
+   "l": "[❄️UPD] +1 Venom Evolution : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-11-27.csv#L57"
   },
   "g.10769464063.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[🧬] +1 Venom Evolution : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[❄️UPD] +1 Venom Evolution : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-11-27.csv#L57"
   },
   "g.1831550657.nom": {
@@ -12677,7 +12677,7 @@
      "valeur": 605387
     },
     {
-     "nom": "[3H🎉] Adopt Me!",
+     "nom": "[2H🎉] Adopt Me!",
      "valeur": 448754
     },
     {
