@@ -1,21 +1,21 @@
 {
- "genere": "2026-11-28T17:16:41Z",
+ "genere": "2026-11-28T18:06:41Z",
  "periode_jours": 7,
  "pages": [
   {
    "path": "/",
-   "vues": 113
+   "vues": 115
   },
   {
    "path": "/en/classement/",
    "vues": 11
   },
   {
-   "path": "/en/jeux/uts-3-0-toilet-tower-defense-4778845442/",
+   "path": "/classement/",
    "vues": 9
   },
   {
-   "path": "/classement/",
+   "path": "/en/jeux/uts-3-0-toilet-tower-defense-4778845442/",
    "vues": 9
   },
   {
@@ -27,23 +27,23 @@
    "vues": 5
   },
   {
-   "path": "/jeux/steal-an-egg-10563114921/",
-   "vues": 5
-  },
-  {
    "path": "/explorer/",
    "vues": 5
   },
   {
-   "path": "/en/monetisation/",
-   "vues": 4
+   "path": "/jeux/steal-an-egg-10563114921/",
+   "vues": 5
   },
   {
    "path": "/alertes/",
    "vues": 4
   },
   {
-   "path": "/en/",
+   "path": "/en/monetisation/",
+   "vues": 4
+  },
+  {
+   "path": "/en/mises-a-jour/",
    "vues": 3
   },
   {
@@ -55,10 +55,6 @@
    "vues": 3
   },
   {
-   "path": "/en/mises-a-jour/",
-   "vues": 3
-  },
-  {
    "path": "/source/",
    "vues": 3
   },
@@ -67,15 +63,19 @@
    "vues": 3
   },
   {
-   "path": "/en/comparer/",
-   "vues": 3
-  },
-  {
    "path": "/en/tendances/",
    "vues": 3
   },
   {
-   "path": "/en/jeux/throw-food-for-animals-10766972131/",
+   "path": "/en/comparer/",
+   "vues": 3
+  },
+  {
+   "path": "/en/",
+   "vues": 3
+  },
+  {
+   "path": "/en/articles/2026-11-22-save-the-krusty-krab-quotidien/",
    "vues": 2
   },
   {

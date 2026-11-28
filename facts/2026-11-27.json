@@ -1,6 +1,6 @@
 {
  "jour": "2026-11-27",
- "genere": "2026-11-28T17:16:44Z",
+ "genere": "2026-11-28T18:06:44Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -291,8 +291,8 @@
    "src": "data/jours/2026-11-27.csv#L3"
   },
   "top.3.nom": {
-   "v": "[3X NOW!🎉] Adopt Me!",
-   "d": "[3X NOW!🎉] Adopt Me!",
+   "v": "[🍪] Adopt Me!",
+   "d": "[🍪] Adopt Me!",
    "l": "N° 3 du jour : nom",
    "src": "data/jours/2026-11-27.csv#L4"
   },
@@ -1371,111 +1371,111 @@
    "src": "data/jours/2026-11-27.csv#L3"
   },
   "g.383310974.nom": {
-   "v": "[3X NOW!🎉] Adopt Me!",
-   "d": "[3X NOW!🎉] Adopt Me!",
-   "l": "[3X NOW!🎉] Adopt Me! : nom",
+   "v": "[🍪] Adopt Me!",
+   "d": "[🍪] Adopt Me!",
+   "l": "[🍪] Adopt Me! : nom",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.rang": {
    "v": 3,
    "d": "3e",
-   "l": "[3X NOW!🎉] Adopt Me! : rang au pic du jour",
+   "l": "[🍪] Adopt Me! : rang au pic du jour",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.pic": {
    "v": 448754,
    "d": "448 754",
-   "l": "[3X NOW!🎉] Adopt Me! : pic de joueurs simultanés relevé",
+   "l": "[🍪] Adopt Me! : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.heure_pic": {
    "v": "22:04",
    "d": "22 h 04",
-   "l": "[3X NOW!🎉] Adopt Me! : heure (Paris) du pic relevé",
+   "l": "[🍪] Adopt Me! : heure (Paris) du pic relevé",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.moy": {
    "v": 262974,
    "d": "262 974",
-   "l": "[3X NOW!🎉] Adopt Me! : moyenne des joueurs simultanés sur la journée",
+   "l": "[🍪] Adopt Me! : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.createur": {
    "v": "Uplift Games",
    "d": "Uplift Games",
-   "l": "[3X NOW!🎉] Adopt Me! : créateur",
+   "l": "[🍪] Adopt Me! : créateur",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.genre": {
    "v": "Roleplay & Avatar Sim",
    "d": "Jeu de rôle et avatar",
-   "l": "[3X NOW!🎉] Adopt Me! : genre",
+   "l": "[🍪] Adopt Me! : genre",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.var_veille": {
    "v": 0.5393,
    "d": "+53,9 %",
-   "l": "[3X NOW!🎉] Adopt Me! : variation de la moyenne par rapport à la veille",
+   "l": "[🍪] Adopt Me! : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.moy_veille": {
    "v": 170839,
    "d": "170 839",
-   "l": "[3X NOW!🎉] Adopt Me! : moyenne de la veille",
+   "l": "[🍪] Adopt Me! : moyenne de la veille",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.var_7j": {
    "v": 0.2307,
    "d": "+23,1 %",
-   "l": "[3X NOW!🎉] Adopt Me! : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[🍪] Adopt Me! : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.moy_7j": {
    "v": 213671,
    "d": "213 671",
-   "l": "[3X NOW!🎉] Adopt Me! : moyenne des 7 jours précédents",
+   "l": "[🍪] Adopt Me! : moyenne des 7 jours précédents",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.visites_24h": {
    "v": 8947837,
    "d": "8,95 millions",
-   "l": "[3X NOW!🎉] Adopt Me! : visites gagnées en 24 h",
+   "l": "[🍪] Adopt Me! : visites gagnées en 24 h",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.visites_total": {
    "v": 45523839980,
    "d": "45,52 milliards",
-   "l": "[3X NOW!🎉] Adopt Me! : visites cumulées depuis la création",
+   "l": "[🍪] Adopt Me! : visites cumulées depuis la création",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.note": {
    "v": 0.8642,
    "d": "86,4 %",
-   "l": "[3X NOW!🎉] Adopt Me! : part de votes positifs",
+   "l": "[🍪] Adopt Me! : part de votes positifs",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.rang_veille": {
    "v": 7,
    "d": "7e",
-   "l": "[3X NOW!🎉] Adopt Me! : rang la veille",
+   "l": "[🍪] Adopt Me! : rang la veille",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.rang_moy": {
    "v": 3,
    "d": "3e",
-   "l": "[3X NOW!🎉] Adopt Me! : rang à la moyenne du jour",
+   "l": "[🍪] Adopt Me! : rang à la moyenne du jour",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.releves": {
    "v": 24,
    "d": "24",
-   "l": "[3X NOW!🎉] Adopt Me! : relevés où le jeu a été mesuré",
+   "l": "[🍪] Adopt Me! : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[3X NOW!🎉] Adopt Me! : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[🍪] Adopt Me! : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.994732206.nom": {
@@ -9603,111 +9603,111 @@
    "src": "data/jours/2026-11-27.csv#L80"
   },
   "g.9584852943.nom": {
-   "v": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate",
-   "d": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate",
-   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : nom",
+   "v": "[X15] +1 Speed Keyboard Escape | Candy & Chocolate",
+   "d": "[X15] +1 Speed Keyboard Escape | Candy & Chocolate",
+   "l": "[X15] +1 Speed Keyboard Escape | Candy & Chocolate : nom",
    "src": "data/jours/2026-11-27.csv#L81"
   },
   "g.9584852943.rang": {
    "v": 80,
    "d": "80e",
-   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : rang au pic du jour",
+   "l": "[X15] +1 Speed Keyboard Escape | Candy & Chocolate : rang au pic du jour",
    "src": "data/jours/2026-11-27.csv#L81"
   },
   "g.9584852943.pic": {
    "v": 27067,
    "d": "27 067",
-   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : pic de joueurs simultanés relevé",
+   "l": "[X15] +1 Speed Keyboard Escape | Candy & Chocolate : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-11-27.csv#L81"
   },
   "g.9584852943.heure_pic": {
    "v": "19:04",
    "d": "19 h 04",
-   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : heure (Paris) du pic relevé",
+   "l": "[X15] +1 Speed Keyboard Escape | Candy & Chocolate : heure (Paris) du pic relevé",
    "src": "data/jours/2026-11-27.csv#L81"
   },
   "g.9584852943.moy": {
    "v": 19315,
    "d": "19 315",
-   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des joueurs simultanés sur la journée",
+   "l": "[X15] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-11-27.csv#L81"
   },
   "g.9584852943.createur": {
    "v": "SecretVerse Studio",
    "d": "SecretVerse Studio",
-   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : créateur",
+   "l": "[X15] +1 Speed Keyboard Escape | Candy & Chocolate : créateur",
    "src": "data/jours/2026-11-27.csv#L81"
   },
   "g.9584852943.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : genre",
+   "l": "[X15] +1 Speed Keyboard Escape | Candy & Chocolate : genre",
    "src": "data/jours/2026-11-27.csv#L81"
   },
   "g.9584852943.var_veille": {
    "v": -0.5086,
    "d": "−50,9 %",
-   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport à la veille",
+   "l": "[X15] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-11-27.csv#L81"
   },
   "g.9584852943.moy_veille": {
    "v": 39306,
    "d": "39 306",
-   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne de la veille",
+   "l": "[X15] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne de la veille",
    "src": "data/jours/2026-11-27.csv#L81"
   },
   "g.9584852943.var_7j": {
    "v": -0.1076,
    "d": "−10,8 %",
-   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[X15] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-11-27.csv#L81"
   },
   "g.9584852943.moy_7j": {
    "v": 21644,
    "d": "21 644",
-   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des 7 jours précédents",
+   "l": "[X15] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des 7 jours précédents",
    "src": "data/jours/2026-11-27.csv#L81"
   },
   "g.9584852943.visites_24h": {
    "v": 3223546,
    "d": "3,22 millions",
-   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : visites gagnées en 24 h",
+   "l": "[X15] +1 Speed Keyboard Escape | Candy & Chocolate : visites gagnées en 24 h",
    "src": "data/jours/2026-11-27.csv#L81"
   },
   "g.9584852943.visites_total": {
    "v": 6746482891,
    "d": "6,75 milliards",
-   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : visites cumulées depuis la création",
+   "l": "[X15] +1 Speed Keyboard Escape | Candy & Chocolate : visites cumulées depuis la création",
    "src": "data/jours/2026-11-27.csv#L81"
   },
   "g.9584852943.note": {
    "v": 0.9666,
    "d": "96,7 %",
-   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : part de votes positifs",
+   "l": "[X15] +1 Speed Keyboard Escape | Candy & Chocolate : part de votes positifs",
    "src": "data/jours/2026-11-27.csv#L81"
   },
   "g.9584852943.rang_veille": {
    "v": 3,
    "d": "3e",
-   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : rang la veille",
+   "l": "[X15] +1 Speed Keyboard Escape | Candy & Chocolate : rang la veille",
    "src": "data/jours/2026-11-27.csv#L81"
   },
   "g.9584852943.rang_moy": {
    "v": 70,
    "d": "70e",
-   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : rang à la moyenne du jour",
+   "l": "[X15] +1 Speed Keyboard Escape | Candy & Chocolate : rang à la moyenne du jour",
    "src": "data/jours/2026-11-27.csv#L81"
   },
   "g.9584852943.releves": {
    "v": 24,
    "d": "24",
-   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : relevés où le jeu a été mesuré",
+   "l": "[X15] +1 Speed Keyboard Escape | Candy & Chocolate : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-11-27.csv#L81"
   },
   "g.9584852943.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[X15] +1 Speed Keyboard Escape | Candy & Chocolate : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-11-27.csv#L81"
   },
   "g.9167377564.nom": {
@@ -10983,111 +10983,111 @@
    "src": "data/jours/2026-11-27.csv#L93"
   },
   "g.7671049560.nom": {
-   "v": "The Forge [🪽x👹]",
-   "d": "The Forge [🪽x👹]",
-   "l": "The Forge [🪽x👹] : nom",
+   "v": "The Forge [SKILLS]",
+   "d": "The Forge [SKILLS]",
+   "l": "The Forge [SKILLS] : nom",
    "src": "data/jours/2026-11-27.csv#L94"
   },
   "g.7671049560.rang": {
    "v": 93,
    "d": "93e",
-   "l": "The Forge [🪽x👹] : rang au pic du jour",
+   "l": "The Forge [SKILLS] : rang au pic du jour",
    "src": "data/jours/2026-11-27.csv#L94"
   },
   "g.7671049560.pic": {
    "v": 24197,
    "d": "24 197",
-   "l": "The Forge [🪽x👹] : pic de joueurs simultanés relevé",
+   "l": "The Forge [SKILLS] : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-11-27.csv#L94"
   },
   "g.7671049560.heure_pic": {
    "v": "17:03",
    "d": "17 h 03",
-   "l": "The Forge [🪽x👹] : heure (Paris) du pic relevé",
+   "l": "The Forge [SKILLS] : heure (Paris) du pic relevé",
    "src": "data/jours/2026-11-27.csv#L94"
   },
   "g.7671049560.moy": {
    "v": 18110,
    "d": "18 110",
-   "l": "The Forge [🪽x👹] : moyenne des joueurs simultanés sur la journée",
+   "l": "The Forge [SKILLS] : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-11-27.csv#L94"
   },
   "g.7671049560.createur": {
    "v": "The Forge Community",
    "d": "The Forge Community",
-   "l": "The Forge [🪽x👹] : créateur",
+   "l": "The Forge [SKILLS] : créateur",
    "src": "data/jours/2026-11-27.csv#L94"
   },
   "g.7671049560.genre": {
    "v": "RPG",
    "d": "RPG",
-   "l": "The Forge [🪽x👹] : genre",
+   "l": "The Forge [SKILLS] : genre",
    "src": "data/jours/2026-11-27.csv#L94"
   },
   "g.7671049560.var_veille": {
    "v": 0.0738,
    "d": "+7,4 %",
-   "l": "The Forge [🪽x👹] : variation de la moyenne par rapport à la veille",
+   "l": "The Forge [SKILLS] : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-11-27.csv#L94"
   },
   "g.7671049560.moy_veille": {
    "v": 16866,
    "d": "16 866",
-   "l": "The Forge [🪽x👹] : moyenne de la veille",
+   "l": "The Forge [SKILLS] : moyenne de la veille",
    "src": "data/jours/2026-11-27.csv#L94"
   },
   "g.7671049560.var_7j": {
    "v": -0.0156,
    "d": "−1,6 %",
-   "l": "The Forge [🪽x👹] : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "The Forge [SKILLS] : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-11-27.csv#L94"
   },
   "g.7671049560.moy_7j": {
    "v": 18397,
    "d": "18 397",
-   "l": "The Forge [🪽x👹] : moyenne des 7 jours précédents",
+   "l": "The Forge [SKILLS] : moyenne des 7 jours précédents",
    "src": "data/jours/2026-11-27.csv#L94"
   },
   "g.7671049560.visites_24h": {
    "v": 864035,
    "d": "864 035",
-   "l": "The Forge [🪽x👹] : visites gagnées en 24 h",
+   "l": "The Forge [SKILLS] : visites gagnées en 24 h",
    "src": "data/jours/2026-11-27.csv#L94"
   },
   "g.7671049560.visites_total": {
    "v": 1064329126,
    "d": "1,06 milliard",
-   "l": "The Forge [🪽x👹] : visites cumulées depuis la création",
+   "l": "The Forge [SKILLS] : visites cumulées depuis la création",
    "src": "data/jours/2026-11-27.csv#L94"
   },
   "g.7671049560.note": {
    "v": 0.9445,
    "d": "94,5 %",
-   "l": "The Forge [🪽x👹] : part de votes positifs",
+   "l": "The Forge [SKILLS] : part de votes positifs",
    "src": "data/jours/2026-11-27.csv#L94"
   },
   "g.7671049560.rang_veille": {
    "v": 76,
    "d": "76e",
-   "l": "The Forge [🪽x👹] : rang la veille",
+   "l": "The Forge [SKILLS] : rang la veille",
    "src": "data/jours/2026-11-27.csv#L94"
   },
   "g.7671049560.rang_moy": {
    "v": 77,
    "d": "77e",
-   "l": "The Forge [🪽x👹] : rang à la moyenne du jour",
+   "l": "The Forge [SKILLS] : rang à la moyenne du jour",
    "src": "data/jours/2026-11-27.csv#L94"
   },
   "g.7671049560.releves": {
    "v": 24,
    "d": "24",
-   "l": "The Forge [🪽x👹] : relevés où le jeu a été mesuré",
+   "l": "The Forge [SKILLS] : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-11-27.csv#L94"
   },
   "g.7671049560.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "The Forge [🪽x👹] : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "The Forge [SKILLS] : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-11-27.csv#L94"
   },
   "g.10775965400.nom": {
@@ -12677,7 +12677,7 @@
      "valeur": 605387
     },
     {
-     "nom": "[3X NOW!🎉] Adopt Me!",
+     "nom": "[🍪] Adopt Me!",
      "valeur": 448754
     },
     {
