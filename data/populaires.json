@@ -1,10 +1,10 @@
 {
- "genere": "2026-11-28T19:06:48Z",
+ "genere": "2026-11-28T20:07:00Z",
  "periode_jours": 7,
  "pages": [
   {
    "path": "/",
-   "vues": 115
+   "vues": 114
   },
   {
    "path": "/en/classement/",
@@ -31,10 +31,6 @@
    "vues": 5
   },
   {
-   "path": "/es/joueurs-roblox-en-ce-moment/",
-   "vues": 4
-  },
-  {
    "path": "/alertes/",
    "vues": 4
   },
@@ -52,6 +48,10 @@
   },
   {
    "path": "/articles/2026-11-19-jailbreak-quotidien/",
+   "vues": 3
+  },
+  {
+   "path": "/es/joueurs-roblox-en-ce-moment/",
    "vues": 3
   },
   {
