@@ -1,5 +1,5 @@
 {
- "genere": "2026-11-28T20:07:00Z",
+ "genere": "2026-11-28T21:07:11Z",
  "periode_jours": 7,
  "pages": [
   {
@@ -11,11 +11,11 @@
    "vues": 14
   },
   {
-   "path": "/en/jeux/uts-3-0-toilet-tower-defense-4778845442/",
+   "path": "/classement/",
    "vues": 9
   },
   {
-   "path": "/classement/",
+   "path": "/en/jeux/uts-3-0-toilet-tower-defense-4778845442/",
    "vues": 9
   },
   {
@@ -31,23 +31,15 @@
    "vues": 5
   },
   {
-   "path": "/alertes/",
-   "vues": 4
-  },
-  {
    "path": "/en/monetisation/",
    "vues": 4
   },
   {
-   "path": "/en/comparer/",
-   "vues": 3
+   "path": "/alertes/",
+   "vues": 4
   },
   {
-   "path": "/source/",
-   "vues": 3
-  },
-  {
-   "path": "/articles/2026-11-19-jailbreak-quotidien/",
+   "path": "/en/joueurs-roblox-en-ce-moment/",
    "vues": 3
   },
   {
@@ -59,15 +51,7 @@
    "vues": 3
   },
   {
-   "path": "/en/",
-   "vues": 3
-  },
-  {
-   "path": "/en/joueurs-roblox-en-ce-moment/",
-   "vues": 3
-  },
-  {
-   "path": "/en/jeux/steal-an-egg-10563114921/",
+   "path": "/source/",
    "vues": 3
   },
   {
@@ -75,11 +59,27 @@
    "vues": 3
   },
   {
-   "path": "/articles/2026-11-15-towing-x-limited-update-drag-drive-simulator-quotidien/",
+   "path": "/en/comparer/",
+   "vues": 3
+  },
+  {
+   "path": "/en/",
+   "vues": 3
+  },
+  {
+   "path": "/en/jeux/steal-an-egg-10563114921/",
+   "vues": 3
+  },
+  {
+   "path": "/articles/2026-11-19-jailbreak-quotidien/",
+   "vues": 3
+  },
+  {
+   "path": "/jeux-roblox-les-plus-joues/",
    "vues": 2
   },
   {
-   "path": "/jeux/uts-3-0-toilet-tower-defense-4778845442/",
+   "path": "/articles/2026-11-23-steal-an-egg-quotidien/",
    "vues": 2
   }
  ]
