@@ -1,6 +1,6 @@
 {
  "jour": "2026-11-27",
- "genere": "2026-11-28T15:06:39Z",
+ "genere": "2026-11-28T16:06:45Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -291,8 +291,8 @@
    "src": "data/jours/2026-11-27.csv#L3"
   },
   "top.3.nom": {
-   "v": "[2H🎉] Adopt Me!",
-   "d": "[2H🎉] Adopt Me!",
+   "v": "[1H🎉] Adopt Me!",
+   "d": "[1H🎉] Adopt Me!",
    "l": "N° 3 du jour : nom",
    "src": "data/jours/2026-11-27.csv#L4"
   },
@@ -1371,111 +1371,111 @@
    "src": "data/jours/2026-11-27.csv#L3"
   },
   "g.383310974.nom": {
-   "v": "[2H🎉] Adopt Me!",
-   "d": "[2H🎉] Adopt Me!",
-   "l": "[2H🎉] Adopt Me! : nom",
+   "v": "[1H🎉] Adopt Me!",
+   "d": "[1H🎉] Adopt Me!",
+   "l": "[1H🎉] Adopt Me! : nom",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.rang": {
    "v": 3,
    "d": "3e",
-   "l": "[2H🎉] Adopt Me! : rang au pic du jour",
+   "l": "[1H🎉] Adopt Me! : rang au pic du jour",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.pic": {
    "v": 448754,
    "d": "448 754",
-   "l": "[2H🎉] Adopt Me! : pic de joueurs simultanés relevé",
+   "l": "[1H🎉] Adopt Me! : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.heure_pic": {
    "v": "22:04",
    "d": "22 h 04",
-   "l": "[2H🎉] Adopt Me! : heure (Paris) du pic relevé",
+   "l": "[1H🎉] Adopt Me! : heure (Paris) du pic relevé",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.moy": {
    "v": 262974,
    "d": "262 974",
-   "l": "[2H🎉] Adopt Me! : moyenne des joueurs simultanés sur la journée",
+   "l": "[1H🎉] Adopt Me! : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.createur": {
    "v": "Uplift Games",
    "d": "Uplift Games",
-   "l": "[2H🎉] Adopt Me! : créateur",
+   "l": "[1H🎉] Adopt Me! : créateur",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.genre": {
    "v": "Roleplay & Avatar Sim",
    "d": "Jeu de rôle et avatar",
-   "l": "[2H🎉] Adopt Me! : genre",
+   "l": "[1H🎉] Adopt Me! : genre",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.var_veille": {
    "v": 0.5393,
    "d": "+53,9 %",
-   "l": "[2H🎉] Adopt Me! : variation de la moyenne par rapport à la veille",
+   "l": "[1H🎉] Adopt Me! : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.moy_veille": {
    "v": 170839,
    "d": "170 839",
-   "l": "[2H🎉] Adopt Me! : moyenne de la veille",
+   "l": "[1H🎉] Adopt Me! : moyenne de la veille",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.var_7j": {
    "v": 0.2307,
    "d": "+23,1 %",
-   "l": "[2H🎉] Adopt Me! : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[1H🎉] Adopt Me! : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.moy_7j": {
    "v": 213671,
    "d": "213 671",
-   "l": "[2H🎉] Adopt Me! : moyenne des 7 jours précédents",
+   "l": "[1H🎉] Adopt Me! : moyenne des 7 jours précédents",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.visites_24h": {
    "v": 8947837,
    "d": "8,95 millions",
-   "l": "[2H🎉] Adopt Me! : visites gagnées en 24 h",
+   "l": "[1H🎉] Adopt Me! : visites gagnées en 24 h",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.visites_total": {
    "v": 45523839980,
    "d": "45,52 milliards",
-   "l": "[2H🎉] Adopt Me! : visites cumulées depuis la création",
+   "l": "[1H🎉] Adopt Me! : visites cumulées depuis la création",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.note": {
    "v": 0.8642,
    "d": "86,4 %",
-   "l": "[2H🎉] Adopt Me! : part de votes positifs",
+   "l": "[1H🎉] Adopt Me! : part de votes positifs",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.rang_veille": {
    "v": 7,
    "d": "7e",
-   "l": "[2H🎉] Adopt Me! : rang la veille",
+   "l": "[1H🎉] Adopt Me! : rang la veille",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.rang_moy": {
    "v": 3,
    "d": "3e",
-   "l": "[2H🎉] Adopt Me! : rang à la moyenne du jour",
+   "l": "[1H🎉] Adopt Me! : rang à la moyenne du jour",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.releves": {
    "v": 24,
    "d": "24",
-   "l": "[2H🎉] Adopt Me! : relevés où le jeu a été mesuré",
+   "l": "[1H🎉] Adopt Me! : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.383310974.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[2H🎉] Adopt Me! : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[1H🎉] Adopt Me! : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-11-27.csv#L4"
   },
   "g.994732206.nom": {
@@ -3315,111 +3315,111 @@
    "src": "data/jours/2026-11-27.csv#L21"
   },
   "g.10770526777.nom": {
-   "v": "100 Miles Down the River",
-   "d": "100 Miles Down the River",
-   "l": "100 Miles Down the River : nom",
+   "v": "[UPD] 100 Miles Down the River",
+   "d": "[UPD] 100 Miles Down the River",
+   "l": "[UPD] 100 Miles Down the River : nom",
    "src": "data/jours/2026-11-27.csv#L22"
   },
   "g.10770526777.rang": {
    "v": 21,
    "d": "21e",
-   "l": "100 Miles Down the River : rang au pic du jour",
+   "l": "[UPD] 100 Miles Down the River : rang au pic du jour",
    "src": "data/jours/2026-11-27.csv#L22"
   },
   "g.10770526777.pic": {
    "v": 73410,
    "d": "73 410",
-   "l": "100 Miles Down the River : pic de joueurs simultanés relevé",
+   "l": "[UPD] 100 Miles Down the River : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-11-27.csv#L22"
   },
   "g.10770526777.heure_pic": {
    "v": "19:04",
    "d": "19 h 04",
-   "l": "100 Miles Down the River : heure (Paris) du pic relevé",
+   "l": "[UPD] 100 Miles Down the River : heure (Paris) du pic relevé",
    "src": "data/jours/2026-11-27.csv#L22"
   },
   "g.10770526777.moy": {
    "v": 48234,
    "d": "48 234",
-   "l": "100 Miles Down the River : moyenne des joueurs simultanés sur la journée",
+   "l": "[UPD] 100 Miles Down the River : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-11-27.csv#L22"
   },
   "g.10770526777.createur": {
    "v": "goin with the flow",
    "d": "goin with the flow",
-   "l": "100 Miles Down the River : créateur",
+   "l": "[UPD] 100 Miles Down the River : créateur",
    "src": "data/jours/2026-11-27.csv#L22"
   },
   "g.10770526777.genre": {
    "v": "Survival",
    "d": "Survie",
-   "l": "100 Miles Down the River : genre",
+   "l": "[UPD] 100 Miles Down the River : genre",
    "src": "data/jours/2026-11-27.csv#L22"
   },
   "g.10770526777.var_veille": {
    "v": 0.3082,
    "d": "+30,8 %",
-   "l": "100 Miles Down the River : variation de la moyenne par rapport à la veille",
+   "l": "[UPD] 100 Miles Down the River : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-11-27.csv#L22"
   },
   "g.10770526777.moy_veille": {
    "v": 36870,
    "d": "36 870",
-   "l": "100 Miles Down the River : moyenne de la veille",
+   "l": "[UPD] 100 Miles Down the River : moyenne de la veille",
    "src": "data/jours/2026-11-27.csv#L22"
   },
   "g.10770526777.var_7j": {
    "v": 0.2661,
    "d": "+26,6 %",
-   "l": "100 Miles Down the River : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[UPD] 100 Miles Down the River : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-11-27.csv#L22"
   },
   "g.10770526777.moy_7j": {
    "v": 38097,
    "d": "38 097",
-   "l": "100 Miles Down the River : moyenne des 7 jours précédents",
+   "l": "[UPD] 100 Miles Down the River : moyenne des 7 jours précédents",
    "src": "data/jours/2026-11-27.csv#L22"
   },
   "g.10770526777.visites_24h": {
    "v": 3449111,
    "d": "3,45 millions",
-   "l": "100 Miles Down the River : visites gagnées en 24 h",
+   "l": "[UPD] 100 Miles Down the River : visites gagnées en 24 h",
    "src": "data/jours/2026-11-27.csv#L22"
   },
   "g.10770526777.visites_total": {
    "v": 30121097,
    "d": "30,12 millions",
-   "l": "100 Miles Down the River : visites cumulées depuis la création",
+   "l": "[UPD] 100 Miles Down the River : visites cumulées depuis la création",
    "src": "data/jours/2026-11-27.csv#L22"
   },
   "g.10770526777.note": {
    "v": 0.9532,
    "d": "95,3 %",
-   "l": "100 Miles Down the River : part de votes positifs",
+   "l": "[UPD] 100 Miles Down the River : part de votes positifs",
    "src": "data/jours/2026-11-27.csv#L22"
   },
   "g.10770526777.rang_veille": {
    "v": 29,
    "d": "29e",
-   "l": "100 Miles Down the River : rang la veille",
+   "l": "[UPD] 100 Miles Down the River : rang la veille",
    "src": "data/jours/2026-11-27.csv#L22"
   },
   "g.10770526777.rang_moy": {
    "v": 20,
    "d": "20e",
-   "l": "100 Miles Down the River : rang à la moyenne du jour",
+   "l": "[UPD] 100 Miles Down the River : rang à la moyenne du jour",
    "src": "data/jours/2026-11-27.csv#L22"
   },
   "g.10770526777.releves": {
    "v": 24,
    "d": "24",
-   "l": "100 Miles Down the River : relevés où le jeu a été mesuré",
+   "l": "[UPD] 100 Miles Down the River : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-11-27.csv#L22"
   },
   "g.10770526777.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "100 Miles Down the River : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[UPD] 100 Miles Down the River : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-11-27.csv#L22"
   },
   "g.3240075297.nom": {
@@ -12677,7 +12677,7 @@
      "valeur": 605387
     },
     {
-     "nom": "[2H🎉] Adopt Me!",
+     "nom": "[1H🎉] Adopt Me!",
      "valeur": 448754
     },
     {

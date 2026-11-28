@@ -1,10 +1,10 @@
 {
- "genere": "2026-11-28T15:06:36Z",
+ "genere": "2026-11-28T16:06:43Z",
  "periode_jours": 7,
  "pages": [
   {
    "path": "/",
-   "vues": 113
+   "vues": 114
   },
   {
    "path": "/en/jeux/uts-3-0-toilet-tower-defense-4778845442/",
@@ -16,7 +16,7 @@
   },
   {
    "path": "/en/classement/",
-   "vues": 6
+   "vues": 7
   },
   {
    "path": "/methode/",
@@ -47,6 +47,14 @@
    "vues": 3
   },
   {
+   "path": "/en/jeux/steal-an-egg-10563114921/",
+   "vues": 3
+  },
+  {
+   "path": "/en/",
+   "vues": 3
+  },
+  {
    "path": "/en/joueurs-roblox-en-ce-moment/",
    "vues": 3
   },
@@ -67,19 +75,11 @@
    "vues": 3
   },
   {
-   "path": "/en/",
-   "vues": 2
-  },
-  {
-   "path": "/articles/2026-11-15-towing-x-limited-update-drag-drive-simulator-quotidien/",
-   "vues": 2
-  },
-  {
-   "path": "/en/jeux/steal-an-egg-10563114921/",
-   "vues": 2
-  },
-  {
    "path": "/articles/2026-11-16-steal-an-egg-quotidien/",
+   "vues": 2
+  },
+  {
+   "path": "/jeux/uts-3-0-toilet-tower-defense-4778845442/",
    "vues": 2
   }
  ]
