@@ -1,5 +1,5 @@
 {
- "genere": "2026-11-28T18:06:41Z",
+ "genere": "2026-11-28T19:06:48Z",
  "periode_jours": 7,
  "pages": [
   {
@@ -8,14 +8,14 @@
   },
   {
    "path": "/en/classement/",
-   "vues": 11
-  },
-  {
-   "path": "/classement/",
-   "vues": 9
+   "vues": 14
   },
   {
    "path": "/en/jeux/uts-3-0-toilet-tower-defense-4778845442/",
+   "vues": 9
+  },
+  {
+   "path": "/classement/",
    "vues": 9
   },
   {
@@ -23,7 +23,7 @@
    "vues": 6
   },
   {
-   "path": "/es/joueurs-roblox-en-ce-moment/",
+   "path": "/jeux/steal-an-egg-10563114921/",
    "vues": 5
   },
   {
@@ -31,8 +31,8 @@
    "vues": 5
   },
   {
-   "path": "/jeux/steal-an-egg-10563114921/",
-   "vues": 5
+   "path": "/es/joueurs-roblox-en-ce-moment/",
+   "vues": 4
   },
   {
    "path": "/alertes/",
@@ -43,15 +43,7 @@
    "vues": 4
   },
   {
-   "path": "/en/mises-a-jour/",
-   "vues": 3
-  },
-  {
-   "path": "/en/joueurs-roblox-en-ce-moment/",
-   "vues": 3
-  },
-  {
-   "path": "/en/jeux/steal-an-egg-10563114921/",
+   "path": "/en/comparer/",
    "vues": 3
   },
   {
@@ -63,11 +55,7 @@
    "vues": 3
   },
   {
-   "path": "/en/tendances/",
-   "vues": 3
-  },
-  {
-   "path": "/en/comparer/",
+   "path": "/en/mises-a-jour/",
    "vues": 3
   },
   {
@@ -75,11 +63,23 @@
    "vues": 3
   },
   {
-   "path": "/en/articles/2026-11-22-save-the-krusty-krab-quotidien/",
+   "path": "/en/joueurs-roblox-en-ce-moment/",
+   "vues": 3
+  },
+  {
+   "path": "/en/jeux/steal-an-egg-10563114921/",
+   "vues": 3
+  },
+  {
+   "path": "/en/tendances/",
+   "vues": 3
+  },
+  {
+   "path": "/articles/2026-11-15-towing-x-limited-update-drag-drive-simulator-quotidien/",
    "vues": 2
   },
   {
-   "path": "/jeux-roblox-les-plus-joues/",
+   "path": "/jeux/uts-3-0-toilet-tower-defense-4778845442/",
    "vues": 2
   }
  ]

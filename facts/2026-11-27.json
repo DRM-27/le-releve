@@ -1,6 +1,6 @@
 {
  "jour": "2026-11-27",
- "genere": "2026-11-28T18:06:44Z",
+ "genere": "2026-11-28T19:06:50Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -2559,111 +2559,111 @@
    "src": "data/jours/2026-11-27.csv#L14"
   },
   "g.4778845442.nom": {
-   "v": "[💥UTS 3.0] Toilet Tower Defense",
-   "d": "[💥UTS 3.0] Toilet Tower Defense",
-   "l": "[💥UTS 3.0] Toilet Tower Defense : nom",
+   "v": "[🎅2x SPEED] Toilet Tower Defense",
+   "d": "[🎅2x SPEED] Toilet Tower Defense",
+   "l": "[🎅2x SPEED] Toilet Tower Defense : nom",
    "src": "data/jours/2026-11-27.csv#L15"
   },
   "g.4778845442.rang": {
    "v": 14,
    "d": "14e",
-   "l": "[💥UTS 3.0] Toilet Tower Defense : rang au pic du jour",
+   "l": "[🎅2x SPEED] Toilet Tower Defense : rang au pic du jour",
    "src": "data/jours/2026-11-27.csv#L15"
   },
   "g.4778845442.pic": {
    "v": 103325,
    "d": "103 325",
-   "l": "[💥UTS 3.0] Toilet Tower Defense : pic de joueurs simultanés relevé",
+   "l": "[🎅2x SPEED] Toilet Tower Defense : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-11-27.csv#L15"
   },
   "g.4778845442.heure_pic": {
    "v": "02:09",
    "d": "2 h 09",
-   "l": "[💥UTS 3.0] Toilet Tower Defense : heure (Paris) du pic relevé",
+   "l": "[🎅2x SPEED] Toilet Tower Defense : heure (Paris) du pic relevé",
    "src": "data/jours/2026-11-27.csv#L15"
   },
   "g.4778845442.moy": {
    "v": 38317,
    "d": "38 317",
-   "l": "[💥UTS 3.0] Toilet Tower Defense : moyenne des joueurs simultanés sur la journée",
+   "l": "[🎅2x SPEED] Toilet Tower Defense : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-11-27.csv#L15"
   },
   "g.4778845442.createur": {
    "v": "Telanthric Development",
    "d": "Telanthric Development",
-   "l": "[💥UTS 3.0] Toilet Tower Defense : créateur",
+   "l": "[🎅2x SPEED] Toilet Tower Defense : créateur",
    "src": "data/jours/2026-11-27.csv#L15"
   },
   "g.4778845442.genre": {
    "v": "Strategy",
    "d": "Stratégie",
-   "l": "[💥UTS 3.0] Toilet Tower Defense : genre",
+   "l": "[🎅2x SPEED] Toilet Tower Defense : genre",
    "src": "data/jours/2026-11-27.csv#L15"
   },
   "g.4778845442.var_veille": {
    "v": 0.3166,
    "d": "+31,7 %",
-   "l": "[💥UTS 3.0] Toilet Tower Defense : variation de la moyenne par rapport à la veille",
+   "l": "[🎅2x SPEED] Toilet Tower Defense : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-11-27.csv#L15"
   },
   "g.4778845442.moy_veille": {
    "v": 29102,
    "d": "29 102",
-   "l": "[💥UTS 3.0] Toilet Tower Defense : moyenne de la veille",
+   "l": "[🎅2x SPEED] Toilet Tower Defense : moyenne de la veille",
    "src": "data/jours/2026-11-27.csv#L15"
   },
   "g.4778845442.var_7j": {
    "v": 0.3691,
    "d": "+36,9 %",
-   "l": "[💥UTS 3.0] Toilet Tower Defense : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[🎅2x SPEED] Toilet Tower Defense : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-11-27.csv#L15"
   },
   "g.4778845442.moy_7j": {
    "v": 27986,
    "d": "27 986",
-   "l": "[💥UTS 3.0] Toilet Tower Defense : moyenne des 7 jours précédents",
+   "l": "[🎅2x SPEED] Toilet Tower Defense : moyenne des 7 jours précédents",
    "src": "data/jours/2026-11-27.csv#L15"
   },
   "g.4778845442.visites_24h": {
    "v": 3834539,
    "d": "3,83 millions",
-   "l": "[💥UTS 3.0] Toilet Tower Defense : visites gagnées en 24 h",
+   "l": "[🎅2x SPEED] Toilet Tower Defense : visites gagnées en 24 h",
    "src": "data/jours/2026-11-27.csv#L15"
   },
   "g.4778845442.visites_total": {
    "v": 6257128700,
    "d": "6,26 milliards",
-   "l": "[💥UTS 3.0] Toilet Tower Defense : visites cumulées depuis la création",
+   "l": "[🎅2x SPEED] Toilet Tower Defense : visites cumulées depuis la création",
    "src": "data/jours/2026-11-27.csv#L15"
   },
   "g.4778845442.note": {
    "v": 0.8577,
    "d": "85,8 %",
-   "l": "[💥UTS 3.0] Toilet Tower Defense : part de votes positifs",
+   "l": "[🎅2x SPEED] Toilet Tower Defense : part de votes positifs",
    "src": "data/jours/2026-11-27.csv#L15"
   },
   "g.4778845442.rang_veille": {
    "v": 44,
    "d": "44e",
-   "l": "[💥UTS 3.0] Toilet Tower Defense : rang la veille",
+   "l": "[🎅2x SPEED] Toilet Tower Defense : rang la veille",
    "src": "data/jours/2026-11-27.csv#L15"
   },
   "g.4778845442.rang_moy": {
    "v": 33,
    "d": "33e",
-   "l": "[💥UTS 3.0] Toilet Tower Defense : rang à la moyenne du jour",
+   "l": "[🎅2x SPEED] Toilet Tower Defense : rang à la moyenne du jour",
    "src": "data/jours/2026-11-27.csv#L15"
   },
   "g.4778845442.releves": {
    "v": 24,
    "d": "24",
-   "l": "[💥UTS 3.0] Toilet Tower Defense : relevés où le jeu a été mesuré",
+   "l": "[🎅2x SPEED] Toilet Tower Defense : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-11-27.csv#L15"
   },
   "g.4778845442.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[💥UTS 3.0] Toilet Tower Defense : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[🎅2x SPEED] Toilet Tower Defense : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-11-27.csv#L15"
   },
   "g.5203828273.nom": {
@@ -7911,111 +7911,111 @@
    "src": "data/jours/2026-11-27.csv#L64"
   },
   "g.10764627709.nom": {
-   "v": "[🍗] Huss Valley",
-   "d": "[🍗] Huss Valley",
-   "l": "[🍗] Huss Valley : nom",
+   "v": "Huss Valley [TEAMS]",
+   "d": "Huss Valley [TEAMS]",
+   "l": "Huss Valley [TEAMS] : nom",
    "src": "data/jours/2026-11-27.csv#L65"
   },
   "g.10764627709.rang": {
    "v": 64,
    "d": "64e",
-   "l": "[🍗] Huss Valley : rang au pic du jour",
+   "l": "Huss Valley [TEAMS] : rang au pic du jour",
    "src": "data/jours/2026-11-27.csv#L65"
   },
   "g.10764627709.pic": {
    "v": 31956,
    "d": "31 956",
-   "l": "[🍗] Huss Valley : pic de joueurs simultanés relevé",
+   "l": "Huss Valley [TEAMS] : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-11-27.csv#L65"
   },
   "g.10764627709.heure_pic": {
    "v": "20:04",
    "d": "20 h 04",
-   "l": "[🍗] Huss Valley : heure (Paris) du pic relevé",
+   "l": "Huss Valley [TEAMS] : heure (Paris) du pic relevé",
    "src": "data/jours/2026-11-27.csv#L65"
   },
   "g.10764627709.moy": {
    "v": 22286,
    "d": "22 286",
-   "l": "[🍗] Huss Valley : moyenne des joueurs simultanés sur la journée",
+   "l": "Huss Valley [TEAMS] : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-11-27.csv#L65"
   },
   "g.10764627709.createur": {
    "v": "Huss Valley Official",
    "d": "Huss Valley Official",
-   "l": "[🍗] Huss Valley : créateur",
+   "l": "Huss Valley [TEAMS] : créateur",
    "src": "data/jours/2026-11-27.csv#L65"
   },
   "g.10764627709.genre": {
    "v": "Action",
    "d": "Action",
-   "l": "[🍗] Huss Valley : genre",
+   "l": "Huss Valley [TEAMS] : genre",
    "src": "data/jours/2026-11-27.csv#L65"
   },
   "g.10764627709.var_veille": {
    "v": 0.1838,
    "d": "+18,4 %",
-   "l": "[🍗] Huss Valley : variation de la moyenne par rapport à la veille",
+   "l": "Huss Valley [TEAMS] : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-11-27.csv#L65"
   },
   "g.10764627709.moy_veille": {
    "v": 18825,
    "d": "18 825",
-   "l": "[🍗] Huss Valley : moyenne de la veille",
+   "l": "Huss Valley [TEAMS] : moyenne de la veille",
    "src": "data/jours/2026-11-27.csv#L65"
   },
   "g.10764627709.var_7j": {
    "v": 0.1391,
    "d": "+13,9 %",
-   "l": "[🍗] Huss Valley : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "Huss Valley [TEAMS] : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-11-27.csv#L65"
   },
   "g.10764627709.moy_7j": {
    "v": 19565,
    "d": "19 565",
-   "l": "[🍗] Huss Valley : moyenne des 7 jours précédents",
+   "l": "Huss Valley [TEAMS] : moyenne des 7 jours précédents",
    "src": "data/jours/2026-11-27.csv#L65"
   },
   "g.10764627709.visites_24h": {
    "v": 3160611,
    "d": "3,16 millions",
-   "l": "[🍗] Huss Valley : visites gagnées en 24 h",
+   "l": "Huss Valley [TEAMS] : visites gagnées en 24 h",
    "src": "data/jours/2026-11-27.csv#L65"
   },
   "g.10764627709.visites_total": {
    "v": 318308871,
    "d": "318,31 millions",
-   "l": "[🍗] Huss Valley : visites cumulées depuis la création",
+   "l": "Huss Valley [TEAMS] : visites cumulées depuis la création",
    "src": "data/jours/2026-11-27.csv#L65"
   },
   "g.10764627709.note": {
    "v": 0.868,
    "d": "86,8 %",
-   "l": "[🍗] Huss Valley : part de votes positifs",
+   "l": "Huss Valley [TEAMS] : part de votes positifs",
    "src": "data/jours/2026-11-27.csv#L65"
   },
   "g.10764627709.rang_veille": {
    "v": 60,
    "d": "60e",
-   "l": "[🍗] Huss Valley : rang la veille",
+   "l": "Huss Valley [TEAMS] : rang la veille",
    "src": "data/jours/2026-11-27.csv#L65"
   },
   "g.10764627709.rang_moy": {
    "v": 59,
    "d": "59e",
-   "l": "[🍗] Huss Valley : rang à la moyenne du jour",
+   "l": "Huss Valley [TEAMS] : rang à la moyenne du jour",
    "src": "data/jours/2026-11-27.csv#L65"
   },
   "g.10764627709.releves": {
    "v": 24,
    "d": "24",
-   "l": "[🍗] Huss Valley : relevés où le jeu a été mesuré",
+   "l": "Huss Valley [TEAMS] : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-11-27.csv#L65"
   },
   "g.10764627709.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[🍗] Huss Valley : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "Huss Valley [TEAMS] : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-11-27.csv#L65"
   },
   "g.10767012496.nom": {
@@ -12159,8 +12159,8 @@
    "src": "data/jours/2026-11-27.csv#L630"
   },
   "baisse.5.nom": {
-   "v": "Throw Key for Cars",
-   "d": "Throw Key for Cars",
+   "v": "[RACING] Throw Key for Cars 🏎️",
+   "d": "[RACING] Throw Key for Cars 🏎️",
    "l": "Baisse n° 5 : nom",
    "src": "data/jours/2026-11-27.csv#L422"
   },
@@ -12737,7 +12737,7 @@
      "valeur": 0.7201
     },
     {
-     "nom": "Throw Key for Cars",
+     "nom": "[RACING] Throw Key for Cars 🏎️",
      "valeur": -0.4424
     },
     {
