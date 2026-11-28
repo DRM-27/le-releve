@@ -1,86 +1,18 @@
 {
- "genere": "2026-11-28T16:06:43Z",
+ "genere": "2026-11-28T17:00:44Z",
  "periode_jours": 7,
  "pages": [
   {
    "path": "/",
-   "vues": 114
+   "vues": 300
   },
   {
-   "path": "/en/jeux/uts-3-0-toilet-tower-defense-4778845442/",
-   "vues": 9
+   "path": "/records/",
+   "vues": 100
   },
   {
-   "path": "/classement/",
-   "vues": 8
-  },
-  {
-   "path": "/en/classement/",
-   "vues": 7
-  },
-  {
-   "path": "/methode/",
-   "vues": 5
-  },
-  {
-   "path": "/explorer/",
-   "vues": 5
-  },
-  {
-   "path": "/jeux/steal-an-egg-10563114921/",
-   "vues": 5
-  },
-  {
-   "path": "/es/joueurs-roblox-en-ce-moment/",
-   "vues": 5
-  },
-  {
-   "path": "/alertes/",
-   "vues": 4
-  },
-  {
-   "path": "/en/monetisation/",
-   "vues": 4
-  },
-  {
-   "path": "/en/mises-a-jour/",
-   "vues": 3
-  },
-  {
-   "path": "/en/jeux/steal-an-egg-10563114921/",
-   "vues": 3
-  },
-  {
-   "path": "/en/",
-   "vues": 3
-  },
-  {
-   "path": "/en/joueurs-roblox-en-ce-moment/",
-   "vues": 3
-  },
-  {
-   "path": "/source/",
-   "vues": 3
-  },
-  {
-   "path": "/articles/2026-11-19-jailbreak-quotidien/",
-   "vues": 3
-  },
-  {
-   "path": "/en/comparer/",
-   "vues": 3
-  },
-  {
-   "path": "/en/tendances/",
-   "vues": 3
-  },
-  {
-   "path": "/articles/2026-11-16-steal-an-egg-quotidien/",
-   "vues": 2
-  },
-  {
-   "path": "/jeux/uts-3-0-toilet-tower-defense-4778845442/",
-   "vues": 2
+   "path": "/articles/2026-11-20-shoot-arrows-for-animals-quotidien/",
+   "vues": 100
   }
  ]
 }
