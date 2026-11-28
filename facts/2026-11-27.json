@@ -1,6 +1,6 @@
 {
  "jour": "2026-11-27",
- "genere": "2026-11-28T21:56:00Z",
+ "genere": "2026-11-28T22:17:10Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -8763,111 +8763,111 @@
    "src": "data/jours/2026-11-27.csv#L72"
   },
   "g.10775166914.nom": {
-   "v": "[EVENT] Dummy Lab ☣️",
-   "d": "[EVENT] Dummy Lab ☣️",
-   "l": "[EVENT] Dummy Lab ☣️ : nom",
+   "v": "Dummy Lab 🩸",
+   "d": "Dummy Lab 🩸",
+   "l": "Dummy Lab 🩸 : nom",
    "src": "data/jours/2026-11-27.csv#L73"
   },
   "g.10775166914.rang": {
    "v": 72,
    "d": "72e",
-   "l": "[EVENT] Dummy Lab ☣️ : rang au pic du jour",
+   "l": "Dummy Lab 🩸 : rang au pic du jour",
    "src": "data/jours/2026-11-27.csv#L73"
   },
   "g.10775166914.pic": {
    "v": 28696,
    "d": "28 696",
-   "l": "[EVENT] Dummy Lab ☣️ : pic de joueurs simultanés relevé",
+   "l": "Dummy Lab 🩸 : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-11-27.csv#L73"
   },
   "g.10775166914.heure_pic": {
    "v": "18:03",
    "d": "18 h 03",
-   "l": "[EVENT] Dummy Lab ☣️ : heure (Paris) du pic relevé",
+   "l": "Dummy Lab 🩸 : heure (Paris) du pic relevé",
    "src": "data/jours/2026-11-27.csv#L73"
   },
   "g.10775166914.moy": {
    "v": 17814,
    "d": "17 814",
-   "l": "[EVENT] Dummy Lab ☣️ : moyenne des joueurs simultanés sur la journée",
+   "l": "Dummy Lab 🩸 : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-11-27.csv#L73"
   },
   "g.10775166914.createur": {
    "v": "Dummy Lab Community",
    "d": "Dummy Lab Community",
-   "l": "[EVENT] Dummy Lab ☣️ : créateur",
+   "l": "Dummy Lab 🩸 : créateur",
    "src": "data/jours/2026-11-27.csv#L73"
   },
   "g.10775166914.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[EVENT] Dummy Lab ☣️ : genre",
+   "l": "Dummy Lab 🩸 : genre",
    "src": "data/jours/2026-11-27.csv#L73"
   },
   "g.10775166914.var_veille": {
    "v": 0.1861,
    "d": "+18,6 %",
-   "l": "[EVENT] Dummy Lab ☣️ : variation de la moyenne par rapport à la veille",
+   "l": "Dummy Lab 🩸 : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-11-27.csv#L73"
   },
   "g.10775166914.moy_veille": {
    "v": 15019,
    "d": "15 019",
-   "l": "[EVENT] Dummy Lab ☣️ : moyenne de la veille",
+   "l": "Dummy Lab 🩸 : moyenne de la veille",
    "src": "data/jours/2026-11-27.csv#L73"
   },
   "g.10775166914.var_7j": {
    "v": 0.5776,
    "d": "+57,8 %",
-   "l": "[EVENT] Dummy Lab ☣️ : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "Dummy Lab 🩸 : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-11-27.csv#L73"
   },
   "g.10775166914.moy_7j": {
    "v": 11291,
    "d": "11 291",
-   "l": "[EVENT] Dummy Lab ☣️ : moyenne des 7 jours précédents",
+   "l": "Dummy Lab 🩸 : moyenne des 7 jours précédents",
    "src": "data/jours/2026-11-27.csv#L73"
   },
   "g.10775166914.visites_24h": {
    "v": 3632806,
    "d": "3,63 millions",
-   "l": "[EVENT] Dummy Lab ☣️ : visites gagnées en 24 h",
+   "l": "Dummy Lab 🩸 : visites gagnées en 24 h",
    "src": "data/jours/2026-11-27.csv#L73"
   },
   "g.10775166914.visites_total": {
    "v": 24660675,
    "d": "24,66 millions",
-   "l": "[EVENT] Dummy Lab ☣️ : visites cumulées depuis la création",
+   "l": "Dummy Lab 🩸 : visites cumulées depuis la création",
    "src": "data/jours/2026-11-27.csv#L73"
   },
   "g.10775166914.note": {
    "v": 0.7704,
    "d": "77,0 %",
-   "l": "[EVENT] Dummy Lab ☣️ : part de votes positifs",
+   "l": "Dummy Lab 🩸 : part de votes positifs",
    "src": "data/jours/2026-11-27.csv#L73"
   },
   "g.10775166914.rang_veille": {
    "v": 79,
    "d": "79e",
-   "l": "[EVENT] Dummy Lab ☣️ : rang la veille",
+   "l": "Dummy Lab 🩸 : rang la veille",
    "src": "data/jours/2026-11-27.csv#L73"
   },
   "g.10775166914.rang_moy": {
    "v": 81,
    "d": "81e",
-   "l": "[EVENT] Dummy Lab ☣️ : rang à la moyenne du jour",
+   "l": "Dummy Lab 🩸 : rang à la moyenne du jour",
    "src": "data/jours/2026-11-27.csv#L73"
   },
   "g.10775166914.releves": {
    "v": 24,
    "d": "24",
-   "l": "[EVENT] Dummy Lab ☣️ : relevés où le jeu a été mesuré",
+   "l": "Dummy Lab 🩸 : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-11-27.csv#L73"
   },
   "g.10775166914.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[EVENT] Dummy Lab ☣️ : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "Dummy Lab 🩸 : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-11-27.csv#L73"
   },
   "g.8178086002.nom": {
