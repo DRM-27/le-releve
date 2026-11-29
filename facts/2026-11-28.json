@@ -1,6 +1,6 @@
 {
  "jour": "2026-11-28",
- "genere": "2026-11-29T19:08:52Z",
+ "genere": "2026-11-29T20:09:08Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -1047,8 +1047,8 @@
    "src": "data/jours/2026-11-28.csv#L10"
   },
   "top.10.nom": {
-   "v": "[🎉] RIVALS",
-   "d": "[🎉] RIVALS",
+   "v": "RIVALS",
+   "d": "RIVALS",
    "l": "N° 10 du jour : nom",
    "src": "data/jours/2026-11-28.csv#L11"
   },
@@ -2127,111 +2127,111 @@
    "src": "data/jours/2026-11-28.csv#L10"
   },
   "g.6035872082.nom": {
-   "v": "[🎉] RIVALS",
-   "d": "[🎉] RIVALS",
-   "l": "[🎉] RIVALS : nom",
+   "v": "RIVALS",
+   "d": "RIVALS",
+   "l": "RIVALS : nom",
    "src": "data/jours/2026-11-28.csv#L11"
   },
   "g.6035872082.rang": {
    "v": 10,
    "d": "10e",
-   "l": "[🎉] RIVALS : rang au pic du jour",
+   "l": "RIVALS : rang au pic du jour",
    "src": "data/jours/2026-11-28.csv#L11"
   },
   "g.6035872082.pic": {
    "v": 231138,
    "d": "231 138",
-   "l": "[🎉] RIVALS : pic de joueurs simultanés relevé",
+   "l": "RIVALS : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-11-28.csv#L11"
   },
   "g.6035872082.heure_pic": {
    "v": "17:59",
    "d": "17 h 59",
-   "l": "[🎉] RIVALS : heure (Paris) du pic relevé",
+   "l": "RIVALS : heure (Paris) du pic relevé",
    "src": "data/jours/2026-11-28.csv#L11"
   },
   "g.6035872082.moy": {
    "v": 192013,
    "d": "192 013",
-   "l": "[🎉] RIVALS : moyenne des joueurs simultanés sur la journée",
+   "l": "RIVALS : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-11-28.csv#L11"
   },
   "g.6035872082.createur": {
    "v": "Nosniy Games",
    "d": "Nosniy Games",
-   "l": "[🎉] RIVALS : créateur",
+   "l": "RIVALS : créateur",
    "src": "data/jours/2026-11-28.csv#L11"
   },
   "g.6035872082.genre": {
    "v": "Shooter",
    "d": "Tir",
-   "l": "[🎉] RIVALS : genre",
+   "l": "RIVALS : genre",
    "src": "data/jours/2026-11-28.csv#L11"
   },
   "g.6035872082.var_veille": {
    "v": 0.282,
    "d": "+28,2 %",
-   "l": "[🎉] RIVALS : variation de la moyenne par rapport à la veille",
+   "l": "RIVALS : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-11-28.csv#L11"
   },
   "g.6035872082.moy_veille": {
    "v": 149782,
    "d": "149 782",
-   "l": "[🎉] RIVALS : moyenne de la veille",
+   "l": "RIVALS : moyenne de la veille",
    "src": "data/jours/2026-11-28.csv#L11"
   },
   "g.6035872082.var_7j": {
    "v": 0.5039,
    "d": "+50,4 %",
-   "l": "[🎉] RIVALS : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "RIVALS : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-11-28.csv#L11"
   },
   "g.6035872082.moy_7j": {
    "v": 127676,
    "d": "127 676",
-   "l": "[🎉] RIVALS : moyenne des 7 jours précédents",
+   "l": "RIVALS : moyenne des 7 jours précédents",
    "src": "data/jours/2026-11-28.csv#L11"
   },
   "g.6035872082.visites_24h": {
    "v": 22890285,
    "d": "22,89 millions",
-   "l": "[🎉] RIVALS : visites gagnées en 24 h",
+   "l": "RIVALS : visites gagnées en 24 h",
    "src": "data/jours/2026-11-28.csv#L11"
   },
   "g.6035872082.visites_total": {
    "v": 19533878913,
    "d": "19,53 milliards",
-   "l": "[🎉] RIVALS : visites cumulées depuis la création",
+   "l": "RIVALS : visites cumulées depuis la création",
    "src": "data/jours/2026-11-28.csv#L11"
   },
   "g.6035872082.note": {
    "v": 0.9359,
    "d": "93,6 %",
-   "l": "[🎉] RIVALS : part de votes positifs",
+   "l": "RIVALS : part de votes positifs",
    "src": "data/jours/2026-11-28.csv#L11"
   },
   "g.6035872082.rang_veille": {
    "v": 7,
    "d": "7e",
-   "l": "[🎉] RIVALS : rang la veille",
+   "l": "RIVALS : rang la veille",
    "src": "data/jours/2026-11-28.csv#L11"
   },
   "g.6035872082.rang_moy": {
    "v": 7,
    "d": "7e",
-   "l": "[🎉] RIVALS : rang à la moyenne du jour",
+   "l": "RIVALS : rang à la moyenne du jour",
    "src": "data/jours/2026-11-28.csv#L11"
   },
   "g.6035872082.releves": {
    "v": 24,
    "d": "24",
-   "l": "[🎉] RIVALS : relevés où le jeu a été mesuré",
+   "l": "RIVALS : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-11-28.csv#L11"
   },
   "g.6035872082.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[🎉] RIVALS : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "RIVALS : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-11-28.csv#L11"
   },
   "g.66654135.nom": {
@@ -3099,111 +3099,111 @@
    "src": "data/jours/2026-11-28.csv#L19"
   },
   "g.7660436108.nom": {
-   "v": "[1 HOUR] Anime Crusaders X",
-   "d": "[1 HOUR] Anime Crusaders X",
-   "l": "[1 HOUR] Anime Crusaders X : nom",
+   "v": "[Ghoul Uprising] Anime Crusaders X",
+   "d": "[Ghoul Uprising] Anime Crusaders X",
+   "l": "[Ghoul Uprising] Anime Crusaders X : nom",
    "src": "data/jours/2026-11-28.csv#L20"
   },
   "g.7660436108.rang": {
    "v": 19,
    "d": "19e",
-   "l": "[1 HOUR] Anime Crusaders X : rang au pic du jour",
+   "l": "[Ghoul Uprising] Anime Crusaders X : rang au pic du jour",
    "src": "data/jours/2026-11-28.csv#L20"
   },
   "g.7660436108.pic": {
    "v": 129260,
    "d": "129 260",
-   "l": "[1 HOUR] Anime Crusaders X : pic de joueurs simultanés relevé",
+   "l": "[Ghoul Uprising] Anime Crusaders X : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-11-28.csv#L20"
   },
   "g.7660436108.heure_pic": {
    "v": "16:05",
    "d": "16 h 05",
-   "l": "[1 HOUR] Anime Crusaders X : heure (Paris) du pic relevé",
+   "l": "[Ghoul Uprising] Anime Crusaders X : heure (Paris) du pic relevé",
    "src": "data/jours/2026-11-28.csv#L20"
   },
   "g.7660436108.moy": {
    "v": 122112,
    "d": "122 112",
-   "l": "[1 HOUR] Anime Crusaders X : moyenne des joueurs simultanés sur la journée",
+   "l": "[Ghoul Uprising] Anime Crusaders X : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-11-28.csv#L20"
   },
   "g.7660436108.createur": {
    "v": "32x",
    "d": "32x",
-   "l": "[1 HOUR] Anime Crusaders X : créateur",
+   "l": "[Ghoul Uprising] Anime Crusaders X : créateur",
    "src": "data/jours/2026-11-28.csv#L20"
   },
   "g.7660436108.genre": {
    "v": "Strategy",
    "d": "Stratégie",
-   "l": "[1 HOUR] Anime Crusaders X : genre",
+   "l": "[Ghoul Uprising] Anime Crusaders X : genre",
    "src": "data/jours/2026-11-28.csv#L20"
   },
   "g.7660436108.var_veille": {
    "v": 0.0776,
    "d": "+7,8 %",
-   "l": "[1 HOUR] Anime Crusaders X : variation de la moyenne par rapport à la veille",
+   "l": "[Ghoul Uprising] Anime Crusaders X : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-11-28.csv#L20"
   },
   "g.7660436108.moy_veille": {
    "v": 113323,
    "d": "113 323",
-   "l": "[1 HOUR] Anime Crusaders X : moyenne de la veille",
+   "l": "[Ghoul Uprising] Anime Crusaders X : moyenne de la veille",
    "src": "data/jours/2026-11-28.csv#L20"
   },
   "g.7660436108.var_7j": {
    "v": 0.1817,
    "d": "+18,2 %",
-   "l": "[1 HOUR] Anime Crusaders X : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[Ghoul Uprising] Anime Crusaders X : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-11-28.csv#L20"
   },
   "g.7660436108.moy_7j": {
    "v": 103334,
    "d": "103 334",
-   "l": "[1 HOUR] Anime Crusaders X : moyenne des 7 jours précédents",
+   "l": "[Ghoul Uprising] Anime Crusaders X : moyenne des 7 jours précédents",
    "src": "data/jours/2026-11-28.csv#L20"
   },
   "g.7660436108.visites_24h": {
    "v": 4358601,
    "d": "4,36 millions",
-   "l": "[1 HOUR] Anime Crusaders X : visites gagnées en 24 h",
+   "l": "[Ghoul Uprising] Anime Crusaders X : visites gagnées en 24 h",
    "src": "data/jours/2026-11-28.csv#L20"
   },
   "g.7660436108.visites_total": {
    "v": 155681168,
    "d": "155,68 millions",
-   "l": "[1 HOUR] Anime Crusaders X : visites cumulées depuis la création",
+   "l": "[Ghoul Uprising] Anime Crusaders X : visites cumulées depuis la création",
    "src": "data/jours/2026-11-28.csv#L20"
   },
   "g.7660436108.note": {
    "v": 0.9806,
    "d": "98,1 %",
-   "l": "[1 HOUR] Anime Crusaders X : part de votes positifs",
+   "l": "[Ghoul Uprising] Anime Crusaders X : part de votes positifs",
    "src": "data/jours/2026-11-28.csv#L20"
   },
   "g.7660436108.rang_veille": {
    "v": 11,
    "d": "11e",
-   "l": "[1 HOUR] Anime Crusaders X : rang la veille",
+   "l": "[Ghoul Uprising] Anime Crusaders X : rang la veille",
    "src": "data/jours/2026-11-28.csv#L20"
   },
   "g.7660436108.rang_moy": {
    "v": 12,
    "d": "12e",
-   "l": "[1 HOUR] Anime Crusaders X : rang à la moyenne du jour",
+   "l": "[Ghoul Uprising] Anime Crusaders X : rang à la moyenne du jour",
    "src": "data/jours/2026-11-28.csv#L20"
   },
   "g.7660436108.releves": {
    "v": 24,
    "d": "24",
-   "l": "[1 HOUR] Anime Crusaders X : relevés où le jeu a été mesuré",
+   "l": "[Ghoul Uprising] Anime Crusaders X : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-11-28.csv#L20"
   },
   "g.7660436108.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[1 HOUR] Anime Crusaders X : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[Ghoul Uprising] Anime Crusaders X : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-11-28.csv#L20"
   },
   "g.3508322461.nom": {
@@ -12633,7 +12633,7 @@
      "valeur": 327129
     },
     {
-     "nom": "[🎉] RIVALS",
+     "nom": "RIVALS",
      "valeur": 231138
     }
    ],

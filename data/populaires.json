@@ -1,10 +1,10 @@
 {
- "genere": "2026-11-29T19:08:49Z",
+ "genere": "2026-11-29T20:09:06Z",
  "periode_jours": 7,
  "pages": [
   {
    "path": "/",
-   "vues": 103
+   "vues": 102
   },
   {
    "path": "/en/classement/",
@@ -19,11 +19,11 @@
    "vues": 5
   },
   {
-   "path": "/en/monetisation/",
+   "path": "/explorer/",
    "vues": 5
   },
   {
-   "path": "/explorer/",
+   "path": "/en/monetisation/",
    "vues": 5
   },
   {
@@ -71,15 +71,15 @@
    "vues": 3
   },
   {
-   "path": "/articles/2026-11-23-steal-an-egg-quotidien/",
-   "vues": 2
-  },
-  {
    "path": "/jeux-roblox-les-plus-joues/",
    "vues": 2
   },
   {
-   "path": "/source/",
+   "path": "/en/comparer/",
+   "vues": 2
+  },
+  {
+   "path": "/pt-br/records/",
    "vues": 2
   }
  ]
