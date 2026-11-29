@@ -1,5 +1,5 @@
 {
- "genere": "2026-11-29T13:08:16Z",
+ "genere": "2026-11-29T13:36:52Z",
  "periode_jours": 7,
  "pages": [
   {
@@ -23,15 +23,15 @@
    "vues": 5
   },
   {
-   "path": "/en/jeux/uts-3-0-toilet-tower-defense-4778845442/",
-   "vues": 5
-  },
-  {
    "path": "/en/monetisation/",
    "vues": 5
   },
   {
    "path": "/en/",
+   "vues": 4
+  },
+  {
+   "path": "/en/jeux/uts-3-0-toilet-tower-defense-4778845442/",
    "vues": 4
   },
   {
@@ -55,14 +55,6 @@
    "vues": 3
   },
   {
-   "path": "/articles/2026-11-19-jailbreak-quotidien/",
-   "vues": 3
-  },
-  {
-   "path": "/en/tendances/",
-   "vues": 3
-  },
-  {
    "path": "/en/explorer/",
    "vues": 3
   },
@@ -71,7 +63,15 @@
    "vues": 3
   },
   {
-   "path": "/en/comparer/",
+   "path": "/articles/2026-11-19-jailbreak-quotidien/",
+   "vues": 3
+  },
+  {
+   "path": "/en/tendances/",
+   "vues": 3
+  },
+  {
+   "path": "/source/",
    "vues": 2
   },
   {
@@ -79,7 +79,7 @@
    "vues": 2
   },
   {
-   "path": "/articles/2026-11-23-steal-an-egg-quotidien/",
+   "path": "/en/comparer/",
    "vues": 2
   }
  ]
