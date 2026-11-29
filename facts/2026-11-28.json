@@ -1,6 +1,6 @@
 {
  "jour": "2026-11-28",
- "genere": "2026-11-29T02:07:25Z",
+ "genere": "2026-11-29T03:07:37Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -3207,111 +3207,111 @@
    "src": "data/jours/2026-11-28.csv#L20"
   },
   "g.3508322461.nom": {
-   "v": "[🎃] Jujutsu Shenanigans",
-   "d": "[🎃] Jujutsu Shenanigans",
-   "l": "[🎃] Jujutsu Shenanigans : nom",
+   "v": "Jujutsu Shenanigans",
+   "d": "Jujutsu Shenanigans",
+   "l": "Jujutsu Shenanigans : nom",
    "src": "data/jours/2026-11-28.csv#L21"
   },
   "g.3508322461.rang": {
    "v": 20,
    "d": "20e",
-   "l": "[🎃] Jujutsu Shenanigans : rang au pic du jour",
+   "l": "Jujutsu Shenanigans : rang au pic du jour",
    "src": "data/jours/2026-11-28.csv#L21"
   },
   "g.3508322461.pic": {
    "v": 118769,
    "d": "118 769",
-   "l": "[🎃] Jujutsu Shenanigans : pic de joueurs simultanés relevé",
+   "l": "Jujutsu Shenanigans : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-11-28.csv#L21"
   },
   "g.3508322461.heure_pic": {
    "v": "22:55",
    "d": "22 h 55",
-   "l": "[🎃] Jujutsu Shenanigans : heure (Paris) du pic relevé",
+   "l": "Jujutsu Shenanigans : heure (Paris) du pic relevé",
    "src": "data/jours/2026-11-28.csv#L21"
   },
   "g.3508322461.moy": {
    "v": 100642,
    "d": "100 642",
-   "l": "[🎃] Jujutsu Shenanigans : moyenne des joueurs simultanés sur la journée",
+   "l": "Jujutsu Shenanigans : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-11-28.csv#L21"
   },
   "g.3508322461.createur": {
    "v": "Jujutsu Shenanigans!",
    "d": "Jujutsu Shenanigans!",
-   "l": "[🎃] Jujutsu Shenanigans : créateur",
+   "l": "Jujutsu Shenanigans : créateur",
    "src": "data/jours/2026-11-28.csv#L21"
   },
   "g.3508322461.genre": {
    "v": "Action",
    "d": "Action",
-   "l": "[🎃] Jujutsu Shenanigans : genre",
+   "l": "Jujutsu Shenanigans : genre",
    "src": "data/jours/2026-11-28.csv#L21"
   },
   "g.3508322461.var_veille": {
    "v": 0.2215,
    "d": "+22,1 %",
-   "l": "[🎃] Jujutsu Shenanigans : variation de la moyenne par rapport à la veille",
+   "l": "Jujutsu Shenanigans : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-11-28.csv#L21"
   },
   "g.3508322461.moy_veille": {
    "v": 82390,
    "d": "82 390",
-   "l": "[🎃] Jujutsu Shenanigans : moyenne de la veille",
+   "l": "Jujutsu Shenanigans : moyenne de la veille",
    "src": "data/jours/2026-11-28.csv#L21"
   },
   "g.3508322461.var_7j": {
    "v": 0.3706,
    "d": "+37,1 %",
-   "l": "[🎃] Jujutsu Shenanigans : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "Jujutsu Shenanigans : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-11-28.csv#L21"
   },
   "g.3508322461.moy_7j": {
    "v": 73429,
    "d": "73 429",
-   "l": "[🎃] Jujutsu Shenanigans : moyenne des 7 jours précédents",
+   "l": "Jujutsu Shenanigans : moyenne des 7 jours précédents",
    "src": "data/jours/2026-11-28.csv#L21"
   },
   "g.3508322461.visites_24h": {
    "v": 9160904,
    "d": "9,16 millions",
-   "l": "[🎃] Jujutsu Shenanigans : visites gagnées en 24 h",
+   "l": "Jujutsu Shenanigans : visites gagnées en 24 h",
    "src": "data/jours/2026-11-28.csv#L21"
   },
   "g.3508322461.visites_total": {
    "v": 8050182742,
    "d": "8,05 milliards",
-   "l": "[🎃] Jujutsu Shenanigans : visites cumulées depuis la création",
+   "l": "Jujutsu Shenanigans : visites cumulées depuis la création",
    "src": "data/jours/2026-11-28.csv#L21"
   },
   "g.3508322461.note": {
    "v": 0.8625,
    "d": "86,2 %",
-   "l": "[🎃] Jujutsu Shenanigans : part de votes positifs",
+   "l": "Jujutsu Shenanigans : part de votes positifs",
    "src": "data/jours/2026-11-28.csv#L21"
   },
   "g.3508322461.rang_veille": {
    "v": 12,
    "d": "12e",
-   "l": "[🎃] Jujutsu Shenanigans : rang la veille",
+   "l": "Jujutsu Shenanigans : rang la veille",
    "src": "data/jours/2026-11-28.csv#L21"
   },
   "g.3508322461.rang_moy": {
    "v": 14,
    "d": "14e",
-   "l": "[🎃] Jujutsu Shenanigans : rang à la moyenne du jour",
+   "l": "Jujutsu Shenanigans : rang à la moyenne du jour",
    "src": "data/jours/2026-11-28.csv#L21"
   },
   "g.3508322461.releves": {
    "v": 24,
    "d": "24",
-   "l": "[🎃] Jujutsu Shenanigans : relevés où le jeu a été mesuré",
+   "l": "Jujutsu Shenanigans : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-11-28.csv#L21"
   },
   "g.3508322461.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[🎃] Jujutsu Shenanigans : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "Jujutsu Shenanigans : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-11-28.csv#L21"
   },
   "g.6331902150.nom": {
@@ -4611,111 +4611,111 @@
    "src": "data/jours/2026-11-28.csv#L33"
   },
   "g.6701277882.nom": {
-   "v": "[NOW] Fish It! 🐟",
-   "d": "[NOW] Fish It! 🐟",
-   "l": "[NOW] Fish It! 🐟 : nom",
+   "v": "[🎂UPD] Fish It! 🐟",
+   "d": "[🎂UPD] Fish It! 🐟",
+   "l": "[🎂UPD] Fish It! 🐟 : nom",
    "src": "data/jours/2026-11-28.csv#L34"
   },
   "g.6701277882.rang": {
    "v": 33,
    "d": "33e",
-   "l": "[NOW] Fish It! 🐟 : rang au pic du jour",
+   "l": "[🎂UPD] Fish It! 🐟 : rang au pic du jour",
    "src": "data/jours/2026-11-28.csv#L34"
   },
   "g.6701277882.pic": {
    "v": 70179,
    "d": "70 179",
-   "l": "[NOW] Fish It! 🐟 : pic de joueurs simultanés relevé",
+   "l": "[🎂UPD] Fish It! 🐟 : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-11-28.csv#L34"
   },
   "g.6701277882.heure_pic": {
    "v": "19:05",
    "d": "19 h 05",
-   "l": "[NOW] Fish It! 🐟 : heure (Paris) du pic relevé",
+   "l": "[🎂UPD] Fish It! 🐟 : heure (Paris) du pic relevé",
    "src": "data/jours/2026-11-28.csv#L34"
   },
   "g.6701277882.moy": {
    "v": 68614,
    "d": "68 614",
-   "l": "[NOW] Fish It! 🐟 : moyenne des joueurs simultanés sur la journée",
+   "l": "[🎂UPD] Fish It! 🐟 : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-11-28.csv#L34"
   },
   "g.6701277882.createur": {
    "v": "Fish Atelier",
    "d": "Fish Atelier",
-   "l": "[NOW] Fish It! 🐟 : créateur",
+   "l": "[🎂UPD] Fish It! 🐟 : créateur",
    "src": "data/jours/2026-11-28.csv#L34"
   },
   "g.6701277882.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[NOW] Fish It! 🐟 : genre",
+   "l": "[🎂UPD] Fish It! 🐟 : genre",
    "src": "data/jours/2026-11-28.csv#L34"
   },
   "g.6701277882.var_veille": {
    "v": 0.0114,
    "d": "+1,1 %",
-   "l": "[NOW] Fish It! 🐟 : variation de la moyenne par rapport à la veille",
+   "l": "[🎂UPD] Fish It! 🐟 : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-11-28.csv#L34"
   },
   "g.6701277882.moy_veille": {
    "v": 67840,
    "d": "67 840",
-   "l": "[NOW] Fish It! 🐟 : moyenne de la veille",
+   "l": "[🎂UPD] Fish It! 🐟 : moyenne de la veille",
    "src": "data/jours/2026-11-28.csv#L34"
   },
   "g.6701277882.var_7j": {
    "v": 0.0148,
    "d": "+1,5 %",
-   "l": "[NOW] Fish It! 🐟 : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[🎂UPD] Fish It! 🐟 : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-11-28.csv#L34"
   },
   "g.6701277882.moy_7j": {
    "v": 67617,
    "d": "67 617",
-   "l": "[NOW] Fish It! 🐟 : moyenne des 7 jours précédents",
+   "l": "[🎂UPD] Fish It! 🐟 : moyenne des 7 jours précédents",
    "src": "data/jours/2026-11-28.csv#L34"
   },
   "g.6701277882.visites_24h": {
    "v": 1139307,
    "d": "1,14 million",
-   "l": "[NOW] Fish It! 🐟 : visites gagnées en 24 h",
+   "l": "[🎂UPD] Fish It! 🐟 : visites gagnées en 24 h",
    "src": "data/jours/2026-11-28.csv#L34"
   },
   "g.6701277882.visites_total": {
    "v": 4843207563,
    "d": "4,84 milliards",
-   "l": "[NOW] Fish It! 🐟 : visites cumulées depuis la création",
+   "l": "[🎂UPD] Fish It! 🐟 : visites cumulées depuis la création",
    "src": "data/jours/2026-11-28.csv#L34"
   },
   "g.6701277882.note": {
    "v": 0.8283,
    "d": "82,8 %",
-   "l": "[NOW] Fish It! 🐟 : part de votes positifs",
+   "l": "[🎂UPD] Fish It! 🐟 : part de votes positifs",
    "src": "data/jours/2026-11-28.csv#L34"
   },
   "g.6701277882.rang_veille": {
    "v": 24,
    "d": "24e",
-   "l": "[NOW] Fish It! 🐟 : rang la veille",
+   "l": "[🎂UPD] Fish It! 🐟 : rang la veille",
    "src": "data/jours/2026-11-28.csv#L34"
   },
   "g.6701277882.rang_moy": {
    "v": 20,
    "d": "20e",
-   "l": "[NOW] Fish It! 🐟 : rang à la moyenne du jour",
+   "l": "[🎂UPD] Fish It! 🐟 : rang à la moyenne du jour",
    "src": "data/jours/2026-11-28.csv#L34"
   },
   "g.6701277882.releves": {
    "v": 24,
    "d": "24",
-   "l": "[NOW] Fish It! 🐟 : relevés où le jeu a été mesuré",
+   "l": "[🎂UPD] Fish It! 🐟 : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-11-28.csv#L34"
   },
   "g.6701277882.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[NOW] Fish It! 🐟 : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[🎂UPD] Fish It! 🐟 : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-11-28.csv#L34"
   },
   "g.4839802560.nom": {
@@ -11223,111 +11223,111 @@
    "src": "data/jours/2026-11-28.csv#L96"
   },
   "g.6774320049.nom": {
-   "v": "Dubai 🏡 RP [Pets! 🐶]",
-   "d": "Dubai 🏡 RP [Pets! 🐶]",
-   "l": "Dubai 🏡 RP [Pets! 🐶] : nom",
+   "v": "Dubai 🏡 RP",
+   "d": "Dubai 🏡 RP",
+   "l": "Dubai 🏡 RP : nom",
    "src": "data/jours/2026-11-28.csv#L97"
   },
   "g.6774320049.rang": {
    "v": 96,
    "d": "96e",
-   "l": "Dubai 🏡 RP [Pets! 🐶] : rang au pic du jour",
+   "l": "Dubai 🏡 RP : rang au pic du jour",
    "src": "data/jours/2026-11-28.csv#L97"
   },
   "g.6774320049.pic": {
    "v": 27967,
    "d": "27 967",
-   "l": "Dubai 🏡 RP [Pets! 🐶] : pic de joueurs simultanés relevé",
+   "l": "Dubai 🏡 RP : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-11-28.csv#L97"
   },
   "g.6774320049.heure_pic": {
    "v": "19:05",
    "d": "19 h 05",
-   "l": "Dubai 🏡 RP [Pets! 🐶] : heure (Paris) du pic relevé",
+   "l": "Dubai 🏡 RP : heure (Paris) du pic relevé",
    "src": "data/jours/2026-11-28.csv#L97"
   },
   "g.6774320049.moy": {
    "v": 19780,
    "d": "19 780",
-   "l": "Dubai 🏡 RP [Pets! 🐶] : moyenne des joueurs simultanés sur la journée",
+   "l": "Dubai 🏡 RP : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-11-28.csv#L97"
   },
   "g.6774320049.createur": {
    "v": "GameOver Productions.",
    "d": "GameOver Productions.",
-   "l": "Dubai 🏡 RP [Pets! 🐶] : créateur",
+   "l": "Dubai 🏡 RP : créateur",
    "src": "data/jours/2026-11-28.csv#L97"
   },
   "g.6774320049.genre": {
    "v": "Roleplay & Avatar Sim",
    "d": "Jeu de rôle et avatar",
-   "l": "Dubai 🏡 RP [Pets! 🐶] : genre",
+   "l": "Dubai 🏡 RP : genre",
    "src": "data/jours/2026-11-28.csv#L97"
   },
   "g.6774320049.var_veille": {
    "v": 0.4167,
    "d": "+41,7 %",
-   "l": "Dubai 🏡 RP [Pets! 🐶] : variation de la moyenne par rapport à la veille",
+   "l": "Dubai 🏡 RP : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-11-28.csv#L97"
   },
   "g.6774320049.moy_veille": {
    "v": 13962,
    "d": "13 962",
-   "l": "Dubai 🏡 RP [Pets! 🐶] : moyenne de la veille",
+   "l": "Dubai 🏡 RP : moyenne de la veille",
    "src": "data/jours/2026-11-28.csv#L97"
   },
   "g.6774320049.var_7j": {
    "v": 0.5079,
    "d": "+50,8 %",
-   "l": "Dubai 🏡 RP [Pets! 🐶] : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "Dubai 🏡 RP : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-11-28.csv#L97"
   },
   "g.6774320049.moy_7j": {
    "v": 13118,
    "d": "13 118",
-   "l": "Dubai 🏡 RP [Pets! 🐶] : moyenne des 7 jours précédents",
+   "l": "Dubai 🏡 RP : moyenne des 7 jours précédents",
    "src": "data/jours/2026-11-28.csv#L97"
   },
   "g.6774320049.visites_24h": {
    "v": 1685277,
    "d": "1,69 million",
-   "l": "Dubai 🏡 RP [Pets! 🐶] : visites gagnées en 24 h",
+   "l": "Dubai 🏡 RP : visites gagnées en 24 h",
    "src": "data/jours/2026-11-28.csv#L97"
   },
   "g.6774320049.visites_total": {
    "v": 345920729,
    "d": "345,92 millions",
-   "l": "Dubai 🏡 RP [Pets! 🐶] : visites cumulées depuis la création",
+   "l": "Dubai 🏡 RP : visites cumulées depuis la création",
    "src": "data/jours/2026-11-28.csv#L97"
   },
   "g.6774320049.note": {
    "v": 0.8964,
    "d": "89,6 %",
-   "l": "Dubai 🏡 RP [Pets! 🐶] : part de votes positifs",
+   "l": "Dubai 🏡 RP : part de votes positifs",
    "src": "data/jours/2026-11-28.csv#L97"
   },
   "g.6774320049.rang_veille": {
    "v": 96,
    "d": "96e",
-   "l": "Dubai 🏡 RP [Pets! 🐶] : rang la veille",
+   "l": "Dubai 🏡 RP : rang la veille",
    "src": "data/jours/2026-11-28.csv#L97"
   },
   "g.6774320049.rang_moy": {
    "v": 94,
    "d": "94e",
-   "l": "Dubai 🏡 RP [Pets! 🐶] : rang à la moyenne du jour",
+   "l": "Dubai 🏡 RP : rang à la moyenne du jour",
    "src": "data/jours/2026-11-28.csv#L97"
   },
   "g.6774320049.releves": {
    "v": 24,
    "d": "24",
-   "l": "Dubai 🏡 RP [Pets! 🐶] : relevés où le jeu a été mesuré",
+   "l": "Dubai 🏡 RP : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-11-28.csv#L97"
   },
   "g.6774320049.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "Dubai 🏡 RP [Pets! 🐶] : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "Dubai 🏡 RP : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-11-28.csv#L97"
   },
   "g.10769634720.nom": {

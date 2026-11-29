@@ -1,5 +1,5 @@
 {
- "genere": "2026-11-29T02:07:22Z",
+ "genere": "2026-11-29T03:07:35Z",
  "periode_jours": 7,
  "pages": [
   {
@@ -16,7 +16,7 @@
   },
   {
    "path": "/classement/",
-   "vues": 8
+   "vues": 7
   },
   {
    "path": "/methode/",
@@ -51,11 +51,11 @@
    "vues": 3
   },
   {
-   "path": "/source/",
+   "path": "/en/comparer/",
    "vues": 3
   },
   {
-   "path": "/en/comparer/",
+   "path": "/source/",
    "vues": 3
   },
   {
@@ -79,7 +79,7 @@
    "vues": 2
   },
   {
-   "path": "/en/studios/emo-playworks/",
+   "path": "/articles/2026-11-23-steal-an-egg-quotidien/",
    "vues": 2
   }
  ]
