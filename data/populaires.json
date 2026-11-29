@@ -1,5 +1,5 @@
 {
- "genere": "2026-11-29T10:08:13Z",
+ "genere": "2026-11-29T11:08:12Z",
  "periode_jours": 7,
  "pages": [
   {
@@ -55,18 +55,6 @@
    "vues": 3
   },
   {
-   "path": "/articles/2026-11-19-jailbreak-quotidien/",
-   "vues": 3
-  },
-  {
-   "path": "/en/jeux/steal-an-egg-10563114921/",
-   "vues": 3
-  },
-  {
-   "path": "/en/explorer/",
-   "vues": 3
-  },
-  {
    "path": "/en/comparer/",
    "vues": 3
   },
@@ -79,7 +67,19 @@
    "vues": 3
   },
   {
-   "path": "/jeux-roblox-les-plus-joues/",
+   "path": "/en/explorer/",
+   "vues": 3
+  },
+  {
+   "path": "/en/jeux/steal-an-egg-10563114921/",
+   "vues": 3
+  },
+  {
+   "path": "/articles/2026-11-19-jailbreak-quotidien/",
+   "vues": 3
+  },
+  {
+   "path": "/articles/2026-11-23-steal-an-egg-quotidien/",
    "vues": 2
   }
  ]
