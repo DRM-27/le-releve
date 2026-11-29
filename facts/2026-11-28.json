@@ -1,6 +1,6 @@
 {
  "jour": "2026-11-28",
- "genere": "2026-11-29T04:18:10Z",
+ "genere": "2026-11-29T05:07:44Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -5421,111 +5421,111 @@
    "src": "data/jours/2026-11-28.csv#L41"
   },
   "g.6325068386.nom": {
-   "v": "[OG BLR] Blue Lock: Rivals",
-   "d": "[OG BLR] Blue Lock: Rivals",
-   "l": "[OG BLR] Blue Lock: Rivals : nom",
+   "v": "[QOL] Blue Lock: Rivals",
+   "d": "[QOL] Blue Lock: Rivals",
+   "l": "[QOL] Blue Lock: Rivals : nom",
    "src": "data/jours/2026-11-28.csv#L42"
   },
   "g.6325068386.rang": {
    "v": 41,
    "d": "41e",
-   "l": "[OG BLR] Blue Lock: Rivals : rang au pic du jour",
+   "l": "[QOL] Blue Lock: Rivals : rang au pic du jour",
    "src": "data/jours/2026-11-28.csv#L42"
   },
   "g.6325068386.pic": {
    "v": 62562,
    "d": "62 562",
-   "l": "[OG BLR] Blue Lock: Rivals : pic de joueurs simultanés relevé",
+   "l": "[QOL] Blue Lock: Rivals : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-11-28.csv#L42"
   },
   "g.6325068386.heure_pic": {
    "v": "19:05",
    "d": "19 h 05",
-   "l": "[OG BLR] Blue Lock: Rivals : heure (Paris) du pic relevé",
+   "l": "[QOL] Blue Lock: Rivals : heure (Paris) du pic relevé",
    "src": "data/jours/2026-11-28.csv#L42"
   },
   "g.6325068386.moy": {
    "v": 19661,
    "d": "19 661",
-   "l": "[OG BLR] Blue Lock: Rivals : moyenne des joueurs simultanés sur la journée",
+   "l": "[QOL] Blue Lock: Rivals : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-11-28.csv#L42"
   },
   "g.6325068386.createur": {
    "v": "Blue Lock Rivals Unofficial Fans",
    "d": "Blue Lock Rivals Unofficial Fans",
-   "l": "[OG BLR] Blue Lock: Rivals : créateur",
+   "l": "[QOL] Blue Lock: Rivals : créateur",
    "src": "data/jours/2026-11-28.csv#L42"
   },
   "g.6325068386.genre": {
    "v": "Sports & Racing",
    "d": "Sport et course",
-   "l": "[OG BLR] Blue Lock: Rivals : genre",
+   "l": "[QOL] Blue Lock: Rivals : genre",
    "src": "data/jours/2026-11-28.csv#L42"
   },
   "g.6325068386.var_veille": {
    "v": 0.5792,
    "d": "+57,9 %",
-   "l": "[OG BLR] Blue Lock: Rivals : variation de la moyenne par rapport à la veille",
+   "l": "[QOL] Blue Lock: Rivals : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-11-28.csv#L42"
   },
   "g.6325068386.moy_veille": {
    "v": 12450,
    "d": "12 450",
-   "l": "[OG BLR] Blue Lock: Rivals : moyenne de la veille",
+   "l": "[QOL] Blue Lock: Rivals : moyenne de la veille",
    "src": "data/jours/2026-11-28.csv#L42"
   },
   "g.6325068386.var_7j": {
    "v": 0.6475,
    "d": "+64,8 %",
-   "l": "[OG BLR] Blue Lock: Rivals : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[QOL] Blue Lock: Rivals : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-11-28.csv#L42"
   },
   "g.6325068386.moy_7j": {
    "v": 11933,
    "d": "11 933",
-   "l": "[OG BLR] Blue Lock: Rivals : moyenne des 7 jours précédents",
+   "l": "[QOL] Blue Lock: Rivals : moyenne des 7 jours précédents",
    "src": "data/jours/2026-11-28.csv#L42"
   },
   "g.6325068386.visites_24h": {
    "v": 1930255,
    "d": "1,93 million",
-   "l": "[OG BLR] Blue Lock: Rivals : visites gagnées en 24 h",
+   "l": "[QOL] Blue Lock: Rivals : visites gagnées en 24 h",
    "src": "data/jours/2026-11-28.csv#L42"
   },
   "g.6325068386.visites_total": {
    "v": 5060312884,
    "d": "5,06 milliards",
-   "l": "[OG BLR] Blue Lock: Rivals : visites cumulées depuis la création",
+   "l": "[QOL] Blue Lock: Rivals : visites cumulées depuis la création",
    "src": "data/jours/2026-11-28.csv#L42"
   },
   "g.6325068386.note": {
    "v": 0.9663,
    "d": "96,6 %",
-   "l": "[OG BLR] Blue Lock: Rivals : part de votes positifs",
+   "l": "[QOL] Blue Lock: Rivals : part de votes positifs",
    "src": "data/jours/2026-11-28.csv#L42"
   },
   "g.6325068386.rang_veille": {
    "v": 151,
    "d": "151e",
-   "l": "[OG BLR] Blue Lock: Rivals : rang la veille",
+   "l": "[QOL] Blue Lock: Rivals : rang la veille",
    "src": "data/jours/2026-11-28.csv#L42"
   },
   "g.6325068386.rang_moy": {
    "v": 95,
    "d": "95e",
-   "l": "[OG BLR] Blue Lock: Rivals : rang à la moyenne du jour",
+   "l": "[QOL] Blue Lock: Rivals : rang à la moyenne du jour",
    "src": "data/jours/2026-11-28.csv#L42"
   },
   "g.6325068386.releves": {
    "v": 24,
    "d": "24",
-   "l": "[OG BLR] Blue Lock: Rivals : relevés où le jeu a été mesuré",
+   "l": "[QOL] Blue Lock: Rivals : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-11-28.csv#L42"
   },
   "g.6325068386.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[OG BLR] Blue Lock: Rivals : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[QOL] Blue Lock: Rivals : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-11-28.csv#L42"
   },
   "g.10701622575.nom": {
@@ -12345,8 +12345,8 @@
    "src": "data/games.csv"
   },
   "entree.5.nom": {
-   "v": "[OG BLR] Blue Lock: Rivals",
-   "d": "[OG BLR] Blue Lock: Rivals",
+   "v": "[QOL] Blue Lock: Rivals",
+   "d": "[QOL] Blue Lock: Rivals",
    "l": "Entrée n° 5 : nom",
    "src": "data/jours/2026-11-28.csv#L42"
   },
