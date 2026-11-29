@@ -1,10 +1,10 @@
 {
- "genere": "2026-11-29T12:08:03Z",
+ "genere": "2026-11-29T12:44:06Z",
  "periode_jours": 7,
  "pages": [
   {
    "path": "/",
-   "vues": 108
+   "vues": 104
   },
   {
    "path": "/en/classement/",
@@ -12,7 +12,7 @@
   },
   {
    "path": "/classement/",
-   "vues": 7
+   "vues": 6
   },
   {
    "path": "/explorer/",
@@ -23,15 +23,11 @@
    "vues": 5
   },
   {
-   "path": "/en/monetisation/",
-   "vues": 5
-  },
-  {
    "path": "/en/jeux/uts-3-0-toilet-tower-defense-4778845442/",
    "vues": 5
   },
   {
-   "path": "/jeux/steal-an-egg-10563114921/",
+   "path": "/en/monetisation/",
    "vues": 5
   },
   {
@@ -40,6 +36,10 @@
   },
   {
    "path": "/alertes/",
+   "vues": 4
+  },
+  {
+   "path": "/jeux/steal-an-egg-10563114921/",
    "vues": 4
   },
   {
@@ -63,10 +63,6 @@
    "vues": 3
   },
   {
-   "path": "/source/",
-   "vues": 3
-  },
-  {
    "path": "/en/explorer/",
    "vues": 3
   },
@@ -75,11 +71,15 @@
    "vues": 3
   },
   {
+   "path": "/en/comparer/",
+   "vues": 2
+  },
+  {
    "path": "/jeux-roblox-les-plus-joues/",
    "vues": 2
   },
   {
-   "path": "/en/comparer/",
+   "path": "/articles/2026-11-23-steal-an-egg-quotidien/",
    "vues": 2
   }
  ]
