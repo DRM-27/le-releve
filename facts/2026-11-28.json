@@ -1,6 +1,6 @@
 {
  "jour": "2026-11-28",
- "genere": "2026-11-28T23:07:13Z",
+ "genere": "2026-11-29T00:10:06Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -4611,111 +4611,111 @@
    "src": "data/jours/2026-11-28.csv#L33"
   },
   "g.6701277882.nom": {
-   "v": "[5 HRS] Fish It! 🐟",
-   "d": "[5 HRS] Fish It! 🐟",
-   "l": "[5 HRS] Fish It! 🐟 : nom",
+   "v": "[2 HRS] Fish It! 🐟",
+   "d": "[2 HRS] Fish It! 🐟",
+   "l": "[2 HRS] Fish It! 🐟 : nom",
    "src": "data/jours/2026-11-28.csv#L34"
   },
   "g.6701277882.rang": {
    "v": 33,
    "d": "33e",
-   "l": "[5 HRS] Fish It! 🐟 : rang au pic du jour",
+   "l": "[2 HRS] Fish It! 🐟 : rang au pic du jour",
    "src": "data/jours/2026-11-28.csv#L34"
   },
   "g.6701277882.pic": {
    "v": 70179,
    "d": "70 179",
-   "l": "[5 HRS] Fish It! 🐟 : pic de joueurs simultanés relevé",
+   "l": "[2 HRS] Fish It! 🐟 : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-11-28.csv#L34"
   },
   "g.6701277882.heure_pic": {
    "v": "19:05",
    "d": "19 h 05",
-   "l": "[5 HRS] Fish It! 🐟 : heure (Paris) du pic relevé",
+   "l": "[2 HRS] Fish It! 🐟 : heure (Paris) du pic relevé",
    "src": "data/jours/2026-11-28.csv#L34"
   },
   "g.6701277882.moy": {
    "v": 68614,
    "d": "68 614",
-   "l": "[5 HRS] Fish It! 🐟 : moyenne des joueurs simultanés sur la journée",
+   "l": "[2 HRS] Fish It! 🐟 : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-11-28.csv#L34"
   },
   "g.6701277882.createur": {
    "v": "Fish Atelier",
    "d": "Fish Atelier",
-   "l": "[5 HRS] Fish It! 🐟 : créateur",
+   "l": "[2 HRS] Fish It! 🐟 : créateur",
    "src": "data/jours/2026-11-28.csv#L34"
   },
   "g.6701277882.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[5 HRS] Fish It! 🐟 : genre",
+   "l": "[2 HRS] Fish It! 🐟 : genre",
    "src": "data/jours/2026-11-28.csv#L34"
   },
   "g.6701277882.var_veille": {
    "v": 0.0114,
    "d": "+1,1 %",
-   "l": "[5 HRS] Fish It! 🐟 : variation de la moyenne par rapport à la veille",
+   "l": "[2 HRS] Fish It! 🐟 : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-11-28.csv#L34"
   },
   "g.6701277882.moy_veille": {
    "v": 67840,
    "d": "67 840",
-   "l": "[5 HRS] Fish It! 🐟 : moyenne de la veille",
+   "l": "[2 HRS] Fish It! 🐟 : moyenne de la veille",
    "src": "data/jours/2026-11-28.csv#L34"
   },
   "g.6701277882.var_7j": {
    "v": 0.0148,
    "d": "+1,5 %",
-   "l": "[5 HRS] Fish It! 🐟 : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[2 HRS] Fish It! 🐟 : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-11-28.csv#L34"
   },
   "g.6701277882.moy_7j": {
    "v": 67617,
    "d": "67 617",
-   "l": "[5 HRS] Fish It! 🐟 : moyenne des 7 jours précédents",
+   "l": "[2 HRS] Fish It! 🐟 : moyenne des 7 jours précédents",
    "src": "data/jours/2026-11-28.csv#L34"
   },
   "g.6701277882.visites_24h": {
    "v": 1139307,
    "d": "1,14 million",
-   "l": "[5 HRS] Fish It! 🐟 : visites gagnées en 24 h",
+   "l": "[2 HRS] Fish It! 🐟 : visites gagnées en 24 h",
    "src": "data/jours/2026-11-28.csv#L34"
   },
   "g.6701277882.visites_total": {
    "v": 4843207563,
    "d": "4,84 milliards",
-   "l": "[5 HRS] Fish It! 🐟 : visites cumulées depuis la création",
+   "l": "[2 HRS] Fish It! 🐟 : visites cumulées depuis la création",
    "src": "data/jours/2026-11-28.csv#L34"
   },
   "g.6701277882.note": {
    "v": 0.8283,
    "d": "82,8 %",
-   "l": "[5 HRS] Fish It! 🐟 : part de votes positifs",
+   "l": "[2 HRS] Fish It! 🐟 : part de votes positifs",
    "src": "data/jours/2026-11-28.csv#L34"
   },
   "g.6701277882.rang_veille": {
    "v": 24,
    "d": "24e",
-   "l": "[5 HRS] Fish It! 🐟 : rang la veille",
+   "l": "[2 HRS] Fish It! 🐟 : rang la veille",
    "src": "data/jours/2026-11-28.csv#L34"
   },
   "g.6701277882.rang_moy": {
    "v": 20,
    "d": "20e",
-   "l": "[5 HRS] Fish It! 🐟 : rang à la moyenne du jour",
+   "l": "[2 HRS] Fish It! 🐟 : rang à la moyenne du jour",
    "src": "data/jours/2026-11-28.csv#L34"
   },
   "g.6701277882.releves": {
    "v": 24,
    "d": "24",
-   "l": "[5 HRS] Fish It! 🐟 : relevés où le jeu a été mesuré",
+   "l": "[2 HRS] Fish It! 🐟 : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-11-28.csv#L34"
   },
   "g.6701277882.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[5 HRS] Fish It! 🐟 : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[2 HRS] Fish It! 🐟 : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-11-28.csv#L34"
   },
   "g.4839802560.nom": {
@@ -5001,99 +5001,99 @@
    "src": "data/jours/2026-11-28.csv#L37"
   },
   "g.10777305926.nom": {
-   "v": "[FLEE] untitled monkey game",
-   "d": "[FLEE] untitled monkey game",
-   "l": "[FLEE] untitled monkey game : nom",
+   "v": "untitled monkey game",
+   "d": "untitled monkey game",
+   "l": "untitled monkey game : nom",
    "src": "data/jours/2026-11-28.csv#L38"
   },
   "g.10777305926.rang": {
    "v": 37,
    "d": "37e",
-   "l": "[FLEE] untitled monkey game : rang au pic du jour",
+   "l": "untitled monkey game : rang au pic du jour",
    "src": "data/jours/2026-11-28.csv#L38"
   },
   "g.10777305926.pic": {
    "v": 65142,
    "d": "65 142",
-   "l": "[FLEE] untitled monkey game : pic de joueurs simultanés relevé",
+   "l": "untitled monkey game : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-11-28.csv#L38"
   },
   "g.10777305926.heure_pic": {
    "v": "18:15",
    "d": "18 h 15",
-   "l": "[FLEE] untitled monkey game : heure (Paris) du pic relevé",
+   "l": "untitled monkey game : heure (Paris) du pic relevé",
    "src": "data/jours/2026-11-28.csv#L38"
   },
   "g.10777305926.moy": {
    "v": 42572,
    "d": "42 572",
-   "l": "[FLEE] untitled monkey game : moyenne des joueurs simultanés sur la journée",
+   "l": "untitled monkey game : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-11-28.csv#L38"
   },
   "g.10777305926.createur": {
    "v": "The Real Verity",
    "d": "The Real Verity",
-   "l": "[FLEE] untitled monkey game : créateur",
+   "l": "untitled monkey game : créateur",
    "src": "data/jours/2026-11-28.csv#L38"
   },
   "g.10777305926.genre": {
    "v": "Survival",
    "d": "Survie",
-   "l": "[FLEE] untitled monkey game : genre",
+   "l": "untitled monkey game : genre",
    "src": "data/jours/2026-11-28.csv#L38"
   },
   "g.10777305926.var_veille": {
    "v": 1.0533,
    "d": "+105,3 %",
-   "l": "[FLEE] untitled monkey game : variation de la moyenne par rapport à la veille",
+   "l": "untitled monkey game : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-11-28.csv#L38"
   },
   "g.10777305926.moy_veille": {
    "v": 20733,
    "d": "20 733",
-   "l": "[FLEE] untitled monkey game : moyenne de la veille",
+   "l": "untitled monkey game : moyenne de la veille",
    "src": "data/jours/2026-11-28.csv#L38"
   },
   "g.10777305926.visites_24h": {
    "v": 5025736,
    "d": "5,03 millions",
-   "l": "[FLEE] untitled monkey game : visites gagnées en 24 h",
+   "l": "untitled monkey game : visites gagnées en 24 h",
    "src": "data/jours/2026-11-28.csv#L38"
   },
   "g.10777305926.visites_total": {
    "v": 11569853,
    "d": "11,57 millions",
-   "l": "[FLEE] untitled monkey game : visites cumulées depuis la création",
+   "l": "untitled monkey game : visites cumulées depuis la création",
    "src": "data/jours/2026-11-28.csv#L38"
   },
   "g.10777305926.note": {
    "v": 0.8041,
    "d": "80,4 %",
-   "l": "[FLEE] untitled monkey game : part de votes positifs",
+   "l": "untitled monkey game : part de votes positifs",
    "src": "data/jours/2026-11-28.csv#L38"
   },
   "g.10777305926.rang_veille": {
    "v": 76,
    "d": "76e",
-   "l": "[FLEE] untitled monkey game : rang la veille",
+   "l": "untitled monkey game : rang la veille",
    "src": "data/jours/2026-11-28.csv#L38"
   },
   "g.10777305926.rang_moy": {
    "v": 41,
    "d": "41e",
-   "l": "[FLEE] untitled monkey game : rang à la moyenne du jour",
+   "l": "untitled monkey game : rang à la moyenne du jour",
    "src": "data/jours/2026-11-28.csv#L38"
   },
   "g.10777305926.releves": {
    "v": 24,
    "d": "24",
-   "l": "[FLEE] untitled monkey game : relevés où le jeu a été mesuré",
+   "l": "untitled monkey game : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-11-28.csv#L38"
   },
   "g.10777305926.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[FLEE] untitled monkey game : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "untitled monkey game : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-11-28.csv#L38"
   },
   "g.3808081382.nom": {
@@ -12291,8 +12291,8 @@
    "src": "data/games.csv"
   },
   "entree.4.nom": {
-   "v": "[FLEE] untitled monkey game",
-   "d": "[FLEE] untitled monkey game",
+   "v": "untitled monkey game",
+   "d": "untitled monkey game",
    "l": "Entrée n° 4 : nom",
    "src": "data/jours/2026-11-28.csv#L38"
   },

@@ -1,10 +1,10 @@
 {
- "genere": "2026-11-28T23:07:10Z",
+ "genere": "2026-11-29T00:10:03Z",
  "periode_jours": 7,
  "pages": [
   {
    "path": "/",
-   "vues": 115
+   "vues": 114
   },
   {
    "path": "/en/classement/",
@@ -51,19 +51,7 @@
    "vues": 3
   },
   {
-   "path": "/en/comparer/",
-   "vues": 3
-  },
-  {
-   "path": "/en/tendances/",
-   "vues": 3
-  },
-  {
    "path": "/source/",
-   "vues": 3
-  },
-  {
-   "path": "/en/",
    "vues": 3
   },
   {
@@ -75,11 +63,23 @@
    "vues": 3
   },
   {
-   "path": "/jeux-roblox-les-plus-joues/",
-   "vues": 2
+   "path": "/en/",
+   "vues": 3
+  },
+  {
+   "path": "/en/tendances/",
+   "vues": 3
+  },
+  {
+   "path": "/en/comparer/",
+   "vues": 3
   },
   {
    "path": "/en/studios/emo-playworks/",
+   "vues": 2
+  },
+  {
+   "path": "/jeux-roblox-les-plus-joues/",
    "vues": 2
   }
  ]
