@@ -1,6 +1,6 @@
 {
  "jour": "2026-11-28",
- "genere": "2026-11-29T17:08:46Z",
+ "genere": "2026-11-29T18:08:40Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -3099,111 +3099,111 @@
    "src": "data/jours/2026-11-28.csv#L19"
   },
   "g.7660436108.nom": {
-   "v": "[🦃] Anime Crusaders X",
-   "d": "[🦃] Anime Crusaders X",
-   "l": "[🦃] Anime Crusaders X : nom",
+   "v": "[1 HOUR] Anime Crusaders X",
+   "d": "[1 HOUR] Anime Crusaders X",
+   "l": "[1 HOUR] Anime Crusaders X : nom",
    "src": "data/jours/2026-11-28.csv#L20"
   },
   "g.7660436108.rang": {
    "v": 19,
    "d": "19e",
-   "l": "[🦃] Anime Crusaders X : rang au pic du jour",
+   "l": "[1 HOUR] Anime Crusaders X : rang au pic du jour",
    "src": "data/jours/2026-11-28.csv#L20"
   },
   "g.7660436108.pic": {
    "v": 129260,
    "d": "129 260",
-   "l": "[🦃] Anime Crusaders X : pic de joueurs simultanés relevé",
+   "l": "[1 HOUR] Anime Crusaders X : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-11-28.csv#L20"
   },
   "g.7660436108.heure_pic": {
    "v": "16:05",
    "d": "16 h 05",
-   "l": "[🦃] Anime Crusaders X : heure (Paris) du pic relevé",
+   "l": "[1 HOUR] Anime Crusaders X : heure (Paris) du pic relevé",
    "src": "data/jours/2026-11-28.csv#L20"
   },
   "g.7660436108.moy": {
    "v": 122112,
    "d": "122 112",
-   "l": "[🦃] Anime Crusaders X : moyenne des joueurs simultanés sur la journée",
+   "l": "[1 HOUR] Anime Crusaders X : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-11-28.csv#L20"
   },
   "g.7660436108.createur": {
    "v": "32x",
    "d": "32x",
-   "l": "[🦃] Anime Crusaders X : créateur",
+   "l": "[1 HOUR] Anime Crusaders X : créateur",
    "src": "data/jours/2026-11-28.csv#L20"
   },
   "g.7660436108.genre": {
    "v": "Strategy",
    "d": "Stratégie",
-   "l": "[🦃] Anime Crusaders X : genre",
+   "l": "[1 HOUR] Anime Crusaders X : genre",
    "src": "data/jours/2026-11-28.csv#L20"
   },
   "g.7660436108.var_veille": {
    "v": 0.0776,
    "d": "+7,8 %",
-   "l": "[🦃] Anime Crusaders X : variation de la moyenne par rapport à la veille",
+   "l": "[1 HOUR] Anime Crusaders X : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-11-28.csv#L20"
   },
   "g.7660436108.moy_veille": {
    "v": 113323,
    "d": "113 323",
-   "l": "[🦃] Anime Crusaders X : moyenne de la veille",
+   "l": "[1 HOUR] Anime Crusaders X : moyenne de la veille",
    "src": "data/jours/2026-11-28.csv#L20"
   },
   "g.7660436108.var_7j": {
    "v": 0.1817,
    "d": "+18,2 %",
-   "l": "[🦃] Anime Crusaders X : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[1 HOUR] Anime Crusaders X : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-11-28.csv#L20"
   },
   "g.7660436108.moy_7j": {
    "v": 103334,
    "d": "103 334",
-   "l": "[🦃] Anime Crusaders X : moyenne des 7 jours précédents",
+   "l": "[1 HOUR] Anime Crusaders X : moyenne des 7 jours précédents",
    "src": "data/jours/2026-11-28.csv#L20"
   },
   "g.7660436108.visites_24h": {
    "v": 4358601,
    "d": "4,36 millions",
-   "l": "[🦃] Anime Crusaders X : visites gagnées en 24 h",
+   "l": "[1 HOUR] Anime Crusaders X : visites gagnées en 24 h",
    "src": "data/jours/2026-11-28.csv#L20"
   },
   "g.7660436108.visites_total": {
    "v": 155681168,
    "d": "155,68 millions",
-   "l": "[🦃] Anime Crusaders X : visites cumulées depuis la création",
+   "l": "[1 HOUR] Anime Crusaders X : visites cumulées depuis la création",
    "src": "data/jours/2026-11-28.csv#L20"
   },
   "g.7660436108.note": {
    "v": 0.9806,
    "d": "98,1 %",
-   "l": "[🦃] Anime Crusaders X : part de votes positifs",
+   "l": "[1 HOUR] Anime Crusaders X : part de votes positifs",
    "src": "data/jours/2026-11-28.csv#L20"
   },
   "g.7660436108.rang_veille": {
    "v": 11,
    "d": "11e",
-   "l": "[🦃] Anime Crusaders X : rang la veille",
+   "l": "[1 HOUR] Anime Crusaders X : rang la veille",
    "src": "data/jours/2026-11-28.csv#L20"
   },
   "g.7660436108.rang_moy": {
    "v": 12,
    "d": "12e",
-   "l": "[🦃] Anime Crusaders X : rang à la moyenne du jour",
+   "l": "[1 HOUR] Anime Crusaders X : rang à la moyenne du jour",
    "src": "data/jours/2026-11-28.csv#L20"
   },
   "g.7660436108.releves": {
    "v": 24,
    "d": "24",
-   "l": "[🦃] Anime Crusaders X : relevés où le jeu a été mesuré",
+   "l": "[1 HOUR] Anime Crusaders X : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-11-28.csv#L20"
   },
   "g.7660436108.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[🦃] Anime Crusaders X : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[1 HOUR] Anime Crusaders X : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-11-28.csv#L20"
   },
   "g.3508322461.nom": {
