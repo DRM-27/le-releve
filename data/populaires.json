@@ -1,21 +1,21 @@
 {
- "genere": "2026-11-29T08:08:02Z",
+ "genere": "2026-11-29T09:08:10Z",
  "periode_jours": 7,
  "pages": [
   {
    "path": "/",
-   "vues": 112
+   "vues": 109
   },
   {
    "path": "/en/classement/",
    "vues": 16
   },
   {
-   "path": "/en/jeux/uts-3-0-toilet-tower-defense-4778845442/",
-   "vues": 8
+   "path": "/classement/",
+   "vues": 7
   },
   {
-   "path": "/classement/",
+   "path": "/en/jeux/uts-3-0-toilet-tower-defense-4778845442/",
    "vues": 7
   },
   {
