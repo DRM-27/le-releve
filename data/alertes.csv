@@ -1822,3 +1822,5 @@ ts_utc,type,universe_id,nom,avant,maintenant,variation,rang,rang_avant,releve
 2026-11-29T07:07:02Z,forte_hausse,2992873140,Emergency Hamburg,3285,6193,0.8852,261,392,data/snapshots/2026/11/29/07.csv
 2026-11-29T07:07:02Z,forte_hausse,10767138232,[❄️] Kukirin Life [Testing],1999,3271,0.6363,390,481,data/snapshots/2026/11/29/07.csv
 2026-11-29T09:07:13Z,forte_hausse,10422038064,Launch a Lucky Block,2448,4274,0.7459,339,438,data/snapshots/2026/11/29/09.csv
+2026-11-29T10:07:15Z,forte_hausse,10126644530,[🎄] Run a Sari-Sari Store!,5552,15723,1.832,108,279,data/snapshots/2026/11/29/10.csv
+2026-11-29T10:07:15Z,forte_hausse,4260784961,Napoleonic Wars,845,3231,2.8237,387,592,data/snapshots/2026/11/29/10.csv

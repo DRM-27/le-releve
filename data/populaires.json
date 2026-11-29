@@ -1,10 +1,10 @@
 {
- "genere": "2026-11-29T09:08:10Z",
+ "genere": "2026-11-29T10:08:13Z",
  "periode_jours": 7,
  "pages": [
   {
    "path": "/",
-   "vues": 109
+   "vues": 108
   },
   {
    "path": "/en/classement/",
@@ -19,11 +19,11 @@
    "vues": 7
   },
   {
-   "path": "/methode/",
-   "vues": 6
+   "path": "/explorer/",
+   "vues": 5
   },
   {
-   "path": "/jeux/steal-an-egg-10563114921/",
+   "path": "/methode/",
    "vues": 5
   },
   {
@@ -31,7 +31,7 @@
    "vues": 5
   },
   {
-   "path": "/explorer/",
+   "path": "/jeux/steal-an-egg-10563114921/",
    "vues": 5
   },
   {
@@ -47,30 +47,6 @@
    "vues": 3
   },
   {
-   "path": "/en/jeux/steal-an-egg-10563114921/",
-   "vues": 3
-  },
-  {
-   "path": "/en/explorer/",
-   "vues": 3
-  },
-  {
-   "path": "/source/",
-   "vues": 3
-  },
-  {
-   "path": "/en/tendances/",
-   "vues": 3
-  },
-  {
-   "path": "/en/comparer/",
-   "vues": 3
-  },
-  {
-   "path": "/articles/2026-11-19-jailbreak-quotidien/",
-   "vues": 3
-  },
-  {
    "path": "/es/joueurs-roblox-en-ce-moment/",
    "vues": 3
   },
@@ -79,7 +55,31 @@
    "vues": 3
   },
   {
-   "path": "/articles/2026-11-23-steal-an-egg-quotidien/",
+   "path": "/articles/2026-11-19-jailbreak-quotidien/",
+   "vues": 3
+  },
+  {
+   "path": "/en/jeux/steal-an-egg-10563114921/",
+   "vues": 3
+  },
+  {
+   "path": "/en/explorer/",
+   "vues": 3
+  },
+  {
+   "path": "/en/comparer/",
+   "vues": 3
+  },
+  {
+   "path": "/en/tendances/",
+   "vues": 3
+  },
+  {
+   "path": "/source/",
+   "vues": 3
+  },
+  {
+   "path": "/jeux-roblox-les-plus-joues/",
    "vues": 2
   }
  ]
