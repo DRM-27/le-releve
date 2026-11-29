@@ -1,6 +1,6 @@
 {
  "jour": "2026-11-28",
- "genere": "2026-11-29T14:08:46Z",
+ "genere": "2026-11-29T15:08:33Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -3963,111 +3963,111 @@
    "src": "data/jours/2026-11-28.csv#L27"
   },
   "g.10004244222.nom": {
-   "v": "[X8🍀] Kick a Lucky Block",
-   "d": "[X8🍀] Kick a Lucky Block",
-   "l": "[X8🍀] Kick a Lucky Block : nom",
+   "v": "Kick a Lucky Block",
+   "d": "Kick a Lucky Block",
+   "l": "Kick a Lucky Block : nom",
    "src": "data/jours/2026-11-28.csv#L28"
   },
   "g.10004244222.rang": {
    "v": 27,
    "d": "27e",
-   "l": "[X8🍀] Kick a Lucky Block : rang au pic du jour",
+   "l": "Kick a Lucky Block : rang au pic du jour",
    "src": "data/jours/2026-11-28.csv#L28"
   },
   "g.10004244222.pic": {
    "v": 88236,
    "d": "88 236",
-   "l": "[X8🍀] Kick a Lucky Block : pic de joueurs simultanés relevé",
+   "l": "Kick a Lucky Block : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-11-28.csv#L28"
   },
   "g.10004244222.heure_pic": {
    "v": "14:05",
    "d": "14 h 05",
-   "l": "[X8🍀] Kick a Lucky Block : heure (Paris) du pic relevé",
+   "l": "Kick a Lucky Block : heure (Paris) du pic relevé",
    "src": "data/jours/2026-11-28.csv#L28"
   },
   "g.10004244222.moy": {
    "v": 17041,
    "d": "17 041",
-   "l": "[X8🍀] Kick a Lucky Block : moyenne des joueurs simultanés sur la journée",
+   "l": "Kick a Lucky Block : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-11-28.csv#L28"
   },
   "g.10004244222.createur": {
    "v": "No More Flops",
    "d": "No More Flops",
-   "l": "[X8🍀] Kick a Lucky Block : créateur",
+   "l": "Kick a Lucky Block : créateur",
    "src": "data/jours/2026-11-28.csv#L28"
   },
   "g.10004244222.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[X8🍀] Kick a Lucky Block : genre",
+   "l": "Kick a Lucky Block : genre",
    "src": "data/jours/2026-11-28.csv#L28"
   },
   "g.10004244222.var_veille": {
    "v": 0.6217,
    "d": "+62,2 %",
-   "l": "[X8🍀] Kick a Lucky Block : variation de la moyenne par rapport à la veille",
+   "l": "Kick a Lucky Block : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-11-28.csv#L28"
   },
   "g.10004244222.moy_veille": {
    "v": 10509,
    "d": "10 509",
-   "l": "[X8🍀] Kick a Lucky Block : moyenne de la veille",
+   "l": "Kick a Lucky Block : moyenne de la veille",
    "src": "data/jours/2026-11-28.csv#L28"
   },
   "g.10004244222.var_7j": {
    "v": 0.7256,
    "d": "+72,6 %",
-   "l": "[X8🍀] Kick a Lucky Block : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "Kick a Lucky Block : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-11-28.csv#L28"
   },
   "g.10004244222.moy_7j": {
    "v": 9876,
    "d": "9 876",
-   "l": "[X8🍀] Kick a Lucky Block : moyenne des 7 jours précédents",
+   "l": "Kick a Lucky Block : moyenne des 7 jours précédents",
    "src": "data/jours/2026-11-28.csv#L28"
   },
   "g.10004244222.visites_24h": {
    "v": 2199912,
    "d": "2,2 millions",
-   "l": "[X8🍀] Kick a Lucky Block : visites gagnées en 24 h",
+   "l": "Kick a Lucky Block : visites gagnées en 24 h",
    "src": "data/jours/2026-11-28.csv#L28"
   },
   "g.10004244222.visites_total": {
    "v": 1983666162,
    "d": "1,98 milliard",
-   "l": "[X8🍀] Kick a Lucky Block : visites cumulées depuis la création",
+   "l": "Kick a Lucky Block : visites cumulées depuis la création",
    "src": "data/jours/2026-11-28.csv#L28"
   },
   "g.10004244222.note": {
    "v": 0.9492,
    "d": "94,9 %",
-   "l": "[X8🍀] Kick a Lucky Block : part de votes positifs",
+   "l": "Kick a Lucky Block : part de votes positifs",
    "src": "data/jours/2026-11-28.csv#L28"
   },
   "g.10004244222.rang_veille": {
    "v": 182,
    "d": "182e",
-   "l": "[X8🍀] Kick a Lucky Block : rang la veille",
+   "l": "Kick a Lucky Block : rang la veille",
    "src": "data/jours/2026-11-28.csv#L28"
   },
   "g.10004244222.rang_moy": {
    "v": 110,
    "d": "110e",
-   "l": "[X8🍀] Kick a Lucky Block : rang à la moyenne du jour",
+   "l": "Kick a Lucky Block : rang à la moyenne du jour",
    "src": "data/jours/2026-11-28.csv#L28"
   },
   "g.10004244222.releves": {
    "v": 24,
    "d": "24",
-   "l": "[X8🍀] Kick a Lucky Block : relevés où le jeu a été mesuré",
+   "l": "Kick a Lucky Block : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-11-28.csv#L28"
   },
   "g.10004244222.pic_isole": {
    "v": true,
    "d": "oui",
-   "l": "[X8🍀] Kick a Lucky Block : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "Kick a Lucky Block : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-11-28.csv#L28"
   },
   "g.10770730129.nom": {
@@ -12183,8 +12183,8 @@
    "src": "data/games.csv"
   },
   "entree.2.nom": {
-   "v": "[X8🍀] Kick a Lucky Block",
-   "d": "[X8🍀] Kick a Lucky Block",
+   "v": "Kick a Lucky Block",
+   "d": "Kick a Lucky Block",
    "l": "Entrée n° 2 : nom",
    "src": "data/jours/2026-11-28.csv#L28"
   },

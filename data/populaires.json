@@ -1,10 +1,10 @@
 {
- "genere": "2026-11-29T14:08:43Z",
+ "genere": "2026-11-29T15:08:30Z",
  "periode_jours": 7,
  "pages": [
   {
    "path": "/",
-   "vues": 103
+   "vues": 101
   },
   {
    "path": "/en/classement/",
@@ -27,6 +27,10 @@
    "vues": 5
   },
   {
+   "path": "/en/joueurs-roblox-en-ce-moment/",
+   "vues": 4
+  },
+  {
    "path": "/en/",
    "vues": 4
   },
@@ -41,10 +45,6 @@
   {
    "path": "/jeux/steal-an-egg-10563114921/",
    "vues": 4
-  },
-  {
-   "path": "/en/joueurs-roblox-en-ce-moment/",
-   "vues": 3
   },
   {
    "path": "/es/joueurs-roblox-en-ce-moment/",
