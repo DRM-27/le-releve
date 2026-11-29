@@ -1844,3 +1844,5 @@ ts_utc,type,universe_id,nom,avant,maintenant,variation,rang,rang_avant,releve
 2026-11-29T17:07:46Z,forte_hausse,10771238997,[⛏️] Dragon Arena,12612,20655,0.6377,105,170,data/snapshots/2026/11/29/17.csv
 2026-11-29T17:07:46Z,forte_hausse,10770113648,[⌛NEW ISLAND] Fish A Pirate,3171,5225,0.6477,343,430,data/snapshots/2026/11/29/17.csv
 2026-11-29T18:07:46Z,forte_hausse,1516533665,Piggy [REWORK UPDATE],9019,26152,1.8997,78,228,data/snapshots/2026/11/29/18.csv
+2026-11-29T19:08:00Z,forte_hausse,8172250815,[UPD 1.5] STAND OUT,41642,65467,0.5721,25,43,data/snapshots/2026/11/29/19.csv
+2026-11-29T19:08:00Z,forte_hausse,10773616048,Throw Food For Baddies,4893,7749,0.5837,260,356,data/snapshots/2026/11/29/19.csv

@@ -1,6 +1,6 @@
 {
  "jour": "2026-11-28",
- "genere": "2026-11-29T18:08:40Z",
+ "genere": "2026-11-29T19:08:52Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -7665,111 +7665,111 @@
    "src": "data/jours/2026-11-28.csv#L62"
   },
   "g.8172250815.nom": {
-   "v": "[UPD 1 🦃] STAND OUT",
-   "d": "[UPD 1 🦃] STAND OUT",
-   "l": "[UPD 1 🦃] STAND OUT : nom",
+   "v": "[UPD 1.5] STAND OUT",
+   "d": "[UPD 1.5] STAND OUT",
+   "l": "[UPD 1.5] STAND OUT : nom",
    "src": "data/jours/2026-11-28.csv#L63"
   },
   "g.8172250815.rang": {
    "v": 62,
    "d": "62e",
-   "l": "[UPD 1 🦃] STAND OUT : rang au pic du jour",
+   "l": "[UPD 1.5] STAND OUT : rang au pic du jour",
    "src": "data/jours/2026-11-28.csv#L63"
   },
   "g.8172250815.pic": {
    "v": 41578,
    "d": "41 578",
-   "l": "[UPD 1 🦃] STAND OUT : pic de joueurs simultanés relevé",
+   "l": "[UPD 1.5] STAND OUT : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-11-28.csv#L63"
   },
   "g.8172250815.heure_pic": {
    "v": "19:05",
    "d": "19 h 05",
-   "l": "[UPD 1 🦃] STAND OUT : heure (Paris) du pic relevé",
+   "l": "[UPD 1.5] STAND OUT : heure (Paris) du pic relevé",
    "src": "data/jours/2026-11-28.csv#L63"
   },
   "g.8172250815.moy": {
    "v": 35325,
    "d": "35 325",
-   "l": "[UPD 1 🦃] STAND OUT : moyenne des joueurs simultanés sur la journée",
+   "l": "[UPD 1.5] STAND OUT : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-11-28.csv#L63"
   },
   "g.8172250815.createur": {
    "v": "Studio Umbra: Europa",
    "d": "Studio Umbra: Europa",
-   "l": "[UPD 1 🦃] STAND OUT : créateur",
+   "l": "[UPD 1.5] STAND OUT : créateur",
    "src": "data/jours/2026-11-28.csv#L63"
   },
   "g.8172250815.genre": {
    "v": "RPG",
    "d": "RPG",
-   "l": "[UPD 1 🦃] STAND OUT : genre",
+   "l": "[UPD 1.5] STAND OUT : genre",
    "src": "data/jours/2026-11-28.csv#L63"
   },
   "g.8172250815.var_veille": {
    "v": 0.0331,
    "d": "+3,3 %",
-   "l": "[UPD 1 🦃] STAND OUT : variation de la moyenne par rapport à la veille",
+   "l": "[UPD 1.5] STAND OUT : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-11-28.csv#L63"
   },
   "g.8172250815.moy_veille": {
    "v": 34193,
    "d": "34 193",
-   "l": "[UPD 1 🦃] STAND OUT : moyenne de la veille",
+   "l": "[UPD 1.5] STAND OUT : moyenne de la veille",
    "src": "data/jours/2026-11-28.csv#L63"
   },
   "g.8172250815.var_7j": {
    "v": 0.0972,
    "d": "+9,7 %",
-   "l": "[UPD 1 🦃] STAND OUT : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[UPD 1.5] STAND OUT : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-11-28.csv#L63"
   },
   "g.8172250815.moy_7j": {
    "v": 32196,
    "d": "32 196",
-   "l": "[UPD 1 🦃] STAND OUT : moyenne des 7 jours précédents",
+   "l": "[UPD 1.5] STAND OUT : moyenne des 7 jours précédents",
    "src": "data/jours/2026-11-28.csv#L63"
   },
   "g.8172250815.visites_24h": {
    "v": 3253001,
    "d": "3,25 millions",
-   "l": "[UPD 1 🦃] STAND OUT : visites gagnées en 24 h",
+   "l": "[UPD 1.5] STAND OUT : visites gagnées en 24 h",
    "src": "data/jours/2026-11-28.csv#L63"
   },
   "g.8172250815.visites_total": {
    "v": 43495000,
    "d": "43,49 millions",
-   "l": "[UPD 1 🦃] STAND OUT : visites cumulées depuis la création",
+   "l": "[UPD 1.5] STAND OUT : visites cumulées depuis la création",
    "src": "data/jours/2026-11-28.csv#L63"
   },
   "g.8172250815.note": {
    "v": 0.9654,
    "d": "96,5 %",
-   "l": "[UPD 1 🦃] STAND OUT : part de votes positifs",
+   "l": "[UPD 1.5] STAND OUT : part de votes positifs",
    "src": "data/jours/2026-11-28.csv#L63"
   },
   "g.8172250815.rang_veille": {
    "v": 44,
    "d": "44e",
-   "l": "[UPD 1 🦃] STAND OUT : rang la veille",
+   "l": "[UPD 1.5] STAND OUT : rang la veille",
    "src": "data/jours/2026-11-28.csv#L63"
   },
   "g.8172250815.rang_moy": {
    "v": 49,
    "d": "49e",
-   "l": "[UPD 1 🦃] STAND OUT : rang à la moyenne du jour",
+   "l": "[UPD 1.5] STAND OUT : rang à la moyenne du jour",
    "src": "data/jours/2026-11-28.csv#L63"
   },
   "g.8172250815.releves": {
    "v": 24,
    "d": "24",
-   "l": "[UPD 1 🦃] STAND OUT : relevés où le jeu a été mesuré",
+   "l": "[UPD 1.5] STAND OUT : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-11-28.csv#L63"
   },
   "g.8172250815.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[UPD 1 🦃] STAND OUT : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[UPD 1.5] STAND OUT : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-11-28.csv#L63"
   },
   "g.10773416193.nom": {
