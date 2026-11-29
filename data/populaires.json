@@ -1,5 +1,5 @@
 {
- "genere": "2026-11-29T21:19:02Z",
+ "genere": "2026-11-29T21:52:02Z",
  "periode_jours": 7,
  "pages": [
   {
@@ -27,7 +27,15 @@
    "vues": 5
   },
   {
+   "path": "/en/joueurs-roblox-en-ce-moment/",
+   "vues": 4
+  },
+  {
    "path": "/jeux/steal-an-egg-10563114921/",
+   "vues": 4
+  },
+  {
+   "path": "/en/",
    "vues": 4
   },
   {
@@ -39,23 +47,19 @@
    "vues": 4
   },
   {
-   "path": "/en/",
-   "vues": 4
-  },
-  {
-   "path": "/en/joueurs-roblox-en-ce-moment/",
-   "vues": 4
+   "path": "/en/tendances/",
+   "vues": 3
   },
   {
    "path": "/en/jeux/steal-an-egg-10563114921/",
    "vues": 3
   },
   {
-   "path": "/en/mises-a-jour/",
+   "path": "/en/explorer/",
    "vues": 3
   },
   {
-   "path": "/en/explorer/",
+   "path": "/en/mises-a-jour/",
    "vues": 3
   },
   {
@@ -67,19 +71,15 @@
    "vues": 3
   },
   {
-   "path": "/en/tendances/",
-   "vues": 3
-  },
-  {
-   "path": "/source/",
-   "vues": 2
-  },
-  {
-   "path": "/mises-a-jour/",
-   "vues": 2
-  },
-  {
    "path": "/jeux/uts-3-0-toilet-tower-defense-4778845442/",
+   "vues": 2
+  },
+  {
+   "path": "/jeux-roblox-les-plus-joues/",
+   "vues": 2
+  },
+  {
+   "path": "/en/comparer/",
    "vues": 2
   }
  ]
