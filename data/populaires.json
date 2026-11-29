@@ -1,10 +1,10 @@
 {
- "genere": "2026-11-29T15:08:30Z",
+ "genere": "2026-11-29T16:08:30Z",
  "periode_jours": 7,
  "pages": [
   {
    "path": "/",
-   "vues": 101
+   "vues": 103
   },
   {
    "path": "/en/classement/",
@@ -55,14 +55,6 @@
    "vues": 3
   },
   {
-   "path": "/articles/2026-11-19-jailbreak-quotidien/",
-   "vues": 3
-  },
-  {
-   "path": "/en/tendances/",
-   "vues": 3
-  },
-  {
    "path": "/en/explorer/",
    "vues": 3
   },
@@ -71,7 +63,15 @@
    "vues": 3
   },
   {
-   "path": "/en/comparer/",
+   "path": "/articles/2026-11-19-jailbreak-quotidien/",
+   "vues": 3
+  },
+  {
+   "path": "/en/tendances/",
+   "vues": 3
+  },
+  {
+   "path": "/source/",
    "vues": 2
   },
   {
@@ -79,7 +79,7 @@
    "vues": 2
   },
   {
-   "path": "/articles/2026-11-23-steal-an-egg-quotidien/",
+   "path": "/en/comparer/",
    "vues": 2
   }
  ]
