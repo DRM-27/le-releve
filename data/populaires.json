@@ -1,5 +1,5 @@
 {
- "genere": "2026-11-29T16:08:30Z",
+ "genere": "2026-11-29T17:08:42Z",
  "periode_jours": 7,
  "pages": [
   {
@@ -15,11 +15,11 @@
    "vues": 6
   },
   {
-   "path": "/explorer/",
+   "path": "/methode/",
    "vues": 5
   },
   {
-   "path": "/methode/",
+   "path": "/explorer/",
    "vues": 5
   },
   {
@@ -27,19 +27,11 @@
    "vues": 5
   },
   {
-   "path": "/en/joueurs-roblox-en-ce-moment/",
-   "vues": 4
-  },
-  {
    "path": "/en/",
    "vues": 4
   },
   {
-   "path": "/en/jeux/uts-3-0-toilet-tower-defense-4778845442/",
-   "vues": 4
-  },
-  {
-   "path": "/alertes/",
+   "path": "/en/joueurs-roblox-en-ce-moment/",
    "vues": 4
   },
   {
@@ -47,15 +39,15 @@
    "vues": 4
   },
   {
-   "path": "/es/joueurs-roblox-en-ce-moment/",
-   "vues": 3
+   "path": "/alertes/",
+   "vues": 4
+  },
+  {
+   "path": "/en/jeux/uts-3-0-toilet-tower-defense-4778845442/",
+   "vues": 4
   },
   {
    "path": "/en/mises-a-jour/",
-   "vues": 3
-  },
-  {
-   "path": "/en/explorer/",
    "vues": 3
   },
   {
@@ -63,7 +55,7 @@
    "vues": 3
   },
   {
-   "path": "/articles/2026-11-19-jailbreak-quotidien/",
+   "path": "/en/explorer/",
    "vues": 3
   },
   {
@@ -71,8 +63,12 @@
    "vues": 3
   },
   {
-   "path": "/source/",
-   "vues": 2
+   "path": "/es/joueurs-roblox-en-ce-moment/",
+   "vues": 3
+  },
+  {
+   "path": "/articles/2026-11-19-jailbreak-quotidien/",
+   "vues": 3
   },
   {
    "path": "/jeux-roblox-les-plus-joues/",
@@ -80,6 +76,10 @@
   },
   {
    "path": "/en/comparer/",
+   "vues": 2
+  },
+  {
+   "path": "/pt-br/records/",
    "vues": 2
   }
  ]
