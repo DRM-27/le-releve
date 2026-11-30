@@ -1,22 +1,18 @@
 {
- "genere": "2026-11-30T20:04:58Z",
+ "genere": "2026-11-30T21:04:57Z",
  "periode_jours": 7,
  "pages": [
   {
    "path": "/",
-   "vues": 79
+   "vues": 77
   },
   {
    "path": "/en/classement/",
-   "vues": 24
+   "vues": 25
   },
   {
    "path": "/classement/",
    "vues": 6
-  },
-  {
-   "path": "/en/joueurs-roblox-en-ce-moment/",
-   "vues": 5
   },
   {
    "path": "/en/monetisation/",
@@ -27,7 +23,19 @@
    "vues": 5
   },
   {
+   "path": "/en/joueurs-roblox-en-ce-moment/",
+   "vues": 5
+  },
+  {
+   "path": "/jeux/steal-an-egg-10563114921/",
+   "vues": 4
+  },
+  {
    "path": "/en/jeux/uts-3-0-toilet-tower-defense-4778845442/",
+   "vues": 4
+  },
+  {
+   "path": "/en/jeux/steal-an-egg-10563114921/",
    "vues": 4
   },
   {
@@ -35,19 +43,7 @@
    "vues": 4
   },
   {
-   "path": "/jeux/steal-an-egg-10563114921/",
-   "vues": 4
-  },
-  {
    "path": "/en/tendances/",
-   "vues": 3
-  },
-  {
-   "path": "/alertes/",
-   "vues": 3
-  },
-  {
-   "path": "/articles/2026-11-19-jailbreak-quotidien/",
    "vues": 3
   },
   {
@@ -59,15 +55,19 @@
    "vues": 3
   },
   {
-   "path": "/en/jeux/steal-an-egg-10563114921/",
-   "vues": 3
-  },
-  {
    "path": "/en/mises-a-jour/",
    "vues": 3
   },
   {
-   "path": "/source/",
+   "path": "/alertes/",
+   "vues": 3
+  },
+  {
+   "path": "/articles/2026-11-19-jailbreak-quotidien/",
+   "vues": 3
+  },
+  {
+   "path": "/en/donnees/",
    "vues": 2
   },
   {
@@ -75,7 +75,7 @@
    "vues": 2
   },
   {
-   "path": "/heures-de-pointe/",
+   "path": "/en/comparer/",
    "vues": 2
   },
   {
