@@ -1,6 +1,6 @@
 {
  "jour": "2026-11-29",
- "genere": "2026-11-30T09:10:18Z",
+ "genere": "2026-11-30T10:10:21Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -4155,111 +4155,111 @@
    "src": "data/jours/2026-11-29.csv#L29"
   },
   "g.4778845442.nom": {
-   "v": "[🎅2x SPEED] Toilet Tower Defense",
-   "d": "[🎅2x SPEED] Toilet Tower Defense",
-   "l": "[🎅2x SPEED] Toilet Tower Defense : nom",
+   "v": "[💻CYBER] Toilet Tower Defense",
+   "d": "[💻CYBER] Toilet Tower Defense",
+   "l": "[💻CYBER] Toilet Tower Defense : nom",
    "src": "data/jours/2026-11-29.csv#L30"
   },
   "g.4778845442.rang": {
    "v": 29,
    "d": "29e",
-   "l": "[🎅2x SPEED] Toilet Tower Defense : rang au pic du jour",
+   "l": "[💻CYBER] Toilet Tower Defense : rang au pic du jour",
    "src": "data/jours/2026-11-29.csv#L30"
   },
   "g.4778845442.pic": {
    "v": 68926,
    "d": "68 926",
-   "l": "[🎅2x SPEED] Toilet Tower Defense : pic de joueurs simultanés relevé",
+   "l": "[💻CYBER] Toilet Tower Defense : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-11-29.csv#L30"
   },
   "g.4778845442.heure_pic": {
    "v": "14:35",
    "d": "14 h 35",
-   "l": "[🎅2x SPEED] Toilet Tower Defense : heure (Paris) du pic relevé",
+   "l": "[💻CYBER] Toilet Tower Defense : heure (Paris) du pic relevé",
    "src": "data/jours/2026-11-29.csv#L30"
   },
   "g.4778845442.moy": {
    "v": 57331,
    "d": "57 331",
-   "l": "[🎅2x SPEED] Toilet Tower Defense : moyenne des joueurs simultanés sur la journée",
+   "l": "[💻CYBER] Toilet Tower Defense : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-11-29.csv#L30"
   },
   "g.4778845442.createur": {
    "v": "Telanthric Development",
    "d": "Telanthric Development",
-   "l": "[🎅2x SPEED] Toilet Tower Defense : créateur",
+   "l": "[💻CYBER] Toilet Tower Defense : créateur",
    "src": "data/jours/2026-11-29.csv#L30"
   },
   "g.4778845442.genre": {
    "v": "Strategy",
    "d": "Stratégie",
-   "l": "[🎅2x SPEED] Toilet Tower Defense : genre",
+   "l": "[💻CYBER] Toilet Tower Defense : genre",
    "src": "data/jours/2026-11-29.csv#L30"
   },
   "g.4778845442.var_veille": {
    "v": 0.153,
    "d": "+15,3 %",
-   "l": "[🎅2x SPEED] Toilet Tower Defense : variation de la moyenne par rapport à la veille",
+   "l": "[💻CYBER] Toilet Tower Defense : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-11-29.csv#L30"
   },
   "g.4778845442.moy_veille": {
    "v": 49723,
    "d": "49 723",
-   "l": "[🎅2x SPEED] Toilet Tower Defense : moyenne de la veille",
+   "l": "[💻CYBER] Toilet Tower Defense : moyenne de la veille",
    "src": "data/jours/2026-11-29.csv#L30"
   },
   "g.4778845442.var_7j": {
    "v": 0.688,
    "d": "+68,8 %",
-   "l": "[🎅2x SPEED] Toilet Tower Defense : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[💻CYBER] Toilet Tower Defense : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-11-29.csv#L30"
   },
   "g.4778845442.moy_7j": {
    "v": 33963,
    "d": "33 963",
-   "l": "[🎅2x SPEED] Toilet Tower Defense : moyenne des 7 jours précédents",
+   "l": "[💻CYBER] Toilet Tower Defense : moyenne des 7 jours précédents",
    "src": "data/jours/2026-11-29.csv#L30"
   },
   "g.4778845442.visites_24h": {
    "v": 5810402,
    "d": "5,81 millions",
-   "l": "[🎅2x SPEED] Toilet Tower Defense : visites gagnées en 24 h",
+   "l": "[💻CYBER] Toilet Tower Defense : visites gagnées en 24 h",
    "src": "data/jours/2026-11-29.csv#L30"
   },
   "g.4778845442.visites_total": {
    "v": 6268199611,
    "d": "6,27 milliards",
-   "l": "[🎅2x SPEED] Toilet Tower Defense : visites cumulées depuis la création",
+   "l": "[💻CYBER] Toilet Tower Defense : visites cumulées depuis la création",
    "src": "data/jours/2026-11-29.csv#L30"
   },
   "g.4778845442.note": {
    "v": 0.8609,
    "d": "86,1 %",
-   "l": "[🎅2x SPEED] Toilet Tower Defense : part de votes positifs",
+   "l": "[💻CYBER] Toilet Tower Defense : part de votes positifs",
    "src": "data/jours/2026-11-29.csv#L30"
   },
   "g.4778845442.rang_veille": {
    "v": 24,
    "d": "24e",
-   "l": "[🎅2x SPEED] Toilet Tower Defense : rang la veille",
+   "l": "[💻CYBER] Toilet Tower Defense : rang la veille",
    "src": "data/jours/2026-11-29.csv#L30"
   },
   "g.4778845442.rang_moy": {
    "v": 27,
    "d": "27e",
-   "l": "[🎅2x SPEED] Toilet Tower Defense : rang à la moyenne du jour",
+   "l": "[💻CYBER] Toilet Tower Defense : rang à la moyenne du jour",
    "src": "data/jours/2026-11-29.csv#L30"
   },
   "g.4778845442.releves": {
    "v": 24,
    "d": "24",
-   "l": "[🎅2x SPEED] Toilet Tower Defense : relevés où le jeu a été mesuré",
+   "l": "[💻CYBER] Toilet Tower Defense : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-11-29.csv#L30"
   },
   "g.4778845442.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[🎅2x SPEED] Toilet Tower Defense : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[💻CYBER] Toilet Tower Defense : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-11-29.csv#L30"
   },
   "g.7709344486.nom": {
@@ -4977,111 +4977,111 @@
    "src": "data/jours/2026-11-29.csv#L37"
   },
   "g.4839802560.nom": {
-   "v": "LifeTogether 🏠 RP [💃🏻 STEPS]",
-   "d": "LifeTogether 🏠 RP [💃🏻 STEPS]",
-   "l": "LifeTogether 🏠 RP [💃🏻 STEPS] : nom",
+   "v": "LifeTogether 🏠 RP",
+   "d": "LifeTogether 🏠 RP",
+   "l": "LifeTogether 🏠 RP : nom",
    "src": "data/jours/2026-11-29.csv#L38"
   },
   "g.4839802560.rang": {
    "v": 37,
    "d": "37e",
-   "l": "LifeTogether 🏠 RP [💃🏻 STEPS] : rang au pic du jour",
+   "l": "LifeTogether 🏠 RP : rang au pic du jour",
    "src": "data/jours/2026-11-29.csv#L38"
   },
   "g.4839802560.pic": {
    "v": 59719,
    "d": "59 719",
-   "l": "LifeTogether 🏠 RP [💃🏻 STEPS] : pic de joueurs simultanés relevé",
+   "l": "LifeTogether 🏠 RP : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-11-29.csv#L38"
   },
   "g.4839802560.heure_pic": {
    "v": "19:07",
    "d": "19 h 07",
-   "l": "LifeTogether 🏠 RP [💃🏻 STEPS] : heure (Paris) du pic relevé",
+   "l": "LifeTogether 🏠 RP : heure (Paris) du pic relevé",
    "src": "data/jours/2026-11-29.csv#L38"
   },
   "g.4839802560.moy": {
    "v": 40885,
    "d": "40 885",
-   "l": "LifeTogether 🏠 RP [💃🏻 STEPS] : moyenne des joueurs simultanés sur la journée",
+   "l": "LifeTogether 🏠 RP : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-11-29.csv#L38"
   },
   "g.4839802560.createur": {
    "v": "Cinnamon Software",
    "d": "Cinnamon Software",
-   "l": "LifeTogether 🏠 RP [💃🏻 STEPS] : créateur",
+   "l": "LifeTogether 🏠 RP : créateur",
    "src": "data/jours/2026-11-29.csv#L38"
   },
   "g.4839802560.genre": {
    "v": "Roleplay & Avatar Sim",
    "d": "Jeu de rôle et avatar",
-   "l": "LifeTogether 🏠 RP [💃🏻 STEPS] : genre",
+   "l": "LifeTogether 🏠 RP : genre",
    "src": "data/jours/2026-11-29.csv#L38"
   },
   "g.4839802560.var_veille": {
    "v": -0.0116,
    "d": "−1,2 %",
-   "l": "LifeTogether 🏠 RP [💃🏻 STEPS] : variation de la moyenne par rapport à la veille",
+   "l": "LifeTogether 🏠 RP : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-11-29.csv#L38"
   },
   "g.4839802560.moy_veille": {
    "v": 41366,
    "d": "41 366",
-   "l": "LifeTogether 🏠 RP [💃🏻 STEPS] : moyenne de la veille",
+   "l": "LifeTogether 🏠 RP : moyenne de la veille",
    "src": "data/jours/2026-11-29.csv#L38"
   },
   "g.4839802560.var_7j": {
    "v": 0.2289,
    "d": "+22,9 %",
-   "l": "LifeTogether 🏠 RP [💃🏻 STEPS] : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "LifeTogether 🏠 RP : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-11-29.csv#L38"
   },
   "g.4839802560.moy_7j": {
    "v": 33271,
    "d": "33 271",
-   "l": "LifeTogether 🏠 RP [💃🏻 STEPS] : moyenne des 7 jours précédents",
+   "l": "LifeTogether 🏠 RP : moyenne des 7 jours précédents",
    "src": "data/jours/2026-11-29.csv#L38"
   },
   "g.4839802560.visites_24h": {
    "v": 3766794,
    "d": "3,77 millions",
-   "l": "LifeTogether 🏠 RP [💃🏻 STEPS] : visites gagnées en 24 h",
+   "l": "LifeTogether 🏠 RP : visites gagnées en 24 h",
    "src": "data/jours/2026-11-29.csv#L38"
   },
   "g.4839802560.visites_total": {
    "v": 4171421935,
    "d": "4,17 milliards",
-   "l": "LifeTogether 🏠 RP [💃🏻 STEPS] : visites cumulées depuis la création",
+   "l": "LifeTogether 🏠 RP : visites cumulées depuis la création",
    "src": "data/jours/2026-11-29.csv#L38"
   },
   "g.4839802560.note": {
    "v": 0.9025,
    "d": "90,2 %",
-   "l": "LifeTogether 🏠 RP [💃🏻 STEPS] : part de votes positifs",
+   "l": "LifeTogether 🏠 RP : part de votes positifs",
    "src": "data/jours/2026-11-29.csv#L38"
   },
   "g.4839802560.rang_veille": {
    "v": 34,
    "d": "34e",
-   "l": "LifeTogether 🏠 RP [💃🏻 STEPS] : rang la veille",
+   "l": "LifeTogether 🏠 RP : rang la veille",
    "src": "data/jours/2026-11-29.csv#L38"
   },
   "g.4839802560.rang_moy": {
    "v": 41,
    "d": "41e",
-   "l": "LifeTogether 🏠 RP [💃🏻 STEPS] : rang à la moyenne du jour",
+   "l": "LifeTogether 🏠 RP : rang à la moyenne du jour",
    "src": "data/jours/2026-11-29.csv#L38"
   },
   "g.4839802560.releves": {
    "v": 24,
    "d": "24",
-   "l": "LifeTogether 🏠 RP [💃🏻 STEPS] : relevés où le jeu a été mesuré",
+   "l": "LifeTogether 🏠 RP : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-11-29.csv#L38"
   },
   "g.4839802560.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "LifeTogether 🏠 RP [💃🏻 STEPS] : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "LifeTogether 🏠 RP : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-11-29.csv#L38"
   },
   "g.6739698191.nom": {
