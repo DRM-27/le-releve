@@ -1,5 +1,5 @@
 {
- "genere": "2026-11-30T04:09:45Z",
+ "genere": "2026-11-30T05:09:56Z",
  "periode_jours": 7,
  "pages": [
   {
@@ -23,11 +23,11 @@
    "vues": 5
   },
   {
-   "path": "/en/monetisation/",
+   "path": "/en/joueurs-roblox-en-ce-moment/",
    "vues": 5
   },
   {
-   "path": "/en/joueurs-roblox-en-ce-moment/",
+   "path": "/en/monetisation/",
    "vues": 5
   },
   {
@@ -47,11 +47,15 @@
    "vues": 4
   },
   {
-   "path": "/en/mises-a-jour/",
+   "path": "/en/explorer/",
    "vues": 3
   },
   {
    "path": "/en/jeux/steal-an-egg-10563114921/",
+   "vues": 3
+  },
+  {
+   "path": "/en/mises-a-jour/",
    "vues": 3
   },
   {
@@ -63,10 +67,6 @@
    "vues": 3
   },
   {
-   "path": "/en/explorer/",
-   "vues": 3
-  },
-  {
    "path": "/es/joueurs-roblox-en-ce-moment/",
    "vues": 3
   },
@@ -75,11 +75,11 @@
    "vues": 2
   },
   {
-   "path": "/en/articles/2026-11-22-save-the-krusty-krab-quotidien/",
+   "path": "/jeux-roblox-les-plus-joues/",
    "vues": 2
   },
   {
-   "path": "/source/",
+   "path": "/pt-br/records/",
    "vues": 2
   }
  ]
