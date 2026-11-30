@@ -1,58 +1,86 @@
 {
- "genere": "2026-11-30T03:00:26Z",
+ "genere": "2026-11-30T03:19:34Z",
  "periode_jours": 7,
  "pages": [
   {
    "path": "/",
-   "vues": 140
+   "vues": 101
   },
   {
    "path": "/en/classement/",
-   "vues": 50
+   "vues": 22
   },
   {
-   "path": "/records/",
-   "vues": 10
+   "path": "/classement/",
+   "vues": 7
   },
   {
-   "path": "/jeux/steal-an-egg-10563114921/",
-   "vues": 10
-  },
-  {
-   "path": "/api",
-   "vues": 10
-  },
-  {
-   "path": "/en/monetisation/",
-   "vues": 10
-  },
-  {
-   "path": "/api/",
-   "vues": 10
-  },
-  {
-   "path": "/jeux/ragdoll-soccer-10770730129/",
-   "vues": 10
+   "path": "/explorer/",
+   "vues": 5
   },
   {
    "path": "/methode/",
-   "vues": 10
+   "vues": 5
   },
   {
-   "path": "/en/studios/sabun-studios/",
-   "vues": 10
+   "path": "/en/monetisation/",
+   "vues": 5
   },
   {
-   "path": "/monetisation/",
-   "vues": 10
+   "path": "/en/joueurs-roblox-en-ce-moment/",
+   "vues": 5
   },
   {
-   "path": "/actus-officielles/",
-   "vues": 10
+   "path": "/en/",
+   "vues": 4
   },
   {
-   "path": "/mises-a-jour/",
-   "vues": 10
+   "path": "/jeux/steal-an-egg-10563114921/",
+   "vues": 4
+  },
+  {
+   "path": "/alertes/",
+   "vues": 4
+  },
+  {
+   "path": "/en/jeux/uts-3-0-toilet-tower-defense-4778845442/",
+   "vues": 4
+  },
+  {
+   "path": "/en/mises-a-jour/",
+   "vues": 3
+  },
+  {
+   "path": "/en/jeux/steal-an-egg-10563114921/",
+   "vues": 3
+  },
+  {
+   "path": "/en/tendances/",
+   "vues": 3
+  },
+  {
+   "path": "/articles/2026-11-19-jailbreak-quotidien/",
+   "vues": 3
+  },
+  {
+   "path": "/en/explorer/",
+   "vues": 3
+  },
+  {
+   "path": "/es/joueurs-roblox-en-ce-moment/",
+   "vues": 3
+  },
+  {
+   "path": "/en/comparer/",
+   "vues": 2
+  },
+  {
+   "path": "/en/articles/2026-11-22-save-the-krusty-krab-quotidien/",
+   "vues": 2
+  },
+  {
+   "path": "/source/",
+   "vues": 2
   }
  ]
 }
