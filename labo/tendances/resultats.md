@@ -1,44 +1,44 @@
-# Tendances au 2026-11-23T06:29Z
+# Tendances au 2026-11-30T17:22Z
 
 | Pays | Mot | Niveau 3 mois | Évol. 1 an | vs moy. 5 ans |
 |---|---|---|---|---|
-| FR | plateforme agréée | 38.0 | 586 | 5.27 |
-| FR | facture électronique | 40.4 | 220 | 3.97 |
-| FR | agent IA | 52.6 | 153 | 4.29 |
-| FR | batterie domestique | 70.3 | 74 | 3.09 |
-| FR | mutuelle chien | 74.2 | 52 | 1.23 |
-| monde | vibe coding | 27.8 | 50 | 3.4 |
-| FR | formation IA | 30.3 | 49 | 2.47 |
-| FR | pompe à chaleur | 70.1 | 46 | 1.55 |
-| FR | panneaux solaires | 62.6 | 38 | 1.15 |
-| FR | impression 3D | 80.7 | 29 | 1.51 |
-| FR | reconditionné | 60.0 | 16 | 1.36 |
-| FR | MaPrimeRénov | 28.8 | 14 | 0.95 |
-| FR | micro-entreprise | 46.2 | 9 | 1.19 |
-| FR | seconde main | 80.9 | 6 | 1.17 |
-| FR | moule silicone | 60.3 | 3 | 1.17 |
-| FR | automatisation | 61.7 | 1 | 1.22 |
-| FR | NIS2 | 51.6 | -1 | 1.82 |
-| FR | complément alimentaire | 83.5 | -1 | 1.15 |
-| monde | AI agent | 26.1 | -2 | 1.81 |
-| FR | LMNP | 42.5 | -7 | 0.94 |
-| FR | DPE | 47.6 | -9 | 1.03 |
-| FR | RGPD | 70.5 | -12 | 0.95 |
-| FR | RGAA | 60.5 | -14 | 1.38 |
-| FR | marchés publics | 59.6 | -18 | 0.86 |
-| FR | création entreprise | 64.2 | -18 | 0.88 |
-| FR | appel d'offres | 60.6 | -19 | 1.05 |
-| FR | bilan carbone | 25.2 | -24 | 0.61 |
-| FR | Jesmonite | 30.2 | -32 | 0.99 |
-| FR | audit énergétique | 17.6 | -35 | 0.67 |
-| FR | ChatGPT entreprise | 39.3 | -53 | 1.04 |
-| FR | GLP-1 | 17.8 | -53 | 1.4 |
-| monde | e-invoicing | 7.9 | -58 | 0.84 |
-| FR | accessibilité numérique | 15.3 | -61 | 0.71 |
-| FR | AI Act | 14.3 | -63 | 0.97 |
-| FR | n8n | 22.7 | -67 | 1.1 |
-| monde | n8n | 22.7 | -67 | 1.1 |
-| FR | statue plâtre | 6.5 | None | 9.26 |
-| FR | cybersécurité PME | 15.0 | None | 15.66 |
-| monde | AI automation agency | 5.3 | None | 3.17 |
-| monde | European Accessibility Act | 0.4 | None | 0.29 |
+| FR | plateforme agréée | 33.5 | 480 | 4.52 |
+| FR | batterie domestique | 41.8 | 296 | 3.2 |
+| FR | facture électronique | 36.0 | 164 | 3.45 |
+| FR | agent IA | 54.8 | 158 | 4.36 |
+| FR | formation IA | 31.2 | 52 | 2.5 |
+| FR | pompe à chaleur | 76.8 | 50 | 1.63 |
+| monde | vibe coding | 29.2 | 48 | 3.52 |
+| FR | panneaux solaires | 61.9 | 37 | 1.14 |
+| FR | mutuelle chien | 69.8 | 36 | 1.17 |
+| FR | impression 3D | 82.7 | 27 | 1.54 |
+| FR | reconditionné | 64.4 | 19 | 1.43 |
+| FR | seconde main | 81.2 | 5 | 1.17 |
+| FR | NIS2 | 53.8 | -1 | 1.96 |
+| FR | complément alimentaire | 82.5 | -2 | 1.13 |
+| FR | LMNP | 43.1 | -5 | 0.97 |
+| FR | DPE | 49.9 | -6 | 1.06 |
+| monde | AI agent | 27.7 | -6 | 1.89 |
+| FR | RGAA | 63.9 | -7 | 1.48 |
+| FR | RGPD | 73.3 | -10 | 0.99 |
+| FR | MaPrimeRénov | 23.9 | -15 | 0.8 |
+| FR | marchés publics | 63.2 | -15 | 0.9 |
+| FR | appel d'offres | 68.4 | -15 | 1.1 |
+| FR | création entreprise | 63.5 | -19 | 0.87 |
+| FR | bilan carbone | 25.5 | -23 | 0.62 |
+| FR | audit énergétique | 17.3 | -34 | 0.66 |
+| FR | Jesmonite | 28.1 | -37 | 0.97 |
+| FR | ChatGPT entreprise | 40.5 | -51 | 1.08 |
+| monde | e-invoicing | 11.3 | -51 | 1.14 |
+| FR | GLP-1 | 17.9 | -59 | 1.38 |
+| FR | accessibilité numérique | 16.1 | -61 | 0.67 |
+| FR | n8n | 23.2 | -67 | 1.12 |
+| monde | n8n | 23.1 | -67 | 1.11 |
+| FR | cybersécurité PME | 2.5 | -68 | 2.83 |
+| FR | AI Act | 13.5 | -69 | 0.93 |
+| FR | automatisation | — | The request failed: Google returned a response with code 429 | — |
+| FR | micro-entreprise | 43.8 | 0 | 1.18 |
+| FR | moule silicone | 57.5 | 0 | 1.2 |
+| FR | statue plâtre | 1.5 | None | 0.74 |
+| monde | AI automation agency | 0.0 | None | 0.0 |
+| monde | European Accessibility Act | 6.5 | None | 4.94 |
