@@ -1,0 +1,438 @@
+{
+ "jour": "2026-11-29-sem",
+ "genere": "2026-11-30T00:11:39Z",
+ "couverture": {
+  "releves": 7,
+  "attendus": 7,
+  "instantane": true
+ },
+ "faits": {
+  "semaine.debut": {
+   "v": "2026-11-23",
+   "d": "23 novembre 2026",
+   "l": "Premier jour de la semaine",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "semaine.fin": {
+   "v": "2026-11-29",
+   "d": "29 novembre 2026",
+   "l": "Dernier jour de la semaine",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "n.top": {
+   "v": 10,
+   "d": "10",
+   "l": "Taille du classement",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "top.1.nom": {
+   "v": "Steal An Egg",
+   "d": "Steal An Egg",
+   "l": "N° 1 de la semaine : nom",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "top.1.moy": {
+   "v": 723489,
+   "d": "723 489",
+   "l": "N° 1 de la semaine : moyenne de joueurs",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "top.1.var": {
+   "v": 0.03079046109976402,
+   "d": "+3,1 %",
+   "l": "N° 1 : variation par rapport à la semaine précédente",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "top.2.nom": {
+   "v": "Brookhaven 🏡RP",
+   "d": "Brookhaven 🏡RP",
+   "l": "N° 2 de la semaine : nom",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "top.2.moy": {
+   "v": 353512,
+   "d": "353 512",
+   "l": "N° 2 de la semaine : moyenne de joueurs",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "top.2.var": {
+   "v": 0.03917530621980636,
+   "d": "+3,9 %",
+   "l": "N° 2 : variation par rapport à la semaine précédente",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "top.3.nom": {
+   "v": "[🍪] Adopt Me!",
+   "d": "[🍪] Adopt Me!",
+   "l": "N° 3 de la semaine : nom",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "top.3.moy": {
+   "v": 294205,
+   "d": "294 205",
+   "l": "N° 3 de la semaine : moyenne de joueurs",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "top.3.var": {
+   "v": 0.17831457241234894,
+   "d": "+17,8 %",
+   "l": "N° 3 : variation par rapport à la semaine précédente",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "top.4.nom": {
+   "v": "Blox Fruits",
+   "d": "Blox Fruits",
+   "l": "N° 4 de la semaine : nom",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "top.4.moy": {
+   "v": 251867,
+   "d": "251 867",
+   "l": "N° 4 de la semaine : moyenne de joueurs",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "top.4.var": {
+   "v": 0.00042330564256198855,
+   "d": "+0,0 %",
+   "l": "N° 4 : variation par rapport à la semaine précédente",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "top.5.nom": {
+   "v": "Throw Food For Animals",
+   "d": "Throw Food For Animals",
+   "l": "N° 5 de la semaine : nom",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "top.5.moy": {
+   "v": 197841,
+   "d": "197 841",
+   "l": "N° 5 de la semaine : moyenne de joueurs",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "top.5.var": {
+   "v": -0.25412366525521857,
+   "d": "−25,4 %",
+   "l": "N° 5 : variation par rapport à la semaine précédente",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "top.6.nom": {
+   "v": "99 Nights in the Forest 🔦",
+   "d": "99 Nights in the Forest 🔦",
+   "l": "N° 6 de la semaine : nom",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "top.6.moy": {
+   "v": 192448,
+   "d": "192 448",
+   "l": "N° 6 de la semaine : moyenne de joueurs",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "top.6.var": {
+   "v": 0.11452845361643549,
+   "d": "+11,5 %",
+   "l": "N° 6 : variation par rapport à la semaine précédente",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "top.7.nom": {
+   "v": "RIVALS",
+   "d": "RIVALS",
+   "l": "N° 7 de la semaine : nom",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "top.7.moy": {
+   "v": 143477,
+   "d": "143 477",
+   "l": "N° 7 de la semaine : moyenne de joueurs",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "top.7.var": {
+   "v": 0.06605265615977718,
+   "d": "+6,6 %",
+   "l": "N° 7 : variation par rapport à la semaine précédente",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "top.8.nom": {
+   "v": "Murder Mystery 2",
+   "d": "Murder Mystery 2",
+   "l": "N° 8 de la semaine : nom",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "top.8.moy": {
+   "v": 133549,
+   "d": "133 549",
+   "l": "N° 8 de la semaine : moyenne de joueurs",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "top.8.var": {
+   "v": 0.13310764292917532,
+   "d": "+13,3 %",
+   "l": "N° 8 : variation par rapport à la semaine précédente",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "top.9.nom": {
+   "v": "🌻 Dandy's World [1.0]",
+   "d": "🌻 Dandy's World [1.0]",
+   "l": "N° 9 de la semaine : nom",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "top.9.moy": {
+   "v": 109835,
+   "d": "109 835",
+   "l": "N° 9 de la semaine : moyenne de joueurs",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "top.9.var": {
+   "v": -0.008865312226060906,
+   "d": "−0,9 %",
+   "l": "N° 9 : variation par rapport à la semaine précédente",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "top.10.nom": {
+   "v": "[🩸UPD 12👹] Anime Crusaders X",
+   "d": "[🩸UPD 12👹] Anime Crusaders X",
+   "l": "N° 10 de la semaine : nom",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "top.10.moy": {
+   "v": 109624,
+   "d": "109 624",
+   "l": "N° 10 de la semaine : moyenne de joueurs",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "top.10.var": {
+   "v": 1.329877124960909,
+   "d": "+133,0 %",
+   "l": "N° 10 : variation par rapport à la semaine précédente",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "hausse.1.nom": {
+   "v": "[🩸UPD 12👹] Anime Crusaders X",
+   "d": "[🩸UPD 12👹] Anime Crusaders X",
+   "l": "Hausse n° 1 : nom",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "hausse.1.var": {
+   "v": 1.3299,
+   "d": "+133,0 %",
+   "l": "Hausse n° 1 : variation hebdomadaire",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "hausse.1.moy": {
+   "v": 109624,
+   "d": "109 624",
+   "l": "Hausse n° 1 : moyenne de la semaine",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "hausse.2.nom": {
+   "v": "🧸 [SQUISHY] Pet Simulator 99! 🍡",
+   "d": "🧸 [SQUISHY] Pet Simulator 99! 🍡",
+   "l": "Hausse n° 2 : nom",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "hausse.2.var": {
+   "v": 1.0882,
+   "d": "+108,8 %",
+   "l": "Hausse n° 2 : variation hebdomadaire",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "hausse.2.moy": {
+   "v": 89981,
+   "d": "89 981",
+   "l": "Hausse n° 2 : moyenne de la semaine",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "hausse.3.nom": {
+   "v": "Throw a Seed",
+   "d": "Throw a Seed",
+   "l": "Hausse n° 3 : nom",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "hausse.3.var": {
+   "v": 0.8016,
+   "d": "+80,2 %",
+   "l": "Hausse n° 3 : variation hebdomadaire",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "hausse.3.moy": {
+   "v": 38116,
+   "d": "38 116",
+   "l": "Hausse n° 3 : moyenne de la semaine",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "hausse.4.nom": {
+   "v": "[❄️] Welcome to Bloxburg ",
+   "d": "[❄️] Welcome to Bloxburg ",
+   "l": "Hausse n° 4 : nom",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "hausse.4.var": {
+   "v": 0.5291,
+   "d": "+52,9 %",
+   "l": "Hausse n° 4 : variation hebdomadaire",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "hausse.4.moy": {
+   "v": 20971,
+   "d": "20 971",
+   "l": "Hausse n° 4 : moyenne de la semaine",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "hausse.5.nom": {
+   "v": "[🏹] Shoot Arrows For Animals!",
+   "d": "[🏹] Shoot Arrows For Animals!",
+   "l": "Hausse n° 5 : nom",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "hausse.5.var": {
+   "v": 0.4378,
+   "d": "+43,8 %",
+   "l": "Hausse n° 5 : variation hebdomadaire",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "hausse.5.moy": {
+   "v": 28185,
+   "d": "28 185",
+   "l": "Hausse n° 5 : moyenne de la semaine",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "baisse.1.nom": {
+   "v": "🦃 Survive Your Ideas",
+   "d": "🦃 Survive Your Ideas",
+   "l": "Baisse n° 1 : nom",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "baisse.1.var": {
+   "v": -0.4671,
+   "d": "−46,7 %",
+   "l": "Baisse n° 1 : variation hebdomadaire",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "baisse.1.moy": {
+   "v": 23124,
+   "d": "23 124",
+   "l": "Baisse n° 1 : moyenne de la semaine",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "baisse.2.nom": {
+   "v": "[🐜] Ant Evolution",
+   "d": "[🐜] Ant Evolution",
+   "l": "Baisse n° 2 : nom",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "baisse.2.var": {
+   "v": -0.4155,
+   "d": "−41,5 %",
+   "l": "Baisse n° 2 : variation hebdomadaire",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "baisse.2.moy": {
+   "v": 17617,
+   "d": "17 617",
+   "l": "Baisse n° 2 : moyenne de la semaine",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "baisse.3.nom": {
+   "v": "Realistic Ragdoll MMA 🥊",
+   "d": "Realistic Ragdoll MMA 🥊",
+   "l": "Baisse n° 3 : nom",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "baisse.3.var": {
+   "v": -0.3865,
+   "d": "−38,6 %",
+   "l": "Baisse n° 3 : variation hebdomadaire",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "baisse.3.moy": {
+   "v": 14283,
+   "d": "14 283",
+   "l": "Baisse n° 3 : moyenne de la semaine",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "baisse.4.nom": {
+   "v": "Bloody Ragdoll Physics 🩸",
+   "d": "Bloody Ragdoll Physics 🩸",
+   "l": "Baisse n° 4 : nom",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "baisse.4.var": {
+   "v": -0.3734,
+   "d": "−37,3 %",
+   "l": "Baisse n° 4 : variation hebdomadaire",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "baisse.4.moy": {
+   "v": 14824,
+   "d": "14 824",
+   "l": "Baisse n° 4 : moyenne de la semaine",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "baisse.5.nom": {
+   "v": "Break and Steal an Egg",
+   "d": "Break and Steal an Egg",
+   "l": "Baisse n° 5 : nom",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "baisse.5.var": {
+   "v": -0.3388,
+   "d": "−33,9 %",
+   "l": "Baisse n° 5 : variation hebdomadaire",
+   "src": "data/semaines/2026-11-29.csv"
+  },
+  "baisse.5.moy": {
+   "v": 52630,
+   "d": "52 630",
+   "l": "Baisse n° 5 : moyenne de la semaine",
+   "src": "data/semaines/2026-11-29.csv"
+  }
+ },
+ "graphiques": {
+  "top10": {
+   "titre": "Moyenne de joueurs de la semaine, top 10",
+   "unite": "joueurs",
+   "rows": [
+    {
+     "nom": "Steal An Egg",
+     "valeur": 723489
+    },
+    {
+     "nom": "Brookhaven 🏡RP",
+     "valeur": 353512
+    },
+    {
+     "nom": "[🍪] Adopt Me!",
+     "valeur": 294205
+    },
+    {
+     "nom": "Blox Fruits",
+     "valeur": 251867
+    },
+    {
+     "nom": "Throw Food For Animals",
+     "valeur": 197841
+    },
+    {
+     "nom": "99 Nights in the Forest 🔦",
+     "valeur": 192448
+    },
+    {
+     "nom": "RIVALS",
+     "valeur": 143477
+    },
+    {
+     "nom": "Murder Mystery 2",
+     "valeur": 133549
+    },
+    {
+     "nom": "🌻 Dandy's World [1.0]",
+     "valeur": 109835
+    },
+    {
+     "nom": "[🩸UPD 12👹] Anime Crusaders X",
+     "valeur": 109624
+    }
+   ],
+   "csv": "data/semaines/2026-11-29.csv"
+  }
+ }
+}
