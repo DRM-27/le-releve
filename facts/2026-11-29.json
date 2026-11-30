@@ -1,6 +1,6 @@
 {
  "jour": "2026-11-29",
- "genere": "2026-11-30T11:10:40Z",
+ "genere": "2026-11-30T14:24:13Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -2451,111 +2451,111 @@
    "src": "data/jours/2026-11-29.csv#L13"
   },
   "g.7660436108.nom": {
-   "v": "[🩸UPD 12👹] Anime Crusaders X",
-   "d": "[🩸UPD 12👹] Anime Crusaders X",
-   "l": "[🩸UPD 12👹] Anime Crusaders X : nom",
+   "v": "[🩸UPD 11👹] Anime Crusaders X",
+   "d": "[🩸UPD 11👹] Anime Crusaders X",
+   "l": "[🩸UPD 11👹] Anime Crusaders X : nom",
    "src": "data/jours/2026-11-29.csv#L14"
   },
   "g.7660436108.rang": {
    "v": 13,
    "d": "13e",
-   "l": "[🩸UPD 12👹] Anime Crusaders X : rang au pic du jour",
+   "l": "[🩸UPD 11👹] Anime Crusaders X : rang au pic du jour",
    "src": "data/jours/2026-11-29.csv#L14"
   },
   "g.7660436108.pic": {
    "v": 142234,
    "d": "142 234",
-   "l": "[🩸UPD 12👹] Anime Crusaders X : pic de joueurs simultanés relevé",
+   "l": "[🩸UPD 11👹] Anime Crusaders X : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-11-29.csv#L14"
   },
   "g.7660436108.heure_pic": {
    "v": "21:59",
    "d": "21 h 59",
-   "l": "[🩸UPD 12👹] Anime Crusaders X : heure (Paris) du pic relevé",
+   "l": "[🩸UPD 11👹] Anime Crusaders X : heure (Paris) du pic relevé",
    "src": "data/jours/2026-11-29.csv#L14"
   },
   "g.7660436108.moy": {
    "v": 128586,
    "d": "128 586",
-   "l": "[🩸UPD 12👹] Anime Crusaders X : moyenne des joueurs simultanés sur la journée",
+   "l": "[🩸UPD 11👹] Anime Crusaders X : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-11-29.csv#L14"
   },
   "g.7660436108.createur": {
    "v": "32x",
    "d": "32x",
-   "l": "[🩸UPD 12👹] Anime Crusaders X : créateur",
+   "l": "[🩸UPD 11👹] Anime Crusaders X : créateur",
    "src": "data/jours/2026-11-29.csv#L14"
   },
   "g.7660436108.genre": {
    "v": "Strategy",
    "d": "Stratégie",
-   "l": "[🩸UPD 12👹] Anime Crusaders X : genre",
+   "l": "[🩸UPD 11👹] Anime Crusaders X : genre",
    "src": "data/jours/2026-11-29.csv#L14"
   },
   "g.7660436108.var_veille": {
    "v": 0.053,
    "d": "+5,3 %",
-   "l": "[🩸UPD 12👹] Anime Crusaders X : variation de la moyenne par rapport à la veille",
+   "l": "[🩸UPD 11👹] Anime Crusaders X : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-11-29.csv#L14"
   },
   "g.7660436108.moy_veille": {
    "v": 122112,
    "d": "122 112",
-   "l": "[🩸UPD 12👹] Anime Crusaders X : moyenne de la veille",
+   "l": "[🩸UPD 11👹] Anime Crusaders X : moyenne de la veille",
    "src": "data/jours/2026-11-29.csv#L14"
   },
   "g.7660436108.var_7j": {
    "v": 0.2078,
    "d": "+20,8 %",
-   "l": "[🩸UPD 12👹] Anime Crusaders X : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[🩸UPD 11👹] Anime Crusaders X : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-11-29.csv#L14"
   },
   "g.7660436108.moy_7j": {
    "v": 106463,
    "d": "106 463",
-   "l": "[🩸UPD 12👹] Anime Crusaders X : moyenne des 7 jours précédents",
+   "l": "[🩸UPD 11👹] Anime Crusaders X : moyenne des 7 jours précédents",
    "src": "data/jours/2026-11-29.csv#L14"
   },
   "g.7660436108.visites_24h": {
    "v": 4735538,
    "d": "4,74 millions",
-   "l": "[🩸UPD 12👹] Anime Crusaders X : visites gagnées en 24 h",
+   "l": "[🩸UPD 11👹] Anime Crusaders X : visites gagnées en 24 h",
    "src": "data/jours/2026-11-29.csv#L14"
   },
   "g.7660436108.visites_total": {
    "v": 160416706,
    "d": "160,42 millions",
-   "l": "[🩸UPD 12👹] Anime Crusaders X : visites cumulées depuis la création",
+   "l": "[🩸UPD 11👹] Anime Crusaders X : visites cumulées depuis la création",
    "src": "data/jours/2026-11-29.csv#L14"
   },
   "g.7660436108.note": {
    "v": 0.9805,
    "d": "98,0 %",
-   "l": "[🩸UPD 12👹] Anime Crusaders X : part de votes positifs",
+   "l": "[🩸UPD 11👹] Anime Crusaders X : part de votes positifs",
    "src": "data/jours/2026-11-29.csv#L14"
   },
   "g.7660436108.rang_veille": {
    "v": 19,
    "d": "19e",
-   "l": "[🩸UPD 12👹] Anime Crusaders X : rang la veille",
+   "l": "[🩸UPD 11👹] Anime Crusaders X : rang la veille",
    "src": "data/jours/2026-11-29.csv#L14"
   },
   "g.7660436108.rang_moy": {
    "v": 11,
    "d": "11e",
-   "l": "[🩸UPD 12👹] Anime Crusaders X : rang à la moyenne du jour",
+   "l": "[🩸UPD 11👹] Anime Crusaders X : rang à la moyenne du jour",
    "src": "data/jours/2026-11-29.csv#L14"
   },
   "g.7660436108.releves": {
    "v": 24,
    "d": "24",
-   "l": "[🩸UPD 12👹] Anime Crusaders X : relevés où le jeu a été mesuré",
+   "l": "[🩸UPD 11👹] Anime Crusaders X : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-11-29.csv#L14"
   },
   "g.7660436108.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[🩸UPD 12👹] Anime Crusaders X : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[🩸UPD 11👹] Anime Crusaders X : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-11-29.csv#L14"
   },
   "g.5569032992.nom": {
@@ -7983,8 +7983,8 @@
    "src": "data/jours/2026-11-29.csv#L66"
   },
   "g.10770703729.createur": {
-   "v": "Frist's Clothing",
-   "d": "Frist's Clothing",
+   "v": "Killer Or Not Games",
+   "d": "Killer Or Not Games",
    "l": "🎃 KRN: Crosshair : créateur",
    "src": "data/jours/2026-11-29.csv#L66"
   },
@@ -9657,111 +9657,111 @@
    "src": "data/jours/2026-11-29.csv#L81"
   },
   "g.9584852943.nom": {
-   "v": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate",
-   "d": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : nom",
+   "v": "+1 Speed Keyboard Escape | Candy & Chocolate",
+   "d": "+1 Speed Keyboard Escape | Candy & Chocolate",
+   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : nom",
    "src": "data/jours/2026-11-29.csv#L82"
   },
   "g.9584852943.rang": {
    "v": 81,
    "d": "81e",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : rang au pic du jour",
+   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : rang au pic du jour",
    "src": "data/jours/2026-11-29.csv#L82"
   },
   "g.9584852943.pic": {
    "v": 29143,
    "d": "29 143",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : pic de joueurs simultanés relevé",
+   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-11-29.csv#L82"
   },
   "g.9584852943.heure_pic": {
    "v": "17:07",
    "d": "17 h 07",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : heure (Paris) du pic relevé",
+   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : heure (Paris) du pic relevé",
    "src": "data/jours/2026-11-29.csv#L82"
   },
   "g.9584852943.moy": {
    "v": 22377,
    "d": "22 377",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des joueurs simultanés sur la journée",
+   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-11-29.csv#L82"
   },
   "g.9584852943.createur": {
    "v": "SecretVerse Studio",
    "d": "SecretVerse Studio",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : créateur",
+   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : créateur",
    "src": "data/jours/2026-11-29.csv#L82"
   },
   "g.9584852943.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : genre",
+   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : genre",
    "src": "data/jours/2026-11-29.csv#L82"
   },
   "g.9584852943.var_veille": {
    "v": -0.6051,
    "d": "−60,5 %",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport à la veille",
+   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-11-29.csv#L82"
   },
   "g.9584852943.moy_veille": {
    "v": 56665,
    "d": "56 665",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne de la veille",
+   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : moyenne de la veille",
    "src": "data/jours/2026-11-29.csv#L82"
   },
   "g.9584852943.var_7j": {
    "v": -0.1833,
    "d": "−18,3 %",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-11-29.csv#L82"
   },
   "g.9584852943.moy_7j": {
    "v": 27398,
    "d": "27 398",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des 7 jours précédents",
+   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : moyenne des 7 jours précédents",
    "src": "data/jours/2026-11-29.csv#L82"
   },
   "g.9584852943.visites_24h": {
    "v": 3761535,
    "d": "3,76 millions",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : visites gagnées en 24 h",
+   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : visites gagnées en 24 h",
    "src": "data/jours/2026-11-29.csv#L82"
   },
   "g.9584852943.visites_total": {
    "v": 6756455792,
    "d": "6,76 milliards",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : visites cumulées depuis la création",
+   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : visites cumulées depuis la création",
    "src": "data/jours/2026-11-29.csv#L82"
   },
   "g.9584852943.note": {
    "v": 0.9666,
    "d": "96,7 %",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : part de votes positifs",
+   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : part de votes positifs",
    "src": "data/jours/2026-11-29.csv#L82"
   },
   "g.9584852943.rang_veille": {
    "v": 7,
    "d": "7e",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : rang la veille",
+   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : rang la veille",
    "src": "data/jours/2026-11-29.csv#L82"
   },
   "g.9584852943.rang_moy": {
    "v": 77,
    "d": "77e",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : rang à la moyenne du jour",
+   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : rang à la moyenne du jour",
    "src": "data/jours/2026-11-29.csv#L82"
   },
   "g.9584852943.releves": {
    "v": 24,
    "d": "24",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : relevés où le jeu a été mesuré",
+   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-11-29.csv#L82"
   },
   "g.9584852943.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-11-29.csv#L82"
   },
   "g.1176784616.nom": {
@@ -10617,111 +10617,111 @@
    "src": "data/jours/2026-11-29.csv#L90"
   },
   "g.10762636904.nom": {
-   "v": "[🦃UPD] Cameraman Tower Defense",
-   "d": "[🦃UPD] Cameraman Tower Defense",
-   "l": "[🦃UPD] Cameraman Tower Defense : nom",
+   "v": "[🕓SOON] Cameraman Tower Defense",
+   "d": "[🕓SOON] Cameraman Tower Defense",
+   "l": "[🕓SOON] Cameraman Tower Defense : nom",
    "src": "data/jours/2026-11-29.csv#L91"
   },
   "g.10762636904.rang": {
    "v": 90,
    "d": "90e",
-   "l": "[🦃UPD] Cameraman Tower Defense : rang au pic du jour",
+   "l": "[🕓SOON] Cameraman Tower Defense : rang au pic du jour",
    "src": "data/jours/2026-11-29.csv#L91"
   },
   "g.10762636904.pic": {
    "v": 26496,
    "d": "26 496",
-   "l": "[🦃UPD] Cameraman Tower Defense : pic de joueurs simultanés relevé",
+   "l": "[🕓SOON] Cameraman Tower Defense : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-11-29.csv#L91"
   },
   "g.10762636904.heure_pic": {
    "v": "13:43",
    "d": "13 h 43",
-   "l": "[🦃UPD] Cameraman Tower Defense : heure (Paris) du pic relevé",
+   "l": "[🕓SOON] Cameraman Tower Defense : heure (Paris) du pic relevé",
    "src": "data/jours/2026-11-29.csv#L91"
   },
   "g.10762636904.moy": {
    "v": 21583,
    "d": "21 583",
-   "l": "[🦃UPD] Cameraman Tower Defense : moyenne des joueurs simultanés sur la journée",
+   "l": "[🕓SOON] Cameraman Tower Defense : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-11-29.csv#L91"
   },
   "g.10762636904.createur": {
    "v": "Aligators Games",
    "d": "Aligators Games",
-   "l": "[🦃UPD] Cameraman Tower Defense : créateur",
+   "l": "[🕓SOON] Cameraman Tower Defense : créateur",
    "src": "data/jours/2026-11-29.csv#L91"
   },
   "g.10762636904.genre": {
    "v": "Strategy",
    "d": "Stratégie",
-   "l": "[🦃UPD] Cameraman Tower Defense : genre",
+   "l": "[🕓SOON] Cameraman Tower Defense : genre",
    "src": "data/jours/2026-11-29.csv#L91"
   },
   "g.10762636904.var_veille": {
    "v": -0.1192,
    "d": "−11,9 %",
-   "l": "[🦃UPD] Cameraman Tower Defense : variation de la moyenne par rapport à la veille",
+   "l": "[🕓SOON] Cameraman Tower Defense : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-11-29.csv#L91"
   },
   "g.10762636904.moy_veille": {
    "v": 24503,
    "d": "24 503",
-   "l": "[🦃UPD] Cameraman Tower Defense : moyenne de la veille",
+   "l": "[🕓SOON] Cameraman Tower Defense : moyenne de la veille",
    "src": "data/jours/2026-11-29.csv#L91"
   },
   "g.10762636904.var_7j": {
    "v": 0.0741,
    "d": "+7,4 %",
-   "l": "[🦃UPD] Cameraman Tower Defense : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[🕓SOON] Cameraman Tower Defense : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-11-29.csv#L91"
   },
   "g.10762636904.moy_7j": {
    "v": 20093,
    "d": "20 093",
-   "l": "[🦃UPD] Cameraman Tower Defense : moyenne des 7 jours précédents",
+   "l": "[🕓SOON] Cameraman Tower Defense : moyenne des 7 jours précédents",
    "src": "data/jours/2026-11-29.csv#L91"
   },
   "g.10762636904.visites_24h": {
    "v": 2487265,
    "d": "2,49 millions",
-   "l": "[🦃UPD] Cameraman Tower Defense : visites gagnées en 24 h",
+   "l": "[🕓SOON] Cameraman Tower Defense : visites gagnées en 24 h",
    "src": "data/jours/2026-11-29.csv#L91"
   },
   "g.10762636904.visites_total": {
    "v": 176489459,
    "d": "176,49 millions",
-   "l": "[🦃UPD] Cameraman Tower Defense : visites cumulées depuis la création",
+   "l": "[🕓SOON] Cameraman Tower Defense : visites cumulées depuis la création",
    "src": "data/jours/2026-11-29.csv#L91"
   },
   "g.10762636904.note": {
    "v": 0.978,
    "d": "97,8 %",
-   "l": "[🦃UPD] Cameraman Tower Defense : part de votes positifs",
+   "l": "[🕓SOON] Cameraman Tower Defense : part de votes positifs",
    "src": "data/jours/2026-11-29.csv#L91"
   },
   "g.10762636904.rang_veille": {
    "v": 89,
    "d": "89e",
-   "l": "[🦃UPD] Cameraman Tower Defense : rang la veille",
+   "l": "[🕓SOON] Cameraman Tower Defense : rang la veille",
    "src": "data/jours/2026-11-29.csv#L91"
   },
   "g.10762636904.rang_moy": {
    "v": 80,
    "d": "80e",
-   "l": "[🦃UPD] Cameraman Tower Defense : rang à la moyenne du jour",
+   "l": "[🕓SOON] Cameraman Tower Defense : rang à la moyenne du jour",
    "src": "data/jours/2026-11-29.csv#L91"
   },
   "g.10762636904.releves": {
    "v": 24,
    "d": "24",
-   "l": "[🦃UPD] Cameraman Tower Defense : relevés où le jeu a été mesuré",
+   "l": "[🕓SOON] Cameraman Tower Defense : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-11-29.csv#L91"
   },
   "g.10762636904.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[🦃UPD] Cameraman Tower Defense : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[🕓SOON] Cameraman Tower Defense : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-11-29.csv#L91"
   },
   "g.2936053166.nom": {
