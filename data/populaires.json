@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-01T05:15:15Z",
+ "genere": "2026-12-01T06:06:43Z",
  "periode_jours": 7,
  "pages": [
   {
@@ -8,7 +8,7 @@
   },
   {
    "path": "/en/classement/",
-   "vues": 26
+   "vues": 27
   },
   {
    "path": "/classement/",
@@ -19,15 +19,11 @@
    "vues": 6
   },
   {
+   "path": "/methode/",
+   "vues": 5
+  },
+  {
    "path": "/en/jeux/throw-a-seed-10775182046/",
-   "vues": 5
-  },
-  {
-   "path": "/en/monetisation/",
-   "vues": 5
-  },
-  {
-   "path": "/articles/2026-11-19-jailbreak-quotidien/",
    "vues": 5
   },
   {
@@ -35,15 +31,19 @@
    "vues": 5
   },
   {
-   "path": "/methode/",
+   "path": "/articles/2026-11-19-jailbreak-quotidien/",
    "vues": 5
   },
   {
-   "path": "/jeux/steal-an-egg-10563114921/",
-   "vues": 4
+   "path": "/en/monetisation/",
+   "vues": 5
   },
   {
    "path": "/en/jeux/steal-an-egg-10563114921/",
+   "vues": 4
+  },
+  {
+   "path": "/jeux/steal-an-egg-10563114921/",
    "vues": 4
   },
   {
@@ -63,11 +63,11 @@
    "vues": 3
   },
   {
-   "path": "/en/donnees/",
+   "path": "/es/joueurs-roblox-en-ce-moment/",
    "vues": 2
   },
   {
-   "path": "/source/",
+   "path": "/mises-a-jour/",
    "vues": 2
   },
   {
@@ -75,11 +75,11 @@
    "vues": 2
   },
   {
-   "path": "/es/joueurs-roblox-en-ce-moment/",
+   "path": "/en/donnees/",
    "vues": 2
   },
   {
-   "path": "/donnees/",
+   "path": "/en/jeux/uts-3-0-toilet-tower-defense-4778845442/",
    "vues": 2
   }
  ]
