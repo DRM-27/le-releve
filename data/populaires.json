@@ -1,10 +1,10 @@
 {
- "genere": "2026-12-01T01:05:18Z",
+ "genere": "2026-12-01T05:15:15Z",
  "periode_jours": 7,
  "pages": [
   {
    "path": "/",
-   "vues": 75
+   "vues": 74
   },
   {
    "path": "/en/classement/",
@@ -12,10 +12,14 @@
   },
   {
    "path": "/classement/",
-   "vues": 7
+   "vues": 6
   },
   {
-   "path": "/methode/",
+   "path": "/en/tendances/",
+   "vues": 6
+  },
+  {
+   "path": "/en/jeux/throw-a-seed-10775182046/",
    "vues": 5
   },
   {
@@ -23,7 +27,7 @@
    "vues": 5
   },
   {
-   "path": "/explorer/",
+   "path": "/articles/2026-11-19-jailbreak-quotidien/",
    "vues": 5
   },
   {
@@ -31,12 +35,8 @@
    "vues": 5
   },
   {
-   "path": "/en/jeux/throw-a-seed-10775182046/",
-   "vues": 4
-  },
-  {
-   "path": "/en/tendances/",
-   "vues": 4
+   "path": "/methode/",
+   "vues": 5
   },
   {
    "path": "/jeux/steal-an-egg-10563114921/",
@@ -47,11 +47,15 @@
    "vues": 4
   },
   {
-   "path": "/en/",
-   "vues": 3
+   "path": "/explorer/",
+   "vues": 4
   },
   {
    "path": "/en/explorer/",
+   "vues": 3
+  },
+  {
+   "path": "/en/",
    "vues": 3
   },
   {
@@ -59,19 +63,15 @@
    "vues": 3
   },
   {
-   "path": "/articles/2026-11-19-jailbreak-quotidien/",
-   "vues": 3
-  },
-  {
-   "path": "/en/jeux/uts-3-0-toilet-tower-defense-4778845442/",
-   "vues": 3
-  },
-  {
    "path": "/en/donnees/",
    "vues": 2
   },
   {
-   "path": "/en/comparer/",
+   "path": "/source/",
+   "vues": 2
+  },
+  {
+   "path": "/pt-br/records/",
    "vues": 2
   },
   {
@@ -79,7 +79,7 @@
    "vues": 2
   },
   {
-   "path": "/pt-br/records/",
+   "path": "/donnees/",
    "vues": 2
   }
  ]

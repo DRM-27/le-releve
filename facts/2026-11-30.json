@@ -1,6 +1,6 @@
 {
  "jour": "2026-11-30",
- "genere": "2026-12-01T01:05:22Z",
+ "genere": "2026-12-01T05:15:18Z",
  "couverture": {
   "releves": 22,
   "attendus": 24
@@ -3195,111 +3195,111 @@
    "src": "data/jours/2026-11-30.csv#L20"
   },
   "g.7529591378.nom": {
-   "v": "[THANKSGIVING] Practical Basketball",
-   "d": "[THANKSGIVING] Practical Basketball",
-   "l": "[THANKSGIVING] Practical Basketball : nom",
+   "v": "[ALPHA] Practical Basketball",
+   "d": "[ALPHA] Practical Basketball",
+   "l": "[ALPHA] Practical Basketball : nom",
    "src": "data/jours/2026-11-30.csv#L21"
   },
   "g.7529591378.rang": {
    "v": 20,
    "d": "20e",
-   "l": "[THANKSGIVING] Practical Basketball : rang au pic du jour",
+   "l": "[ALPHA] Practical Basketball : rang au pic du jour",
    "src": "data/jours/2026-11-30.csv#L21"
   },
   "g.7529591378.pic": {
    "v": 67782,
    "d": "67 782",
-   "l": "[THANKSGIVING] Practical Basketball : pic de joueurs simultanés relevé",
+   "l": "[ALPHA] Practical Basketball : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-11-30.csv#L21"
   },
   "g.7529591378.heure_pic": {
    "v": "02:08",
    "d": "2 h 08",
-   "l": "[THANKSGIVING] Practical Basketball : heure (Paris) du pic relevé",
+   "l": "[ALPHA] Practical Basketball : heure (Paris) du pic relevé",
    "src": "data/jours/2026-11-30.csv#L21"
   },
   "g.7529591378.moy": {
    "v": 27639,
    "d": "27 639",
-   "l": "[THANKSGIVING] Practical Basketball : moyenne des joueurs simultanés sur la journée",
+   "l": "[ALPHA] Practical Basketball : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-11-30.csv#L21"
   },
   "g.7529591378.createur": {
    "v": "Practical's Games",
    "d": "Practical's Games",
-   "l": "[THANKSGIVING] Practical Basketball : créateur",
+   "l": "[ALPHA] Practical Basketball : créateur",
    "src": "data/jours/2026-11-30.csv#L21"
   },
   "g.7529591378.genre": {
    "v": "Sports & Racing",
    "d": "Sport et course",
-   "l": "[THANKSGIVING] Practical Basketball : genre",
+   "l": "[ALPHA] Practical Basketball : genre",
    "src": "data/jours/2026-11-30.csv#L21"
   },
   "g.7529591378.var_veille": {
    "v": -0.423,
    "d": "−42,3 %",
-   "l": "[THANKSGIVING] Practical Basketball : variation de la moyenne par rapport à la veille",
+   "l": "[ALPHA] Practical Basketball : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-11-30.csv#L21"
   },
   "g.7529591378.moy_veille": {
    "v": 47905,
    "d": "47 905",
-   "l": "[THANKSGIVING] Practical Basketball : moyenne de la veille",
+   "l": "[ALPHA] Practical Basketball : moyenne de la veille",
    "src": "data/jours/2026-11-30.csv#L21"
   },
   "g.7529591378.var_7j": {
    "v": -0.3642,
    "d": "−36,4 %",
-   "l": "[THANKSGIVING] Practical Basketball : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[ALPHA] Practical Basketball : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-11-30.csv#L21"
   },
   "g.7529591378.moy_7j": {
    "v": 43473,
    "d": "43 473",
-   "l": "[THANKSGIVING] Practical Basketball : moyenne des 7 jours précédents",
+   "l": "[ALPHA] Practical Basketball : moyenne des 7 jours précédents",
    "src": "data/jours/2026-11-30.csv#L21"
   },
   "g.7529591378.visites_24h": {
    "v": 1540542,
    "d": "1,54 million",
-   "l": "[THANKSGIVING] Practical Basketball : visites gagnées en 24 h",
+   "l": "[ALPHA] Practical Basketball : visites gagnées en 24 h",
    "src": "data/jours/2026-11-30.csv#L21"
   },
   "g.7529591378.visites_total": {
    "v": 175231494,
    "d": "175,23 millions",
-   "l": "[THANKSGIVING] Practical Basketball : visites cumulées depuis la création",
+   "l": "[ALPHA] Practical Basketball : visites cumulées depuis la création",
    "src": "data/jours/2026-11-30.csv#L21"
   },
   "g.7529591378.note": {
    "v": 0.9248,
    "d": "92,5 %",
-   "l": "[THANKSGIVING] Practical Basketball : part de votes positifs",
+   "l": "[ALPHA] Practical Basketball : part de votes positifs",
    "src": "data/jours/2026-11-30.csv#L21"
   },
   "g.7529591378.rang_veille": {
    "v": 25,
    "d": "25e",
-   "l": "[THANKSGIVING] Practical Basketball : rang la veille",
+   "l": "[ALPHA] Practical Basketball : rang la veille",
    "src": "data/jours/2026-11-30.csv#L21"
   },
   "g.7529591378.rang_moy": {
    "v": 41,
    "d": "41e",
-   "l": "[THANKSGIVING] Practical Basketball : rang à la moyenne du jour",
+   "l": "[ALPHA] Practical Basketball : rang à la moyenne du jour",
    "src": "data/jours/2026-11-30.csv#L21"
   },
   "g.7529591378.releves": {
    "v": 22,
    "d": "22",
-   "l": "[THANKSGIVING] Practical Basketball : relevés où le jeu a été mesuré",
+   "l": "[ALPHA] Practical Basketball : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-11-30.csv#L21"
   },
   "g.7529591378.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[THANKSGIVING] Practical Basketball : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[ALPHA] Practical Basketball : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-11-30.csv#L21"
   },
   "g.5203828273.nom": {
