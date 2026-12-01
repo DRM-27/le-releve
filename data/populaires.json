@@ -1,21 +1,21 @@
 {
- "genere": "2026-12-01T09:06:56Z",
+ "genere": "2026-12-01T10:06:53Z",
  "periode_jours": 7,
  "pages": [
   {
    "path": "/",
-   "vues": 74
+   "vues": 72
   },
   {
    "path": "/en/classement/",
    "vues": 29
   },
   {
-   "path": "/en/tendances/",
+   "path": "/classement/",
    "vues": 6
   },
   {
-   "path": "/classement/",
+   "path": "/en/tendances/",
    "vues": 6
   },
   {
@@ -31,11 +31,11 @@
    "vues": 5
   },
   {
-   "path": "/articles/2026-11-19-jailbreak-quotidien/",
-   "vues": 5
+   "path": "/en/jeux/steal-an-egg-10563114921/",
+   "vues": 4
   },
   {
-   "path": "/en/jeux/steal-an-egg-10563114921/",
+   "path": "/en/joueurs-roblox-en-ce-moment/",
    "vues": 4
   },
   {
@@ -47,11 +47,11 @@
    "vues": 4
   },
   {
-   "path": "/en/joueurs-roblox-en-ce-moment/",
+   "path": "/articles/2026-11-19-jailbreak-quotidien/",
    "vues": 4
   },
   {
-   "path": "/alertes/",
+   "path": "/en/explorer/",
    "vues": 3
   },
   {
@@ -59,19 +59,11 @@
    "vues": 3
   },
   {
-   "path": "/en/explorer/",
+   "path": "/alertes/",
    "vues": 3
   },
   {
-   "path": "/source/",
-   "vues": 2
-  },
-  {
-   "path": "/en/donnees/",
-   "vues": 2
-  },
-  {
-   "path": "/pt-br/records/",
+   "path": "/pt-br/jeux/upd-volleyball-legends-6931042565/",
    "vues": 2
   },
   {
@@ -79,7 +71,15 @@
    "vues": 2
   },
   {
-   "path": "/en/jeux/uts-3-0-toilet-tower-defense-4778845442/",
+   "path": "/pt-br/records/",
+   "vues": 2
+  },
+  {
+   "path": "/en/donnees/",
+   "vues": 2
+  },
+  {
+   "path": "/source/",
    "vues": 2
   }
  ]
