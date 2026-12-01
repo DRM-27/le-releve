@@ -1,6 +1,6 @@
 rang,universe_id,nom,createur,genre,pic,heure_pic_paris,moyenne,releves,moyenne_veille,var_veille,moyenne_7j_avant,var_7j,visites_24h,visites_total,note,rang_veille,complet,pic_isole,rang_moy
 1,10563114921,Steal An Egg,and Collect Rare Pets,Simulation,820369,15:38,613419,22,936565,-0.345,723489,-0.1521,55591847,12300574734,0.912,1,1,0,1
-2,383310974,[🍪] Adopt Me!,Uplift Games,Roleplay & Avatar Sim,559739,22:04,509101,22,452945,0.124,294205,0.7304,10421942,45558700861,0.8643,3,1,0,2
+2,383310974,[✏️2D TUESDAY] Adopt Me!,Uplift Games,Roleplay & Avatar Sim,559739,22:04,509101,22,452945,0.124,294205,0.7304,10421942,45558700861,0.8643,3,1,0,2
 3,1686885941,Brookhaven 🏡RP,Brookhaven by Voldex,Roleplay & Avatar Sim,387201,19:03,300009,22,459631,-0.3473,353512,-0.1513,23793929,89959538823,0.8591,2,1,0,3
 4,994732206,Blox Fruits,Gamer Robot Inc,RPG,344774,17:13,241736,22,267868,-0.0976,251867,-0.0402,13480529,65739161927,0.9232,4,1,0,4
 5,7326934954,99 Nights in the Forest 🔦,Grandma's Favourite Games,Survival,176764,18:03,141569,22,261637,-0.4589,192448,-0.2644,11517386,30757437485,0.9052,5,1,0,5
@@ -669,7 +669,7 @@ rang,universe_id,nom,createur,genre,pic,heure_pic_paris,moyenne,releves,moyenne_
 668,10604679157,The Battle Droids! [Classes!],Moth' Studios,Strategy,368,01:08,269,22,,,,,17229,224561,0.8786,,1,0,661
 669,10773264829,Realistic Ragdoll Physics,Ego Playworks,Simulation,363,00:08,218,14,,,,,,11510149,0.8186,654,0,0,671
 670,10771096080,[🔱] Paper To Plane ✈️,BH STUDIO GAME,Simulation,355,15:38,151,22,378,-0.6002,660,-0.7712,14008,2036339,0.9453,643,1,0,685
-671,10202515720,[BIG UPDATE] Undertale Multiverse Simulator 1.5,SlayerRealNotFake,Action,343,00:08,301,22,405,-0.2563,,,17075,3920252,0.878,660,1,0,653
+671,10202515720,Undertale Multiverse Simulator 1.5,SlayerRealNotFake,Action,343,00:08,301,22,405,-0.2563,,,17075,3920252,0.878,660,1,0,653
 672,9063922112,BYBAT: Scene Builder,BYBAT BLOOD,Simulation,338,02:08,243,22,408,-0.4026,336,-0.2746,11872,5829486,0.844,658,1,0,664
 673,5829662805,Run on the Moon [2.0 UPDATE],blueforge_games,Simulation,322,19:03,192,22,,,,,6406,2104335,0.8666,,1,0,674
 674,10034989804,WORLD TOWER DEFENSE [2.0 DEMO],Image Selectors II,Strategy,310,15:38,232,22,373,-0.3782,321,-0.277,21459,3594063,0.9044,661,1,0,666
