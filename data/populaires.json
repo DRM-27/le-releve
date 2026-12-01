@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-01T06:06:43Z",
+ "genere": "2026-12-01T07:04:55Z",
  "periode_jours": 7,
  "pages": [
   {
@@ -8,14 +8,14 @@
   },
   {
    "path": "/en/classement/",
-   "vues": 27
-  },
-  {
-   "path": "/classement/",
-   "vues": 6
+   "vues": 28
   },
   {
    "path": "/en/tendances/",
+   "vues": 6
+  },
+  {
+   "path": "/classement/",
    "vues": 6
   },
   {
@@ -31,11 +31,11 @@
    "vues": 5
   },
   {
-   "path": "/articles/2026-11-19-jailbreak-quotidien/",
+   "path": "/en/monetisation/",
    "vues": 5
   },
   {
-   "path": "/en/monetisation/",
+   "path": "/articles/2026-11-19-jailbreak-quotidien/",
    "vues": 5
   },
   {
@@ -43,15 +43,15 @@
    "vues": 4
   },
   {
-   "path": "/jeux/steal-an-egg-10563114921/",
-   "vues": 4
-  },
-  {
    "path": "/explorer/",
    "vues": 4
   },
   {
-   "path": "/en/explorer/",
+   "path": "/jeux/steal-an-egg-10563114921/",
+   "vues": 4
+  },
+  {
+   "path": "/alertes/",
    "vues": 3
   },
   {
@@ -59,15 +59,15 @@
    "vues": 3
   },
   {
-   "path": "/alertes/",
+   "path": "/en/explorer/",
    "vues": 3
   },
   {
-   "path": "/es/joueurs-roblox-en-ce-moment/",
+   "path": "/source/",
    "vues": 2
   },
   {
-   "path": "/mises-a-jour/",
+   "path": "/en/donnees/",
    "vues": 2
   },
   {
@@ -75,7 +75,7 @@
    "vues": 2
   },
   {
-   "path": "/en/donnees/",
+   "path": "/mises-a-jour/",
    "vues": 2
   },
   {
