@@ -1,6 +1,6 @@
 {
  "jour": "2026-11-30",
- "genere": "2026-12-01T08:06:54Z",
+ "genere": "2026-12-01T09:07:00Z",
  "couverture": {
   "releves": 22,
   "attendus": 24
@@ -183,8 +183,8 @@
    "src": "data/jours/2026-11-30.csv#L2"
   },
   "top.2.nom": {
-   "v": "[✏️2D TUESDAY] Adopt Me!",
-   "d": "[✏️2D TUESDAY] Adopt Me!",
+   "v": "[🍪] Adopt Me!",
+   "d": "[🍪] Adopt Me!",
    "l": "N° 2 du jour : nom",
    "src": "data/jours/2026-11-30.csv#L3"
   },
@@ -1263,111 +1263,111 @@
    "src": "data/jours/2026-11-30.csv#L2"
   },
   "g.383310974.nom": {
-   "v": "[✏️2D TUESDAY] Adopt Me!",
-   "d": "[✏️2D TUESDAY] Adopt Me!",
-   "l": "[✏️2D TUESDAY] Adopt Me! : nom",
+   "v": "[🍪] Adopt Me!",
+   "d": "[🍪] Adopt Me!",
+   "l": "[🍪] Adopt Me! : nom",
    "src": "data/jours/2026-11-30.csv#L3"
   },
   "g.383310974.rang": {
    "v": 2,
    "d": "2e",
-   "l": "[✏️2D TUESDAY] Adopt Me! : rang au pic du jour",
+   "l": "[🍪] Adopt Me! : rang au pic du jour",
    "src": "data/jours/2026-11-30.csv#L3"
   },
   "g.383310974.pic": {
    "v": 559739,
    "d": "559 739",
-   "l": "[✏️2D TUESDAY] Adopt Me! : pic de joueurs simultanés relevé",
+   "l": "[🍪] Adopt Me! : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-11-30.csv#L3"
   },
   "g.383310974.heure_pic": {
    "v": "22:04",
    "d": "22 h 04",
-   "l": "[✏️2D TUESDAY] Adopt Me! : heure (Paris) du pic relevé",
+   "l": "[🍪] Adopt Me! : heure (Paris) du pic relevé",
    "src": "data/jours/2026-11-30.csv#L3"
   },
   "g.383310974.moy": {
    "v": 509101,
    "d": "509 101",
-   "l": "[✏️2D TUESDAY] Adopt Me! : moyenne des joueurs simultanés sur la journée",
+   "l": "[🍪] Adopt Me! : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-11-30.csv#L3"
   },
   "g.383310974.createur": {
    "v": "Uplift Games",
    "d": "Uplift Games",
-   "l": "[✏️2D TUESDAY] Adopt Me! : créateur",
+   "l": "[🍪] Adopt Me! : créateur",
    "src": "data/jours/2026-11-30.csv#L3"
   },
   "g.383310974.genre": {
    "v": "Roleplay & Avatar Sim",
    "d": "Jeu de rôle et avatar",
-   "l": "[✏️2D TUESDAY] Adopt Me! : genre",
+   "l": "[🍪] Adopt Me! : genre",
    "src": "data/jours/2026-11-30.csv#L3"
   },
   "g.383310974.var_veille": {
    "v": 0.124,
    "d": "+12,4 %",
-   "l": "[✏️2D TUESDAY] Adopt Me! : variation de la moyenne par rapport à la veille",
+   "l": "[🍪] Adopt Me! : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-11-30.csv#L3"
   },
   "g.383310974.moy_veille": {
    "v": 452945,
    "d": "452 945",
-   "l": "[✏️2D TUESDAY] Adopt Me! : moyenne de la veille",
+   "l": "[🍪] Adopt Me! : moyenne de la veille",
    "src": "data/jours/2026-11-30.csv#L3"
   },
   "g.383310974.var_7j": {
    "v": 0.7304,
    "d": "+73,0 %",
-   "l": "[✏️2D TUESDAY] Adopt Me! : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[🍪] Adopt Me! : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-11-30.csv#L3"
   },
   "g.383310974.moy_7j": {
    "v": 294205,
    "d": "294 205",
-   "l": "[✏️2D TUESDAY] Adopt Me! : moyenne des 7 jours précédents",
+   "l": "[🍪] Adopt Me! : moyenne des 7 jours précédents",
    "src": "data/jours/2026-11-30.csv#L3"
   },
   "g.383310974.visites_24h": {
    "v": 10421942,
    "d": "10,42 millions",
-   "l": "[✏️2D TUESDAY] Adopt Me! : visites gagnées en 24 h",
+   "l": "[🍪] Adopt Me! : visites gagnées en 24 h",
    "src": "data/jours/2026-11-30.csv#L3"
   },
   "g.383310974.visites_total": {
    "v": 45558700861,
    "d": "45,56 milliards",
-   "l": "[✏️2D TUESDAY] Adopt Me! : visites cumulées depuis la création",
+   "l": "[🍪] Adopt Me! : visites cumulées depuis la création",
    "src": "data/jours/2026-11-30.csv#L3"
   },
   "g.383310974.note": {
    "v": 0.8643,
    "d": "86,4 %",
-   "l": "[✏️2D TUESDAY] Adopt Me! : part de votes positifs",
+   "l": "[🍪] Adopt Me! : part de votes positifs",
    "src": "data/jours/2026-11-30.csv#L3"
   },
   "g.383310974.rang_veille": {
    "v": 3,
    "d": "3e",
-   "l": "[✏️2D TUESDAY] Adopt Me! : rang la veille",
+   "l": "[🍪] Adopt Me! : rang la veille",
    "src": "data/jours/2026-11-30.csv#L3"
   },
   "g.383310974.rang_moy": {
    "v": 2,
    "d": "2e",
-   "l": "[✏️2D TUESDAY] Adopt Me! : rang à la moyenne du jour",
+   "l": "[🍪] Adopt Me! : rang à la moyenne du jour",
    "src": "data/jours/2026-11-30.csv#L3"
   },
   "g.383310974.releves": {
    "v": 22,
    "d": "22",
-   "l": "[✏️2D TUESDAY] Adopt Me! : relevés où le jeu a été mesuré",
+   "l": "[🍪] Adopt Me! : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-11-30.csv#L3"
   },
   "g.383310974.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[✏️2D TUESDAY] Adopt Me! : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[🍪] Adopt Me! : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-11-30.csv#L3"
   },
   "g.1686885941.nom": {
@@ -10539,111 +10539,111 @@
    "src": "data/jours/2026-11-30.csv#L89"
   },
   "g.5995470825.nom": {
-   "v": "[🔥THANKSGIVING] Hypershot",
-   "d": "[🔥THANKSGIVING] Hypershot",
-   "l": "[🔥THANKSGIVING] Hypershot : nom",
+   "v": "🔥Hypershot",
+   "d": "🔥Hypershot",
+   "l": "🔥Hypershot : nom",
    "src": "data/jours/2026-11-30.csv#L90"
   },
   "g.5995470825.rang": {
    "v": 89,
    "d": "89e",
-   "l": "[🔥THANKSGIVING] Hypershot : rang au pic du jour",
+   "l": "🔥Hypershot : rang au pic du jour",
    "src": "data/jours/2026-11-30.csv#L90"
   },
   "g.5995470825.pic": {
    "v": 19072,
    "d": "19 072",
-   "l": "[🔥THANKSGIVING] Hypershot : pic de joueurs simultanés relevé",
+   "l": "🔥Hypershot : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-11-30.csv#L90"
   },
   "g.5995470825.heure_pic": {
    "v": "02:08",
    "d": "2 h 08",
-   "l": "[🔥THANKSGIVING] Hypershot : heure (Paris) du pic relevé",
+   "l": "🔥Hypershot : heure (Paris) du pic relevé",
    "src": "data/jours/2026-11-30.csv#L90"
   },
   "g.5995470825.moy": {
    "v": 15758,
    "d": "15 758",
-   "l": "[🔥THANKSGIVING] Hypershot : moyenne des joueurs simultanés sur la journée",
+   "l": "🔥Hypershot : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-11-30.csv#L90"
   },
   "g.5995470825.createur": {
    "v": "Frosted Studio",
    "d": "Frosted Studio",
-   "l": "[🔥THANKSGIVING] Hypershot : créateur",
+   "l": "🔥Hypershot : créateur",
    "src": "data/jours/2026-11-30.csv#L90"
   },
   "g.5995470825.genre": {
    "v": "Shooter",
    "d": "Tir",
-   "l": "[🔥THANKSGIVING] Hypershot : genre",
+   "l": "🔥Hypershot : genre",
    "src": "data/jours/2026-11-30.csv#L90"
   },
   "g.5995470825.var_veille": {
    "v": -0.2813,
    "d": "−28,1 %",
-   "l": "[🔥THANKSGIVING] Hypershot : variation de la moyenne par rapport à la veille",
+   "l": "🔥Hypershot : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-11-30.csv#L90"
   },
   "g.5995470825.moy_veille": {
    "v": 21927,
    "d": "21 927",
-   "l": "[🔥THANKSGIVING] Hypershot : moyenne de la veille",
+   "l": "🔥Hypershot : moyenne de la veille",
    "src": "data/jours/2026-11-30.csv#L90"
   },
   "g.5995470825.var_7j": {
    "v": -0.1661,
    "d": "−16,6 %",
-   "l": "[🔥THANKSGIVING] Hypershot : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "🔥Hypershot : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-11-30.csv#L90"
   },
   "g.5995470825.moy_7j": {
    "v": 18897,
    "d": "18 897",
-   "l": "[🔥THANKSGIVING] Hypershot : moyenne des 7 jours précédents",
+   "l": "🔥Hypershot : moyenne des 7 jours précédents",
    "src": "data/jours/2026-11-30.csv#L90"
   },
   "g.5995470825.visites_24h": {
    "v": 1518507,
    "d": "1,52 million",
-   "l": "[🔥THANKSGIVING] Hypershot : visites gagnées en 24 h",
+   "l": "🔥Hypershot : visites gagnées en 24 h",
    "src": "data/jours/2026-11-30.csv#L90"
   },
   "g.5995470825.visites_total": {
    "v": 1460579351,
    "d": "1,46 milliard",
-   "l": "[🔥THANKSGIVING] Hypershot : visites cumulées depuis la création",
+   "l": "🔥Hypershot : visites cumulées depuis la création",
    "src": "data/jours/2026-11-30.csv#L90"
   },
   "g.5995470825.note": {
    "v": 0.9436,
    "d": "94,4 %",
-   "l": "[🔥THANKSGIVING] Hypershot : part de votes positifs",
+   "l": "🔥Hypershot : part de votes positifs",
    "src": "data/jours/2026-11-30.csv#L90"
   },
   "g.5995470825.rang_veille": {
    "v": 98,
    "d": "98e",
-   "l": "[🔥THANKSGIVING] Hypershot : rang la veille",
+   "l": "🔥Hypershot : rang la veille",
    "src": "data/jours/2026-11-30.csv#L90"
   },
   "g.5995470825.rang_moy": {
    "v": 78,
    "d": "78e",
-   "l": "[🔥THANKSGIVING] Hypershot : rang à la moyenne du jour",
+   "l": "🔥Hypershot : rang à la moyenne du jour",
    "src": "data/jours/2026-11-30.csv#L90"
   },
   "g.5995470825.releves": {
    "v": 22,
    "d": "22",
-   "l": "[🔥THANKSGIVING] Hypershot : relevés où le jeu a été mesuré",
+   "l": "🔥Hypershot : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-11-30.csv#L90"
   },
   "g.5995470825.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[🔥THANKSGIVING] Hypershot : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "🔥Hypershot : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-11-30.csv#L90"
   },
   "g.10769671316.nom": {
@@ -11835,8 +11835,8 @@
    "src": "data/jours/2026-11-30.csv#L256"
   },
   "hausse.2.nom": {
-   "v": "[✏️2D TUESDAY] Adopt Me!",
-   "d": "[✏️2D TUESDAY] Adopt Me!",
+   "v": "[🍪] Adopt Me!",
+   "d": "[🍪] Adopt Me!",
    "l": "Hausse n° 2 : nom",
    "src": "data/jours/2026-11-30.csv#L3"
   },
@@ -12577,7 +12577,7 @@
      "valeur": 820369
     },
     {
-     "nom": "[✏️2D TUESDAY] Adopt Me!",
+     "nom": "[🍪] Adopt Me!",
      "valeur": 559739
     },
     {
@@ -12625,7 +12625,7 @@
      "valeur": 1.1441
     },
     {
-     "nom": "[✏️2D TUESDAY] Adopt Me!",
+     "nom": "[🍪] Adopt Me!",
      "valeur": 0.7304
     },
     {

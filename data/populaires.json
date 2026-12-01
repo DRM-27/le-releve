@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-01T08:06:51Z",
+ "genere": "2026-12-01T09:06:56Z",
  "periode_jours": 7,
  "pages": [
   {
@@ -8,7 +8,7 @@
   },
   {
    "path": "/en/classement/",
-   "vues": 28
+   "vues": 29
   },
   {
    "path": "/en/tendances/",
@@ -24,10 +24,6 @@
   },
   {
    "path": "/en/jeux/throw-a-seed-10775182046/",
-   "vues": 5
-  },
-  {
-   "path": "/en/joueurs-roblox-en-ce-moment/",
    "vues": 5
   },
   {
@@ -48,6 +44,10 @@
   },
   {
    "path": "/jeux/steal-an-egg-10563114921/",
+   "vues": 4
+  },
+  {
+   "path": "/en/joueurs-roblox-en-ce-moment/",
    "vues": 4
   },
   {
