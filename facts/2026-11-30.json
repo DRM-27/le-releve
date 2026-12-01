@@ -1,6 +1,6 @@
 {
  "jour": "2026-11-30",
- "genere": "2026-12-01T00:08:10Z",
+ "genere": "2026-12-01T01:05:22Z",
  "couverture": {
   "releves": 22,
   "attendus": 24
@@ -3843,111 +3843,111 @@
    "src": "data/jours/2026-11-30.csv#L26"
   },
   "g.6331902150.nom": {
-   "v": "[✨UPD] Forsaken",
-   "d": "[✨UPD] Forsaken",
-   "l": "[✨UPD] Forsaken : nom",
+   "v": "Forsaken",
+   "d": "Forsaken",
+   "l": "Forsaken : nom",
    "src": "data/jours/2026-11-30.csv#L27"
   },
   "g.6331902150.rang": {
    "v": 26,
    "d": "26e",
-   "l": "[✨UPD] Forsaken : rang au pic du jour",
+   "l": "Forsaken : rang au pic du jour",
    "src": "data/jours/2026-11-30.csv#L27"
   },
   "g.6331902150.pic": {
    "v": 54220,
    "d": "54 220",
-   "l": "[✨UPD] Forsaken : pic de joueurs simultanés relevé",
+   "l": "Forsaken : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-11-30.csv#L27"
   },
   "g.6331902150.heure_pic": {
    "v": "00:08",
    "d": "0 h 08",
-   "l": "[✨UPD] Forsaken : heure (Paris) du pic relevé",
+   "l": "Forsaken : heure (Paris) du pic relevé",
    "src": "data/jours/2026-11-30.csv#L27"
   },
   "g.6331902150.moy": {
    "v": 37456,
    "d": "37 456",
-   "l": "[✨UPD] Forsaken : moyenne des joueurs simultanés sur la journée",
+   "l": "Forsaken : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-11-30.csv#L27"
   },
   "g.6331902150.createur": {
    "v": "Forsaken Dev Team",
    "d": "Forsaken Dev Team",
-   "l": "[✨UPD] Forsaken : créateur",
+   "l": "Forsaken : créateur",
    "src": "data/jours/2026-11-30.csv#L27"
   },
   "g.6331902150.genre": {
    "v": "Survival",
    "d": "Survie",
-   "l": "[✨UPD] Forsaken : genre",
+   "l": "Forsaken : genre",
    "src": "data/jours/2026-11-30.csv#L27"
   },
   "g.6331902150.var_veille": {
    "v": -0.382,
    "d": "−38,2 %",
-   "l": "[✨UPD] Forsaken : variation de la moyenne par rapport à la veille",
+   "l": "Forsaken : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-11-30.csv#L27"
   },
   "g.6331902150.moy_veille": {
    "v": 60609,
    "d": "60 609",
-   "l": "[✨UPD] Forsaken : moyenne de la veille",
+   "l": "Forsaken : moyenne de la veille",
    "src": "data/jours/2026-11-30.csv#L27"
   },
   "g.6331902150.var_7j": {
    "v": -0.2137,
    "d": "−21,4 %",
-   "l": "[✨UPD] Forsaken : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "Forsaken : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-11-30.csv#L27"
   },
   "g.6331902150.moy_7j": {
    "v": 47635,
    "d": "47 635",
-   "l": "[✨UPD] Forsaken : moyenne des 7 jours précédents",
+   "l": "Forsaken : moyenne des 7 jours précédents",
    "src": "data/jours/2026-11-30.csv#L27"
   },
   "g.6331902150.visites_24h": {
    "v": 2679652,
    "d": "2,68 millions",
-   "l": "[✨UPD] Forsaken : visites gagnées en 24 h",
+   "l": "Forsaken : visites gagnées en 24 h",
    "src": "data/jours/2026-11-30.csv#L27"
   },
   "g.6331902150.visites_total": {
    "v": 6002491342,
    "d": "6 milliards",
-   "l": "[✨UPD] Forsaken : visites cumulées depuis la création",
+   "l": "Forsaken : visites cumulées depuis la création",
    "src": "data/jours/2026-11-30.csv#L27"
   },
   "g.6331902150.note": {
    "v": 0.8436,
    "d": "84,4 %",
-   "l": "[✨UPD] Forsaken : part de votes positifs",
+   "l": "Forsaken : part de votes positifs",
    "src": "data/jours/2026-11-30.csv#L27"
   },
   "g.6331902150.rang_veille": {
    "v": 24,
    "d": "24e",
-   "l": "[✨UPD] Forsaken : rang la veille",
+   "l": "Forsaken : rang la veille",
    "src": "data/jours/2026-11-30.csv#L27"
   },
   "g.6331902150.rang_moy": {
    "v": 29,
    "d": "29e",
-   "l": "[✨UPD] Forsaken : rang à la moyenne du jour",
+   "l": "Forsaken : rang à la moyenne du jour",
    "src": "data/jours/2026-11-30.csv#L27"
   },
   "g.6331902150.releves": {
    "v": 22,
    "d": "22",
-   "l": "[✨UPD] Forsaken : relevés où le jeu a été mesuré",
+   "l": "Forsaken : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-11-30.csv#L27"
   },
   "g.6331902150.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[✨UPD] Forsaken : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "Forsaken : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-11-30.csv#L27"
   },
   "g.3240075297.nom": {

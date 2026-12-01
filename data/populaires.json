@@ -1,14 +1,14 @@
 {
- "genere": "2026-12-01T00:08:08Z",
+ "genere": "2026-12-01T01:05:18Z",
  "periode_jours": 7,
  "pages": [
   {
    "path": "/",
-   "vues": 76
+   "vues": 75
   },
   {
    "path": "/en/classement/",
-   "vues": 25
+   "vues": 26
   },
   {
    "path": "/classement/",
@@ -59,11 +59,11 @@
    "vues": 3
   },
   {
-   "path": "/en/jeux/uts-3-0-toilet-tower-defense-4778845442/",
+   "path": "/articles/2026-11-19-jailbreak-quotidien/",
    "vues": 3
   },
   {
-   "path": "/articles/2026-11-19-jailbreak-quotidien/",
+   "path": "/en/jeux/uts-3-0-toilet-tower-defense-4778845442/",
    "vues": 3
   },
   {
