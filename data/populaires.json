@@ -1,21 +1,21 @@
 {
- "genere": "2026-12-01T10:06:53Z",
+ "genere": "2026-12-01T11:07:16Z",
  "periode_jours": 7,
  "pages": [
   {
    "path": "/",
-   "vues": 72
+   "vues": 69
   },
   {
    "path": "/en/classement/",
    "vues": 29
   },
   {
-   "path": "/classement/",
-   "vues": 6
+   "path": "/en/tendances/",
+   "vues": 7
   },
   {
-   "path": "/en/tendances/",
+   "path": "/classement/",
    "vues": 6
   },
   {
