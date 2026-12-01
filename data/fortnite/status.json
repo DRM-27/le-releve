@@ -1,13 +1,19 @@
 {
- "dailyAt": "2026-11-30T00:09Z",
- "lastRunAt": "2026-11-30T23:05Z",
+ "dailyAt": "2026-12-01T00:05Z",
+ "lastRunAt": "2026-12-01T00:05Z",
  "dernier": {
   "ecosysteme_nouvelles_heures": 1,
   "genres": 13,
   "classements_ecrits": 2,
-  "nouvelles_iles": 20
+  "nouvelles_iles": 13,
+  "jours_ecrits": 1
  },
- "erreurs": [],
- "nbErreurs": 0,
- "ilesSuivies": 7940
+ "erreurs": [
+  "429 /islands/1622-8038-7262/metrics/day",
+  "429 /islands/1588-1140-6261/metrics/hour/peak-ccu",
+  "429 /islands/3729-0643-9775/metrics/hour/peak-ccu",
+  "429 /islands/6120-2440-8065/metrics/hour/peak-ccu"
+ ],
+ "nbErreurs": 4,
+ "ilesSuivies": 7950
 }
