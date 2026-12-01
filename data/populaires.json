@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-01T12:07:15Z",
+ "genere": "2026-12-01T13:07:20Z",
  "periode_jours": 7,
  "pages": [
   {
@@ -39,11 +39,11 @@
    "vues": 4
   },
   {
-   "path": "/explorer/",
+   "path": "/jeux/steal-an-egg-10563114921/",
    "vues": 4
   },
   {
-   "path": "/jeux/steal-an-egg-10563114921/",
+   "path": "/explorer/",
    "vues": 4
   },
   {
@@ -79,7 +79,7 @@
    "vues": 2
   },
   {
-   "path": "/source/",
+   "path": "/en/jeux/uts-3-0-toilet-tower-defense-4778845442/",
    "vues": 2
   }
  ]
