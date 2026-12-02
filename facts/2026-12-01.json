@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-01",
- "genere": "2026-12-02T13:12:58Z",
+ "genere": "2026-12-02T14:13:00Z",
  "couverture": {
   "releves": 16,
   "attendus": 24
@@ -6249,105 +6249,105 @@
    "src": "data/jours/2026-12-01.csv#L52"
   },
   "g.10775965400.nom": {
-   "v": "[🎯 SNIPE] Wake Up An Animal",
-   "d": "[🎯 SNIPE] Wake Up An Animal",
-   "l": "[🎯 SNIPE] Wake Up An Animal : nom",
+   "v": "Wake Up An Animal",
+   "d": "Wake Up An Animal",
+   "l": "Wake Up An Animal : nom",
    "src": "data/jours/2026-12-01.csv#L53"
   },
   "g.10775965400.rang": {
    "v": 52,
    "d": "52e",
-   "l": "[🎯 SNIPE] Wake Up An Animal : rang au pic du jour",
+   "l": "Wake Up An Animal : rang au pic du jour",
    "src": "data/jours/2026-12-01.csv#L53"
   },
   "g.10775965400.pic": {
    "v": 27943,
    "d": "27 943",
-   "l": "[🎯 SNIPE] Wake Up An Animal : pic de joueurs simultanés relevé",
+   "l": "Wake Up An Animal : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-01.csv#L53"
   },
   "g.10775965400.heure_pic": {
    "v": "14:06",
    "d": "14 h 06",
-   "l": "[🎯 SNIPE] Wake Up An Animal : heure (Paris) du pic relevé",
+   "l": "Wake Up An Animal : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-01.csv#L53"
   },
   "g.10775965400.moy": {
    "v": 10528,
    "d": "10 528",
-   "l": "[🎯 SNIPE] Wake Up An Animal : moyenne des joueurs simultanés sur la journée",
+   "l": "Wake Up An Animal : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-01.csv#L53"
   },
   "g.10775965400.createur": {
    "v": "FixEyeGames",
    "d": "FixEyeGames",
-   "l": "[🎯 SNIPE] Wake Up An Animal : créateur",
+   "l": "Wake Up An Animal : créateur",
    "src": "data/jours/2026-12-01.csv#L53"
   },
   "g.10775965400.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[🎯 SNIPE] Wake Up An Animal : genre",
+   "l": "Wake Up An Animal : genre",
    "src": "data/jours/2026-12-01.csv#L53"
   },
   "g.10775965400.var_veille": {
    "v": 0.0372,
    "d": "+3,7 %",
-   "l": "[🎯 SNIPE] Wake Up An Animal : variation de la moyenne par rapport à la veille",
+   "l": "Wake Up An Animal : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-01.csv#L53"
   },
   "g.10775965400.moy_veille": {
    "v": 10150,
    "d": "10 150",
-   "l": "[🎯 SNIPE] Wake Up An Animal : moyenne de la veille",
+   "l": "Wake Up An Animal : moyenne de la veille",
    "src": "data/jours/2026-12-01.csv#L53"
   },
   "g.10775965400.var_7j": {
    "v": -0.161,
    "d": "−16,1 %",
-   "l": "[🎯 SNIPE] Wake Up An Animal : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "Wake Up An Animal : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-01.csv#L53"
   },
   "g.10775965400.moy_7j": {
    "v": 12548,
    "d": "12 548",
-   "l": "[🎯 SNIPE] Wake Up An Animal : moyenne des 7 jours précédents",
+   "l": "Wake Up An Animal : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-01.csv#L53"
   },
   "g.10775965400.visites_total": {
    "v": 7756591,
    "d": "7,76 millions",
-   "l": "[🎯 SNIPE] Wake Up An Animal : visites cumulées depuis la création",
+   "l": "Wake Up An Animal : visites cumulées depuis la création",
    "src": "data/jours/2026-12-01.csv#L53"
   },
   "g.10775965400.note": {
    "v": 0.9212,
    "d": "92,1 %",
-   "l": "[🎯 SNIPE] Wake Up An Animal : part de votes positifs",
+   "l": "Wake Up An Animal : part de votes positifs",
    "src": "data/jours/2026-12-01.csv#L53"
   },
   "g.10775965400.rang_veille": {
    "v": 146,
    "d": "146e",
-   "l": "[🎯 SNIPE] Wake Up An Animal : rang la veille",
+   "l": "Wake Up An Animal : rang la veille",
    "src": "data/jours/2026-12-01.csv#L53"
   },
   "g.10775965400.rang_moy": {
    "v": 105,
    "d": "105e",
-   "l": "[🎯 SNIPE] Wake Up An Animal : rang à la moyenne du jour",
+   "l": "Wake Up An Animal : rang à la moyenne du jour",
    "src": "data/jours/2026-12-01.csv#L53"
   },
   "g.10775965400.releves": {
    "v": 16,
    "d": "16",
-   "l": "[🎯 SNIPE] Wake Up An Animal : relevés où le jeu a été mesuré",
+   "l": "Wake Up An Animal : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-01.csv#L53"
   },
   "g.10775965400.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[🎯 SNIPE] Wake Up An Animal : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "Wake Up An Animal : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-01.csv#L53"
   },
   "g.10774753641.nom": {
@@ -10239,105 +10239,105 @@
    "src": "data/jours/2026-12-01.csv#L92"
   },
   "g.9584852943.nom": {
-   "v": "+1 Speed Keyboard Escape | Candy & Chocolate",
-   "d": "+1 Speed Keyboard Escape | Candy & Chocolate",
-   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : nom",
+   "v": "🎅 +1 Speed Keyboard Escape | Candy & Chocolate",
+   "d": "🎅 +1 Speed Keyboard Escape | Candy & Chocolate",
+   "l": "🎅 +1 Speed Keyboard Escape | Candy & Chocolate : nom",
    "src": "data/jours/2026-12-01.csv#L93"
   },
   "g.9584852943.rang": {
    "v": 92,
    "d": "92e",
-   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : rang au pic du jour",
+   "l": "🎅 +1 Speed Keyboard Escape | Candy & Chocolate : rang au pic du jour",
    "src": "data/jours/2026-12-01.csv#L93"
   },
   "g.9584852943.pic": {
    "v": 17330,
    "d": "17 330",
-   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : pic de joueurs simultanés relevé",
+   "l": "🎅 +1 Speed Keyboard Escape | Candy & Chocolate : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-01.csv#L93"
   },
   "g.9584852943.heure_pic": {
    "v": "18:06",
    "d": "18 h 06",
-   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : heure (Paris) du pic relevé",
+   "l": "🎅 +1 Speed Keyboard Escape | Candy & Chocolate : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-01.csv#L93"
   },
   "g.9584852943.moy": {
    "v": 12968,
    "d": "12 968",
-   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : moyenne des joueurs simultanés sur la journée",
+   "l": "🎅 +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-01.csv#L93"
   },
   "g.9584852943.createur": {
    "v": "SecretVerse Studio",
    "d": "SecretVerse Studio",
-   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : créateur",
+   "l": "🎅 +1 Speed Keyboard Escape | Candy & Chocolate : créateur",
    "src": "data/jours/2026-12-01.csv#L93"
   },
   "g.9584852943.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : genre",
+   "l": "🎅 +1 Speed Keyboard Escape | Candy & Chocolate : genre",
    "src": "data/jours/2026-12-01.csv#L93"
   },
   "g.9584852943.var_veille": {
    "v": -0.0492,
    "d": "−4,9 %",
-   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport à la veille",
+   "l": "🎅 +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-01.csv#L93"
   },
   "g.9584852943.moy_veille": {
    "v": 13638,
    "d": "13 638",
-   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : moyenne de la veille",
+   "l": "🎅 +1 Speed Keyboard Escape | Candy & Chocolate : moyenne de la veille",
    "src": "data/jours/2026-12-01.csv#L93"
   },
   "g.9584852943.var_7j": {
    "v": -0.5037,
    "d": "−50,4 %",
-   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "🎅 +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-01.csv#L93"
   },
   "g.9584852943.moy_7j": {
    "v": 26126,
    "d": "26 126",
-   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : moyenne des 7 jours précédents",
+   "l": "🎅 +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-01.csv#L93"
   },
   "g.9584852943.visites_total": {
    "v": 6760482090,
    "d": "6,76 milliards",
-   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : visites cumulées depuis la création",
+   "l": "🎅 +1 Speed Keyboard Escape | Candy & Chocolate : visites cumulées depuis la création",
    "src": "data/jours/2026-12-01.csv#L93"
   },
   "g.9584852943.note": {
    "v": 0.9666,
    "d": "96,7 %",
-   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : part de votes positifs",
+   "l": "🎅 +1 Speed Keyboard Escape | Candy & Chocolate : part de votes positifs",
    "src": "data/jours/2026-12-01.csv#L93"
   },
   "g.9584852943.rang_veille": {
    "v": 98,
    "d": "98e",
-   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : rang la veille",
+   "l": "🎅 +1 Speed Keyboard Escape | Candy & Chocolate : rang la veille",
    "src": "data/jours/2026-12-01.csv#L93"
   },
   "g.9584852943.rang_moy": {
    "v": 82,
    "d": "82e",
-   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : rang à la moyenne du jour",
+   "l": "🎅 +1 Speed Keyboard Escape | Candy & Chocolate : rang à la moyenne du jour",
    "src": "data/jours/2026-12-01.csv#L93"
   },
   "g.9584852943.releves": {
    "v": 16,
    "d": "16",
-   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : relevés où le jeu a été mesuré",
+   "l": "🎅 +1 Speed Keyboard Escape | Candy & Chocolate : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-01.csv#L93"
   },
   "g.9584852943.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "🎅 +1 Speed Keyboard Escape | Candy & Chocolate : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-01.csv#L93"
   },
   "g.10777876402.nom": {

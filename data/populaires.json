@@ -1,10 +1,10 @@
 {
- "genere": "2026-12-02T13:12:55Z",
+ "genere": "2026-12-02T14:12:58Z",
  "periode_jours": 7,
  "pages": [
   {
    "path": "/",
-   "vues": 56
+   "vues": 57
   },
   {
    "path": "/en/classement/",
@@ -23,19 +23,11 @@
    "vues": 5
   },
   {
-   "path": "/classement/",
-   "vues": 5
-  },
-  {
-   "path": "/articles/2026-11-19-jailbreak-quotidien/",
-   "vues": 4
-  },
-  {
-   "path": "/jeux/steal-an-egg-10563114921/",
-   "vues": 4
-  },
-  {
    "path": "/en/jeux/steal-an-egg-10563114921/",
+   "vues": 4
+  },
+  {
+   "path": "/classement/",
    "vues": 4
   },
   {
@@ -47,11 +39,15 @@
    "vues": 3
   },
   {
-   "path": "/explorer/",
+   "path": "/en/",
    "vues": 3
   },
   {
-   "path": "/en/",
+   "path": "/articles/2026-11-19-jailbreak-quotidien/",
+   "vues": 3
+  },
+  {
+   "path": "/jeux/steal-an-egg-10563114921/",
    "vues": 3
   },
   {
@@ -75,7 +71,11 @@
    "vues": 2
   },
   {
-   "path": "/en/jeux/upd-21-5-anime-adventures-3183403065/",
+   "path": "/explorer/",
+   "vues": 2
+  },
+  {
+   "path": "/en/jeux/throw-food-for-animals-10766972131/",
    "vues": 2
   },
   {
