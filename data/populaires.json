@@ -1,22 +1,26 @@
 {
- "genere": "2026-12-02T14:12:58Z",
+ "genere": "2026-12-02T22:10:31Z",
  "periode_jours": 7,
  "pages": [
   {
    "path": "/",
-   "vues": 57
+   "vues": 55
   },
   {
    "path": "/en/classement/",
-   "vues": 30
+   "vues": 34
   },
   {
    "path": "/en/tendances/",
-   "vues": 7
+   "vues": 8
   },
   {
    "path": "/en/monetisation/",
    "vues": 6
+  },
+  {
+   "path": "/classement/",
+   "vues": 5
   },
   {
    "path": "/en/jeux/throw-a-seed-10775182046/",
@@ -24,26 +28,14 @@
   },
   {
    "path": "/en/jeux/steal-an-egg-10563114921/",
-   "vues": 4
-  },
-  {
-   "path": "/classement/",
-   "vues": 4
-  },
-  {
-   "path": "/en/donnees/",
-   "vues": 3
+   "vues": 5
   },
   {
    "path": "/en/explorer/",
-   "vues": 3
+   "vues": 4
   },
   {
-   "path": "/en/",
-   "vues": 3
-  },
-  {
-   "path": "/articles/2026-11-19-jailbreak-quotidien/",
+   "path": "/explorer/",
    "vues": 3
   },
   {
@@ -55,11 +47,19 @@
    "vues": 3
   },
   {
-   "path": "/methode/",
+   "path": "/en/",
    "vues": 3
   },
   {
-   "path": "/pt-br/records/",
+   "path": "/donnees/",
+   "vues": 3
+  },
+  {
+   "path": "/en/donnees/",
+   "vues": 3
+  },
+  {
+   "path": "/mises-a-jour/",
    "vues": 2
   },
   {
@@ -67,19 +67,19 @@
    "vues": 2
   },
   {
-   "path": "/donnees/",
+   "path": "/articles/2026-11-19-jailbreak-quotidien/",
    "vues": 2
   },
   {
-   "path": "/explorer/",
+   "path": "/pt-br/records/",
    "vues": 2
   },
   {
-   "path": "/en/jeux/throw-food-for-animals-10766972131/",
+   "path": "/methode/",
    "vues": 2
   },
   {
-   "path": "/mises-a-jour/",
+   "path": "/en/jeux/base-skins-gta-6-run-for-ps5-games-10778452008/",
    "vues": 2
   }
  ]

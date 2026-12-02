@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-01",
- "genere": "2026-12-02T14:13:00Z",
+ "genere": "2026-12-02T22:10:35Z",
  "couverture": {
   "releves": 16,
   "attendus": 24
@@ -177,8 +177,8 @@
    "src": "data/jours/2026-12-01.csv#L2"
   },
   "top.2.nom": {
-   "v": "[DAY 1🎁] Adopt Me!",
-   "d": "[DAY 1🎁] Adopt Me!",
+   "v": "[DAY 2 🎁] Adopt Me!",
+   "d": "[DAY 2 🎁] Adopt Me!",
    "l": "N° 2 du jour : nom",
    "src": "data/jours/2026-12-01.csv#L3"
   },
@@ -1197,105 +1197,105 @@
    "src": "data/jours/2026-12-01.csv#L2"
   },
   "g.383310974.nom": {
-   "v": "[DAY 1🎁] Adopt Me!",
-   "d": "[DAY 1🎁] Adopt Me!",
-   "l": "[DAY 1🎁] Adopt Me! : nom",
+   "v": "[DAY 2 🎁] Adopt Me!",
+   "d": "[DAY 2 🎁] Adopt Me!",
+   "l": "[DAY 2 🎁] Adopt Me! : nom",
    "src": "data/jours/2026-12-01.csv#L3"
   },
   "g.383310974.rang": {
    "v": 2,
    "d": "2e",
-   "l": "[DAY 1🎁] Adopt Me! : rang au pic du jour",
+   "l": "[DAY 2 🎁] Adopt Me! : rang au pic du jour",
    "src": "data/jours/2026-12-01.csv#L3"
   },
   "g.383310974.pic": {
    "v": 631307,
    "d": "631 307",
-   "l": "[DAY 1🎁] Adopt Me! : pic de joueurs simultanés relevé",
+   "l": "[DAY 2 🎁] Adopt Me! : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-01.csv#L3"
   },
   "g.383310974.heure_pic": {
    "v": "18:06",
    "d": "18 h 06",
-   "l": "[DAY 1🎁] Adopt Me! : heure (Paris) du pic relevé",
+   "l": "[DAY 2 🎁] Adopt Me! : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-01.csv#L3"
   },
   "g.383310974.moy": {
    "v": 545375,
    "d": "545 375",
-   "l": "[DAY 1🎁] Adopt Me! : moyenne des joueurs simultanés sur la journée",
+   "l": "[DAY 2 🎁] Adopt Me! : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-01.csv#L3"
   },
   "g.383310974.createur": {
    "v": "Uplift Games",
    "d": "Uplift Games",
-   "l": "[DAY 1🎁] Adopt Me! : créateur",
+   "l": "[DAY 2 🎁] Adopt Me! : créateur",
    "src": "data/jours/2026-12-01.csv#L3"
   },
   "g.383310974.genre": {
    "v": "Roleplay & Avatar Sim",
    "d": "Jeu de rôle et avatar",
-   "l": "[DAY 1🎁] Adopt Me! : genre",
+   "l": "[DAY 2 🎁] Adopt Me! : genre",
    "src": "data/jours/2026-12-01.csv#L3"
   },
   "g.383310974.var_veille": {
    "v": 0.0713,
    "d": "+7,1 %",
-   "l": "[DAY 1🎁] Adopt Me! : variation de la moyenne par rapport à la veille",
+   "l": "[DAY 2 🎁] Adopt Me! : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-01.csv#L3"
   },
   "g.383310974.moy_veille": {
    "v": 509101,
    "d": "509 101",
-   "l": "[DAY 1🎁] Adopt Me! : moyenne de la veille",
+   "l": "[DAY 2 🎁] Adopt Me! : moyenne de la veille",
    "src": "data/jours/2026-12-01.csv#L3"
   },
   "g.383310974.var_7j": {
    "v": 0.668,
    "d": "+66,8 %",
-   "l": "[DAY 1🎁] Adopt Me! : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[DAY 2 🎁] Adopt Me! : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-01.csv#L3"
   },
   "g.383310974.moy_7j": {
    "v": 326958,
    "d": "326 958",
-   "l": "[DAY 1🎁] Adopt Me! : moyenne des 7 jours précédents",
+   "l": "[DAY 2 🎁] Adopt Me! : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-01.csv#L3"
   },
   "g.383310974.visites_total": {
    "v": 45568106365,
    "d": "45,57 milliards",
-   "l": "[DAY 1🎁] Adopt Me! : visites cumulées depuis la création",
+   "l": "[DAY 2 🎁] Adopt Me! : visites cumulées depuis la création",
    "src": "data/jours/2026-12-01.csv#L3"
   },
   "g.383310974.note": {
    "v": 0.8643,
    "d": "86,4 %",
-   "l": "[DAY 1🎁] Adopt Me! : part de votes positifs",
+   "l": "[DAY 2 🎁] Adopt Me! : part de votes positifs",
    "src": "data/jours/2026-12-01.csv#L3"
   },
   "g.383310974.rang_veille": {
    "v": 2,
    "d": "2e",
-   "l": "[DAY 1🎁] Adopt Me! : rang la veille",
+   "l": "[DAY 2 🎁] Adopt Me! : rang la veille",
    "src": "data/jours/2026-12-01.csv#L3"
   },
   "g.383310974.rang_moy": {
    "v": 2,
    "d": "2e",
-   "l": "[DAY 1🎁] Adopt Me! : rang à la moyenne du jour",
+   "l": "[DAY 2 🎁] Adopt Me! : rang à la moyenne du jour",
    "src": "data/jours/2026-12-01.csv#L3"
   },
   "g.383310974.releves": {
    "v": 16,
    "d": "16",
-   "l": "[DAY 1🎁] Adopt Me! : relevés où le jeu a été mesuré",
+   "l": "[DAY 2 🎁] Adopt Me! : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-01.csv#L3"
   },
   "g.383310974.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[DAY 1🎁] Adopt Me! : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[DAY 2 🎁] Adopt Me! : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-01.csv#L3"
   },
   "g.994732206.nom": {
@@ -10341,93 +10341,93 @@
    "src": "data/jours/2026-12-01.csv#L93"
   },
   "g.10777876402.nom": {
-   "v": "[🏆UPD] Superhero Ragdoll ",
-   "d": "[🏆UPD] Superhero Ragdoll ",
-   "l": "[🏆UPD] Superhero Ragdoll  : nom",
+   "v": "[UPD] Superhero Ragdoll Engine",
+   "d": "[UPD] Superhero Ragdoll Engine",
+   "l": "[UPD] Superhero Ragdoll Engine : nom",
    "src": "data/jours/2026-12-01.csv#L94"
   },
   "g.10777876402.rang": {
    "v": 93,
    "d": "93e",
-   "l": "[🏆UPD] Superhero Ragdoll  : rang au pic du jour",
+   "l": "[UPD] Superhero Ragdoll Engine : rang au pic du jour",
    "src": "data/jours/2026-12-01.csv#L94"
   },
   "g.10777876402.pic": {
    "v": 17226,
    "d": "17 226",
-   "l": "[🏆UPD] Superhero Ragdoll  : pic de joueurs simultanés relevé",
+   "l": "[UPD] Superhero Ragdoll Engine : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-01.csv#L94"
   },
   "g.10777876402.heure_pic": {
    "v": "00:04",
    "d": "0 h 04",
-   "l": "[🏆UPD] Superhero Ragdoll  : heure (Paris) du pic relevé",
+   "l": "[UPD] Superhero Ragdoll Engine : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-01.csv#L94"
   },
   "g.10777876402.moy": {
    "v": 10786,
    "d": "10 786",
-   "l": "[🏆UPD] Superhero Ragdoll  : moyenne des joueurs simultanés sur la journée",
+   "l": "[UPD] Superhero Ragdoll Engine : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-01.csv#L94"
   },
   "g.10777876402.createur": {
    "v": "Flopless Games",
    "d": "Flopless Games",
-   "l": "[🏆UPD] Superhero Ragdoll  : créateur",
+   "l": "[UPD] Superhero Ragdoll Engine : créateur",
    "src": "data/jours/2026-12-01.csv#L94"
   },
   "g.10777876402.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[🏆UPD] Superhero Ragdoll  : genre",
+   "l": "[UPD] Superhero Ragdoll Engine : genre",
    "src": "data/jours/2026-12-01.csv#L94"
   },
   "g.10777876402.var_veille": {
    "v": -0.0368,
    "d": "−3,7 %",
-   "l": "[🏆UPD] Superhero Ragdoll  : variation de la moyenne par rapport à la veille",
+   "l": "[UPD] Superhero Ragdoll Engine : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-01.csv#L94"
   },
   "g.10777876402.moy_veille": {
    "v": 11198,
    "d": "11 198",
-   "l": "[🏆UPD] Superhero Ragdoll  : moyenne de la veille",
+   "l": "[UPD] Superhero Ragdoll Engine : moyenne de la veille",
    "src": "data/jours/2026-12-01.csv#L94"
   },
   "g.10777876402.visites_total": {
    "v": 5429237,
    "d": "5,43 millions",
-   "l": "[🏆UPD] Superhero Ragdoll  : visites cumulées depuis la création",
+   "l": "[UPD] Superhero Ragdoll Engine : visites cumulées depuis la création",
    "src": "data/jours/2026-12-01.csv#L94"
   },
   "g.10777876402.note": {
    "v": 0.8047,
    "d": "80,5 %",
-   "l": "[🏆UPD] Superhero Ragdoll  : part de votes positifs",
+   "l": "[UPD] Superhero Ragdoll Engine : part de votes positifs",
    "src": "data/jours/2026-12-01.csv#L94"
   },
   "g.10777876402.rang_veille": {
    "v": 113,
    "d": "113e",
-   "l": "[🏆UPD] Superhero Ragdoll  : rang la veille",
+   "l": "[UPD] Superhero Ragdoll Engine : rang la veille",
    "src": "data/jours/2026-12-01.csv#L94"
   },
   "g.10777876402.rang_moy": {
    "v": 102,
    "d": "102e",
-   "l": "[🏆UPD] Superhero Ragdoll  : rang à la moyenne du jour",
+   "l": "[UPD] Superhero Ragdoll Engine : rang à la moyenne du jour",
    "src": "data/jours/2026-12-01.csv#L94"
   },
   "g.10777876402.releves": {
    "v": 16,
    "d": "16",
-   "l": "[🏆UPD] Superhero Ragdoll  : relevés où le jeu a été mesuré",
+   "l": "[UPD] Superhero Ragdoll Engine : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-01.csv#L94"
   },
   "g.10777876402.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[🏆UPD] Superhero Ragdoll  : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[UPD] Superhero Ragdoll Engine : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-01.csv#L94"
   },
   "g.4777817887.nom": {
@@ -11217,8 +11217,8 @@
    "src": "data/jours/2026-12-01.csv#L261"
   },
   "hausse.3.nom": {
-   "v": "[DAY 1🎁] Adopt Me!",
-   "d": "[DAY 1🎁] Adopt Me!",
+   "v": "[DAY 2 🎁] Adopt Me!",
+   "d": "[DAY 2 🎁] Adopt Me!",
    "l": "Hausse n° 3 : nom",
    "src": "data/jours/2026-12-01.csv#L3"
   },
@@ -11821,7 +11821,7 @@
      "valeur": 787839
     },
     {
-     "nom": "[DAY 1🎁] Adopt Me!",
+     "nom": "[DAY 2 🎁] Adopt Me!",
      "valeur": 631307
     },
     {
@@ -11873,7 +11873,7 @@
      "valeur": 0.9241
     },
     {
-     "nom": "[DAY 1🎁] Adopt Me!",
+     "nom": "[DAY 2 🎁] Adopt Me!",
      "valeur": 0.668
     },
     {

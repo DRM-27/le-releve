@@ -1,6 +1,6 @@
 rang,universe_id,nom,createur,genre,pic,heure_pic_paris,moyenne,releves,moyenne_veille,var_veille,moyenne_7j_avant,var_7j,visites_24h,visites_total,note,rang_veille,complet,pic_isole,rang_moy
 1,10563114921,Steal An Egg,and Collect Rare Pets,Simulation,787839,14:06,610844,16,613419,-0.0042,724170,-0.1565,,12343639440,0.9119,1,1,0,1
-2,383310974,[DAY 1🎁] Adopt Me!,Uplift Games,Roleplay & Avatar Sim,631307,18:06,545375,16,509101,0.0713,326958,0.668,,45568106365,0.8643,2,1,0,2
+2,383310974,[DAY 2 🎁] Adopt Me!,Uplift Games,Roleplay & Avatar Sim,631307,18:06,545375,16,509101,0.0713,326958,0.668,,45568106365,0.8643,2,1,0,2
 3,994732206,Blox Fruits,Gamer Robot Inc,RPG,392388,14:06,332838,16,241736,0.3769,249495,0.334,,65756404206,0.9232,4,1,0,3
 4,1686885941,Brookhaven 🏡RP,Brookhaven by Voldex,Roleplay & Avatar Sim,334472,18:06,242697,16,300009,-0.191,352939,-0.3124,,89976671717,0.8591,3,1,0,4
 5,7326934954,99 Nights in the Forest 🔦,Grandma's Favourite Games,Survival,170758,15:06,132407,16,141569,-0.0647,193833,-0.3169,,30765913259,0.9052,5,1,0,5
@@ -91,7 +91,7 @@ rang,universe_id,nom,createur,genre,pic,heure_pic_paris,moyenne,releves,moyenne_
 90,1176784616,Tower Defense Simulator,Paradoxum Games,Strategy,18031,16:06,14914,16,16980,-0.1217,18212,-0.1811,,5110696087,0.9411,81,1,0,71
 91,10776404377, [🔨] Block Building Sandbox [PLOTS],1 CCU Building Games,Simulation,17797,14:06,13876,16,,,,,,1957564,0.6561,,1,0,75
 92,9584852943,🎅 +1 Speed Keyboard Escape | Candy & Chocolate,SecretVerse Studio,Simulation,17330,18:06,12968,16,13638,-0.0492,26126,-0.5037,,6760482090,0.9666,98,1,0,82
-93,10777876402,[🏆UPD] Superhero Ragdoll ,Flopless Games,Simulation,17226,00:04,10786,16,11198,-0.0368,,,,5429237,0.8047,113,1,0,102
+93,10777876402,[UPD] Superhero Ragdoll Engine,Flopless Games,Simulation,17226,00:04,10786,16,11198,-0.0368,,,,5429237,0.8047,113,1,0,102
 94,4777817887,Blade Ball,Wiggity.,Action,16932,18:06,13326,16,14988,-0.1109,15835,-0.1584,,6568911483,0.9345,96,1,0,78
 95,10774087375,Realistic Climbing Game: Testing,Climber Games,Simulation,16908,00:04,12760,16,13919,-0.0832,,,,8816167,0.9072,82,1,0,83
 96,10771680162,Can You Pass A Driving Test?,Like & Join For Bonus Car,Simulation,16855,18:06,10383,16,12156,-0.1458,14547,-0.2863,,43922251,0.8738,102,1,0,112
@@ -122,7 +122,7 @@ rang,universe_id,nom,createur,genre,pic,heure_pic_paris,moyenne,releves,moyenne_
 121,10769634720,PINKIE PROMISE [CH 2],Party Cannon Studios,Adventure,13741,02:04,7604,16,11246,-0.3239,18420,-0.5872,,57648441,0.9272,84,1,0,164
 122,10772471673,Slay or Nay 💅 AI Fashion Judges,Pop Studio Games,Roleplay & Avatar Sim,13645,14:06,10842,16,,,,,,8096734,0.7733,144,1,0,101
 123,3310460039,🚨BARRY'S PRISON RUN! (OBBY),PlatinumFalls,Obby & Platformer,13640,17:06,10120,16,10501,-0.0363,12414,-0.1848,,4825713924,0.6089,126,1,0,117
-124,10638886777,[🦃] 🧈 Stack A Butter Squishy [ASMR],Team Lychee!,Simulation,13633,02:04,11116,16,12069,-0.079,14051,-0.2089,,70101321,0.896,111,1,0,100
+124,10638886777,[⏳ 3H] 🧈 Stack A Butter Squishy [ASMR],Team Lychee!,Simulation,13633,02:04,11116,16,12069,-0.079,14051,-0.2089,,70101321,0.896,111,1,0,100
 125,6774320049,Dubai 🏡 RP,GameOver Productions.,Roleplay & Avatar Sim,13629,18:06,9292,16,11094,-0.1624,14806,-0.3724,,349126207,0.8969,108,1,0,131
 126,10775160561,My Little Pony Card Opening,Pony Card Club,Simulation,13371,02:04,8428,16,10886,-0.2258,13550,-0.378,,10799093,0.9821,110,1,0,145
 127,10740316645,⛏️ My Anime Mine,Curseddd Games,Simulation,13344,17:06,12121,16,12638,-0.0409,12696,-0.0453,,43537646,0.9893,135,1,0,90
@@ -164,7 +164,7 @@ rang,universe_id,nom,createur,genre,pic,heure_pic_paris,moyenne,releves,moyenne_
 163,10004244222,Kick a Lucky Block,No More Flops,Simulation,10641,14:06,8366,16,8267,0.012,11211,-0.2538,,1987045217,0.9492,178,1,0,146
 164,210851291,Build A Boat For Treasure,Chillz Studios,Simulation,10479,18:06,7574,16,8836,-0.1427,10949,-0.3082,,5270170377,0.9339,157,1,0,165
 165,10772237634,[WINTER UPDATE ❄️] Symphony Orchestra Simulator,merpug01,Action,10263,02:04,5815,16,8299,-0.2993,11800,-0.5072,,15605590,0.9518,138,1,0,209
-166,10777507700,🔍CSAT Proctor: Find AI devices,JinJi Company,Adventure,10184,13:06,6398,16,4087,0.5655,,,,6043915,0.7529,252,1,0,188
+166,10777507700,[Update]🔍CSAT Proctor: Finding AI Devices,JinJi Company,Adventure,10184,13:06,6398,16,4087,0.5655,,,,6043915,0.7529,252,1,0,188
 167,10773001670,[🍀] Towers of Fortune,900 Pixels,Action,10165,18:06,6632,16,7459,-0.111,9128,-0.2735,,17915727,0.9607,170,1,0,184
 168,6945584306,[🧿 RIN + 🎃] Azure Latch,[B:S] Azure Latch Team,Sports & Racing,10121,02:04,6028,16,7277,-0.1717,8840,-0.3182,,625136774,0.9673,166,1,0,202
 169,10778452008,[BASE SKINS] [GTA 6] Run for PS5 GAMES,Get a Game for free,Simulation,10015,18:06,6388,11,,,,,,1478799,0.738,,0,0,189
@@ -177,7 +177,7 @@ rang,universe_id,nom,createur,genre,pic,heure_pic_paris,moyenne,releves,moyenne_
 176,10775817418,FIGHT 999999 NOOBS,BluePrintCreative,Simulation,9767,14:06,7917,12,,,,,,2806592,0.8692,,1,0,153
 177,10057403337,[❄️] Deagle Arena,Deagle Arena,Shooter,9766,16:06,7790,16,8338,-0.0657,11309,-0.3111,,352234083,0.8747,180,1,0,158
 178,4348829796,MVSD | Murderers VS Sheriffs Duels,RED21 Games,Action,9643,18:06,7617,16,8674,-0.1219,9726,-0.2168,,2789792720,0.844,165,1,0,163
-179,3347009580,[UPDATE] fight in a town,Games At 3AM,Action,9610,02:04,6049,16,,,,,,3115071,0.8232,,1,0,199
+179,3347009580,[PATCH] fight in a town,Games At 3AM,Action,9610,02:04,6049,16,,,,,,3115071,0.8232,,1,0,199
 180,4540138978,Metro Life 🏡 City RP,Century Creators,Roleplay & Avatar Sim,9540,13:06,7644,16,8014,-0.0462,10151,-0.2469,,2419785271,0.8674,179,1,0,162
 181,6504986360,[🎄XMAS] Bubble Gum Simulator INFINITY,Rumble Studios,Simulation,9527,17:06,9164,16,10033,-0.0866,8640,0.0608,,632694720,0.9677,181,1,0,136
 182,10771751374,🏛️ President Simulator 🌍,qaxs_s,Simulation,9509,15:06,6485,16,6511,-0.004,,,,3387490,0.8425,195,1,0,187
@@ -197,7 +197,7 @@ rang,universe_id,nom,createur,genre,pic,heure_pic_paris,moyenne,releves,moyenne_
 196,10774244015,[⚔️] Kit PVP FFA ,MC PVP Community,Action,8671,16:06,6227,16,6764,-0.0795,10490,-0.4064,,20438381,0.812,188,1,0,192
 197,10685282333,Ball VS Ball [Fusion Mode],ATYS 3,Party & Casual,8639,14:06,6235,16,6190,0.0072,8717,-0.2848,,221450014,0.8828,215,1,0,191
 198,10773059991,Clean The Bugs 🐜,Retro Library,Simulation,8600,15:06,6605,16,7540,-0.124,10535,-0.373,,16007154,0.8751,185,1,0,185
-199,10772423220,[🎄] Fake a Player ,Fake a Player,Party & Casual,8539,14:06,6650,16,5560,0.196,,,,6039470,0.6793,212,1,0,183
+199,10772423220,[🎄] Fake a Player ,Jabaz Studios,Party & Casual,8539,14:06,6650,16,5560,0.196,,,,6039470,0.6793,212,1,0,183
 200,10765490774,Climb For Animals Eggs🥚,100% GRIND,Simulation,8447,14:06,6076,16,5985,0.0151,7722,-0.2132,,110248728,0.9852,213,1,0,197
 201,10772133952,Summon a Pet Army 🐲,Summon a Pet Army,Simulation,8445,15:06,6939,16,7193,-0.0353,9843,-0.2951,,8461464,0.8879,214,1,0,177
 202,1000233041,3008 [2.75],uglyburger0,Survival,8443,18:06,6808,16,7973,-0.1461,10735,-0.3658,,3361064408,0.9176,184,1,0,180
@@ -214,7 +214,7 @@ rang,universe_id,nom,createur,genre,pic,heure_pic_paris,moyenne,releves,moyenne_
 213,10773926254,Bloody Ragdoll Physics 🩸,blablablablabla123123,Simulation,7970,02:04,6210,16,7904,-0.2143,13491,-0.5397,,50305635,0.8575,172,1,0,193
 214,1054526971,Blackhawk Rescue Mission 5,PLATINUM FIVE,Action,7941,15:06,6035,16,6578,-0.0825,7843,-0.2306,,672242703,0.9016,223,1,0,201
 215,8342498724,[🦶UPD] Heavyweight Fishing,Unknown Journey,Simulation,7908,14:06,5796,16,6056,-0.0429,6487,-0.1064,,88399946,0.9592,201,1,0,210
-216,10777464027,[🐦‍⬛Mei Mei+200k🎉] Jujutsu Ragdoll Sandbox,Infinite Void Interactive,Action,7900,00:04,5930,16,4675,0.2684,,,,2624493,0.9603,247,1,0,204
+216,10777464027,[🌋JOGO+400K🎉] Jujutsu Ragdoll Sandbox,Infinite Void Interactive,Action,7900,00:04,5930,16,4675,0.2684,,,,2624493,0.9603,247,1,0,204
 217,10773487349,[🐜] Ant Evolution,tiny ants to big ants,Survival,7833,15:06,6042,16,7158,-0.1559,15258,-0.604,,29366269,0.9319,206,1,0,200
 218,10777723704,Unstable SMP FFA [JAVA PVP!],[US] Unstable Studios,Action,7825,17:06,5622,16,5064,0.1102,,,,2198009,0.7709,261,1,0,213
 219,10775685374,Realistic Plane Crashing [UPD 3.5],For Plane Lovers!,Simulation,7819,18:06,5776,16,7586,-0.2386,9272,-0.377,,10346088,0.8925,171,1,0,211
@@ -224,7 +224,7 @@ rang,universe_id,nom,createur,genre,pic,heure_pic_paris,moyenne,releves,moyenne_
 223,10773588329,[BATTLES⚔️] Realistic Ragdolls🩸,Yellow Lemon Development,Simulation,7559,14:06,5919,16,4835,0.2242,,,,2557337,0.7574,296,1,0,205
 224,10773907070,RoChess!,1 Elo Chess,Strategy,7550,15:06,5838,16,6383,-0.0853,7167,-0.1854,,30021941,0.7406,242,1,0,208
 225,5039839070,(ANNIVERSARY) Outcome Memories v0.2,Team Red Ring,Survival,7538,02:04,3316,16,4681,-0.2916,5321,-0.3768,,377139382,0.8807,205,1,0,318
-226,4420562665,[EVENT🦃] Ride Storm,Ride Storm,Simulation,7522,02:04,5581,16,7124,-0.2165,7509,-0.2567,,140914174,0.9189,192,1,0,215
+226,4420562665,Ride Storm,Ride Storm,Simulation,7522,02:04,5581,16,7124,-0.2165,7509,-0.2567,,140914174,0.9189,192,1,0,215
 227,10770707307,Raise A Catboy,Firstlight Studio,Simulation,7491,18:06,6699,16,7974,-0.1599,9842,-0.3193,,21578394,0.873,196,1,0,182
 228,1526814825,War Tycoon,KizmoTek Studio,Simulation,7446,18:06,4897,16,5298,-0.0757,6226,-0.2135,,1152238407,0.9122,243,1,0,239
 229,10771053183,[🐟] Net a Fish!,UpdatesDev,Simulation,7442,16:06,7054,16,8091,-0.1282,11579,-0.3908,,29128342,0.921,200,1,0,174
@@ -261,9 +261,9 @@ rang,universe_id,nom,createur,genre,pic,heure_pic_paris,moyenne,releves,moyenne_
 260,16680835,Notoriety: A PAYDAY® Experience,Moonstone Games,Shooter,6237,18:06,4507,16,2317,0.9449,2342,0.9241,,576019674,0.9252,346,1,0,254
 261,10771805737,Run a Motel ! [POOL],Dofaminum Studio,Simulation,6230,18:06,4510,16,5866,-0.2312,7712,-0.4152,,12495890,0.9458,241,1,0,253
 262,6682487255,[🏴‍☠️🦜] Anime Card Clash,RNG Lab,Simulation,6217,17:06,5898,16,5997,-0.0165,6228,-0.053,,548263865,0.9747,288,1,0,207
-263,10772543706,[🛸] Sweep The Moon 🌕,DomBlox Games,Simulation,6213,18:06,4358,16,5921,-0.2639,7999,-0.4552,,23833462,0.978,227,1,0,260
+263,10772543706,Sweep The Moon 🌕,DomBlox Games,Simulation,6213,18:06,4358,16,5921,-0.2639,7999,-0.4552,,23833462,0.978,227,1,0,260
 264,10775218094,Throw Food For Clowns,Collect Rare Clowns,Simulation,6210,02:04,2554,16,4289,-0.4044,,,,6136019,0.9064,257,1,0,370
-265,10771238997,[⛏️] Dragon Arena,Vegle & Data 3,Simulation,6181,14:06,5193,16,6631,-0.2169,9019,-0.4242,,10688306,0.988,226,1,0,228
+265,10771238997,[PVP] Dragon Arena,Vegle & Data 3,Simulation,6181,14:06,5193,16,6631,-0.2169,9019,-0.4242,,10688306,0.988,226,1,0,228
 266,1016936714,🎃 [MOBILE] Your Bizarre Adventure 🎃,Bizarre Studios®,RPG,6178,16:06,4216,16,4298,-0.0192,5120,-0.1766,,2322895964,0.8884,286,1,0,267
 267,10773425091,[🩹HEALTH] Ragdoll Research,Ragdoll Shenanigans,Simulation,6135,18:06,4348,16,5005,-0.1312,8651,-0.4973,,41658096,0.83,269,1,0,263
 268,10765482403,Break and Steal 💎,Elevate Play Studios,Simulation,6130,14:06,4780,16,6159,-0.2239,7853,-0.3913,,12849326,0.8603,232,1,0,246
@@ -277,7 +277,7 @@ rang,universe_id,nom,createur,genre,pic,heure_pic_paris,moyenne,releves,moyenne_
 276,10776216397,CYBERPSYCHOSIS  [BETA],Keo Productions,Action,5898,02:04,3587,16,5136,-0.3016,5000,-0.2826,,6798440,0.8375,234,1,0,307
 277,10776778943,[UPD] Superpower Ragdoll Physics 🩸,SuperheroCCU,Simulation,5821,01:04,4122,16,5428,-0.2406,9238,-0.5538,,8567274,0.809,203,1,0,270
 278,9885372266,Unseen Liminality,The Unseen Zone,Adventure,5786,02:04,3545,16,4807,-0.2625,6332,-0.4401,,115223573,0.9429,233,1,0,310
-279,10772284025,[📷 UPD 4] Be The Biggest Streamer,Cool Gamess Only!!,Simulation,5690,17:06,4138,16,5830,-0.2903,11375,-0.6362,,17518100,0.8174,186,1,0,269
+279,10772284025,[📷 UPD 4] Be The Biggest Streamer,Cool Game Only,Simulation,5690,17:06,4138,16,5830,-0.2903,11375,-0.6362,,17518100,0.8174,186,1,0,269
 280,10768677773,UPD | Carolina Leaners ,Official Carolina Leaners,Simulation,5656,02:04,1671,16,2626,-0.3637,3338,-0.4993,,12163895,0.9669,278,1,0,451
 281,10769282317,[SSTO + WEAPONS] Wing It!,catIoaf,Simulation,5644,16:06,4409,16,5315,-0.1705,,,,1485726,0.8103,273,1,0,258
 282,1946714362,Bloodlines,-Bloodlines-,RPG,5573,00:04,3296,16,4492,-0.2662,4749,-0.3059,,77399625,0.8213,229,1,0,320
@@ -296,9 +296,9 @@ rang,universe_id,nom,createur,genre,pic,heure_pic_paris,moyenne,releves,moyenne_
 295,10371156562,Forest Market,Project Dukun,Simulation,5364,14:06,4398,16,4305,0.0215,4435,-0.0084,,14829833,0.9495,329,1,0,259
 296,6147671296,Lucky Islands,We Love Game(s),Action,5309,17:06,3873,16,4210,-0.08,6418,-0.3965,,16635366,0.5948,301,1,0,286
 297,10775216853,Survive an Abandoned Mall! 🏪,Survive an Abandoned...,Survival,5303,00:04,2946,16,,,,,,1198306,0.7545,337,1,0,340
-298,10775699464,[CUPS&RANKED]Kick Ball For Soccer Players!,JPKnockOut35,Simulation,5281,17:06,3709,16,3617,0.0255,,,,2197358,0.9608,320,1,0,298
+298,10775699464,[XMAS]Kick Ball For Soccer Players!,JPKnockOut35,Simulation,5281,17:06,3709,16,3617,0.0255,,,,2197358,0.9608,320,1,0,298
 299,9491545867,[❄️BOSS] Break a Brainrot Egg!,Brainrot Game by BadPirate,Simulation,5258,14:06,4283,16,4573,-0.0634,5387,-0.2049,,172745609,0.819,318,1,0,266
-300,10775306701,Animal Ragdoll,Animal = Ragdoll,Simulation,5204,01:04,3976,16,4614,-0.1382,7886,-0.4958,,12122414,0.8883,282,1,0,278
+300,10775306701,[UPD!] Animal Ragdoll,Animal = Ragdoll,Simulation,5204,01:04,3976,16,4614,-0.1382,7886,-0.4958,,12122414,0.8883,282,1,0,278
 301,10773150670,Realistic Hunting,It's the Principle,Shooter,5198,02:04,3152,16,4450,-0.2917,6232,-0.4942,,9109247,0.9545,266,1,0,328
 302,10774598960,Wings Fight [BOSS],Clickingg,Action,5157,18:06,3408,16,4740,-0.281,5713,-0.4035,,4941100,0.9616,277,1,0,313
 303,10765841403,🎄 Steal or Die [FACILITY 2!🎁],Vantage Gameworks,Survival,5155,02:04,2830,16,3705,-0.236,4334,-0.3469,,24489215,0.9176,283,1,0,351
@@ -308,7 +308,7 @@ rang,universe_id,nom,createur,genre,pic,heure_pic_paris,moyenne,releves,moyenne_
 307,10771514327,[🦃] BOBBY'S DAYCARE [HORROR],Ares & Kimchi,Survival,5075,02:04,2885,16,4534,-0.3637,6139,-0.53,,11885858,0.8968,245,1,0,346
 308,2640407187,Car Driving Indonesia,CDID Studio Official Group,Simulation,5042,14:06,3516,16,2839,0.2385,3889,-0.096,,560062684,0.8646,340,1,0,312
 309,10526853622,[🔱] Deep Fishing🎣,LazyGames.,Simulation,5016,15:06,4524,16,5183,-0.1272,6430,-0.2965,,34952152,0.9691,304,1,0,251
-310,9867225552,[UPD 3‼️] A Bizarre Run,A Bizarre Run By Current.,Action,5015,01:04,3311,16,4394,-0.2465,5853,-0.4343,,75390507,0.9744,270,1,0,319
+310,9867225552,[UPD 3.5‼️] A Bizarre Run,A Bizarre Run By Current.,Action,5015,01:04,3311,16,4394,-0.2465,5853,-0.4343,,75390507,0.9744,270,1,0,319
 311,3541611379,[💵SALE💵] Tower Defense X: BETA,Tower Defense X,Strategy,5009,16:06,3688,16,3563,0.0351,4274,-0.1371,,439647976,0.9419,351,1,0,300
 312,10770566869,[MANAGER]⚽ Be a Soccer Legend,Mog_Games,Sports & Racing,5007,18:06,3372,16,4118,-0.1813,6553,-0.4855,,31759136,0.9517,293,1,0,314
 313,245662005,Jailbreak ⛓️‍💥,Badimo,Action,5004,02:04,3918,16,4729,-0.1716,5610,-0.3017,,8102396682,0.8774,295,1,0,284
@@ -337,7 +337,7 @@ rang,universe_id,nom,createur,genre,pic,heure_pic_paris,moyenne,releves,moyenne_
 336,10768969308,[🦃]+1 Crush The Floor!,Turgi Studios,Simulation,4493,18:06,3221,16,4300,-0.2508,,,,5727194,0.947,315,1,0,325
 337,10769315427,[⚔️👹] Steal A Pet And Ride It!,Snail Riders,Simulation,4482,14:06,3597,16,4207,-0.1449,6079,-0.4082,,51864109,0.9412,332,1,0,305
 338,6749060816,Asylum Life 🔊,Asylum Life Community,Roleplay & Avatar Sim,4470,02:04,3543,16,3924,-0.0969,4890,-0.2753,,317638018,0.832,334,1,0,311
-339,10667357873,[UPD 8] 💭Dream Car Collection,F Students = Inventors,Simulation,4469,01:04,3018,16,4330,-0.303,4626,-0.3476,,40360687,0.9412,289,1,0,335
+339,10667357873,[🍀X3] 💭Dream Car Collection,F Students = Inventors,Simulation,4469,01:04,3018,16,4330,-0.303,4626,-0.3476,,40360687,0.9412,289,1,0,335
 340,6174994284,[🐍] Savannah Life,NOYO Productions,Roleplay & Avatar Sim,4414,18:06,2905,16,3179,-0.0863,,,,225287174,0.937,361,1,0,345
 341,9965411707,[UPD 7​⛩️​​] Noob Incremental,Ghoulax Games,Simulation,4396,18:06,3601,16,3903,-0.0773,3730,-0.0347,,59208503,0.9607,353,1,0,304
 342,10773092464,[New Class 🧲👑] Unscrew Every Screw,Omochi Guild,Simulation,4338,00:04,2420,16,3570,-0.3222,4814,-0.4974,,5335736,0.9558,302,1,0,377
@@ -464,7 +464,7 @@ rang,universe_id,nom,createur,genre,pic,heure_pic_paris,moyenne,releves,moyenne_
 463,10777358288,[🔥] Bite By Daylight,V1lon's cabin,Survival,2290,02:04,1454,16,,,,,,894375,0.8581,,1,0,474
 464,10768661782,❄️[X-MAS] Newton's Sandbox,Creative Conceptualists,Simulation,2258,02:04,1794,16,2211,-0.1886,3016,-0.4052,,5928148,0.7398,409,1,0,434
 465,10775543660,Criminal Life 🔪,Criminal Gun Studio,Action,2256,18:06,1397,16,1987,-0.2969,,,,5135162,0.8367,431,1,0,484
-466,10774313244,[UPD 8.3] Pleb's Plane Crash Sandbox [ALPHA],WhatAPleb9,Simulation,2192,18:06,1766,16,2457,-0.2813,4371,-0.5961,,6959922,0.9228,430,1,0,440
+466,10774313244,[UPD 9] Pleb's Plane Crash Sandbox [ALPHA],WhatAPleb9,Simulation,2192,18:06,1766,16,2457,-0.2813,4371,-0.5961,,6959922,0.9228,430,1,0,440
 467,10773735871,[🏯CHAPTER 4] TERRITORIES,[Entropy] Games,Strategy,2190,18:06,1556,16,1827,-0.1479,2135,-0.2711,,6293591,0.9409,469,1,0,465
 468,10643795368,Idle Mafia Game,Stacks of Cash,Simulation,2186,02:04,2009,16,2195,-0.0849,2281,-0.1195,,21181170,0.8746,446,1,0,410
 469,10773620119,+1 Avengers Evolution,+1 Spidey Evolution,Simulation,2181,00:04,1371,16,1716,-0.201,2461,-0.4427,,3523401,0.9558,451,1,0,488
@@ -576,7 +576,7 @@ rang,universe_id,nom,createur,genre,pic,heure_pic_paris,moyenne,releves,moyenne_
 575,10774140929,[PVP]Anime Ragdoll Engine 🩸,Default Cubes,Simulation,1183,14:06,887,16,916,-0.0312,1695,-0.4764,,8334318,0.8269,586,1,0,556
 576,3747388906,Fallen Survival🏹,Chunk Studios,Action,1182,18:06,876,16,1129,-0.2244,1366,-0.359,,51604162,0.849,544,1,0,558
 577,10772749430, My Cookie Store 🍪[BETA],Shoplet Studios,Simulation,1177,07:05,1026,9,,,,,,5581575,0.9382,524,0,0,534
-578,7526264212,[🏜️UPDATE 1] Toilet Warfare Defense,Toilet Warfare Defense HQ,Strategy,1163,15:06,878,16,889,-0.0123,1151,-0.2374,,1878814,0.918,574,1,0,557
+578,7526264212,Toilet Warfare Defense,Toilet Warfare Defense HQ,Strategy,1163,15:06,878,16,889,-0.0123,1151,-0.2374,,1878814,0.918,574,1,0,557
 579,10773711031,[RACING] Throw Key for Cars 🏎️,VEGA TRUTH,Simulation,1150,18:06,903,16,1244,-0.274,2789,-0.6762,,8389631,0.9119,548,1,0,555
 580,140733710,[🦃EVENT!] FNAF RP - TPRR,The Pizzeria Roleplay: Remastered,Roleplay & Avatar Sim,1133,02:04,651,16,743,-0.1234,1167,-0.4419,,417515291,0.8753,579,1,0,591
 581,6275120808,Jump Showdown,Jimpee’s Cabin,Action,1127,02:04,760,16,910,-0.1643,1205,-0.3693,,277506593,0.7724,568,1,0,577
@@ -589,7 +589,7 @@ rang,universe_id,nom,createur,genre,pic,heure_pic_paris,moyenne,releves,moyenne_
 588,10770608130,Escape The Matrix,Xdeyfa,Simulation,1091,18:06,857,16,1056,-0.1883,1663,-0.4845,,3257041,0.9453,546,1,0,566
 589,10774640812,Fart Together,GamesMrkt,Obby & Platformer,1089,18:06,702,16,755,-0.07,,,,1844262,0.8811,577,1,0,585
 590,10577445660,[ Soccer ] La Cueva Zua Zua: LPMX,Nova Group - Est 2026,Sports & Racing,1071,02:04,406,16,614,-0.3382,578,-0.2967,,6397563,0.876,588,1,0,634
-591,10772282824,[W2] DOWNHILL BIKING,New Production,Simulation,1065,14:06,701,16,879,-0.2025,2096,-0.6655,,8545139,0.723,562,1,0,586
+591,10772282824,[UPD] DOWNHILL BIKING,New Production,Simulation,1065,14:06,701,16,879,-0.2025,2096,-0.6655,,8545139,0.723,562,1,0,586
 592,10773186898,Record On Bike,Bike Inc,Simulation,1054,18:06,642,16,837,-0.2333,1770,-0.6373,,6123113,0.8977,569,1,0,594
 593,10773896446,🦠Parasite Simulator [UPD],SlimeCloud,Simulation,1048,01:04,443,16,784,-0.4354,1830,-0.758,,10598446,0.6949,513,1,0,629
 594,10768625767,Save the Krusty Krab 🍔,Krabby Krew,Survival,1043,02:04,859,16,1129,-0.2388,1756,-0.5105,,38504650,0.9302,549,1,0,564
@@ -626,7 +626,7 @@ rang,universe_id,nom,createur,genre,pic,heure_pic_paris,moyenne,releves,moyenne_
 625,10772400342,[UPD] Fix PCs! 🔧,DEVTEC STUDIOS,Simulation,714,18:06,432,16,499,-0.1332,844,-0.4879,,1816211,0.856,629,1,0,632
 626,10772266488,[🎄ROLEPLAY CITY] Build a REAL House,67valued,Simulation,707,18:06,502,16,834,-0.3979,2441,-0.7943,,21240508,0.742,557,1,0,619
 627,10774598130,Plane Crash Physics,Slop Cannon,Simulation,704,01:04,468,16,749,-0.3748,2145,-0.7816,,4154707,0.6464,566,1,0,623
-628,5926918873,[2 DAYS] Toilet Universe Roleplay,Protonic Development,Roleplay & Avatar Sim,694,13:06,575,16,668,-0.1393,760,-0.244,,63610142,0.843,618,1,0,611
+628,5926918873,[TOMORROW] Toilet Universe Roleplay,Protonic Development,Roleplay & Avatar Sim,694,13:06,575,16,668,-0.1393,760,-0.244,,63610142,0.843,618,1,0,611
 629,3064619271,Final Stand: Remastered,Final Stand Remastered,RPG,694,01:04,360,16,447,-0.1942,459,-0.216,,21138902,0.8741,620,1,0,641
 630,3634139746,Hood Customs,Hood Customs Entertainment,Action,680,02:04,449,16,593,-0.243,600,-0.2521,,167164428,0.7159,611,1,0,626
 631,10176966628,UNFAMILIAR🚪,peak games studio?,Puzzle,677,01:04,358,16,605,-0.4082,886,-0.596,,3232979,0.966,587,1,0,643
@@ -656,7 +656,7 @@ rang,universe_id,nom,createur,genre,pic,heure_pic_paris,moyenne,releves,moyenne_
 655,10769486317,🚽[UPD4] Skibidi Verse Tower Defense,CashGrabbers Team,Strategy,502,15:06,345,16,378,-0.0872,384,-0.1033,,1538208,0.9266,644,1,0,647
 656,10619854384,[🎄UPD12] Hoyoverse Gacha Simulator ,Doll Games :3,Simulation,491,15:06,440,16,616,-0.2853,597,-0.2626,,4369740,0.9077,624,1,0,631
 657,10774533985, AEGIS,BURN39,Shooter,490,15:06,391,16,458,-0.1458,592,-0.3397,,2039171,0.9181,640,1,0,638
-658,10774787698,[Skill Tree] Infect a Factory,25BlackOgres,Simulation,481,00:04,305,16,463,-0.3404,1103,-0.7233,,2572838,0.7856,605,1,0,657
+658,10774787698,Infect a Factory,25BlackOgres,Simulation,481,00:04,305,16,463,-0.3404,1103,-0.7233,,2572838,0.7856,605,1,0,657
 659,10773610400,[🍥ANIME] Build a Superhero ⚡,Goomerzuy,Party & Casual,478,02:04,252,16,451,-0.4419,609,-0.5864,,2111668,0.9042,615,1,0,671
 660,10773836632,Guess the rarest word 🦐 [2v2],Visual Selection,Party & Casual,470,02:04,254,16,484,-0.4747,938,-0.7287,,1524241,0.7004,619,1,0,669
 661,8824087733,[UPDATE] RF Fan Leagues,Real Sports Interactive,Sports & Racing,455,18:06,226,16,251,-0.1026,276,-0.1827,,15172487,0.8626,656,1,0,681
@@ -726,7 +726,7 @@ rang,universe_id,nom,createur,genre,pic,heure_pic_paris,moyenne,releves,moyenne_
 725,8292068736,The Block,Live on Roblox,Entertainment,103,14:06,72,16,86,-0.1579,126,-0.4288,,165687581,0.9112,701,1,0,721
 726,2533902167,[ORANGE] Undertale : Arena,Gaem Studios,Action,98,01:04,71,16,92,-0.2282,,,,4522093,0.8252,699,1,0,723
 727,9023560962,💰Chrono Warfare | Tower Defense,BoringGames Studio,Strategy,93,15:06,65,16,84,-0.2256,,,,8809828,0.9234,703,1,0,726
-728,10771828450,DING DONG STREAM! 🚪,Ding Dong Stream Crew,Party & Casual,93,02:04,49,16,83,-0.4079,199,-0.752,,1469376,0.5331,693,1,0,730
+728,10771828450,DING DONG STREAM! 🚪,Tsuu Studio,Party & Casual,93,02:04,49,16,83,-0.4079,199,-0.752,,1469376,0.5331,693,1,0,730
 729,10763833263,Save an Egg,HatchLabs,Simulation,91,14:06,70,16,85,-0.1759,163,-0.5707,,4947917,0.951,706,1,0,725
 730,10555355041,[🏆ARTIFACTS] Blightborne Dungeon RPG,Blightborne Development,RPG,82,02:04,53,16,86,-0.3767,107,-0.4994,,515707,0.8794,700,1,0,729
 731,9899040447,TDS: Reforged (Pirate Tower),Vince Games (Official),Strategy,75,16:06,54,16,55,-0.0208,80,-0.3256,,2740575,0.8169,708,1,0,728
