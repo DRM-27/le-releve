@@ -1,10 +1,10 @@
 {
- "genere": "2026-12-02T09:12:32Z",
+ "genere": "2026-12-02T10:12:57Z",
  "periode_jours": 7,
  "pages": [
   {
    "path": "/",
-   "vues": 57
+   "vues": 56
   },
   {
    "path": "/en/classement/",
@@ -39,10 +39,6 @@
    "vues": 4
   },
   {
-   "path": "/methode/",
-   "vues": 4
-  },
-  {
    "path": "/explorer/",
    "vues": 3
   },
@@ -52,6 +48,10 @@
   },
   {
    "path": "/en/",
+   "vues": 3
+  },
+  {
+   "path": "/methode/",
    "vues": 3
   },
   {
