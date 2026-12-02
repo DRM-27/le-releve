@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-01",
- "genere": "2026-12-02T11:12:53Z",
+ "genere": "2026-12-02T12:12:52Z",
  "couverture": {
   "releves": 16,
   "attendus": 24
@@ -5637,105 +5637,105 @@
    "src": "data/jours/2026-12-01.csv#L46"
   },
   "g.10774784939.nom": {
-   "v": "[🏹] Shoot Arrows For Animals!",
-   "d": "[🏹] Shoot Arrows For Animals!",
-   "l": "[🏹] Shoot Arrows For Animals! : nom",
+   "v": "Shoot Arrows For Animals",
+   "d": "Shoot Arrows For Animals",
+   "l": "Shoot Arrows For Animals : nom",
    "src": "data/jours/2026-12-01.csv#L47"
   },
   "g.10774784939.rang": {
    "v": 46,
    "d": "46e",
-   "l": "[🏹] Shoot Arrows For Animals! : rang au pic du jour",
+   "l": "Shoot Arrows For Animals : rang au pic du jour",
    "src": "data/jours/2026-12-01.csv#L47"
   },
   "g.10774784939.pic": {
    "v": 34654,
    "d": "34 654",
-   "l": "[🏹] Shoot Arrows For Animals! : pic de joueurs simultanés relevé",
+   "l": "Shoot Arrows For Animals : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-01.csv#L47"
   },
   "g.10774784939.heure_pic": {
    "v": "14:06",
    "d": "14 h 06",
-   "l": "[🏹] Shoot Arrows For Animals! : heure (Paris) du pic relevé",
+   "l": "Shoot Arrows For Animals : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-01.csv#L47"
   },
   "g.10774784939.moy": {
    "v": 19721,
    "d": "19 721",
-   "l": "[🏹] Shoot Arrows For Animals! : moyenne des joueurs simultanés sur la journée",
+   "l": "Shoot Arrows For Animals : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-01.csv#L47"
   },
   "g.10774784939.createur": {
    "v": "+1 Games Club",
    "d": "+1 Games Club",
-   "l": "[🏹] Shoot Arrows For Animals! : créateur",
+   "l": "Shoot Arrows For Animals : créateur",
    "src": "data/jours/2026-12-01.csv#L47"
   },
   "g.10774784939.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[🏹] Shoot Arrows For Animals! : genre",
+   "l": "Shoot Arrows For Animals : genre",
    "src": "data/jours/2026-12-01.csv#L47"
   },
   "g.10774784939.var_veille": {
    "v": -0.0691,
    "d": "−6,9 %",
-   "l": "[🏹] Shoot Arrows For Animals! : variation de la moyenne par rapport à la veille",
+   "l": "Shoot Arrows For Animals : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-01.csv#L47"
   },
   "g.10774784939.moy_veille": {
    "v": 21184,
    "d": "21 184",
-   "l": "[🏹] Shoot Arrows For Animals! : moyenne de la veille",
+   "l": "Shoot Arrows For Animals : moyenne de la veille",
    "src": "data/jours/2026-12-01.csv#L47"
   },
   "g.10774784939.var_7j": {
    "v": -0.3129,
    "d": "−31,3 %",
-   "l": "[🏹] Shoot Arrows For Animals! : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "Shoot Arrows For Animals : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-01.csv#L47"
   },
   "g.10774784939.moy_7j": {
    "v": 28702,
    "d": "28 702",
-   "l": "[🏹] Shoot Arrows For Animals! : moyenne des 7 jours précédents",
+   "l": "Shoot Arrows For Animals : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-01.csv#L47"
   },
   "g.10774784939.visites_total": {
    "v": 27054605,
    "d": "27,05 millions",
-   "l": "[🏹] Shoot Arrows For Animals! : visites cumulées depuis la création",
+   "l": "Shoot Arrows For Animals : visites cumulées depuis la création",
    "src": "data/jours/2026-12-01.csv#L47"
   },
   "g.10774784939.note": {
    "v": 0.9864,
    "d": "98,6 %",
-   "l": "[🏹] Shoot Arrows For Animals! : part de votes positifs",
+   "l": "Shoot Arrows For Animals : part de votes positifs",
    "src": "data/jours/2026-12-01.csv#L47"
   },
   "g.10774784939.rang_veille": {
    "v": 49,
    "d": "49e",
-   "l": "[🏹] Shoot Arrows For Animals! : rang la veille",
+   "l": "Shoot Arrows For Animals : rang la veille",
    "src": "data/jours/2026-12-01.csv#L47"
   },
   "g.10774784939.rang_moy": {
    "v": 52,
    "d": "52e",
-   "l": "[🏹] Shoot Arrows For Animals! : rang à la moyenne du jour",
+   "l": "Shoot Arrows For Animals : rang à la moyenne du jour",
    "src": "data/jours/2026-12-01.csv#L47"
   },
   "g.10774784939.releves": {
    "v": 16,
    "d": "16",
-   "l": "[🏹] Shoot Arrows For Animals! : relevés où le jeu a été mesuré",
+   "l": "Shoot Arrows For Animals : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-01.csv#L47"
   },
   "g.10774784939.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[🏹] Shoot Arrows For Animals! : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "Shoot Arrows For Animals : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-01.csv#L47"
   },
   "g.10774051115.nom": {
