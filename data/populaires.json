@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-02T10:12:57Z",
+ "genere": "2026-12-02T11:12:50Z",
  "periode_jours": 7,
  "pages": [
   {
@@ -15,15 +15,15 @@
    "vues": 7
   },
   {
-   "path": "/classement/",
-   "vues": 5
+   "path": "/en/monetisation/",
+   "vues": 6
   },
   {
    "path": "/en/jeux/throw-a-seed-10775182046/",
    "vues": 5
   },
   {
-   "path": "/en/monetisation/",
+   "path": "/classement/",
    "vues": 5
   },
   {
@@ -39,7 +39,7 @@
    "vues": 4
   },
   {
-   "path": "/explorer/",
+   "path": "/en/donnees/",
    "vues": 3
   },
   {
@@ -47,11 +47,11 @@
    "vues": 3
   },
   {
-   "path": "/en/",
+   "path": "/explorer/",
    "vues": 3
   },
   {
-   "path": "/methode/",
+   "path": "/en/",
    "vues": 3
   },
   {
@@ -59,19 +59,11 @@
    "vues": 3
   },
   {
-   "path": "/en/donnees/",
+   "path": "/methode/",
    "vues": 3
   },
   {
    "path": "/pt-br/records/",
-   "vues": 2
-  },
-  {
-   "path": "/en/jeux/throw-food-for-animals-10766972131/",
-   "vues": 2
-  },
-  {
-   "path": "/mises-a-jour/",
    "vues": 2
   },
   {
@@ -80,6 +72,14 @@
   },
   {
    "path": "/donnees/",
+   "vues": 2
+  },
+  {
+   "path": "/en/jeux/upd-21-5-anime-adventures-3183403065/",
+   "vues": 2
+  },
+  {
+   "path": "/mises-a-jour/",
    "vues": 2
   }
  ]
