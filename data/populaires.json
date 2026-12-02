@@ -1,14 +1,14 @@
 {
- "genere": "2026-12-01T17:07:49Z",
+ "genere": "2026-12-02T00:34:16Z",
  "periode_jours": 7,
  "pages": [
   {
    "path": "/",
-   "vues": 68
+   "vues": 59
   },
   {
    "path": "/en/classement/",
-   "vues": 29
+   "vues": 30
   },
   {
    "path": "/en/tendances/",
@@ -16,14 +16,6 @@
   },
   {
    "path": "/classement/",
-   "vues": 6
-  },
-  {
-   "path": "/en/monetisation/",
-   "vues": 5
-  },
-  {
-   "path": "/methode/",
    "vues": 5
   },
   {
@@ -31,11 +23,11 @@
    "vues": 5
   },
   {
-   "path": "/en/jeux/steal-an-egg-10563114921/",
-   "vues": 4
+   "path": "/en/monetisation/",
+   "vues": 5
   },
   {
-   "path": "/explorer/",
+   "path": "/articles/2026-11-19-jailbreak-quotidien/",
    "vues": 4
   },
   {
@@ -43,11 +35,19 @@
    "vues": 4
   },
   {
-   "path": "/articles/2026-11-19-jailbreak-quotidien/",
+   "path": "/en/jeux/steal-an-egg-10563114921/",
    "vues": 4
   },
   {
-   "path": "/alertes/",
+   "path": "/methode/",
+   "vues": 4
+  },
+  {
+   "path": "/explorer/",
+   "vues": 3
+  },
+  {
+   "path": "/en/explorer/",
    "vues": 3
   },
   {
@@ -59,11 +59,15 @@
    "vues": 3
   },
   {
-   "path": "/en/explorer/",
+   "path": "/en/donnees/",
    "vues": 3
   },
   {
-   "path": "/en/donnees/",
+   "path": "/pt-br/records/",
+   "vues": 2
+  },
+  {
+   "path": "/en/jeux/throw-food-for-animals-10766972131/",
    "vues": 2
   },
   {
@@ -71,15 +75,11 @@
    "vues": 2
   },
   {
-   "path": "/comparer/",
-   "vues": 2
-  },
-  {
-   "path": "/pt-br/records/",
-   "vues": 2
-  },
-  {
    "path": "/pt-br/jeux/upd-volleyball-legends-6931042565/",
+   "vues": 2
+  },
+  {
+   "path": "/donnees/",
    "vues": 2
   }
  ]

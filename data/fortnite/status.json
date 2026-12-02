@@ -1,13 +1,14 @@
 {
- "dailyAt": "2026-12-01T00:05Z",
- "lastRunAt": "2026-12-01T17:07Z",
+ "dailyAt": "2026-12-02T00:30Z",
+ "lastRunAt": "2026-12-02T00:30Z",
  "dernier": {
-  "ecosysteme_nouvelles_heures": 1,
+  "ecosysteme_nouvelles_heures": 7,
   "genres": 13,
-  "classements_ecrits": 1,
-  "nouvelles_iles": 16
+  "classements_ecrits": 7,
+  "nouvelles_iles": 64,
+  "jours_ecrits": 1
  },
  "erreurs": [],
  "nbErreurs": 0,
- "ilesSuivies": 8132
+ "ilesSuivies": 8186
 }
