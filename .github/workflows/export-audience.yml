@@ -44,9 +44,8 @@ jobs:
               d = f
           json.dump({"genere": end.isoformat(), "site": site, "lignes": rows, "erreurs": errors}, open("audience.json", "w"), ensure_ascii=False)
           print(len(rows), "lignes,", sum(r["vues"] for r in rows), "vues,", len(errors), "erreurs", errors[:3])
+          import gzip, base64
+          blob = base64.b64encode(gzip.compress(open("audience.json", "rb").read())).decode()
+          for i in range(0, len(blob), 3000):
+              print("AUDIENCE-B64 %05d %s" % (i // 3000, blob[i:i + 3000]))
           PY
-      - uses: actions/upload-artifact@v4
-        with:
-          name: audience
-          path: audience.json
-          retention-days: 1
