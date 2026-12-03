@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-02",
- "genere": "2026-12-03T02:26:49Z",
+ "genere": "2026-12-03T03:04:16Z",
  "couverture": {
   "releves": 14,
   "attendus": 24
@@ -5295,87 +5295,87 @@
    "src": "data/jours/2026-12-02.csv#L54"
   },
   "g.10775965400.nom": {
-   "v": "[ Snipe ] Wake Up An Animal",
-   "d": "[ Snipe ] Wake Up An Animal",
-   "l": "[ Snipe ] Wake Up An Animal : nom",
+   "v": "Wake Up An Animal",
+   "d": "Wake Up An Animal",
+   "l": "Wake Up An Animal : nom",
    "src": "data/jours/2026-12-02.csv#L55"
   },
   "g.10775965400.rang": {
    "v": 54,
    "d": "54e",
-   "l": "[ Snipe ] Wake Up An Animal : rang au pic du jour",
+   "l": "Wake Up An Animal : rang au pic du jour",
    "src": "data/jours/2026-12-02.csv#L55"
   },
   "g.10775965400.pic": {
    "v": 26595,
    "d": "26 595",
-   "l": "[ Snipe ] Wake Up An Animal : pic de joueurs simultanés relevé",
+   "l": "Wake Up An Animal : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-02.csv#L55"
   },
   "g.10775965400.heure_pic": {
    "v": "14:12",
    "d": "14 h 12",
-   "l": "[ Snipe ] Wake Up An Animal : heure (Paris) du pic relevé",
+   "l": "Wake Up An Animal : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-02.csv#L55"
   },
   "g.10775965400.moy": {
    "v": 9477,
    "d": "9 477",
-   "l": "[ Snipe ] Wake Up An Animal : moyenne des joueurs simultanés sur la journée",
+   "l": "Wake Up An Animal : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-02.csv#L55"
   },
   "g.10775965400.createur": {
    "v": "FixEyeGames",
    "d": "FixEyeGames",
-   "l": "[ Snipe ] Wake Up An Animal : créateur",
+   "l": "Wake Up An Animal : créateur",
    "src": "data/jours/2026-12-02.csv#L55"
   },
   "g.10775965400.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[ Snipe ] Wake Up An Animal : genre",
+   "l": "Wake Up An Animal : genre",
    "src": "data/jours/2026-12-02.csv#L55"
   },
   "g.10775965400.var_7j": {
    "v": -0.2448,
    "d": "−24,5 %",
-   "l": "[ Snipe ] Wake Up An Animal : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "Wake Up An Animal : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-02.csv#L55"
   },
   "g.10775965400.moy_7j": {
    "v": 12548,
    "d": "12 548",
-   "l": "[ Snipe ] Wake Up An Animal : moyenne des 7 jours précédents",
+   "l": "Wake Up An Animal : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-02.csv#L55"
   },
   "g.10775965400.visites_total": {
    "v": 8853408,
    "d": "8,85 millions",
-   "l": "[ Snipe ] Wake Up An Animal : visites cumulées depuis la création",
+   "l": "Wake Up An Animal : visites cumulées depuis la création",
    "src": "data/jours/2026-12-02.csv#L55"
   },
   "g.10775965400.note": {
    "v": 0.9162,
    "d": "91,6 %",
-   "l": "[ Snipe ] Wake Up An Animal : part de votes positifs",
+   "l": "Wake Up An Animal : part de votes positifs",
    "src": "data/jours/2026-12-02.csv#L55"
   },
   "g.10775965400.rang_moy": {
    "v": 112,
    "d": "112e",
-   "l": "[ Snipe ] Wake Up An Animal : rang à la moyenne du jour",
+   "l": "Wake Up An Animal : rang à la moyenne du jour",
    "src": "data/jours/2026-12-02.csv#L55"
   },
   "g.10775965400.releves": {
    "v": 14,
    "d": "14",
-   "l": "[ Snipe ] Wake Up An Animal : relevés où le jeu a été mesuré",
+   "l": "Wake Up An Animal : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-02.csv#L55"
   },
   "g.10775965400.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[ Snipe ] Wake Up An Animal : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "Wake Up An Animal : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-02.csv#L55"
   },
   "g.10773416193.nom": {
