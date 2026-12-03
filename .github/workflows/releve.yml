@@ -43,6 +43,9 @@ jobs:
         continue-on-error: true
         run: python tools/collect.py
 
+      - name: Adresses stables des pages de jeux (une adresse par jeu, jamais modifiée ; data/adresses.json)
+        run: python tools/adresses.py
+
       - name: Collecte Fortnite (îles, classements par genre ; archivage seul, rien n'est publié)
         timeout-minutes: 12
         run: python tools/fortnite.py || true

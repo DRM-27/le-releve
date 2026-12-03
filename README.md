@@ -21,6 +21,13 @@ Non affilié à Roblox Corporation.
 
 Règles de rédaction : [REDACTION.md](REDACTION.md). Méthode publique : [content/methode.md](content/methode.md).
 
+## Adresses des pages de jeux (depuis le 03/12/2026)
+
+- **Une adresse par jeu, jamais modifiée** : `/jeux/<nom-nettoyé>-<id>/`, fixée la première fois que le jeu est vu et gardée dans `data/adresses.json` (`tools/adresses.py`, à chaque relevé). Ne modifie jamais une adresse existante du registre, même si le jeu change de nom.
+- **Anciennes adresses** : toute adresse `/jeux/<n'importe quoi>-<id>/` qui n'existe pas est redirigée (301) vers la page actuelle du jeu, dans la même langue, par `functions/_middleware.js` (Cloudflare Pages Functions, seulement sur les pages de jeux : `_routes.json`).
+- **Pages proposées à Google** : une fiche de jeu n'est indexable qu'avec 7 jours d'historique et un vrai public (pic d'au moins 5 000 joueurs sur la période suivie, ou rang actuel dans le top 200). Les autres restent en ligne en `noindex, follow` et hors du sitemap (`tools/explore.py`, `indexable`).
+- **Mesure d'audience** : Cloudflare Web Analytics, site du compte qui héberge le domaine (`config.json` › `analytics`). Une visite de `https://playledgers.com/?moi=1` arrête de compter ce navigateur ; `?moi=0` le compte de nouveau.
+
 ## Commandes
 
 ```
