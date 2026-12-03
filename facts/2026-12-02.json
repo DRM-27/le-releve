@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-02",
- "genere": "2026-12-03T11:05:00Z",
+ "genere": "2026-12-03T11:45:37Z",
  "couverture": {
   "releves": 14,
   "attendus": 24
@@ -8259,75 +8259,75 @@
    "src": "data/jours/2026-12-02.csv#L90"
   },
   "g.10778452008.nom": {
-   "v": "[BASE SKINS] [GTA 6] Run for PS5 GAMES",
-   "d": "[BASE SKINS] [GTA 6] Run for PS5 GAMES",
-   "l": "[BASE SKINS] [GTA 6] Run for PS5 GAMES : nom",
+   "v": "[GTA 6] Run for PS5 GAMES",
+   "d": "[GTA 6] Run for PS5 GAMES",
+   "l": "[GTA 6] Run for PS5 GAMES : nom",
    "src": "data/jours/2026-12-02.csv#L91"
   },
   "g.10778452008.rang": {
    "v": 90,
    "d": "90e",
-   "l": "[BASE SKINS] [GTA 6] Run for PS5 GAMES : rang au pic du jour",
+   "l": "[GTA 6] Run for PS5 GAMES : rang au pic du jour",
    "src": "data/jours/2026-12-02.csv#L91"
   },
   "g.10778452008.pic": {
    "v": 17150,
    "d": "17 150",
-   "l": "[BASE SKINS] [GTA 6] Run for PS5 GAMES : pic de joueurs simultanés relevé",
+   "l": "[GTA 6] Run for PS5 GAMES : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-02.csv#L91"
   },
   "g.10778452008.heure_pic": {
    "v": "15:12",
    "d": "15 h 12",
-   "l": "[BASE SKINS] [GTA 6] Run for PS5 GAMES : heure (Paris) du pic relevé",
+   "l": "[GTA 6] Run for PS5 GAMES : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-02.csv#L91"
   },
   "g.10778452008.moy": {
    "v": 10627,
    "d": "10 627",
-   "l": "[BASE SKINS] [GTA 6] Run for PS5 GAMES : moyenne des joueurs simultanés sur la journée",
+   "l": "[GTA 6] Run for PS5 GAMES : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-02.csv#L91"
   },
   "g.10778452008.createur": {
    "v": "Get a Game for free",
    "d": "Get a Game for free",
-   "l": "[BASE SKINS] [GTA 6] Run for PS5 GAMES : créateur",
+   "l": "[GTA 6] Run for PS5 GAMES : créateur",
    "src": "data/jours/2026-12-02.csv#L91"
   },
   "g.10778452008.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[BASE SKINS] [GTA 6] Run for PS5 GAMES : genre",
+   "l": "[GTA 6] Run for PS5 GAMES : genre",
    "src": "data/jours/2026-12-02.csv#L91"
   },
   "g.10778452008.visites_total": {
    "v": 3261196,
    "d": "3,26 millions",
-   "l": "[BASE SKINS] [GTA 6] Run for PS5 GAMES : visites cumulées depuis la création",
+   "l": "[GTA 6] Run for PS5 GAMES : visites cumulées depuis la création",
    "src": "data/jours/2026-12-02.csv#L91"
   },
   "g.10778452008.note": {
    "v": 0.7443,
    "d": "74,4 %",
-   "l": "[BASE SKINS] [GTA 6] Run for PS5 GAMES : part de votes positifs",
+   "l": "[GTA 6] Run for PS5 GAMES : part de votes positifs",
    "src": "data/jours/2026-12-02.csv#L91"
   },
   "g.10778452008.rang_moy": {
    "v": 97,
    "d": "97e",
-   "l": "[BASE SKINS] [GTA 6] Run for PS5 GAMES : rang à la moyenne du jour",
+   "l": "[GTA 6] Run for PS5 GAMES : rang à la moyenne du jour",
    "src": "data/jours/2026-12-02.csv#L91"
   },
   "g.10778452008.releves": {
    "v": 14,
    "d": "14",
-   "l": "[BASE SKINS] [GTA 6] Run for PS5 GAMES : relevés où le jeu a été mesuré",
+   "l": "[GTA 6] Run for PS5 GAMES : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-02.csv#L91"
   },
   "g.10778452008.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[BASE SKINS] [GTA 6] Run for PS5 GAMES : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[GTA 6] Run for PS5 GAMES : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-02.csv#L91"
   },
   "g.4949420752.nom": {
