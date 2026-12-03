@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-02",
- "genere": "2026-12-03T13:05:16Z",
+ "genere": "2026-12-03T14:05:31Z",
  "couverture": {
   "releves": 14,
   "attendus": 24
@@ -9087,87 +9087,87 @@
    "src": "data/jours/2026-12-02.csv#L100"
   },
   "g.10772309971.nom": {
-   "v": "[VIRE] Skiing",
-   "d": "[VIRE] Skiing",
-   "l": "[VIRE] Skiing : nom",
+   "v": "[UPD 12][VIRE] Skiing",
+   "d": "[UPD 12][VIRE] Skiing",
+   "l": "[UPD 12][VIRE] Skiing : nom",
    "src": "data/jours/2026-12-02.csv#L101"
   },
   "g.10772309971.rang": {
    "v": 100,
    "d": "100e",
-   "l": "[VIRE] Skiing : rang au pic du jour",
+   "l": "[UPD 12][VIRE] Skiing : rang au pic du jour",
    "src": "data/jours/2026-12-02.csv#L101"
   },
   "g.10772309971.pic": {
    "v": 15562,
    "d": "15 562",
-   "l": "[VIRE] Skiing : pic de joueurs simultanés relevé",
+   "l": "[UPD 12][VIRE] Skiing : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-02.csv#L101"
   },
   "g.10772309971.heure_pic": {
    "v": "15:12",
    "d": "15 h 12",
-   "l": "[VIRE] Skiing : heure (Paris) du pic relevé",
+   "l": "[UPD 12][VIRE] Skiing : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-02.csv#L101"
   },
   "g.10772309971.moy": {
    "v": 7881,
    "d": "7 881",
-   "l": "[VIRE] Skiing : moyenne des joueurs simultanés sur la journée",
+   "l": "[UPD 12][VIRE] Skiing : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-02.csv#L101"
   },
   "g.10772309971.createur": {
    "v": "GameKnight76",
    "d": "GameKnight76",
-   "l": "[VIRE] Skiing : créateur",
+   "l": "[UPD 12][VIRE] Skiing : créateur",
    "src": "data/jours/2026-12-02.csv#L101"
   },
   "g.10772309971.genre": {
    "v": "Sports & Racing",
    "d": "Sport et course",
-   "l": "[VIRE] Skiing : genre",
+   "l": "[UPD 12][VIRE] Skiing : genre",
    "src": "data/jours/2026-12-02.csv#L101"
   },
   "g.10772309971.var_7j": {
    "v": 2.5816,
    "d": "+258,2 %",
-   "l": "[VIRE] Skiing : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[UPD 12][VIRE] Skiing : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-02.csv#L101"
   },
   "g.10772309971.moy_7j": {
    "v": 2201,
    "d": "2 201",
-   "l": "[VIRE] Skiing : moyenne des 7 jours précédents",
+   "l": "[UPD 12][VIRE] Skiing : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-02.csv#L101"
   },
   "g.10772309971.visites_total": {
    "v": 5894514,
    "d": "5,89 millions",
-   "l": "[VIRE] Skiing : visites cumulées depuis la création",
+   "l": "[UPD 12][VIRE] Skiing : visites cumulées depuis la création",
    "src": "data/jours/2026-12-02.csv#L101"
   },
   "g.10772309971.note": {
    "v": 0.875,
    "d": "87,5 %",
-   "l": "[VIRE] Skiing : part de votes positifs",
+   "l": "[UPD 12][VIRE] Skiing : part de votes positifs",
    "src": "data/jours/2026-12-02.csv#L101"
   },
   "g.10772309971.rang_moy": {
    "v": 146,
    "d": "146e",
-   "l": "[VIRE] Skiing : rang à la moyenne du jour",
+   "l": "[UPD 12][VIRE] Skiing : rang à la moyenne du jour",
    "src": "data/jours/2026-12-02.csv#L101"
   },
   "g.10772309971.releves": {
    "v": 14,
    "d": "14",
-   "l": "[VIRE] Skiing : relevés où le jeu a été mesuré",
+   "l": "[UPD 12][VIRE] Skiing : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-02.csv#L101"
   },
   "g.10772309971.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[VIRE] Skiing : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[UPD 12][VIRE] Skiing : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-02.csv#L101"
   },
   "mouv.reference": {
@@ -9183,8 +9183,8 @@
    "src": "data/jours/2026-12-02.csv"
   },
   "hausse.1.nom": {
-   "v": "[VIRE] Skiing",
-   "d": "[VIRE] Skiing",
+   "v": "[UPD 12][VIRE] Skiing",
+   "d": "[UPD 12][VIRE] Skiing",
    "l": "Hausse n° 1 : nom",
    "src": "data/jours/2026-12-02.csv#L101"
   },
@@ -9771,7 +9771,7 @@
    "reference": "les 7 jours précédents",
    "rows": [
     {
-     "nom": "[VIRE] Skiing",
+     "nom": "[UPD 12][VIRE] Skiing",
      "valeur": 2.5816
     },
     {
