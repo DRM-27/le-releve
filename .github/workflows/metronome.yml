@@ -49,3 +49,14 @@ jobs:
             fi
             sleep 600
           done
+
+      # Relais : GitHub saute aussi les lancements planifiés du métronome (aucun entre 15 h 11 et 2 h 22 UTC le 02/12).
+      # Avant de s'arrêter, il relance donc lui-même la veille suivante, qui attend son tour (concurrence) et démarre aussitôt.
+      # Les lancements planifiés restent en secours. Pour tout arrêter : désactiver ce workflow dans l'onglet Actions.
+      - name: Passer le relais à la veille suivante
+        if: ${{ !cancelled() }}   # pas de relais si quelqu'un annule la veille à la main
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          gh workflow run metronome.yml -R "$REPO" --ref main || echo "::warning::Relais refusé, les lancements planifiés prennent le relais."
