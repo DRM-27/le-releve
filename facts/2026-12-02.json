@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-02",
- "genere": "2026-12-03T14:05:31Z",
+ "genere": "2026-12-03T15:05:41Z",
  "couverture": {
   "releves": 14,
   "attendus": 24
@@ -8751,87 +8751,87 @@
    "src": "data/jours/2026-12-02.csv#L96"
   },
   "g.184199275.nom": {
-   "v": "[🍗EVENT] NFL Universe Football",
-   "d": "[🍗EVENT] NFL Universe Football",
-   "l": "[🍗EVENT] NFL Universe Football : nom",
+   "v": "[🏈] NFL Universe Football",
+   "d": "[🏈] NFL Universe Football",
+   "l": "[🏈] NFL Universe Football : nom",
    "src": "data/jours/2026-12-02.csv#L97"
   },
   "g.184199275.rang": {
    "v": 96,
    "d": "96e",
-   "l": "[🍗EVENT] NFL Universe Football : rang au pic du jour",
+   "l": "[🏈] NFL Universe Football : rang au pic du jour",
    "src": "data/jours/2026-12-02.csv#L97"
   },
   "g.184199275.pic": {
    "v": 15794,
    "d": "15 794",
-   "l": "[🍗EVENT] NFL Universe Football : pic de joueurs simultanés relevé",
+   "l": "[🏈] NFL Universe Football : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-02.csv#L97"
   },
   "g.184199275.heure_pic": {
    "v": "01:29",
    "d": "1 h 29",
-   "l": "[🍗EVENT] NFL Universe Football : heure (Paris) du pic relevé",
+   "l": "[🏈] NFL Universe Football : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-02.csv#L97"
   },
   "g.184199275.moy": {
    "v": 4842,
    "d": "4 842",
-   "l": "[🍗EVENT] NFL Universe Football : moyenne des joueurs simultanés sur la journée",
+   "l": "[🏈] NFL Universe Football : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-02.csv#L97"
   },
   "g.184199275.createur": {
    "v": "NFL Universe Football by Voldex",
    "d": "NFL Universe Football by Voldex",
-   "l": "[🍗EVENT] NFL Universe Football : créateur",
+   "l": "[🏈] NFL Universe Football : créateur",
    "src": "data/jours/2026-12-02.csv#L97"
   },
   "g.184199275.genre": {
    "v": "Sports & Racing",
    "d": "Sport et course",
-   "l": "[🍗EVENT] NFL Universe Football : genre",
+   "l": "[🏈] NFL Universe Football : genre",
    "src": "data/jours/2026-12-02.csv#L97"
   },
   "g.184199275.var_7j": {
    "v": -0.5989,
    "d": "−59,9 %",
-   "l": "[🍗EVENT] NFL Universe Football : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[🏈] NFL Universe Football : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-02.csv#L97"
   },
   "g.184199275.moy_7j": {
    "v": 12071,
    "d": "12 071",
-   "l": "[🍗EVENT] NFL Universe Football : moyenne des 7 jours précédents",
+   "l": "[🏈] NFL Universe Football : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-02.csv#L97"
   },
   "g.184199275.visites_total": {
    "v": 1040081710,
    "d": "1,04 milliard",
-   "l": "[🍗EVENT] NFL Universe Football : visites cumulées depuis la création",
+   "l": "[🏈] NFL Universe Football : visites cumulées depuis la création",
    "src": "data/jours/2026-12-02.csv#L97"
   },
   "g.184199275.note": {
    "v": 0.9036,
    "d": "90,4 %",
-   "l": "[🍗EVENT] NFL Universe Football : part de votes positifs",
+   "l": "[🏈] NFL Universe Football : part de votes positifs",
    "src": "data/jours/2026-12-02.csv#L97"
   },
   "g.184199275.rang_moy": {
    "v": 224,
    "d": "224e",
-   "l": "[🍗EVENT] NFL Universe Football : rang à la moyenne du jour",
+   "l": "[🏈] NFL Universe Football : rang à la moyenne du jour",
    "src": "data/jours/2026-12-02.csv#L97"
   },
   "g.184199275.releves": {
    "v": 14,
    "d": "14",
-   "l": "[🍗EVENT] NFL Universe Football : relevés où le jeu a été mesuré",
+   "l": "[🏈] NFL Universe Football : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-02.csv#L97"
   },
   "g.184199275.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[🍗EVENT] NFL Universe Football : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[🏈] NFL Universe Football : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-02.csv#L97"
   },
   "g.4777817887.nom": {
