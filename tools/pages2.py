@@ -127,8 +127,23 @@ def updates_page(recs, page, url):
     return page(t("Mises à jour détectées sur les jeux Roblox"), body, t("Les mises à jour des jeux Roblox détectées heure par heure, et ce qui s’est passé 24 heures après."), "mises-a-jour/")
 
 
+_UPDATES_BY_UID = None
+
+
+def _updates_by_uid():
+    """data/mises-a-jour.csv lu une seule fois par construction, indexé par jeu (ordre du fichier conservé).
+    Le relire pour chacune des ~5 300 pages de jeux prenait plus de 80 % de la construction (19 min le 02/12)."""
+    global _UPDATES_BY_UID
+    if _UPDATES_BY_UID is None:
+        idx = {}
+        for u in read_csv(DATA / "mises-a-jour.csv"):
+            idx.setdefault(u["universe_id"], []).append(u)
+        _UPDATES_BY_UID = idx
+    return _UPDATES_BY_UID
+
+
 def recent_updates_for(uid, url):
-    ups = [u for u in read_csv(DATA / "mises-a-jour.csv") if u["universe_id"] == uid][-3:]
+    ups = _updates_by_uid().get(uid, [])[-3:]
     if not ups:
         return ""
     li = "".join(f'<li>{t("{date} à {heure}", date=esc(fr_date(parse_iso(u["ts_utc"]).astimezone(TZ).date(), weekday=False)), heure=esc(fr_hour(parse_iso(u["ts_utc"]))))}</li>' for u in reversed(ups))

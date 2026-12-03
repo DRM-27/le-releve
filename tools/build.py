@@ -703,17 +703,24 @@ def rapport_banner(lang):
             '<span style="color:var(--ink-2)">Dix pages sur l’économie de Roblox, chaque chiffre sourcé. Télécharger le PDF →</span></a>')
 
 
+UNE_PLUS_LU_JOURS = 3     # « Le plus lu » ne prend la une que s'il a été publié il y a moins de 3 jours…
+UNE_PLUS_LU_VUES = 10     # … et qu'il a été vraiment lu : sinon un vieil article à 2 vues garde la une (Jailbreak, 20/11 → 3/12)
+
+
 def headline_pick(arts):
+    """La une : le dernier article, sauf si un article récent (moins de 3 jours) a au moins 10 vues sur 7 jours."""
     pick, label = arts[0], t("Dernier article")
     pop = DATA / "populaires.json"
     if pop.exists():
         try:
-            paths = [x["path"] for x in json.loads(pop.read_text(encoding="utf-8")).get("pages", [])]
+            pages = json.loads(pop.read_text(encoding="utf-8")).get("pages", [])
             by_path = {url("articles/" + a["slug"] + "/"): a for a in arts}
-            for pth in paths:
-                if pth in by_path:
-                    return by_path[pth], t("Le plus lu")
-        except (ValueError, KeyError):
+            limite = utc_now() - timedelta(days=UNE_PLUS_LU_JOURS)
+            for x in pages:
+                a = by_path.get(x["path"])
+                if a and a["pub"] >= limite and x.get("vues", 0) >= UNE_PLUS_LU_VUES:
+                    return a, t("Le plus lu")
+        except (ValueError, KeyError, TypeError):
             pass
     return pick, label
 
