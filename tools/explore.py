@@ -20,6 +20,17 @@ from common import rank_html
 esc = html.escape
 HISTORY_DAYS = 30
 INDEX_AFTER_DAYS = 7  # une page de jeu n'est proposée à Google qu'avec 7 jours d'historique
+# … et seulement si le jeu a un vrai public : pic d'au moins 5 000 joueurs sur la période suivie, ou rang actuel dans le top 200.
+# Au 03/12, Google avait lu ou repéré 4 594 pages sans les indexer : les fiches de petits jeux pèsent sur tout le site.
+# Les autres fiches restent en ligne et liées (noindex, follow), mais hors du sitemap.
+INDEX_MIN_PIC = 5000
+INDEX_MAX_RANG = 200
+
+
+def indexable(rec):
+    if rec["jours_suivis"] < INDEX_AFTER_DAYS:
+        return False
+    return rec["pic_suivi"] >= INDEX_MIN_PIC or bool(rec["rang"] and rec["rang"] <= INDEX_MAX_RANG)
 LICENCE = "Données sous licence ODbL : réutilisation libre, y compris commerciale, en citant « PlayLedgers » avec un lien."
 
 
@@ -28,7 +39,9 @@ def lic():
 
 
 def game_slug(uid, name):
-    return f"{slugify(name)[:60]}-{uid}"
+    """Adresse stable du jeu (registre data/adresses.json) : elle ne change plus quand le studio renomme son jeu."""
+    import adresses
+    return adresses.adresse(uid, name)
 
 
 def load_history(days=HISTORY_DAYS):
@@ -146,8 +159,8 @@ def game_page(rec, page, url, recs=()):
             f'<div class="toast" id="toast" role="status" aria-live="polite"></div>'
             + resumes.faq_html(resumes.game_faq(rec)) +
             f'<p class="note">{esc(lic())} {t("Les visites et votes sont ceux affichés par Roblox au dernier relevé.")}</p></div>')
-    noindex = rec["jours_suivis"] < INDEX_AFTER_DAYS
-    head = '<meta name="robots" content="noindex">' if noindex else ""
+    noindex = not indexable(rec)
+    head = '<meta name="robots" content="noindex, follow">' if noindex else ""
     title = t("{nom} : joueurs en ligne et statistiques", nom=rec['nom'])
     desc = t("Combien de joueurs sur {nom} ? Joueurs en ligne, pic sur 24 h, visites et courbe horaire, mis à jour toutes les heures.", nom=rec['nom'])
     base = (CONFIG.get("baseUrl") or "").rstrip("/") + ("/" + i18n.prefix().rstrip("/") if i18n.prefix() else "")

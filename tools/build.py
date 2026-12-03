@@ -113,7 +113,12 @@ def page(title, body, desc="", path="", extra_head="", og_type="website", ld=Non
     v = CONFIG.get("verification", {})
     verif = "".join(f'<meta name="{n}" content="{esc(v[k])}">' for k, n in (("google", "google-site-verification"), ("bing", "msvalidate.01")) if v.get(k))
     an = CONFIG.get("analytics", {})
-    beacon = (f'<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon=\'{{"token": "{esc(an["cloudflareToken"])}"}}\'></script>'
+    # Mesure d'audience Cloudflare (sans cookie). Une visite de /?moi=1 dans un navigateur arrête de compter ce navigateur
+    # (propriétaire du site) ; /?moi=0 le fait compter de nouveau.
+    beacon = ("<script>(function(){try{var q=location.search;if(/[?&]moi=1\\b/.test(q))localStorage.setItem('pl-moi','1');"
+              "if(/[?&]moi=0\\b/.test(q))localStorage.removeItem('pl-moi');if(localStorage.getItem('pl-moi')==='1')return}catch(e){}"
+              "var s=document.createElement('script');s.defer=true;s.src='https://static.cloudflareinsights.com/beacon.min.js';"
+              f"s.setAttribute('data-cf-beacon','{{\"token\": \"{esc(an['cloudflareToken'])}\"}}');document.head.appendChild(s)}})();</script>"
               if an.get("cloudflareToken") else "")
     cur = {"articles/": ""}.get(path, path)
     explore_kids = {"tendances/", "heures-de-pointe/", "mises-a-jour/", "records/", "comparer/", "studios/", "genres/", "monetisation/", "methode/",
@@ -795,6 +800,12 @@ def build(drafts=False):
     prev_ranks = {r["uid"]: {"var": round(r["var"], 4) if r.get("var") is not None else None, "rang": r.get("rang_avant")} for r in (live["rows"] if live else [])}
     for path_, content in explore.api_files(recs, latest_ts, alerts, prev_ranks).items():
         write(path_, content, shared=True)
+    # Adresse actuelle de chaque page de jeu : functions/_middleware.js y redirige toute ancienne adresse /jeux/…-<id>/ (301)
+    write("api/jeux/adresses.json", json.dumps({r["universe_id"]: r["slug"] for r in recs}, ensure_ascii=False, separators=(",", ":")), shared=True)
+    # La fonction Cloudflare ne s'exécute que sur les pages de jeux (le reste du site est servi tel quel, sans la solliciter)
+    write("_routes.json", json.dumps({"version": 1, "include": ["/jeux/*", "/en/jeux/*", "/es/jeux/*", "/pt-br/jeux/*"], "exclude": []}), shared=True)
+    live_day = latest_ts.astimezone(TZ).date().isoformat() if latest_ts else None
+    lastmod = {}   # chemin → date de dernière modification réelle, pour le sitemap
 
     global TICKER, STATUS_HTML
     sitemap = []
@@ -859,6 +870,7 @@ def build(drafts=False):
             write(f"jeux/{rec['slug']}/index.html", html_)
             if ok:
                 indexable.append(f"jeux/{rec['slug']}/")
+                lastmod[f"jeux/{rec['slug']}/"] = parse_iso(rec["releve"]).astimezone(TZ).date().isoformat()
             write(f"widget/jeu/{rec['universe_id']}/index.html", explore.game_widget(rec, abs_url))
         if recs:
             write("comparer/index.html", explore.compare_page(recs, page, url))
@@ -912,6 +924,15 @@ def build(drafts=False):
         sitemap += [(p, None) for p in paths] if lang == "fr" else []
         if lang == "fr":
             sitemap += [(f"articles/{a['slug']}/", ARTICLE_LANGS.get(a["slug"])) for a in arts]
+            for a in arts:
+                lastmod[f"articles/{a['slug']}/"] = a["pub"].astimezone(TZ).date().isoformat()
+            for p_ in ["", "classement/", "alertes/", "comparer/", "articles/", "joueurs-roblox-en-ce-moment/", "jeux-roblox-les-plus-joues/",
+                       "tendances/", "mises-a-jour/", "heures-de-pointe/", "records/", "studios/", "genres/", "monetisation/"]:
+                if live_day:
+                    lastmod.setdefault(p_, live_day)
+            for p_ in paths:
+                if (p_.startswith("studios/") or p_.startswith("genres/")) and live_day:
+                    lastmod.setdefault(p_, live_day)
 
         if lang == "fr":
             write("rapport/index.html", rapport_page(), shared=True)
@@ -945,8 +966,9 @@ def build(drafts=False):
     for p, langs_ in sitemap:
         langs_ = langs_ or LANGS
         alt = "".join(f'<xhtml:link rel="alternate" hreflang="{META[l]["html"]}" href="{esc(abs_url(p, l))}"/>' for l in langs_)
+        lm = f"<lastmod>{lastmod[p]}</lastmod>" if lastmod.get(p) else ""
         for l in langs_:
-            urls.append(f"<url><loc>{esc(abs_url(p, l))}</loc>{alt}</url>")
+            urls.append(f"<url><loc>{esc(abs_url(p, l))}</loc>{lm}{alt}</url>")
     write("sitemap.xml", '<?xml version="1.0" encoding="utf-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">'
                          + "".join(urls) + "</urlset>", shared=True)
     bots = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "PerplexityBot", "Google-Extended", "Applebot-Extended", "Bingbot", "Googlebot"]
