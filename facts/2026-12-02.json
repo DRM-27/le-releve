@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-02",
- "genere": "2026-12-03T21:53:42Z",
+ "genere": "2026-12-03T22:06:05Z",
  "couverture": {
   "releves": 14,
   "attendus": 24
@@ -6459,87 +6459,87 @@
    "src": "data/jours/2026-12-02.csv#L68"
   },
   "g.10774497765.nom": {
-   "v": "[👹W2] Throw a Friend for Monsters",
-   "d": "[👹W2] Throw a Friend for Monsters",
-   "l": "[👹W2] Throw a Friend for Monsters : nom",
+   "v": "Throw a Friend for Monsters",
+   "d": "Throw a Friend for Monsters",
+   "l": "Throw a Friend for Monsters : nom",
    "src": "data/jours/2026-12-02.csv#L69"
   },
   "g.10774497765.rang": {
    "v": 68,
    "d": "68e",
-   "l": "[👹W2] Throw a Friend for Monsters : rang au pic du jour",
+   "l": "Throw a Friend for Monsters : rang au pic du jour",
    "src": "data/jours/2026-12-02.csv#L69"
   },
   "g.10774497765.pic": {
    "v": 21451,
    "d": "21 451",
-   "l": "[👹W2] Throw a Friend for Monsters : pic de joueurs simultanés relevé",
+   "l": "Throw a Friend for Monsters : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-02.csv#L69"
   },
   "g.10774497765.heure_pic": {
    "v": "14:12",
    "d": "14 h 12",
-   "l": "[👹W2] Throw a Friend for Monsters : heure (Paris) du pic relevé",
+   "l": "Throw a Friend for Monsters : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-02.csv#L69"
   },
   "g.10774497765.moy": {
    "v": 15736,
    "d": "15 736",
-   "l": "[👹W2] Throw a Friend for Monsters : moyenne des joueurs simultanés sur la journée",
+   "l": "Throw a Friend for Monsters : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-02.csv#L69"
   },
   "g.10774497765.createur": {
    "v": "Yeet Lab",
    "d": "Yeet Lab",
-   "l": "[👹W2] Throw a Friend for Monsters : créateur",
+   "l": "Throw a Friend for Monsters : créateur",
    "src": "data/jours/2026-12-02.csv#L69"
   },
   "g.10774497765.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[👹W2] Throw a Friend for Monsters : genre",
+   "l": "Throw a Friend for Monsters : genre",
    "src": "data/jours/2026-12-02.csv#L69"
   },
   "g.10774497765.var_7j": {
    "v": -0.0402,
    "d": "−4,0 %",
-   "l": "[👹W2] Throw a Friend for Monsters : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "Throw a Friend for Monsters : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-02.csv#L69"
   },
   "g.10774497765.moy_7j": {
    "v": 16396,
    "d": "16 396",
-   "l": "[👹W2] Throw a Friend for Monsters : moyenne des 7 jours précédents",
+   "l": "Throw a Friend for Monsters : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-02.csv#L69"
   },
   "g.10774497765.visites_total": {
    "v": 12941953,
    "d": "12,94 millions",
-   "l": "[👹W2] Throw a Friend for Monsters : visites cumulées depuis la création",
+   "l": "Throw a Friend for Monsters : visites cumulées depuis la création",
    "src": "data/jours/2026-12-02.csv#L69"
   },
   "g.10774497765.note": {
    "v": 0.97,
    "d": "97,0 %",
-   "l": "[👹W2] Throw a Friend for Monsters : part de votes positifs",
+   "l": "Throw a Friend for Monsters : part de votes positifs",
    "src": "data/jours/2026-12-02.csv#L69"
   },
   "g.10774497765.rang_moy": {
    "v": 62,
    "d": "62e",
-   "l": "[👹W2] Throw a Friend for Monsters : rang à la moyenne du jour",
+   "l": "Throw a Friend for Monsters : rang à la moyenne du jour",
    "src": "data/jours/2026-12-02.csv#L69"
   },
   "g.10774497765.releves": {
    "v": 14,
    "d": "14",
-   "l": "[👹W2] Throw a Friend for Monsters : relevés où le jeu a été mesuré",
+   "l": "Throw a Friend for Monsters : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-02.csv#L69"
   },
   "g.10774497765.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[👹W2] Throw a Friend for Monsters : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "Throw a Friend for Monsters : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-02.csv#L69"
   },
   "g.10774725421.nom": {
