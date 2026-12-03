@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-02",
- "genere": "2026-12-03T09:05:26Z",
+ "genere": "2026-12-03T10:05:04Z",
  "couverture": {
   "releves": 14,
   "attendus": 24
@@ -3555,87 +3555,87 @@
    "src": "data/jours/2026-12-02.csv#L33"
   },
   "g.3647333358.nom": {
-   "v": "[💰] Evade",
-   "d": "[💰] Evade",
-   "l": "[💰] Evade : nom",
+   "v": "Evade",
+   "d": "Evade",
+   "l": "Evade : nom",
    "src": "data/jours/2026-12-02.csv#L34"
   },
   "g.3647333358.rang": {
    "v": 33,
    "d": "33e",
-   "l": "[💰] Evade : rang au pic du jour",
+   "l": "Evade : rang au pic du jour",
    "src": "data/jours/2026-12-02.csv#L34"
   },
   "g.3647333358.pic": {
    "v": 43851,
    "d": "43 851",
-   "l": "[💰] Evade : pic de joueurs simultanés relevé",
+   "l": "Evade : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-02.csv#L34"
   },
   "g.3647333358.heure_pic": {
    "v": "14:12",
    "d": "14 h 12",
-   "l": "[💰] Evade : heure (Paris) du pic relevé",
+   "l": "Evade : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-02.csv#L34"
   },
   "g.3647333358.moy": {
    "v": 31050,
    "d": "31 050",
-   "l": "[💰] Evade : moyenne des joueurs simultanés sur la journée",
+   "l": "Evade : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-02.csv#L34"
   },
   "g.3647333358.createur": {
    "v": "Hexagon Development Community",
    "d": "Hexagon Development Community",
-   "l": "[💰] Evade : créateur",
+   "l": "Evade : créateur",
    "src": "data/jours/2026-12-02.csv#L34"
   },
   "g.3647333358.genre": {
    "v": "Survival",
    "d": "Survie",
-   "l": "[💰] Evade : genre",
+   "l": "Evade : genre",
    "src": "data/jours/2026-12-02.csv#L34"
   },
   "g.3647333358.var_7j": {
    "v": -0.1825,
    "d": "−18,2 %",
-   "l": "[💰] Evade : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "Evade : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-02.csv#L34"
   },
   "g.3647333358.moy_7j": {
    "v": 37983,
    "d": "37 983",
-   "l": "[💰] Evade : moyenne des 7 jours précédents",
+   "l": "Evade : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-02.csv#L34"
   },
   "g.3647333358.visites_total": {
    "v": 9560600261,
    "d": "9,56 milliards",
-   "l": "[💰] Evade : visites cumulées depuis la création",
+   "l": "Evade : visites cumulées depuis la création",
    "src": "data/jours/2026-12-02.csv#L34"
   },
   "g.3647333358.note": {
    "v": 0.939,
    "d": "93,9 %",
-   "l": "[💰] Evade : part de votes positifs",
+   "l": "Evade : part de votes positifs",
    "src": "data/jours/2026-12-02.csv#L34"
   },
   "g.3647333358.rang_moy": {
    "v": 30,
    "d": "30e",
-   "l": "[💰] Evade : rang à la moyenne du jour",
+   "l": "Evade : rang à la moyenne du jour",
    "src": "data/jours/2026-12-02.csv#L34"
   },
   "g.3647333358.releves": {
    "v": 14,
    "d": "14",
-   "l": "[💰] Evade : relevés où le jeu a été mesuré",
+   "l": "Evade : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-02.csv#L34"
   },
   "g.3647333358.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[💰] Evade : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "Evade : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-02.csv#L34"
   },
   "g.6931042565.nom": {
@@ -5295,87 +5295,87 @@
    "src": "data/jours/2026-12-02.csv#L54"
   },
   "g.10775965400.nom": {
-   "v": "[🎯Snipe] Wake Up An Animal",
-   "d": "[🎯Snipe] Wake Up An Animal",
-   "l": "[🎯Snipe] Wake Up An Animal : nom",
+   "v": "Wake Up An Animal",
+   "d": "Wake Up An Animal",
+   "l": "Wake Up An Animal : nom",
    "src": "data/jours/2026-12-02.csv#L55"
   },
   "g.10775965400.rang": {
    "v": 54,
    "d": "54e",
-   "l": "[🎯Snipe] Wake Up An Animal : rang au pic du jour",
+   "l": "Wake Up An Animal : rang au pic du jour",
    "src": "data/jours/2026-12-02.csv#L55"
   },
   "g.10775965400.pic": {
    "v": 26595,
    "d": "26 595",
-   "l": "[🎯Snipe] Wake Up An Animal : pic de joueurs simultanés relevé",
+   "l": "Wake Up An Animal : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-02.csv#L55"
   },
   "g.10775965400.heure_pic": {
    "v": "14:12",
    "d": "14 h 12",
-   "l": "[🎯Snipe] Wake Up An Animal : heure (Paris) du pic relevé",
+   "l": "Wake Up An Animal : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-02.csv#L55"
   },
   "g.10775965400.moy": {
    "v": 9477,
    "d": "9 477",
-   "l": "[🎯Snipe] Wake Up An Animal : moyenne des joueurs simultanés sur la journée",
+   "l": "Wake Up An Animal : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-02.csv#L55"
   },
   "g.10775965400.createur": {
    "v": "FixEyeGames",
    "d": "FixEyeGames",
-   "l": "[🎯Snipe] Wake Up An Animal : créateur",
+   "l": "Wake Up An Animal : créateur",
    "src": "data/jours/2026-12-02.csv#L55"
   },
   "g.10775965400.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[🎯Snipe] Wake Up An Animal : genre",
+   "l": "Wake Up An Animal : genre",
    "src": "data/jours/2026-12-02.csv#L55"
   },
   "g.10775965400.var_7j": {
    "v": -0.2448,
    "d": "−24,5 %",
-   "l": "[🎯Snipe] Wake Up An Animal : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "Wake Up An Animal : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-02.csv#L55"
   },
   "g.10775965400.moy_7j": {
    "v": 12548,
    "d": "12 548",
-   "l": "[🎯Snipe] Wake Up An Animal : moyenne des 7 jours précédents",
+   "l": "Wake Up An Animal : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-02.csv#L55"
   },
   "g.10775965400.visites_total": {
    "v": 8853408,
    "d": "8,85 millions",
-   "l": "[🎯Snipe] Wake Up An Animal : visites cumulées depuis la création",
+   "l": "Wake Up An Animal : visites cumulées depuis la création",
    "src": "data/jours/2026-12-02.csv#L55"
   },
   "g.10775965400.note": {
    "v": 0.9162,
    "d": "91,6 %",
-   "l": "[🎯Snipe] Wake Up An Animal : part de votes positifs",
+   "l": "Wake Up An Animal : part de votes positifs",
    "src": "data/jours/2026-12-02.csv#L55"
   },
   "g.10775965400.rang_moy": {
    "v": 112,
    "d": "112e",
-   "l": "[🎯Snipe] Wake Up An Animal : rang à la moyenne du jour",
+   "l": "Wake Up An Animal : rang à la moyenne du jour",
    "src": "data/jours/2026-12-02.csv#L55"
   },
   "g.10775965400.releves": {
    "v": 14,
    "d": "14",
-   "l": "[🎯Snipe] Wake Up An Animal : relevés où le jeu a été mesuré",
+   "l": "Wake Up An Animal : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-02.csv#L55"
   },
   "g.10775965400.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[🎯Snipe] Wake Up An Animal : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "Wake Up An Animal : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-02.csv#L55"
   },
   "g.10773416193.nom": {
