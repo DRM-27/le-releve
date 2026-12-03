@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-03T07:04:41Z",
+ "genere": "2026-12-03T08:04:42Z",
  "periode_jours": 7,
  "pages": [
   {
@@ -15,15 +15,15 @@
    "vues": 8
   },
   {
-   "path": "/en/monetisation/",
-   "vues": 6
-  },
-  {
    "path": "/classement/",
    "vues": 5
   },
   {
    "path": "/en/jeux/throw-a-seed-10775182046/",
+   "vues": 5
+  },
+  {
+   "path": "/en/monetisation/",
    "vues": 5
   },
   {
