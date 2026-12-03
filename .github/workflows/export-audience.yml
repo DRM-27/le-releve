@@ -1,0 +1,52 @@
+name: Export ponctuel de l'audience (état des lieux du 03/12)
+
+# Branche temporaire : lit Cloudflare Web Analytics avec le jeton en lecture du site (CF_API_TOKEN, CF_ACCOUNT_ID)
+# et dépose le résultat en artefact privé au dépôt, effacé au bout d'un jour. Rien n'est commité, main n'est pas touchée.
+on:
+  push:
+    branches: [claude/etat-des-lieux-audience]
+
+permissions:
+  contents: read
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Exporter les vues de pages (depuis le 21/10)
+        env:
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, datetime as dt
+          tok, acc = os.environ["CF_API_TOKEN"], os.environ["CF_ACCOUNT_ID"]
+          site = "b3cc0c251b6e4b25bb90d45007cacf5c"
+          q = """query($a:String!,$s:String!,$f:Time!,$t:Time!){viewer{accounts(filter:{accountTag:$a}){
+            g:rumPageloadEventsAdaptiveGroups(limit:10000,filter:{siteTag:$s,datetime_geq:$f,datetime_lt:$t}){
+              count sum{visits} dimensions{date datetimeHour requestHost requestPath countryName refererHost deviceType userAgentBrowser userAgentOS}}}}}"""
+          start, end = dt.datetime(2026, 10, 21, tzinfo=dt.timezone.utc), dt.datetime.now(dt.timezone.utc)
+          rows, errors, d = [], [], start
+          while d < end:
+              f = min(d + dt.timedelta(days=7), end)
+              body = json.dumps({"query": q, "variables": {"a": acc, "s": site, "f": d.strftime("%Y-%m-%dT%H:%M:%SZ"), "t": f.strftime("%Y-%m-%dT%H:%M:%SZ")}}).encode()
+              req = urllib.request.Request("https://api.cloudflare.com/client/v4/graphql", data=body,
+                                           headers={"Authorization": "Bearer " + tok, "Content-Type": "application/json"})
+              try:
+                  r = json.loads(urllib.request.urlopen(req, timeout=60).read())
+                  if r.get("errors"):
+                      errors.append({"de": str(d), "erreurs": [e.get("message") for e in r["errors"]]})
+                  for g in ((r.get("data") or {}).get("viewer", {}).get("accounts") or [{}])[0].get("g", []) or []:
+                      rows.append({**g["dimensions"], "vues": g["count"], "visites": g["sum"]["visits"]})
+              except Exception as e:
+                  errors.append({"de": str(d), "erreurs": [type(e).__name__ + ": " + str(e)[:200]]})
+              d = f
+          json.dump({"genere": end.isoformat(), "site": site, "lignes": rows, "erreurs": errors}, open("audience.json", "w"), ensure_ascii=False)
+          print(len(rows), "lignes,", sum(r["vues"] for r in rows), "vues,", len(errors), "erreurs", errors[:3])
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: audience
+          path: audience.json
+          retention-days: 1
