@@ -1,18 +1,22 @@
 {
- "genere": "2026-12-03T10:05:01Z",
+ "genere": "2026-12-03T11:04:56Z",
  "periode_jours": 7,
  "pages": [
   {
    "path": "/",
-   "vues": 55
+   "vues": 56
   },
   {
    "path": "/en/classement/",
-   "vues": 34
+   "vues": 35
   },
   {
    "path": "/en/tendances/",
    "vues": 7
+  },
+  {
+   "path": "/en/monetisation/",
+   "vues": 5
   },
   {
    "path": "/en/jeux/throw-a-seed-10775182046/",
@@ -27,16 +31,8 @@
    "vues": 5
   },
   {
-   "path": "/en/monetisation/",
-   "vues": 5
-  },
-  {
    "path": "/en/explorer/",
    "vues": 4
-  },
-  {
-   "path": "/en/joueurs-roblox-en-ce-moment/",
-   "vues": 3
   },
   {
    "path": "/en/",
@@ -67,7 +63,7 @@
    "vues": 2
   },
   {
-   "path": "/mises-a-jour/",
+   "path": "/articles/2026-11-19-jailbreak-quotidien/",
    "vues": 2
   },
   {
@@ -75,11 +71,15 @@
    "vues": 2
   },
   {
-   "path": "/en/jeux/upd-21-5-anime-adventures-3183403065/",
+   "path": "/mises-a-jour/",
    "vues": 2
   },
   {
-   "path": "/articles/2026-11-19-jailbreak-quotidien/",
+   "path": "/pt-br/records/",
+   "vues": 2
+  },
+  {
+   "path": "/en/jeux/throw-food-for-animals-10766972131/",
    "vues": 2
   }
  ]
