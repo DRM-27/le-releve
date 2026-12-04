@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-03",
- "genere": "2026-12-04T16:07:59Z",
+ "genere": "2026-12-04T17:07:57Z",
  "couverture": {
   "releves": 21,
   "attendus": 24
@@ -9447,93 +9447,93 @@
    "src": "data/jours/2026-12-03.csv#L97"
   },
   "g.10775166914.nom": {
-   "v": "[UPD] Dummy Lab 🩸",
-   "d": "[UPD] Dummy Lab 🩸",
-   "l": "[UPD] Dummy Lab 🩸 : nom",
+   "v": "[WINTER] Dummy Lab ❄️",
+   "d": "[WINTER] Dummy Lab ❄️",
+   "l": "[WINTER] Dummy Lab ❄️ : nom",
    "src": "data/jours/2026-12-03.csv#L98"
   },
   "g.10775166914.rang": {
    "v": 97,
    "d": "97e",
-   "l": "[UPD] Dummy Lab 🩸 : rang au pic du jour",
+   "l": "[WINTER] Dummy Lab ❄️ : rang au pic du jour",
    "src": "data/jours/2026-12-03.csv#L98"
   },
   "g.10775166914.pic": {
    "v": 16771,
    "d": "16 771",
-   "l": "[UPD] Dummy Lab 🩸 : pic de joueurs simultanés relevé",
+   "l": "[WINTER] Dummy Lab ❄️ : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-03.csv#L98"
   },
   "g.10775166914.heure_pic": {
    "v": "18:04",
    "d": "18 h 04",
-   "l": "[UPD] Dummy Lab 🩸 : heure (Paris) du pic relevé",
+   "l": "[WINTER] Dummy Lab ❄️ : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-03.csv#L98"
   },
   "g.10775166914.moy": {
    "v": 12835,
    "d": "12 835",
-   "l": "[UPD] Dummy Lab 🩸 : moyenne des joueurs simultanés sur la journée",
+   "l": "[WINTER] Dummy Lab ❄️ : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-03.csv#L98"
   },
   "g.10775166914.createur": {
    "v": "Dummy Lab Community",
    "d": "Dummy Lab Community",
-   "l": "[UPD] Dummy Lab 🩸 : créateur",
+   "l": "[WINTER] Dummy Lab ❄️ : créateur",
    "src": "data/jours/2026-12-03.csv#L98"
   },
   "g.10775166914.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[UPD] Dummy Lab 🩸 : genre",
+   "l": "[WINTER] Dummy Lab ❄️ : genre",
    "src": "data/jours/2026-12-03.csv#L98"
   },
   "g.10775166914.var_7j": {
    "v": -0.2964,
    "d": "−29,6 %",
-   "l": "[UPD] Dummy Lab 🩸 : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[WINTER] Dummy Lab ❄️ : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-03.csv#L98"
   },
   "g.10775166914.moy_7j": {
    "v": 18242,
    "d": "18 242",
-   "l": "[UPD] Dummy Lab 🩸 : moyenne des 7 jours précédents",
+   "l": "[WINTER] Dummy Lab ❄️ : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-03.csv#L98"
   },
   "g.10775166914.visites_24h": {
    "v": 3127253,
    "d": "3,13 millions",
-   "l": "[UPD] Dummy Lab 🩸 : visites gagnées en 24 h",
+   "l": "[WINTER] Dummy Lab ❄️ : visites gagnées en 24 h",
    "src": "data/jours/2026-12-03.csv#L98"
   },
   "g.10775166914.visites_total": {
    "v": 45431027,
    "d": "45,43 millions",
-   "l": "[UPD] Dummy Lab 🩸 : visites cumulées depuis la création",
+   "l": "[WINTER] Dummy Lab ❄️ : visites cumulées depuis la création",
    "src": "data/jours/2026-12-03.csv#L98"
   },
   "g.10775166914.note": {
    "v": 0.7738,
    "d": "77,4 %",
-   "l": "[UPD] Dummy Lab 🩸 : part de votes positifs",
+   "l": "[WINTER] Dummy Lab ❄️ : part de votes positifs",
    "src": "data/jours/2026-12-03.csv#L98"
   },
   "g.10775166914.rang_moy": {
    "v": 87,
    "d": "87e",
-   "l": "[UPD] Dummy Lab 🩸 : rang à la moyenne du jour",
+   "l": "[WINTER] Dummy Lab ❄️ : rang à la moyenne du jour",
    "src": "data/jours/2026-12-03.csv#L98"
   },
   "g.10775166914.releves": {
    "v": 21,
    "d": "21",
-   "l": "[UPD] Dummy Lab 🩸 : relevés où le jeu a été mesuré",
+   "l": "[WINTER] Dummy Lab ❄️ : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-03.csv#L98"
   },
   "g.10775166914.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[UPD] Dummy Lab 🩸 : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[WINTER] Dummy Lab ❄️ : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-03.csv#L98"
   },
   "g.5995470825.nom": {
