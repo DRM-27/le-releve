@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-03",
- "genere": "2026-12-04T19:08:02Z",
+ "genere": "2026-12-04T19:56:26Z",
  "couverture": {
   "releves": 21,
   "attendus": 24
@@ -8133,81 +8133,81 @@
    "src": "data/jours/2026-12-03.csv#L82"
   },
   "g.10778033190.nom": {
-   "v": "Anime Champions X [NEW]",
-   "d": "Anime Champions X [NEW]",
-   "l": "Anime Champions X [NEW] : nom",
+   "v": "Anime Champions X [UPDATE]",
+   "d": "Anime Champions X [UPDATE]",
+   "l": "Anime Champions X [UPDATE] : nom",
    "src": "data/jours/2026-12-03.csv#L83"
   },
   "g.10778033190.rang": {
    "v": 82,
    "d": "82e",
-   "l": "Anime Champions X [NEW] : rang au pic du jour",
+   "l": "Anime Champions X [UPDATE] : rang au pic du jour",
    "src": "data/jours/2026-12-03.csv#L83"
   },
   "g.10778033190.pic": {
    "v": 19053,
    "d": "19 053",
-   "l": "Anime Champions X [NEW] : pic de joueurs simultanés relevé",
+   "l": "Anime Champions X [UPDATE] : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-03.csv#L83"
   },
   "g.10778033190.heure_pic": {
    "v": "18:04",
    "d": "18 h 04",
-   "l": "Anime Champions X [NEW] : heure (Paris) du pic relevé",
+   "l": "Anime Champions X [UPDATE] : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-03.csv#L83"
   },
   "g.10778033190.moy": {
    "v": 17809,
    "d": "17 809",
-   "l": "Anime Champions X [NEW] : moyenne des joueurs simultanés sur la journée",
+   "l": "Anime Champions X [UPDATE] : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-03.csv#L83"
   },
   "g.10778033190.createur": {
    "v": "Anime Champions X",
    "d": "Anime Champions X",
-   "l": "Anime Champions X [NEW] : créateur",
+   "l": "Anime Champions X [UPDATE] : créateur",
    "src": "data/jours/2026-12-03.csv#L83"
   },
   "g.10778033190.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "Anime Champions X [NEW] : genre",
+   "l": "Anime Champions X [UPDATE] : genre",
    "src": "data/jours/2026-12-03.csv#L83"
   },
   "g.10778033190.visites_24h": {
    "v": 1158974,
    "d": "1,16 million",
-   "l": "Anime Champions X [NEW] : visites gagnées en 24 h",
+   "l": "Anime Champions X [UPDATE] : visites gagnées en 24 h",
    "src": "data/jours/2026-12-03.csv#L83"
   },
   "g.10778033190.visites_total": {
    "v": 8627401,
    "d": "8,63 millions",
-   "l": "Anime Champions X [NEW] : visites cumulées depuis la création",
+   "l": "Anime Champions X [UPDATE] : visites cumulées depuis la création",
    "src": "data/jours/2026-12-03.csv#L83"
   },
   "g.10778033190.note": {
    "v": 0.9476,
    "d": "94,8 %",
-   "l": "Anime Champions X [NEW] : part de votes positifs",
+   "l": "Anime Champions X [UPDATE] : part de votes positifs",
    "src": "data/jours/2026-12-03.csv#L83"
   },
   "g.10778033190.rang_moy": {
    "v": 56,
    "d": "56e",
-   "l": "Anime Champions X [NEW] : rang à la moyenne du jour",
+   "l": "Anime Champions X [UPDATE] : rang à la moyenne du jour",
    "src": "data/jours/2026-12-03.csv#L83"
   },
   "g.10778033190.releves": {
    "v": 21,
    "d": "21",
-   "l": "Anime Champions X [NEW] : relevés où le jeu a été mesuré",
+   "l": "Anime Champions X [UPDATE] : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-03.csv#L83"
   },
   "g.10778033190.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "Anime Champions X [NEW] : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "Anime Champions X [UPDATE] : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-03.csv#L83"
   },
   "g.10774769300.nom": {
