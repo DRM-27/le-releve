@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-03",
- "genere": "2026-12-04T13:07:39Z",
+ "genere": "2026-12-04T14:08:00Z",
  "couverture": {
   "releves": 21,
   "attendus": 24
@@ -8211,93 +8211,93 @@
    "src": "data/jours/2026-12-03.csv#L83"
   },
   "g.10774769300.nom": {
-   "v": "[EVENT] River Hunter",
-   "d": "[EVENT] River Hunter",
-   "l": "[EVENT] River Hunter : nom",
+   "v": "[🏞️ UPDATE] River Hunter",
+   "d": "[🏞️ UPDATE] River Hunter",
+   "l": "[🏞️ UPDATE] River Hunter : nom",
    "src": "data/jours/2026-12-03.csv#L84"
   },
   "g.10774769300.rang": {
    "v": 83,
    "d": "83e",
-   "l": "[EVENT] River Hunter : rang au pic du jour",
+   "l": "[🏞️ UPDATE] River Hunter : rang au pic du jour",
    "src": "data/jours/2026-12-03.csv#L84"
   },
   "g.10774769300.pic": {
    "v": 19027,
    "d": "19 027",
-   "l": "[EVENT] River Hunter : pic de joueurs simultanés relevé",
+   "l": "[🏞️ UPDATE] River Hunter : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-03.csv#L84"
   },
   "g.10774769300.heure_pic": {
    "v": "14:04",
    "d": "14 h 04",
-   "l": "[EVENT] River Hunter : heure (Paris) du pic relevé",
+   "l": "[🏞️ UPDATE] River Hunter : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-03.csv#L84"
   },
   "g.10774769300.moy": {
    "v": 7301,
    "d": "7 301",
-   "l": "[EVENT] River Hunter : moyenne des joueurs simultanés sur la journée",
+   "l": "[🏞️ UPDATE] River Hunter : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-03.csv#L84"
   },
   "g.10774769300.createur": {
    "v": "Mitangsuangchin",
    "d": "Mitangsuangchin",
-   "l": "[EVENT] River Hunter : créateur",
+   "l": "[🏞️ UPDATE] River Hunter : créateur",
    "src": "data/jours/2026-12-03.csv#L84"
   },
   "g.10774769300.genre": {
    "v": "Adventure",
    "d": "Aventure",
-   "l": "[EVENT] River Hunter : genre",
+   "l": "[🏞️ UPDATE] River Hunter : genre",
    "src": "data/jours/2026-12-03.csv#L84"
   },
   "g.10774769300.var_7j": {
    "v": -0.301,
    "d": "−30,1 %",
-   "l": "[EVENT] River Hunter : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[🏞️ UPDATE] River Hunter : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-03.csv#L84"
   },
   "g.10774769300.moy_7j": {
    "v": 10445,
    "d": "10 445",
-   "l": "[EVENT] River Hunter : moyenne des 7 jours précédents",
+   "l": "[🏞️ UPDATE] River Hunter : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-03.csv#L84"
   },
   "g.10774769300.visites_24h": {
    "v": 549045,
    "d": "549 045",
-   "l": "[EVENT] River Hunter : visites gagnées en 24 h",
+   "l": "[🏞️ UPDATE] River Hunter : visites gagnées en 24 h",
    "src": "data/jours/2026-12-03.csv#L84"
   },
   "g.10774769300.visites_total": {
    "v": 9235341,
    "d": "9,24 millions",
-   "l": "[EVENT] River Hunter : visites cumulées depuis la création",
+   "l": "[🏞️ UPDATE] River Hunter : visites cumulées depuis la création",
    "src": "data/jours/2026-12-03.csv#L84"
   },
   "g.10774769300.note": {
    "v": 0.8836,
    "d": "88,4 %",
-   "l": "[EVENT] River Hunter : part de votes positifs",
+   "l": "[🏞️ UPDATE] River Hunter : part de votes positifs",
    "src": "data/jours/2026-12-03.csv#L84"
   },
   "g.10774769300.rang_moy": {
    "v": 161,
    "d": "161e",
-   "l": "[EVENT] River Hunter : rang à la moyenne du jour",
+   "l": "[🏞️ UPDATE] River Hunter : rang à la moyenne du jour",
    "src": "data/jours/2026-12-03.csv#L84"
   },
   "g.10774769300.releves": {
    "v": 21,
    "d": "21",
-   "l": "[EVENT] River Hunter : relevés où le jeu a été mesuré",
+   "l": "[🏞️ UPDATE] River Hunter : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-03.csv#L84"
   },
   "g.10774769300.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[EVENT] River Hunter : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[🏞️ UPDATE] River Hunter : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-03.csv#L84"
   },
   "g.10774254581.nom": {
