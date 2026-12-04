@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-03",
- "genere": "2026-12-04T17:07:57Z",
+ "genere": "2026-12-04T18:07:59Z",
  "couverture": {
   "releves": 21,
   "attendus": 24
@@ -9087,93 +9087,93 @@
    "src": "data/jours/2026-12-03.csv#L93"
   },
   "g.10762636904.nom": {
-   "v": "[🌟UPD] Cameraman Tower Defense",
-   "d": "[🌟UPD] Cameraman Tower Defense",
-   "l": "[🌟UPD] Cameraman Tower Defense : nom",
+   "v": "[💰X2] Cameraman Tower Defense",
+   "d": "[💰X2] Cameraman Tower Defense",
+   "l": "[💰X2] Cameraman Tower Defense : nom",
    "src": "data/jours/2026-12-03.csv#L94"
   },
   "g.10762636904.rang": {
    "v": 93,
    "d": "93e",
-   "l": "[🌟UPD] Cameraman Tower Defense : rang au pic du jour",
+   "l": "[💰X2] Cameraman Tower Defense : rang au pic du jour",
    "src": "data/jours/2026-12-03.csv#L94"
   },
   "g.10762636904.pic": {
    "v": 17223,
    "d": "17 223",
-   "l": "[🌟UPD] Cameraman Tower Defense : pic de joueurs simultanés relevé",
+   "l": "[💰X2] Cameraman Tower Defense : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-03.csv#L94"
   },
   "g.10762636904.heure_pic": {
    "v": "14:04",
    "d": "14 h 04",
-   "l": "[🌟UPD] Cameraman Tower Defense : heure (Paris) du pic relevé",
+   "l": "[💰X2] Cameraman Tower Defense : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-03.csv#L94"
   },
   "g.10762636904.moy": {
    "v": 12311,
    "d": "12 311",
-   "l": "[🌟UPD] Cameraman Tower Defense : moyenne des joueurs simultanés sur la journée",
+   "l": "[💰X2] Cameraman Tower Defense : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-03.csv#L94"
   },
   "g.10762636904.createur": {
    "v": "Aligators Games",
    "d": "Aligators Games",
-   "l": "[🌟UPD] Cameraman Tower Defense : créateur",
+   "l": "[💰X2] Cameraman Tower Defense : créateur",
    "src": "data/jours/2026-12-03.csv#L94"
   },
   "g.10762636904.genre": {
    "v": "Strategy",
    "d": "Stratégie",
-   "l": "[🌟UPD] Cameraman Tower Defense : genre",
+   "l": "[💰X2] Cameraman Tower Defense : genre",
    "src": "data/jours/2026-12-03.csv#L94"
   },
   "g.10762636904.var_7j": {
    "v": -0.3818,
    "d": "−38,2 %",
-   "l": "[🌟UPD] Cameraman Tower Defense : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[💰X2] Cameraman Tower Defense : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-03.csv#L94"
   },
   "g.10762636904.moy_7j": {
    "v": 19915,
    "d": "19 915",
-   "l": "[🌟UPD] Cameraman Tower Defense : moyenne des 7 jours précédents",
+   "l": "[💰X2] Cameraman Tower Defense : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-03.csv#L94"
   },
   "g.10762636904.visites_24h": {
    "v": 1488259,
    "d": "1,49 million",
-   "l": "[🌟UPD] Cameraman Tower Defense : visites gagnées en 24 h",
+   "l": "[💰X2] Cameraman Tower Defense : visites gagnées en 24 h",
    "src": "data/jours/2026-12-03.csv#L94"
   },
   "g.10762636904.visites_total": {
    "v": 183798529,
    "d": "183,8 millions",
-   "l": "[🌟UPD] Cameraman Tower Defense : visites cumulées depuis la création",
+   "l": "[💰X2] Cameraman Tower Defense : visites cumulées depuis la création",
    "src": "data/jours/2026-12-03.csv#L94"
   },
   "g.10762636904.note": {
    "v": 0.9771,
    "d": "97,7 %",
-   "l": "[🌟UPD] Cameraman Tower Defense : part de votes positifs",
+   "l": "[💰X2] Cameraman Tower Defense : part de votes positifs",
    "src": "data/jours/2026-12-03.csv#L94"
   },
   "g.10762636904.rang_moy": {
    "v": 93,
    "d": "93e",
-   "l": "[🌟UPD] Cameraman Tower Defense : rang à la moyenne du jour",
+   "l": "[💰X2] Cameraman Tower Defense : rang à la moyenne du jour",
    "src": "data/jours/2026-12-03.csv#L94"
   },
   "g.10762636904.releves": {
    "v": 21,
    "d": "21",
-   "l": "[🌟UPD] Cameraman Tower Defense : relevés où le jeu a été mesuré",
+   "l": "[💰X2] Cameraman Tower Defense : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-03.csv#L94"
   },
   "g.10762636904.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[🌟UPD] Cameraman Tower Defense : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[💰X2] Cameraman Tower Defense : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-03.csv#L94"
   },
   "g.2936053166.nom": {
