@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-03",
- "genere": "2026-12-04T18:07:59Z",
+ "genere": "2026-12-04T19:08:02Z",
  "couverture": {
   "releves": 21,
   "attendus": 24
@@ -5841,93 +5841,93 @@
    "src": "data/jours/2026-12-03.csv#L56"
   },
   "g.1202096104.nom": {
-   "v": "Driving Empire [✨PORSCHE LIMITED ✨]",
-   "d": "Driving Empire [✨PORSCHE LIMITED ✨]",
-   "l": "Driving Empire [✨PORSCHE LIMITED ✨] : nom",
+   "v": "Driving Empire [✨NEW SSC LIMITED✨]",
+   "d": "Driving Empire [✨NEW SSC LIMITED✨]",
+   "l": "Driving Empire [✨NEW SSC LIMITED✨] : nom",
    "src": "data/jours/2026-12-03.csv#L57"
   },
   "g.1202096104.rang": {
    "v": 56,
    "d": "56e",
-   "l": "Driving Empire [✨PORSCHE LIMITED ✨] : rang au pic du jour",
+   "l": "Driving Empire [✨NEW SSC LIMITED✨] : rang au pic du jour",
    "src": "data/jours/2026-12-03.csv#L57"
   },
   "g.1202096104.pic": {
    "v": 24894,
    "d": "24 894",
-   "l": "Driving Empire [✨PORSCHE LIMITED ✨] : pic de joueurs simultanés relevé",
+   "l": "Driving Empire [✨NEW SSC LIMITED✨] : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-03.csv#L57"
   },
   "g.1202096104.heure_pic": {
    "v": "18:04",
    "d": "18 h 04",
-   "l": "Driving Empire [✨PORSCHE LIMITED ✨] : heure (Paris) du pic relevé",
+   "l": "Driving Empire [✨NEW SSC LIMITED✨] : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-03.csv#L57"
   },
   "g.1202096104.moy": {
    "v": 20733,
    "d": "20 733",
-   "l": "Driving Empire [✨PORSCHE LIMITED ✨] : moyenne des joueurs simultanés sur la journée",
+   "l": "Driving Empire [✨NEW SSC LIMITED✨] : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-03.csv#L57"
   },
   "g.1202096104.createur": {
    "v": "Driving Empire by Voldex",
    "d": "Driving Empire by Voldex",
-   "l": "Driving Empire [✨PORSCHE LIMITED ✨] : créateur",
+   "l": "Driving Empire [✨NEW SSC LIMITED✨] : créateur",
    "src": "data/jours/2026-12-03.csv#L57"
   },
   "g.1202096104.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "Driving Empire [✨PORSCHE LIMITED ✨] : genre",
+   "l": "Driving Empire [✨NEW SSC LIMITED✨] : genre",
    "src": "data/jours/2026-12-03.csv#L57"
   },
   "g.1202096104.var_7j": {
    "v": -0.3124,
    "d": "−31,2 %",
-   "l": "Driving Empire [✨PORSCHE LIMITED ✨] : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "Driving Empire [✨NEW SSC LIMITED✨] : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-03.csv#L57"
   },
   "g.1202096104.moy_7j": {
    "v": 30151,
    "d": "30 151",
-   "l": "Driving Empire [✨PORSCHE LIMITED ✨] : moyenne des 7 jours précédents",
+   "l": "Driving Empire [✨NEW SSC LIMITED✨] : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-03.csv#L57"
   },
   "g.1202096104.visites_24h": {
    "v": 2230015,
    "d": "2,23 millions",
-   "l": "Driving Empire [✨PORSCHE LIMITED ✨] : visites gagnées en 24 h",
+   "l": "Driving Empire [✨NEW SSC LIMITED✨] : visites gagnées en 24 h",
    "src": "data/jours/2026-12-03.csv#L57"
   },
   "g.1202096104.visites_total": {
    "v": 3492147358,
    "d": "3,49 milliards",
-   "l": "Driving Empire [✨PORSCHE LIMITED ✨] : visites cumulées depuis la création",
+   "l": "Driving Empire [✨NEW SSC LIMITED✨] : visites cumulées depuis la création",
    "src": "data/jours/2026-12-03.csv#L57"
   },
   "g.1202096104.note": {
    "v": 0.9296,
    "d": "93,0 %",
-   "l": "Driving Empire [✨PORSCHE LIMITED ✨] : part de votes positifs",
+   "l": "Driving Empire [✨NEW SSC LIMITED✨] : part de votes positifs",
    "src": "data/jours/2026-12-03.csv#L57"
   },
   "g.1202096104.rang_moy": {
    "v": 49,
    "d": "49e",
-   "l": "Driving Empire [✨PORSCHE LIMITED ✨] : rang à la moyenne du jour",
+   "l": "Driving Empire [✨NEW SSC LIMITED✨] : rang à la moyenne du jour",
    "src": "data/jours/2026-12-03.csv#L57"
   },
   "g.1202096104.releves": {
    "v": 21,
    "d": "21",
-   "l": "Driving Empire [✨PORSCHE LIMITED ✨] : relevés où le jeu a été mesuré",
+   "l": "Driving Empire [✨NEW SSC LIMITED✨] : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-03.csv#L57"
   },
   "g.1202096104.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "Driving Empire [✨PORSCHE LIMITED ✨] : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "Driving Empire [✨NEW SSC LIMITED✨] : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-03.csv#L57"
   },
   "g.10773971368.nom": {
