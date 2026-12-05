@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-04",
- "genere": "2026-12-05T17:10:06Z",
+ "genere": "2026-12-05T18:10:00Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -183,8 +183,8 @@
    "src": "data/jours/2026-12-04.csv#L2"
   },
   "top.2.nom": {
-   "v": "[3X NOW!🎉] Adopt Me!",
-   "d": "[3X NOW!🎉] Adopt Me!",
+   "v": "[DAY 5 🎁] Adopt Me!",
+   "d": "[DAY 5 🎁] Adopt Me!",
    "l": "N° 2 du jour : nom",
    "src": "data/jours/2026-12-04.csv#L3"
   },
@@ -927,8 +927,8 @@
    "src": "data/jours/2026-12-04.csv#L9"
   },
   "top.9.nom": {
-   "v": "🧸 [SQUISHY] Pet Simulator 99! 🍡",
-   "d": "🧸 [SQUISHY] Pet Simulator 99! 🍡",
+   "v": "🎁 [FREE GIFT] Pet Simulator 99! 🎉",
+   "d": "🎁 [FREE GIFT] Pet Simulator 99! 🎉",
    "l": "N° 9 du jour : nom",
    "src": "data/jours/2026-12-04.csv#L10"
   },
@@ -1251,111 +1251,111 @@
    "src": "data/jours/2026-12-04.csv#L2"
   },
   "g.383310974.nom": {
-   "v": "[3X NOW!🎉] Adopt Me!",
-   "d": "[3X NOW!🎉] Adopt Me!",
-   "l": "[3X NOW!🎉] Adopt Me! : nom",
+   "v": "[DAY 5 🎁] Adopt Me!",
+   "d": "[DAY 5 🎁] Adopt Me!",
+   "l": "[DAY 5 🎁] Adopt Me! : nom",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.rang": {
    "v": 2,
    "d": "2e",
-   "l": "[3X NOW!🎉] Adopt Me! : rang au pic du jour",
+   "l": "[DAY 5 🎁] Adopt Me! : rang au pic du jour",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.pic": {
    "v": 810417,
    "d": "810 417",
-   "l": "[3X NOW!🎉] Adopt Me! : pic de joueurs simultanés relevé",
+   "l": "[DAY 5 🎁] Adopt Me! : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.heure_pic": {
    "v": "22:07",
    "d": "22 h 07",
-   "l": "[3X NOW!🎉] Adopt Me! : heure (Paris) du pic relevé",
+   "l": "[DAY 5 🎁] Adopt Me! : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.moy": {
    "v": 711665,
    "d": "711 665",
-   "l": "[3X NOW!🎉] Adopt Me! : moyenne des joueurs simultanés sur la journée",
+   "l": "[DAY 5 🎁] Adopt Me! : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.createur": {
    "v": "Uplift Games",
    "d": "Uplift Games",
-   "l": "[3X NOW!🎉] Adopt Me! : créateur",
+   "l": "[DAY 5 🎁] Adopt Me! : créateur",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.genre": {
    "v": "Roleplay & Avatar Sim",
    "d": "Jeu de rôle et avatar",
-   "l": "[3X NOW!🎉] Adopt Me! : genre",
+   "l": "[DAY 5 🎁] Adopt Me! : genre",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.var_veille": {
    "v": 0.2125,
    "d": "+21,2 %",
-   "l": "[3X NOW!🎉] Adopt Me! : variation de la moyenne par rapport à la veille",
+   "l": "[DAY 5 🎁] Adopt Me! : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.moy_veille": {
    "v": 586957,
    "d": "586 957",
-   "l": "[3X NOW!🎉] Adopt Me! : moyenne de la veille",
+   "l": "[DAY 5 🎁] Adopt Me! : moyenne de la veille",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.var_7j": {
    "v": 0.5413,
    "d": "+54,1 %",
-   "l": "[3X NOW!🎉] Adopt Me! : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[DAY 5 🎁] Adopt Me! : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.moy_7j": {
    "v": 461724,
    "d": "461 724",
-   "l": "[3X NOW!🎉] Adopt Me! : moyenne des 7 jours précédents",
+   "l": "[DAY 5 🎁] Adopt Me! : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.visites_24h": {
    "v": 17163001,
    "d": "17,16 millions",
-   "l": "[3X NOW!🎉] Adopt Me! : visites gagnées en 24 h",
+   "l": "[DAY 5 🎁] Adopt Me! : visites gagnées en 24 h",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.visites_total": {
    "v": 45616273951,
    "d": "45,62 milliards",
-   "l": "[3X NOW!🎉] Adopt Me! : visites cumulées depuis la création",
+   "l": "[DAY 5 🎁] Adopt Me! : visites cumulées depuis la création",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.note": {
    "v": 0.8644,
    "d": "86,4 %",
-   "l": "[3X NOW!🎉] Adopt Me! : part de votes positifs",
+   "l": "[DAY 5 🎁] Adopt Me! : part de votes positifs",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.rang_veille": {
    "v": 2,
    "d": "2e",
-   "l": "[3X NOW!🎉] Adopt Me! : rang la veille",
+   "l": "[DAY 5 🎁] Adopt Me! : rang la veille",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.rang_moy": {
    "v": 1,
    "d": "1er",
-   "l": "[3X NOW!🎉] Adopt Me! : rang à la moyenne du jour",
+   "l": "[DAY 5 🎁] Adopt Me! : rang à la moyenne du jour",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.releves": {
    "v": 24,
    "d": "24",
-   "l": "[3X NOW!🎉] Adopt Me! : relevés où le jeu a été mesuré",
+   "l": "[DAY 5 🎁] Adopt Me! : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[3X NOW!🎉] Adopt Me! : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[DAY 5 🎁] Adopt Me! : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.1686885941.nom": {
@@ -1995,111 +1995,111 @@
    "src": "data/jours/2026-12-04.csv#L9"
   },
   "g.3317771874.nom": {
-   "v": "🧸 [SQUISHY] Pet Simulator 99! 🍡",
-   "d": "🧸 [SQUISHY] Pet Simulator 99! 🍡",
-   "l": "🧸 [SQUISHY] Pet Simulator 99! 🍡 : nom",
+   "v": "🎁 [FREE GIFT] Pet Simulator 99! 🎉",
+   "d": "🎁 [FREE GIFT] Pet Simulator 99! 🎉",
+   "l": "🎁 [FREE GIFT] Pet Simulator 99! 🎉 : nom",
    "src": "data/jours/2026-12-04.csv#L10"
   },
   "g.3317771874.rang": {
    "v": 9,
    "d": "9e",
-   "l": "🧸 [SQUISHY] Pet Simulator 99! 🍡 : rang au pic du jour",
+   "l": "🎁 [FREE GIFT] Pet Simulator 99! 🎉 : rang au pic du jour",
    "src": "data/jours/2026-12-04.csv#L10"
   },
   "g.3317771874.pic": {
    "v": 173078,
    "d": "173 078",
-   "l": "🧸 [SQUISHY] Pet Simulator 99! 🍡 : pic de joueurs simultanés relevé",
+   "l": "🎁 [FREE GIFT] Pet Simulator 99! 🎉 : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-04.csv#L10"
   },
   "g.3317771874.heure_pic": {
    "v": "20:55",
    "d": "20 h 55",
-   "l": "🧸 [SQUISHY] Pet Simulator 99! 🍡 : heure (Paris) du pic relevé",
+   "l": "🎁 [FREE GIFT] Pet Simulator 99! 🎉 : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-04.csv#L10"
   },
   "g.3317771874.moy": {
    "v": 135060,
    "d": "135 060",
-   "l": "🧸 [SQUISHY] Pet Simulator 99! 🍡 : moyenne des joueurs simultanés sur la journée",
+   "l": "🎁 [FREE GIFT] Pet Simulator 99! 🎉 : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-04.csv#L10"
   },
   "g.3317771874.createur": {
    "v": "BIG Games Pets",
    "d": "BIG Games Pets",
-   "l": "🧸 [SQUISHY] Pet Simulator 99! 🍡 : créateur",
+   "l": "🎁 [FREE GIFT] Pet Simulator 99! 🎉 : créateur",
    "src": "data/jours/2026-12-04.csv#L10"
   },
   "g.3317771874.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "🧸 [SQUISHY] Pet Simulator 99! 🍡 : genre",
+   "l": "🎁 [FREE GIFT] Pet Simulator 99! 🎉 : genre",
    "src": "data/jours/2026-12-04.csv#L10"
   },
   "g.3317771874.var_veille": {
    "v": 0.2968,
    "d": "+29,7 %",
-   "l": "🧸 [SQUISHY] Pet Simulator 99! 🍡 : variation de la moyenne par rapport à la veille",
+   "l": "🎁 [FREE GIFT] Pet Simulator 99! 🎉 : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-04.csv#L10"
   },
   "g.3317771874.moy_veille": {
    "v": 104147,
    "d": "104 147",
-   "l": "🧸 [SQUISHY] Pet Simulator 99! 🍡 : moyenne de la veille",
+   "l": "🎁 [FREE GIFT] Pet Simulator 99! 🎉 : moyenne de la veille",
    "src": "data/jours/2026-12-04.csv#L10"
   },
   "g.3317771874.var_7j": {
    "v": 0.1683,
    "d": "+16,8 %",
-   "l": "🧸 [SQUISHY] Pet Simulator 99! 🍡 : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "🎁 [FREE GIFT] Pet Simulator 99! 🎉 : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L10"
   },
   "g.3317771874.moy_7j": {
    "v": 115605,
    "d": "115 605",
-   "l": "🧸 [SQUISHY] Pet Simulator 99! 🍡 : moyenne des 7 jours précédents",
+   "l": "🎁 [FREE GIFT] Pet Simulator 99! 🎉 : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L10"
   },
   "g.3317771874.visites_24h": {
    "v": 2224400,
    "d": "2,22 millions",
-   "l": "🧸 [SQUISHY] Pet Simulator 99! 🍡 : visites gagnées en 24 h",
+   "l": "🎁 [FREE GIFT] Pet Simulator 99! 🎉 : visites gagnées en 24 h",
    "src": "data/jours/2026-12-04.csv#L10"
   },
   "g.3317771874.visites_total": {
    "v": 2740836188,
    "d": "2,74 milliards",
-   "l": "🧸 [SQUISHY] Pet Simulator 99! 🍡 : visites cumulées depuis la création",
+   "l": "🎁 [FREE GIFT] Pet Simulator 99! 🎉 : visites cumulées depuis la création",
    "src": "data/jours/2026-12-04.csv#L10"
   },
   "g.3317771874.note": {
    "v": 0.9473,
    "d": "94,7 %",
-   "l": "🧸 [SQUISHY] Pet Simulator 99! 🍡 : part de votes positifs",
+   "l": "🎁 [FREE GIFT] Pet Simulator 99! 🎉 : part de votes positifs",
    "src": "data/jours/2026-12-04.csv#L10"
   },
   "g.3317771874.rang_veille": {
    "v": 7,
    "d": "7e",
-   "l": "🧸 [SQUISHY] Pet Simulator 99! 🍡 : rang la veille",
+   "l": "🎁 [FREE GIFT] Pet Simulator 99! 🎉 : rang la veille",
    "src": "data/jours/2026-12-04.csv#L10"
   },
   "g.3317771874.rang_moy": {
    "v": 6,
    "d": "6e",
-   "l": "🧸 [SQUISHY] Pet Simulator 99! 🍡 : rang à la moyenne du jour",
+   "l": "🎁 [FREE GIFT] Pet Simulator 99! 🎉 : rang à la moyenne du jour",
    "src": "data/jours/2026-12-04.csv#L10"
   },
   "g.3317771874.releves": {
    "v": 24,
    "d": "24",
-   "l": "🧸 [SQUISHY] Pet Simulator 99! 🍡 : relevés où le jeu a été mesuré",
+   "l": "🎁 [FREE GIFT] Pet Simulator 99! 🎉 : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-04.csv#L10"
   },
   "g.3317771874.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "🧸 [SQUISHY] Pet Simulator 99! 🍡 : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "🎁 [FREE GIFT] Pet Simulator 99! 🎉 : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-04.csv#L10"
   },
   "g.10766972131.nom": {
@@ -2535,111 +2535,111 @@
    "src": "data/jours/2026-12-04.csv#L14"
   },
   "g.5750914919.nom": {
-   "v": "Fisch ❄️ [NOW]",
-   "d": "Fisch ❄️ [NOW]",
-   "l": "Fisch ❄️ [NOW] : nom",
+   "v": "Fisch ❄️ [NORTHSTAR CRASH]",
+   "d": "Fisch ❄️ [NORTHSTAR CRASH]",
+   "l": "Fisch ❄️ [NORTHSTAR CRASH] : nom",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.rang": {
    "v": 14,
    "d": "14e",
-   "l": "Fisch ❄️ [NOW] : rang au pic du jour",
+   "l": "Fisch ❄️ [NORTHSTAR CRASH] : rang au pic du jour",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.pic": {
    "v": 93816,
    "d": "93 816",
-   "l": "Fisch ❄️ [NOW] : pic de joueurs simultanés relevé",
+   "l": "Fisch ❄️ [NORTHSTAR CRASH] : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.heure_pic": {
    "v": "15:06",
    "d": "15 h 06",
-   "l": "Fisch ❄️ [NOW] : heure (Paris) du pic relevé",
+   "l": "Fisch ❄️ [NORTHSTAR CRASH] : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.moy": {
    "v": 72512,
    "d": "72 512",
-   "l": "Fisch ❄️ [NOW] : moyenne des joueurs simultanés sur la journée",
+   "l": "Fisch ❄️ [NORTHSTAR CRASH] : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.createur": {
    "v": "Fisching",
    "d": "Fisching",
-   "l": "Fisch ❄️ [NOW] : créateur",
+   "l": "Fisch ❄️ [NORTHSTAR CRASH] : créateur",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "Fisch ❄️ [NOW] : genre",
+   "l": "Fisch ❄️ [NORTHSTAR CRASH] : genre",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.var_veille": {
    "v": 0.1075,
    "d": "+10,8 %",
-   "l": "Fisch ❄️ [NOW] : variation de la moyenne par rapport à la veille",
+   "l": "Fisch ❄️ [NORTHSTAR CRASH] : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.moy_veille": {
    "v": 65475,
    "d": "65 475",
-   "l": "Fisch ❄️ [NOW] : moyenne de la veille",
+   "l": "Fisch ❄️ [NORTHSTAR CRASH] : moyenne de la veille",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.var_7j": {
    "v": -0.0785,
    "d": "−7,8 %",
-   "l": "Fisch ❄️ [NOW] : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "Fisch ❄️ [NORTHSTAR CRASH] : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.moy_7j": {
    "v": 78690,
    "d": "78 690",
-   "l": "Fisch ❄️ [NOW] : moyenne des 7 jours précédents",
+   "l": "Fisch ❄️ [NORTHSTAR CRASH] : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.visites_24h": {
    "v": 4387305,
    "d": "4,39 millions",
-   "l": "Fisch ❄️ [NOW] : visites gagnées en 24 h",
+   "l": "Fisch ❄️ [NORTHSTAR CRASH] : visites gagnées en 24 h",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.visites_total": {
    "v": 5209855555,
    "d": "5,21 milliards",
-   "l": "Fisch ❄️ [NOW] : visites cumulées depuis la création",
+   "l": "Fisch ❄️ [NORTHSTAR CRASH] : visites cumulées depuis la création",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.note": {
    "v": 0.9089,
    "d": "90,9 %",
-   "l": "Fisch ❄️ [NOW] : part de votes positifs",
+   "l": "Fisch ❄️ [NORTHSTAR CRASH] : part de votes positifs",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.rang_veille": {
    "v": 15,
    "d": "15e",
-   "l": "Fisch ❄️ [NOW] : rang la veille",
+   "l": "Fisch ❄️ [NORTHSTAR CRASH] : rang la veille",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.rang_moy": {
    "v": 15,
    "d": "15e",
-   "l": "Fisch ❄️ [NOW] : rang à la moyenne du jour",
+   "l": "Fisch ❄️ [NORTHSTAR CRASH] : rang à la moyenne du jour",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.releves": {
    "v": 24,
    "d": "24",
-   "l": "Fisch ❄️ [NOW] : relevés où le jeu a été mesuré",
+   "l": "Fisch ❄️ [NORTHSTAR CRASH] : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "Fisch ❄️ [NOW] : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "Fisch ❄️ [NORTHSTAR CRASH] : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.7709344486.nom": {
@@ -9915,111 +9915,111 @@
    "src": "data/jours/2026-12-04.csv#L84"
   },
   "g.9584852943.nom": {
-   "v": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate",
-   "d": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : nom",
+   "v": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate",
+   "d": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate",
+   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : nom",
    "src": "data/jours/2026-12-04.csv#L85"
   },
   "g.9584852943.rang": {
    "v": 84,
    "d": "84e",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : rang au pic du jour",
+   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : rang au pic du jour",
    "src": "data/jours/2026-12-04.csv#L85"
   },
   "g.9584852943.pic": {
    "v": 22430,
    "d": "22 430",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : pic de joueurs simultanés relevé",
+   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-04.csv#L85"
   },
   "g.9584852943.heure_pic": {
    "v": "13:06",
    "d": "13 h 06",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : heure (Paris) du pic relevé",
+   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-04.csv#L85"
   },
   "g.9584852943.moy": {
    "v": 15935,
    "d": "15 935",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des joueurs simultanés sur la journée",
+   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-04.csv#L85"
   },
   "g.9584852943.createur": {
    "v": "SecretVerse Studio",
    "d": "SecretVerse Studio",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : créateur",
+   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : créateur",
    "src": "data/jours/2026-12-04.csv#L85"
   },
   "g.9584852943.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : genre",
+   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : genre",
    "src": "data/jours/2026-12-04.csv#L85"
   },
   "g.9584852943.var_veille": {
    "v": 0.0461,
    "d": "+4,6 %",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport à la veille",
+   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-04.csv#L85"
   },
   "g.9584852943.moy_veille": {
    "v": 15233,
    "d": "15 233",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne de la veille",
+   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne de la veille",
    "src": "data/jours/2026-12-04.csv#L85"
   },
   "g.9584852943.var_7j": {
    "v": -0.3738,
    "d": "−37,4 %",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L85"
   },
   "g.9584852943.moy_7j": {
    "v": 25446,
    "d": "25 446",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des 7 jours précédents",
+   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L85"
   },
   "g.9584852943.visites_24h": {
    "v": 3112156,
    "d": "3,11 millions",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : visites gagnées en 24 h",
+   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : visites gagnées en 24 h",
    "src": "data/jours/2026-12-04.csv#L85"
   },
   "g.9584852943.visites_total": {
    "v": 6769607419,
    "d": "6,77 milliards",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : visites cumulées depuis la création",
+   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : visites cumulées depuis la création",
    "src": "data/jours/2026-12-04.csv#L85"
   },
   "g.9584852943.note": {
    "v": 0.9665,
    "d": "96,7 %",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : part de votes positifs",
+   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : part de votes positifs",
    "src": "data/jours/2026-12-04.csv#L85"
   },
   "g.9584852943.rang_veille": {
    "v": 64,
    "d": "64e",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : rang la veille",
+   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : rang la veille",
    "src": "data/jours/2026-12-04.csv#L85"
   },
   "g.9584852943.rang_moy": {
    "v": 73,
    "d": "73e",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : rang à la moyenne du jour",
+   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : rang à la moyenne du jour",
    "src": "data/jours/2026-12-04.csv#L85"
   },
   "g.9584852943.releves": {
    "v": 24,
    "d": "24",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : relevés où le jeu a été mesuré",
+   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-04.csv#L85"
   },
   "g.9584852943.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-04.csv#L85"
   },
   "g.8172250815.nom": {
@@ -10767,111 +10767,111 @@
    "src": "data/jours/2026-12-04.csv#L92"
   },
   "g.10769832216.nom": {
-   "v": "[UPD] Slap Volleyball!",
-   "d": "[UPD] Slap Volleyball!",
-   "l": "[UPD] Slap Volleyball! : nom",
+   "v": "[❄️] Slap Volleyball!",
+   "d": "[❄️] Slap Volleyball!",
+   "l": "[❄️] Slap Volleyball! : nom",
    "src": "data/jours/2026-12-04.csv#L93"
   },
   "g.10769832216.rang": {
    "v": 92,
    "d": "92e",
-   "l": "[UPD] Slap Volleyball! : rang au pic du jour",
+   "l": "[❄️] Slap Volleyball! : rang au pic du jour",
    "src": "data/jours/2026-12-04.csv#L93"
   },
   "g.10769832216.pic": {
    "v": 21178,
    "d": "21 178",
-   "l": "[UPD] Slap Volleyball! : pic de joueurs simultanés relevé",
+   "l": "[❄️] Slap Volleyball! : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-04.csv#L93"
   },
   "g.10769832216.heure_pic": {
    "v": "15:06",
    "d": "15 h 06",
-   "l": "[UPD] Slap Volleyball! : heure (Paris) du pic relevé",
+   "l": "[❄️] Slap Volleyball! : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-04.csv#L93"
   },
   "g.10769832216.moy": {
    "v": 15321,
    "d": "15 321",
-   "l": "[UPD] Slap Volleyball! : moyenne des joueurs simultanés sur la journée",
+   "l": "[❄️] Slap Volleyball! : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-04.csv#L93"
   },
   "g.10769832216.createur": {
    "v": "Slap Volleyball!",
    "d": "Slap Volleyball!",
-   "l": "[UPD] Slap Volleyball! : créateur",
+   "l": "[❄️] Slap Volleyball! : créateur",
    "src": "data/jours/2026-12-04.csv#L93"
   },
   "g.10769832216.genre": {
    "v": "Sports & Racing",
    "d": "Sport et course",
-   "l": "[UPD] Slap Volleyball! : genre",
+   "l": "[❄️] Slap Volleyball! : genre",
    "src": "data/jours/2026-12-04.csv#L93"
   },
   "g.10769832216.var_veille": {
    "v": 0.1631,
    "d": "+16,3 %",
-   "l": "[UPD] Slap Volleyball! : variation de la moyenne par rapport à la veille",
+   "l": "[❄️] Slap Volleyball! : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-04.csv#L93"
   },
   "g.10769832216.moy_veille": {
    "v": 13172,
    "d": "13 172",
-   "l": "[UPD] Slap Volleyball! : moyenne de la veille",
+   "l": "[❄️] Slap Volleyball! : moyenne de la veille",
    "src": "data/jours/2026-12-04.csv#L93"
   },
   "g.10769832216.var_7j": {
    "v": 0.1671,
    "d": "+16,7 %",
-   "l": "[UPD] Slap Volleyball! : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[❄️] Slap Volleyball! : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L93"
   },
   "g.10769832216.moy_7j": {
    "v": 13127,
    "d": "13 127",
-   "l": "[UPD] Slap Volleyball! : moyenne des 7 jours précédents",
+   "l": "[❄️] Slap Volleyball! : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L93"
   },
   "g.10769832216.visites_24h": {
    "v": 3737620,
    "d": "3,74 millions",
-   "l": "[UPD] Slap Volleyball! : visites gagnées en 24 h",
+   "l": "[❄️] Slap Volleyball! : visites gagnées en 24 h",
    "src": "data/jours/2026-12-04.csv#L93"
   },
   "g.10769832216.visites_total": {
    "v": 39539769,
    "d": "39,54 millions",
-   "l": "[UPD] Slap Volleyball! : visites cumulées depuis la création",
+   "l": "[❄️] Slap Volleyball! : visites cumulées depuis la création",
    "src": "data/jours/2026-12-04.csv#L93"
   },
   "g.10769832216.note": {
    "v": 0.7463,
    "d": "74,6 %",
-   "l": "[UPD] Slap Volleyball! : part de votes positifs",
+   "l": "[❄️] Slap Volleyball! : part de votes positifs",
    "src": "data/jours/2026-12-04.csv#L93"
   },
   "g.10769832216.rang_veille": {
    "v": 88,
    "d": "88e",
-   "l": "[UPD] Slap Volleyball! : rang la veille",
+   "l": "[❄️] Slap Volleyball! : rang la veille",
    "src": "data/jours/2026-12-04.csv#L93"
   },
   "g.10769832216.rang_moy": {
    "v": 83,
    "d": "83e",
-   "l": "[UPD] Slap Volleyball! : rang à la moyenne du jour",
+   "l": "[❄️] Slap Volleyball! : rang à la moyenne du jour",
    "src": "data/jours/2026-12-04.csv#L93"
   },
   "g.10769832216.releves": {
    "v": 24,
    "d": "24",
-   "l": "[UPD] Slap Volleyball! : relevés où le jeu a été mesuré",
+   "l": "[❄️] Slap Volleyball! : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-04.csv#L93"
   },
   "g.10769832216.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[UPD] Slap Volleyball! : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[❄️] Slap Volleyball! : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-04.csv#L93"
   },
   "g.10772740216.nom": {
@@ -11835,8 +11835,8 @@
    "src": "data/jours/2026-12-04.csv#L403"
   },
   "hausse.4.nom": {
-   "v": "[3X NOW!🎉] Adopt Me!",
-   "d": "[3X NOW!🎉] Adopt Me!",
+   "v": "[DAY 5 🎁] Adopt Me!",
+   "d": "[DAY 5 🎁] Adopt Me!",
    "l": "Hausse n° 4 : nom",
    "src": "data/jours/2026-12-04.csv#L3"
   },
@@ -12481,7 +12481,7 @@
      "valeur": 918644
     },
     {
-     "nom": "[3X NOW!🎉] Adopt Me!",
+     "nom": "[DAY 5 🎁] Adopt Me!",
      "valeur": 810417
     },
     {
@@ -12509,7 +12509,7 @@
      "valeur": 175559
     },
     {
-     "nom": "🧸 [SQUISHY] Pet Simulator 99! 🍡",
+     "nom": "🎁 [FREE GIFT] Pet Simulator 99! 🎉",
      "valeur": 173078
     },
     {
@@ -12537,7 +12537,7 @@
      "valeur": 0.6624
     },
     {
-     "nom": "[3X NOW!🎉] Adopt Me!",
+     "nom": "[DAY 5 🎁] Adopt Me!",
      "valeur": 0.5413
     },
     {
