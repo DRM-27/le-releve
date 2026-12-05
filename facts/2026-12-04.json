@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-04",
- "genere": "2026-12-05T20:10:29Z",
+ "genere": "2026-12-05T21:10:29Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -2859,111 +2859,111 @@
    "src": "data/jours/2026-12-04.csv#L17"
   },
   "g.6701277882.nom": {
-   "v": "[6 HRS] Fish It! 🐟",
-   "d": "[6 HRS] Fish It! 🐟",
-   "l": "[6 HRS] Fish It! 🐟 : nom",
+   "v": "[5 HRS] Fish It! 🐟",
+   "d": "[5 HRS] Fish It! 🐟",
+   "l": "[5 HRS] Fish It! 🐟 : nom",
    "src": "data/jours/2026-12-04.csv#L18"
   },
   "g.6701277882.rang": {
    "v": 17,
    "d": "17e",
-   "l": "[6 HRS] Fish It! 🐟 : rang au pic du jour",
+   "l": "[5 HRS] Fish It! 🐟 : rang au pic du jour",
    "src": "data/jours/2026-12-04.csv#L18"
   },
   "g.6701277882.pic": {
    "v": 76544,
    "d": "76 544",
-   "l": "[6 HRS] Fish It! 🐟 : pic de joueurs simultanés relevé",
+   "l": "[5 HRS] Fish It! 🐟 : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-04.csv#L18"
   },
   "g.6701277882.heure_pic": {
    "v": "18:06",
    "d": "18 h 06",
-   "l": "[6 HRS] Fish It! 🐟 : heure (Paris) du pic relevé",
+   "l": "[5 HRS] Fish It! 🐟 : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-04.csv#L18"
   },
   "g.6701277882.moy": {
    "v": 73758,
    "d": "73 758",
-   "l": "[6 HRS] Fish It! 🐟 : moyenne des joueurs simultanés sur la journée",
+   "l": "[5 HRS] Fish It! 🐟 : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-04.csv#L18"
   },
   "g.6701277882.createur": {
    "v": "Fish Atelier",
    "d": "Fish Atelier",
-   "l": "[6 HRS] Fish It! 🐟 : créateur",
+   "l": "[5 HRS] Fish It! 🐟 : créateur",
    "src": "data/jours/2026-12-04.csv#L18"
   },
   "g.6701277882.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[6 HRS] Fish It! 🐟 : genre",
+   "l": "[5 HRS] Fish It! 🐟 : genre",
    "src": "data/jours/2026-12-04.csv#L18"
   },
   "g.6701277882.var_veille": {
    "v": -0.0532,
    "d": "−5,3 %",
-   "l": "[6 HRS] Fish It! 🐟 : variation de la moyenne par rapport à la veille",
+   "l": "[5 HRS] Fish It! 🐟 : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-04.csv#L18"
   },
   "g.6701277882.moy_veille": {
    "v": 77898,
    "d": "77 898",
-   "l": "[6 HRS] Fish It! 🐟 : moyenne de la veille",
+   "l": "[5 HRS] Fish It! 🐟 : moyenne de la veille",
    "src": "data/jours/2026-12-04.csv#L18"
   },
   "g.6701277882.var_7j": {
    "v": 0.0008,
    "d": "+0,1 %",
-   "l": "[6 HRS] Fish It! 🐟 : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[5 HRS] Fish It! 🐟 : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L18"
   },
   "g.6701277882.moy_7j": {
    "v": 73700,
    "d": "73 700",
-   "l": "[6 HRS] Fish It! 🐟 : moyenne des 7 jours précédents",
+   "l": "[5 HRS] Fish It! 🐟 : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L18"
   },
   "g.6701277882.visites_24h": {
    "v": 1373664,
    "d": "1,37 million",
-   "l": "[6 HRS] Fish It! 🐟 : visites gagnées en 24 h",
+   "l": "[5 HRS] Fish It! 🐟 : visites gagnées en 24 h",
    "src": "data/jours/2026-12-04.csv#L18"
   },
   "g.6701277882.visites_total": {
    "v": 4851863027,
    "d": "4,85 milliards",
-   "l": "[6 HRS] Fish It! 🐟 : visites cumulées depuis la création",
+   "l": "[5 HRS] Fish It! 🐟 : visites cumulées depuis la création",
    "src": "data/jours/2026-12-04.csv#L18"
   },
   "g.6701277882.note": {
    "v": 0.8284,
    "d": "82,8 %",
-   "l": "[6 HRS] Fish It! 🐟 : part de votes positifs",
+   "l": "[5 HRS] Fish It! 🐟 : part de votes positifs",
    "src": "data/jours/2026-12-04.csv#L18"
   },
   "g.6701277882.rang_veille": {
    "v": 14,
    "d": "14e",
-   "l": "[6 HRS] Fish It! 🐟 : rang la veille",
+   "l": "[5 HRS] Fish It! 🐟 : rang la veille",
    "src": "data/jours/2026-12-04.csv#L18"
   },
   "g.6701277882.rang_moy": {
    "v": 14,
    "d": "14e",
-   "l": "[6 HRS] Fish It! 🐟 : rang à la moyenne du jour",
+   "l": "[5 HRS] Fish It! 🐟 : rang à la moyenne du jour",
    "src": "data/jours/2026-12-04.csv#L18"
   },
   "g.6701277882.releves": {
    "v": 24,
    "d": "24",
-   "l": "[6 HRS] Fish It! 🐟 : relevés où le jeu a été mesuré",
+   "l": "[5 HRS] Fish It! 🐟 : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-04.csv#L18"
   },
   "g.6701277882.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[6 HRS] Fish It! 🐟 : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[5 HRS] Fish It! 🐟 : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-04.csv#L18"
   },
   "g.10777355901.nom": {
@@ -3261,111 +3261,111 @@
    "src": "data/jours/2026-12-04.csv#L21"
   },
   "g.7219654364.nom": {
-   "v": "[PLUS DAYS] Murderers VS Sheriffs",
-   "d": "[PLUS DAYS] Murderers VS Sheriffs",
-   "l": "[PLUS DAYS] Murderers VS Sheriffs : nom",
+   "v": "[❄️PLUS DAYS] Murderers VS Sheriffs",
+   "d": "[❄️PLUS DAYS] Murderers VS Sheriffs",
+   "l": "[❄️PLUS DAYS] Murderers VS Sheriffs : nom",
    "src": "data/jours/2026-12-04.csv#L22"
   },
   "g.7219654364.rang": {
    "v": 21,
    "d": "21e",
-   "l": "[PLUS DAYS] Murderers VS Sheriffs : rang au pic du jour",
+   "l": "[❄️PLUS DAYS] Murderers VS Sheriffs : rang au pic du jour",
    "src": "data/jours/2026-12-04.csv#L22"
   },
   "g.7219654364.pic": {
    "v": 65042,
    "d": "65 042",
-   "l": "[PLUS DAYS] Murderers VS Sheriffs : pic de joueurs simultanés relevé",
+   "l": "[❄️PLUS DAYS] Murderers VS Sheriffs : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-04.csv#L22"
   },
   "g.7219654364.heure_pic": {
    "v": "02:05",
    "d": "2 h 05",
-   "l": "[PLUS DAYS] Murderers VS Sheriffs : heure (Paris) du pic relevé",
+   "l": "[❄️PLUS DAYS] Murderers VS Sheriffs : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-04.csv#L22"
   },
   "g.7219654364.moy": {
    "v": 36432,
    "d": "36 432",
-   "l": "[PLUS DAYS] Murderers VS Sheriffs : moyenne des joueurs simultanés sur la journée",
+   "l": "[❄️PLUS DAYS] Murderers VS Sheriffs : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-04.csv#L22"
   },
   "g.7219654364.createur": {
    "v": "MVS Duels Community",
    "d": "MVS Duels Community",
-   "l": "[PLUS DAYS] Murderers VS Sheriffs : créateur",
+   "l": "[❄️PLUS DAYS] Murderers VS Sheriffs : créateur",
    "src": "data/jours/2026-12-04.csv#L22"
   },
   "g.7219654364.genre": {
    "v": "Action",
    "d": "Action",
-   "l": "[PLUS DAYS] Murderers VS Sheriffs : genre",
+   "l": "[❄️PLUS DAYS] Murderers VS Sheriffs : genre",
    "src": "data/jours/2026-12-04.csv#L22"
   },
   "g.7219654364.var_veille": {
    "v": 0.2295,
    "d": "+22,9 %",
-   "l": "[PLUS DAYS] Murderers VS Sheriffs : variation de la moyenne par rapport à la veille",
+   "l": "[❄️PLUS DAYS] Murderers VS Sheriffs : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-04.csv#L22"
   },
   "g.7219654364.moy_veille": {
    "v": 29632,
    "d": "29 632",
-   "l": "[PLUS DAYS] Murderers VS Sheriffs : moyenne de la veille",
+   "l": "[❄️PLUS DAYS] Murderers VS Sheriffs : moyenne de la veille",
    "src": "data/jours/2026-12-04.csv#L22"
   },
   "g.7219654364.var_7j": {
    "v": -0.1061,
    "d": "−10,6 %",
-   "l": "[PLUS DAYS] Murderers VS Sheriffs : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[❄️PLUS DAYS] Murderers VS Sheriffs : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L22"
   },
   "g.7219654364.moy_7j": {
    "v": 40756,
    "d": "40 756",
-   "l": "[PLUS DAYS] Murderers VS Sheriffs : moyenne des 7 jours précédents",
+   "l": "[❄️PLUS DAYS] Murderers VS Sheriffs : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L22"
   },
   "g.7219654364.visites_24h": {
    "v": 4614700,
    "d": "4,61 millions",
-   "l": "[PLUS DAYS] Murderers VS Sheriffs : visites gagnées en 24 h",
+   "l": "[❄️PLUS DAYS] Murderers VS Sheriffs : visites gagnées en 24 h",
    "src": "data/jours/2026-12-04.csv#L22"
   },
   "g.7219654364.visites_total": {
    "v": 2176349257,
    "d": "2,18 milliards",
-   "l": "[PLUS DAYS] Murderers VS Sheriffs : visites cumulées depuis la création",
+   "l": "[❄️PLUS DAYS] Murderers VS Sheriffs : visites cumulées depuis la création",
    "src": "data/jours/2026-12-04.csv#L22"
   },
   "g.7219654364.note": {
    "v": 0.8644,
    "d": "86,4 %",
-   "l": "[PLUS DAYS] Murderers VS Sheriffs : part de votes positifs",
+   "l": "[❄️PLUS DAYS] Murderers VS Sheriffs : part de votes positifs",
    "src": "data/jours/2026-12-04.csv#L22"
   },
   "g.7219654364.rang_veille": {
    "v": 19,
    "d": "19e",
-   "l": "[PLUS DAYS] Murderers VS Sheriffs : rang la veille",
+   "l": "[❄️PLUS DAYS] Murderers VS Sheriffs : rang la veille",
    "src": "data/jours/2026-12-04.csv#L22"
   },
   "g.7219654364.rang_moy": {
    "v": 33,
    "d": "33e",
-   "l": "[PLUS DAYS] Murderers VS Sheriffs : rang à la moyenne du jour",
+   "l": "[❄️PLUS DAYS] Murderers VS Sheriffs : rang à la moyenne du jour",
    "src": "data/jours/2026-12-04.csv#L22"
   },
   "g.7219654364.releves": {
    "v": 24,
    "d": "24",
-   "l": "[PLUS DAYS] Murderers VS Sheriffs : relevés où le jeu a été mesuré",
+   "l": "[❄️PLUS DAYS] Murderers VS Sheriffs : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-04.csv#L22"
   },
   "g.7219654364.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[PLUS DAYS] Murderers VS Sheriffs : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[❄️PLUS DAYS] Murderers VS Sheriffs : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-04.csv#L22"
   },
   "g.3808081382.nom": {
