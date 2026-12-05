@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-04",
- "genere": "2026-12-05T02:08:50Z",
+ "genere": "2026-12-05T02:43:03Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -3261,111 +3261,111 @@
    "src": "data/jours/2026-12-04.csv#L21"
   },
   "g.7219654364.nom": {
-   "v": "[💀DUELS] Murderers VS Sheriffs",
-   "d": "[💀DUELS] Murderers VS Sheriffs",
-   "l": "[💀DUELS] Murderers VS Sheriffs : nom",
+   "v": "[PLUS DAYS] Murderers VS Sheriffs",
+   "d": "[PLUS DAYS] Murderers VS Sheriffs",
+   "l": "[PLUS DAYS] Murderers VS Sheriffs : nom",
    "src": "data/jours/2026-12-04.csv#L22"
   },
   "g.7219654364.rang": {
    "v": 21,
    "d": "21e",
-   "l": "[💀DUELS] Murderers VS Sheriffs : rang au pic du jour",
+   "l": "[PLUS DAYS] Murderers VS Sheriffs : rang au pic du jour",
    "src": "data/jours/2026-12-04.csv#L22"
   },
   "g.7219654364.pic": {
    "v": 65042,
    "d": "65 042",
-   "l": "[💀DUELS] Murderers VS Sheriffs : pic de joueurs simultanés relevé",
+   "l": "[PLUS DAYS] Murderers VS Sheriffs : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-04.csv#L22"
   },
   "g.7219654364.heure_pic": {
    "v": "02:05",
    "d": "2 h 05",
-   "l": "[💀DUELS] Murderers VS Sheriffs : heure (Paris) du pic relevé",
+   "l": "[PLUS DAYS] Murderers VS Sheriffs : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-04.csv#L22"
   },
   "g.7219654364.moy": {
    "v": 36432,
    "d": "36 432",
-   "l": "[💀DUELS] Murderers VS Sheriffs : moyenne des joueurs simultanés sur la journée",
+   "l": "[PLUS DAYS] Murderers VS Sheriffs : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-04.csv#L22"
   },
   "g.7219654364.createur": {
    "v": "MVS Duels Community",
    "d": "MVS Duels Community",
-   "l": "[💀DUELS] Murderers VS Sheriffs : créateur",
+   "l": "[PLUS DAYS] Murderers VS Sheriffs : créateur",
    "src": "data/jours/2026-12-04.csv#L22"
   },
   "g.7219654364.genre": {
    "v": "Action",
    "d": "Action",
-   "l": "[💀DUELS] Murderers VS Sheriffs : genre",
+   "l": "[PLUS DAYS] Murderers VS Sheriffs : genre",
    "src": "data/jours/2026-12-04.csv#L22"
   },
   "g.7219654364.var_veille": {
    "v": 0.2295,
    "d": "+22,9 %",
-   "l": "[💀DUELS] Murderers VS Sheriffs : variation de la moyenne par rapport à la veille",
+   "l": "[PLUS DAYS] Murderers VS Sheriffs : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-04.csv#L22"
   },
   "g.7219654364.moy_veille": {
    "v": 29632,
    "d": "29 632",
-   "l": "[💀DUELS] Murderers VS Sheriffs : moyenne de la veille",
+   "l": "[PLUS DAYS] Murderers VS Sheriffs : moyenne de la veille",
    "src": "data/jours/2026-12-04.csv#L22"
   },
   "g.7219654364.var_7j": {
    "v": -0.1061,
    "d": "−10,6 %",
-   "l": "[💀DUELS] Murderers VS Sheriffs : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[PLUS DAYS] Murderers VS Sheriffs : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L22"
   },
   "g.7219654364.moy_7j": {
    "v": 40756,
    "d": "40 756",
-   "l": "[💀DUELS] Murderers VS Sheriffs : moyenne des 7 jours précédents",
+   "l": "[PLUS DAYS] Murderers VS Sheriffs : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L22"
   },
   "g.7219654364.visites_24h": {
    "v": 4614700,
    "d": "4,61 millions",
-   "l": "[💀DUELS] Murderers VS Sheriffs : visites gagnées en 24 h",
+   "l": "[PLUS DAYS] Murderers VS Sheriffs : visites gagnées en 24 h",
    "src": "data/jours/2026-12-04.csv#L22"
   },
   "g.7219654364.visites_total": {
    "v": 2176349257,
    "d": "2,18 milliards",
-   "l": "[💀DUELS] Murderers VS Sheriffs : visites cumulées depuis la création",
+   "l": "[PLUS DAYS] Murderers VS Sheriffs : visites cumulées depuis la création",
    "src": "data/jours/2026-12-04.csv#L22"
   },
   "g.7219654364.note": {
    "v": 0.8644,
    "d": "86,4 %",
-   "l": "[💀DUELS] Murderers VS Sheriffs : part de votes positifs",
+   "l": "[PLUS DAYS] Murderers VS Sheriffs : part de votes positifs",
    "src": "data/jours/2026-12-04.csv#L22"
   },
   "g.7219654364.rang_veille": {
    "v": 19,
    "d": "19e",
-   "l": "[💀DUELS] Murderers VS Sheriffs : rang la veille",
+   "l": "[PLUS DAYS] Murderers VS Sheriffs : rang la veille",
    "src": "data/jours/2026-12-04.csv#L22"
   },
   "g.7219654364.rang_moy": {
    "v": 33,
    "d": "33e",
-   "l": "[💀DUELS] Murderers VS Sheriffs : rang à la moyenne du jour",
+   "l": "[PLUS DAYS] Murderers VS Sheriffs : rang à la moyenne du jour",
    "src": "data/jours/2026-12-04.csv#L22"
   },
   "g.7219654364.releves": {
    "v": 24,
    "d": "24",
-   "l": "[💀DUELS] Murderers VS Sheriffs : relevés où le jeu a été mesuré",
+   "l": "[PLUS DAYS] Murderers VS Sheriffs : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-04.csv#L22"
   },
   "g.7219654364.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[💀DUELS] Murderers VS Sheriffs : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[PLUS DAYS] Murderers VS Sheriffs : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-04.csv#L22"
   },
   "g.3808081382.nom": {
@@ -5151,111 +5151,111 @@
    "src": "data/jours/2026-12-04.csv#L39"
   },
   "g.10629695169.nom": {
-   "v": "🏴‍☠️ Tap Simulator REBORN",
-   "d": "🏴‍☠️ Tap Simulator REBORN",
-   "l": "🏴‍☠️ Tap Simulator REBORN : nom",
+   "v": "[PLUS DAYS] Tap Simulator REBORN",
+   "d": "[PLUS DAYS] Tap Simulator REBORN",
+   "l": "[PLUS DAYS] Tap Simulator REBORN : nom",
    "src": "data/jours/2026-12-04.csv#L40"
   },
   "g.10629695169.rang": {
    "v": 39,
    "d": "39e",
-   "l": "🏴‍☠️ Tap Simulator REBORN : rang au pic du jour",
+   "l": "[PLUS DAYS] Tap Simulator REBORN : rang au pic du jour",
    "src": "data/jours/2026-12-04.csv#L40"
   },
   "g.10629695169.pic": {
    "v": 43102,
    "d": "43 102",
-   "l": "🏴‍☠️ Tap Simulator REBORN : pic de joueurs simultanés relevé",
+   "l": "[PLUS DAYS] Tap Simulator REBORN : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-04.csv#L40"
   },
   "g.10629695169.heure_pic": {
    "v": "06:05",
    "d": "6 h 05",
-   "l": "🏴‍☠️ Tap Simulator REBORN : heure (Paris) du pic relevé",
+   "l": "[PLUS DAYS] Tap Simulator REBORN : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-04.csv#L40"
   },
   "g.10629695169.moy": {
    "v": 37284,
    "d": "37 284",
-   "l": "🏴‍☠️ Tap Simulator REBORN : moyenne des joueurs simultanés sur la journée",
+   "l": "[PLUS DAYS] Tap Simulator REBORN : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-04.csv#L40"
   },
   "g.10629695169.createur": {
    "v": "Cursor Makers",
    "d": "Cursor Makers",
-   "l": "🏴‍☠️ Tap Simulator REBORN : créateur",
+   "l": "[PLUS DAYS] Tap Simulator REBORN : créateur",
    "src": "data/jours/2026-12-04.csv#L40"
   },
   "g.10629695169.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "🏴‍☠️ Tap Simulator REBORN : genre",
+   "l": "[PLUS DAYS] Tap Simulator REBORN : genre",
    "src": "data/jours/2026-12-04.csv#L40"
   },
   "g.10629695169.var_veille": {
    "v": -0.0661,
    "d": "−6,6 %",
-   "l": "🏴‍☠️ Tap Simulator REBORN : variation de la moyenne par rapport à la veille",
+   "l": "[PLUS DAYS] Tap Simulator REBORN : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-04.csv#L40"
   },
   "g.10629695169.moy_veille": {
    "v": 39921,
    "d": "39 921",
-   "l": "🏴‍☠️ Tap Simulator REBORN : moyenne de la veille",
+   "l": "[PLUS DAYS] Tap Simulator REBORN : moyenne de la veille",
    "src": "data/jours/2026-12-04.csv#L40"
   },
   "g.10629695169.var_7j": {
    "v": -0.0142,
    "d": "−1,4 %",
-   "l": "🏴‍☠️ Tap Simulator REBORN : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[PLUS DAYS] Tap Simulator REBORN : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L40"
   },
   "g.10629695169.moy_7j": {
    "v": 37821,
    "d": "37 821",
-   "l": "🏴‍☠️ Tap Simulator REBORN : moyenne des 7 jours précédents",
+   "l": "[PLUS DAYS] Tap Simulator REBORN : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L40"
   },
   "g.10629695169.visites_24h": {
    "v": 1140097,
    "d": "1,14 million",
-   "l": "🏴‍☠️ Tap Simulator REBORN : visites gagnées en 24 h",
+   "l": "[PLUS DAYS] Tap Simulator REBORN : visites gagnées en 24 h",
    "src": "data/jours/2026-12-04.csv#L40"
   },
   "g.10629695169.visites_total": {
    "v": 79065872,
    "d": "79,07 millions",
-   "l": "🏴‍☠️ Tap Simulator REBORN : visites cumulées depuis la création",
+   "l": "[PLUS DAYS] Tap Simulator REBORN : visites cumulées depuis la création",
    "src": "data/jours/2026-12-04.csv#L40"
   },
   "g.10629695169.note": {
    "v": 0.933,
    "d": "93,3 %",
-   "l": "🏴‍☠️ Tap Simulator REBORN : part de votes positifs",
+   "l": "[PLUS DAYS] Tap Simulator REBORN : part de votes positifs",
    "src": "data/jours/2026-12-04.csv#L40"
   },
   "g.10629695169.rang_veille": {
    "v": 27,
    "d": "27e",
-   "l": "🏴‍☠️ Tap Simulator REBORN : rang la veille",
+   "l": "[PLUS DAYS] Tap Simulator REBORN : rang la veille",
    "src": "data/jours/2026-12-04.csv#L40"
   },
   "g.10629695169.rang_moy": {
    "v": 31,
    "d": "31e",
-   "l": "🏴‍☠️ Tap Simulator REBORN : rang à la moyenne du jour",
+   "l": "[PLUS DAYS] Tap Simulator REBORN : rang à la moyenne du jour",
    "src": "data/jours/2026-12-04.csv#L40"
   },
   "g.10629695169.releves": {
    "v": 24,
    "d": "24",
-   "l": "🏴‍☠️ Tap Simulator REBORN : relevés où le jeu a été mesuré",
+   "l": "[PLUS DAYS] Tap Simulator REBORN : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-04.csv#L40"
   },
   "g.10629695169.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "🏴‍☠️ Tap Simulator REBORN : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[PLUS DAYS] Tap Simulator REBORN : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-04.csv#L40"
   },
   "g.2668101271.nom": {
@@ -6843,111 +6843,111 @@
    "src": "data/jours/2026-12-04.csv#L55"
   },
   "g.1176784616.nom": {
-   "v": "Tower Defense Simulator",
-   "d": "Tower Defense Simulator",
-   "l": "Tower Defense Simulator : nom",
+   "v": "[PLUS DAYS] Tower Defense Simulator",
+   "d": "[PLUS DAYS] Tower Defense Simulator",
+   "l": "[PLUS DAYS] Tower Defense Simulator : nom",
    "src": "data/jours/2026-12-04.csv#L56"
   },
   "g.1176784616.rang": {
    "v": 55,
    "d": "55e",
-   "l": "Tower Defense Simulator : rang au pic du jour",
+   "l": "[PLUS DAYS] Tower Defense Simulator : rang au pic du jour",
    "src": "data/jours/2026-12-04.csv#L56"
   },
   "g.1176784616.pic": {
    "v": 31713,
    "d": "31 713",
-   "l": "Tower Defense Simulator : pic de joueurs simultanés relevé",
+   "l": "[PLUS DAYS] Tower Defense Simulator : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-04.csv#L56"
   },
   "g.1176784616.heure_pic": {
    "v": "18:06",
    "d": "18 h 06",
-   "l": "Tower Defense Simulator : heure (Paris) du pic relevé",
+   "l": "[PLUS DAYS] Tower Defense Simulator : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-04.csv#L56"
   },
   "g.1176784616.moy": {
    "v": 16480,
    "d": "16 480",
-   "l": "Tower Defense Simulator : moyenne des joueurs simultanés sur la journée",
+   "l": "[PLUS DAYS] Tower Defense Simulator : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-04.csv#L56"
   },
   "g.1176784616.createur": {
    "v": "Paradoxum Games",
    "d": "Paradoxum Games",
-   "l": "Tower Defense Simulator : créateur",
+   "l": "[PLUS DAYS] Tower Defense Simulator : créateur",
    "src": "data/jours/2026-12-04.csv#L56"
   },
   "g.1176784616.genre": {
    "v": "Strategy",
    "d": "Stratégie",
-   "l": "Tower Defense Simulator : genre",
+   "l": "[PLUS DAYS] Tower Defense Simulator : genre",
    "src": "data/jours/2026-12-04.csv#L56"
   },
   "g.1176784616.var_veille": {
    "v": 0.2603,
    "d": "+26,0 %",
-   "l": "Tower Defense Simulator : variation de la moyenne par rapport à la veille",
+   "l": "[PLUS DAYS] Tower Defense Simulator : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-04.csv#L56"
   },
   "g.1176784616.moy_veille": {
    "v": 13076,
    "d": "13 076",
-   "l": "Tower Defense Simulator : moyenne de la veille",
+   "l": "[PLUS DAYS] Tower Defense Simulator : moyenne de la veille",
    "src": "data/jours/2026-12-04.csv#L56"
   },
   "g.1176784616.var_7j": {
    "v": -0.2304,
    "d": "−23,0 %",
-   "l": "Tower Defense Simulator : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[PLUS DAYS] Tower Defense Simulator : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L56"
   },
   "g.1176784616.moy_7j": {
    "v": 21414,
    "d": "21 414",
-   "l": "Tower Defense Simulator : moyenne des 7 jours précédents",
+   "l": "[PLUS DAYS] Tower Defense Simulator : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L56"
   },
   "g.1176784616.visites_24h": {
    "v": 1830674,
    "d": "1,83 million",
-   "l": "Tower Defense Simulator : visites gagnées en 24 h",
+   "l": "[PLUS DAYS] Tower Defense Simulator : visites gagnées en 24 h",
    "src": "data/jours/2026-12-04.csv#L56"
   },
   "g.1176784616.visites_total": {
    "v": 5115667923,
    "d": "5,12 milliards",
-   "l": "Tower Defense Simulator : visites cumulées depuis la création",
+   "l": "[PLUS DAYS] Tower Defense Simulator : visites cumulées depuis la création",
    "src": "data/jours/2026-12-04.csv#L56"
   },
   "g.1176784616.note": {
    "v": 0.9411,
    "d": "94,1 %",
-   "l": "Tower Defense Simulator : part de votes positifs",
+   "l": "[PLUS DAYS] Tower Defense Simulator : part de votes positifs",
    "src": "data/jours/2026-12-04.csv#L56"
   },
   "g.1176784616.rang_veille": {
    "v": 102,
    "d": "102e",
-   "l": "Tower Defense Simulator : rang la veille",
+   "l": "[PLUS DAYS] Tower Defense Simulator : rang la veille",
    "src": "data/jours/2026-12-04.csv#L56"
   },
   "g.1176784616.rang_moy": {
    "v": 72,
    "d": "72e",
-   "l": "Tower Defense Simulator : rang à la moyenne du jour",
+   "l": "[PLUS DAYS] Tower Defense Simulator : rang à la moyenne du jour",
    "src": "data/jours/2026-12-04.csv#L56"
   },
   "g.1176784616.releves": {
    "v": 24,
    "d": "24",
-   "l": "Tower Defense Simulator : relevés où le jeu a été mesuré",
+   "l": "[PLUS DAYS] Tower Defense Simulator : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-04.csv#L56"
   },
   "g.1176784616.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "Tower Defense Simulator : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[PLUS DAYS] Tower Defense Simulator : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-04.csv#L56"
   },
   "g.1202096104.nom": {
