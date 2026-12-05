@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-04",
- "genere": "2026-12-05T16:09:53Z",
+ "genere": "2026-12-05T17:10:06Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -183,8 +183,8 @@
    "src": "data/jours/2026-12-04.csv#L2"
   },
   "top.2.nom": {
-   "v": "[DAY 5 🎁] Adopt Me!",
-   "d": "[DAY 5 🎁] Adopt Me!",
+   "v": "[3X NOW!🎉] Adopt Me!",
+   "d": "[3X NOW!🎉] Adopt Me!",
    "l": "N° 2 du jour : nom",
    "src": "data/jours/2026-12-04.csv#L3"
   },
@@ -1251,111 +1251,111 @@
    "src": "data/jours/2026-12-04.csv#L2"
   },
   "g.383310974.nom": {
-   "v": "[DAY 5 🎁] Adopt Me!",
-   "d": "[DAY 5 🎁] Adopt Me!",
-   "l": "[DAY 5 🎁] Adopt Me! : nom",
+   "v": "[3X NOW!🎉] Adopt Me!",
+   "d": "[3X NOW!🎉] Adopt Me!",
+   "l": "[3X NOW!🎉] Adopt Me! : nom",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.rang": {
    "v": 2,
    "d": "2e",
-   "l": "[DAY 5 🎁] Adopt Me! : rang au pic du jour",
+   "l": "[3X NOW!🎉] Adopt Me! : rang au pic du jour",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.pic": {
    "v": 810417,
    "d": "810 417",
-   "l": "[DAY 5 🎁] Adopt Me! : pic de joueurs simultanés relevé",
+   "l": "[3X NOW!🎉] Adopt Me! : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.heure_pic": {
    "v": "22:07",
    "d": "22 h 07",
-   "l": "[DAY 5 🎁] Adopt Me! : heure (Paris) du pic relevé",
+   "l": "[3X NOW!🎉] Adopt Me! : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.moy": {
    "v": 711665,
    "d": "711 665",
-   "l": "[DAY 5 🎁] Adopt Me! : moyenne des joueurs simultanés sur la journée",
+   "l": "[3X NOW!🎉] Adopt Me! : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.createur": {
    "v": "Uplift Games",
    "d": "Uplift Games",
-   "l": "[DAY 5 🎁] Adopt Me! : créateur",
+   "l": "[3X NOW!🎉] Adopt Me! : créateur",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.genre": {
    "v": "Roleplay & Avatar Sim",
    "d": "Jeu de rôle et avatar",
-   "l": "[DAY 5 🎁] Adopt Me! : genre",
+   "l": "[3X NOW!🎉] Adopt Me! : genre",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.var_veille": {
    "v": 0.2125,
    "d": "+21,2 %",
-   "l": "[DAY 5 🎁] Adopt Me! : variation de la moyenne par rapport à la veille",
+   "l": "[3X NOW!🎉] Adopt Me! : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.moy_veille": {
    "v": 586957,
    "d": "586 957",
-   "l": "[DAY 5 🎁] Adopt Me! : moyenne de la veille",
+   "l": "[3X NOW!🎉] Adopt Me! : moyenne de la veille",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.var_7j": {
    "v": 0.5413,
    "d": "+54,1 %",
-   "l": "[DAY 5 🎁] Adopt Me! : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[3X NOW!🎉] Adopt Me! : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.moy_7j": {
    "v": 461724,
    "d": "461 724",
-   "l": "[DAY 5 🎁] Adopt Me! : moyenne des 7 jours précédents",
+   "l": "[3X NOW!🎉] Adopt Me! : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.visites_24h": {
    "v": 17163001,
    "d": "17,16 millions",
-   "l": "[DAY 5 🎁] Adopt Me! : visites gagnées en 24 h",
+   "l": "[3X NOW!🎉] Adopt Me! : visites gagnées en 24 h",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.visites_total": {
    "v": 45616273951,
    "d": "45,62 milliards",
-   "l": "[DAY 5 🎁] Adopt Me! : visites cumulées depuis la création",
+   "l": "[3X NOW!🎉] Adopt Me! : visites cumulées depuis la création",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.note": {
    "v": 0.8644,
    "d": "86,4 %",
-   "l": "[DAY 5 🎁] Adopt Me! : part de votes positifs",
+   "l": "[3X NOW!🎉] Adopt Me! : part de votes positifs",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.rang_veille": {
    "v": 2,
    "d": "2e",
-   "l": "[DAY 5 🎁] Adopt Me! : rang la veille",
+   "l": "[3X NOW!🎉] Adopt Me! : rang la veille",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.rang_moy": {
    "v": 1,
    "d": "1er",
-   "l": "[DAY 5 🎁] Adopt Me! : rang à la moyenne du jour",
+   "l": "[3X NOW!🎉] Adopt Me! : rang à la moyenne du jour",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.releves": {
    "v": 24,
    "d": "24",
-   "l": "[DAY 5 🎁] Adopt Me! : relevés où le jeu a été mesuré",
+   "l": "[3X NOW!🎉] Adopt Me! : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[DAY 5 🎁] Adopt Me! : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[3X NOW!🎉] Adopt Me! : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.1686885941.nom": {
@@ -2535,111 +2535,111 @@
    "src": "data/jours/2026-12-04.csv#L14"
   },
   "g.5750914919.nom": {
-   "v": "Fisch ❄️ [SOON]",
-   "d": "Fisch ❄️ [SOON]",
-   "l": "Fisch ❄️ [SOON] : nom",
+   "v": "Fisch ❄️ [NOW]",
+   "d": "Fisch ❄️ [NOW]",
+   "l": "Fisch ❄️ [NOW] : nom",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.rang": {
    "v": 14,
    "d": "14e",
-   "l": "Fisch ❄️ [SOON] : rang au pic du jour",
+   "l": "Fisch ❄️ [NOW] : rang au pic du jour",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.pic": {
    "v": 93816,
    "d": "93 816",
-   "l": "Fisch ❄️ [SOON] : pic de joueurs simultanés relevé",
+   "l": "Fisch ❄️ [NOW] : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.heure_pic": {
    "v": "15:06",
    "d": "15 h 06",
-   "l": "Fisch ❄️ [SOON] : heure (Paris) du pic relevé",
+   "l": "Fisch ❄️ [NOW] : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.moy": {
    "v": 72512,
    "d": "72 512",
-   "l": "Fisch ❄️ [SOON] : moyenne des joueurs simultanés sur la journée",
+   "l": "Fisch ❄️ [NOW] : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.createur": {
    "v": "Fisching",
    "d": "Fisching",
-   "l": "Fisch ❄️ [SOON] : créateur",
+   "l": "Fisch ❄️ [NOW] : créateur",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "Fisch ❄️ [SOON] : genre",
+   "l": "Fisch ❄️ [NOW] : genre",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.var_veille": {
    "v": 0.1075,
    "d": "+10,8 %",
-   "l": "Fisch ❄️ [SOON] : variation de la moyenne par rapport à la veille",
+   "l": "Fisch ❄️ [NOW] : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.moy_veille": {
    "v": 65475,
    "d": "65 475",
-   "l": "Fisch ❄️ [SOON] : moyenne de la veille",
+   "l": "Fisch ❄️ [NOW] : moyenne de la veille",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.var_7j": {
    "v": -0.0785,
    "d": "−7,8 %",
-   "l": "Fisch ❄️ [SOON] : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "Fisch ❄️ [NOW] : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.moy_7j": {
    "v": 78690,
    "d": "78 690",
-   "l": "Fisch ❄️ [SOON] : moyenne des 7 jours précédents",
+   "l": "Fisch ❄️ [NOW] : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.visites_24h": {
    "v": 4387305,
    "d": "4,39 millions",
-   "l": "Fisch ❄️ [SOON] : visites gagnées en 24 h",
+   "l": "Fisch ❄️ [NOW] : visites gagnées en 24 h",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.visites_total": {
    "v": 5209855555,
    "d": "5,21 milliards",
-   "l": "Fisch ❄️ [SOON] : visites cumulées depuis la création",
+   "l": "Fisch ❄️ [NOW] : visites cumulées depuis la création",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.note": {
    "v": 0.9089,
    "d": "90,9 %",
-   "l": "Fisch ❄️ [SOON] : part de votes positifs",
+   "l": "Fisch ❄️ [NOW] : part de votes positifs",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.rang_veille": {
    "v": 15,
    "d": "15e",
-   "l": "Fisch ❄️ [SOON] : rang la veille",
+   "l": "Fisch ❄️ [NOW] : rang la veille",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.rang_moy": {
    "v": 15,
    "d": "15e",
-   "l": "Fisch ❄️ [SOON] : rang à la moyenne du jour",
+   "l": "Fisch ❄️ [NOW] : rang à la moyenne du jour",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.releves": {
    "v": 24,
    "d": "24",
-   "l": "Fisch ❄️ [SOON] : relevés où le jeu a été mesuré",
+   "l": "Fisch ❄️ [NOW] : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "Fisch ❄️ [SOON] : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "Fisch ❄️ [NOW] : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.7709344486.nom": {
@@ -2859,111 +2859,111 @@
    "src": "data/jours/2026-12-04.csv#L17"
   },
   "g.6701277882.nom": {
-   "v": "[🎂UPD] Fish It! 🐟",
-   "d": "[🎂UPD] Fish It! 🐟",
-   "l": "[🎂UPD] Fish It! 🐟 : nom",
+   "v": "[12 HRS] Fish It! 🐟",
+   "d": "[12 HRS] Fish It! 🐟",
+   "l": "[12 HRS] Fish It! 🐟 : nom",
    "src": "data/jours/2026-12-04.csv#L18"
   },
   "g.6701277882.rang": {
    "v": 17,
    "d": "17e",
-   "l": "[🎂UPD] Fish It! 🐟 : rang au pic du jour",
+   "l": "[12 HRS] Fish It! 🐟 : rang au pic du jour",
    "src": "data/jours/2026-12-04.csv#L18"
   },
   "g.6701277882.pic": {
    "v": 76544,
    "d": "76 544",
-   "l": "[🎂UPD] Fish It! 🐟 : pic de joueurs simultanés relevé",
+   "l": "[12 HRS] Fish It! 🐟 : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-04.csv#L18"
   },
   "g.6701277882.heure_pic": {
    "v": "18:06",
    "d": "18 h 06",
-   "l": "[🎂UPD] Fish It! 🐟 : heure (Paris) du pic relevé",
+   "l": "[12 HRS] Fish It! 🐟 : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-04.csv#L18"
   },
   "g.6701277882.moy": {
    "v": 73758,
    "d": "73 758",
-   "l": "[🎂UPD] Fish It! 🐟 : moyenne des joueurs simultanés sur la journée",
+   "l": "[12 HRS] Fish It! 🐟 : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-04.csv#L18"
   },
   "g.6701277882.createur": {
    "v": "Fish Atelier",
    "d": "Fish Atelier",
-   "l": "[🎂UPD] Fish It! 🐟 : créateur",
+   "l": "[12 HRS] Fish It! 🐟 : créateur",
    "src": "data/jours/2026-12-04.csv#L18"
   },
   "g.6701277882.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[🎂UPD] Fish It! 🐟 : genre",
+   "l": "[12 HRS] Fish It! 🐟 : genre",
    "src": "data/jours/2026-12-04.csv#L18"
   },
   "g.6701277882.var_veille": {
    "v": -0.0532,
    "d": "−5,3 %",
-   "l": "[🎂UPD] Fish It! 🐟 : variation de la moyenne par rapport à la veille",
+   "l": "[12 HRS] Fish It! 🐟 : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-04.csv#L18"
   },
   "g.6701277882.moy_veille": {
    "v": 77898,
    "d": "77 898",
-   "l": "[🎂UPD] Fish It! 🐟 : moyenne de la veille",
+   "l": "[12 HRS] Fish It! 🐟 : moyenne de la veille",
    "src": "data/jours/2026-12-04.csv#L18"
   },
   "g.6701277882.var_7j": {
    "v": 0.0008,
    "d": "+0,1 %",
-   "l": "[🎂UPD] Fish It! 🐟 : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[12 HRS] Fish It! 🐟 : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L18"
   },
   "g.6701277882.moy_7j": {
    "v": 73700,
    "d": "73 700",
-   "l": "[🎂UPD] Fish It! 🐟 : moyenne des 7 jours précédents",
+   "l": "[12 HRS] Fish It! 🐟 : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L18"
   },
   "g.6701277882.visites_24h": {
    "v": 1373664,
    "d": "1,37 million",
-   "l": "[🎂UPD] Fish It! 🐟 : visites gagnées en 24 h",
+   "l": "[12 HRS] Fish It! 🐟 : visites gagnées en 24 h",
    "src": "data/jours/2026-12-04.csv#L18"
   },
   "g.6701277882.visites_total": {
    "v": 4851863027,
    "d": "4,85 milliards",
-   "l": "[🎂UPD] Fish It! 🐟 : visites cumulées depuis la création",
+   "l": "[12 HRS] Fish It! 🐟 : visites cumulées depuis la création",
    "src": "data/jours/2026-12-04.csv#L18"
   },
   "g.6701277882.note": {
    "v": 0.8284,
    "d": "82,8 %",
-   "l": "[🎂UPD] Fish It! 🐟 : part de votes positifs",
+   "l": "[12 HRS] Fish It! 🐟 : part de votes positifs",
    "src": "data/jours/2026-12-04.csv#L18"
   },
   "g.6701277882.rang_veille": {
    "v": 14,
    "d": "14e",
-   "l": "[🎂UPD] Fish It! 🐟 : rang la veille",
+   "l": "[12 HRS] Fish It! 🐟 : rang la veille",
    "src": "data/jours/2026-12-04.csv#L18"
   },
   "g.6701277882.rang_moy": {
    "v": 14,
    "d": "14e",
-   "l": "[🎂UPD] Fish It! 🐟 : rang à la moyenne du jour",
+   "l": "[12 HRS] Fish It! 🐟 : rang à la moyenne du jour",
    "src": "data/jours/2026-12-04.csv#L18"
   },
   "g.6701277882.releves": {
    "v": 24,
    "d": "24",
-   "l": "[🎂UPD] Fish It! 🐟 : relevés où le jeu a été mesuré",
+   "l": "[12 HRS] Fish It! 🐟 : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-04.csv#L18"
   },
   "g.6701277882.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[🎂UPD] Fish It! 🐟 : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[12 HRS] Fish It! 🐟 : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-04.csv#L18"
   },
   "g.10777355901.nom": {
@@ -4425,111 +4425,111 @@
    "src": "data/jours/2026-12-04.csv#L32"
   },
   "g.10770526777.nom": {
-   "v": "100 Miles Down the River",
-   "d": "100 Miles Down the River",
-   "l": "100 Miles Down the River : nom",
+   "v": "[🎄] 100 Miles Down the River",
+   "d": "[🎄] 100 Miles Down the River",
+   "l": "[🎄] 100 Miles Down the River : nom",
    "src": "data/jours/2026-12-04.csv#L33"
   },
   "g.10770526777.rang": {
    "v": 32,
    "d": "32e",
-   "l": "100 Miles Down the River : rang au pic du jour",
+   "l": "[🎄] 100 Miles Down the River : rang au pic du jour",
    "src": "data/jours/2026-12-04.csv#L33"
   },
   "g.10770526777.pic": {
    "v": 52995,
    "d": "52 995",
-   "l": "100 Miles Down the River : pic de joueurs simultanés relevé",
+   "l": "[🎄] 100 Miles Down the River : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-04.csv#L33"
   },
   "g.10770526777.heure_pic": {
    "v": "17:06",
    "d": "17 h 06",
-   "l": "100 Miles Down the River : heure (Paris) du pic relevé",
+   "l": "[🎄] 100 Miles Down the River : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-04.csv#L33"
   },
   "g.10770526777.moy": {
    "v": 36061,
    "d": "36 061",
-   "l": "100 Miles Down the River : moyenne des joueurs simultanés sur la journée",
+   "l": "[🎄] 100 Miles Down the River : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-04.csv#L33"
   },
   "g.10770526777.createur": {
    "v": "goin with the flow",
    "d": "goin with the flow",
-   "l": "100 Miles Down the River : créateur",
+   "l": "[🎄] 100 Miles Down the River : créateur",
    "src": "data/jours/2026-12-04.csv#L33"
   },
   "g.10770526777.genre": {
    "v": "Survival",
    "d": "Survie",
-   "l": "100 Miles Down the River : genre",
+   "l": "[🎄] 100 Miles Down the River : genre",
    "src": "data/jours/2026-12-04.csv#L33"
   },
   "g.10770526777.var_veille": {
    "v": 0.1128,
    "d": "+11,3 %",
-   "l": "100 Miles Down the River : variation de la moyenne par rapport à la veille",
+   "l": "[🎄] 100 Miles Down the River : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-04.csv#L33"
   },
   "g.10770526777.moy_veille": {
    "v": 32405,
    "d": "32 405",
-   "l": "100 Miles Down the River : moyenne de la veille",
+   "l": "[🎄] 100 Miles Down the River : moyenne de la veille",
    "src": "data/jours/2026-12-04.csv#L33"
   },
   "g.10770526777.var_7j": {
    "v": -0.2542,
    "d": "−25,4 %",
-   "l": "100 Miles Down the River : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[🎄] 100 Miles Down the River : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L33"
   },
   "g.10770526777.moy_7j": {
    "v": 48351,
    "d": "48 351",
-   "l": "100 Miles Down the River : moyenne des 7 jours précédents",
+   "l": "[🎄] 100 Miles Down the River : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L33"
   },
   "g.10770526777.visites_24h": {
    "v": 3029273,
    "d": "3,03 millions",
-   "l": "100 Miles Down the River : visites gagnées en 24 h",
+   "l": "[🎄] 100 Miles Down the River : visites gagnées en 24 h",
    "src": "data/jours/2026-12-04.csv#L33"
   },
   "g.10770526777.visites_total": {
    "v": 53185680,
    "d": "53,19 millions",
-   "l": "100 Miles Down the River : visites cumulées depuis la création",
+   "l": "[🎄] 100 Miles Down the River : visites cumulées depuis la création",
    "src": "data/jours/2026-12-04.csv#L33"
   },
   "g.10770526777.note": {
    "v": 0.9557,
    "d": "95,6 %",
-   "l": "100 Miles Down the River : part de votes positifs",
+   "l": "[🎄] 100 Miles Down the River : part de votes positifs",
    "src": "data/jours/2026-12-04.csv#L33"
   },
   "g.10770526777.rang_veille": {
    "v": 32,
    "d": "32e",
-   "l": "100 Miles Down the River : rang la veille",
+   "l": "[🎄] 100 Miles Down the River : rang la veille",
    "src": "data/jours/2026-12-04.csv#L33"
   },
   "g.10770526777.rang_moy": {
    "v": 34,
    "d": "34e",
-   "l": "100 Miles Down the River : rang à la moyenne du jour",
+   "l": "[🎄] 100 Miles Down the River : rang à la moyenne du jour",
    "src": "data/jours/2026-12-04.csv#L33"
   },
   "g.10770526777.releves": {
    "v": 24,
    "d": "24",
-   "l": "100 Miles Down the River : relevés où le jeu a été mesuré",
+   "l": "[🎄] 100 Miles Down the River : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-04.csv#L33"
   },
   "g.10770526777.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "100 Miles Down the River : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[🎄] 100 Miles Down the River : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-04.csv#L33"
   },
   "g.6331902150.nom": {
@@ -4641,111 +4641,111 @@
    "src": "data/jours/2026-12-04.csv#L34"
   },
   "g.10777305926.nom": {
-   "v": "untitled monkey game",
-   "d": "untitled monkey game",
-   "l": "untitled monkey game : nom",
+   "v": "[KEIS] untitled monkey game",
+   "d": "[KEIS] untitled monkey game",
+   "l": "[KEIS] untitled monkey game : nom",
    "src": "data/jours/2026-12-04.csv#L35"
   },
   "g.10777305926.rang": {
    "v": 34,
    "d": "34e",
-   "l": "untitled monkey game : rang au pic du jour",
+   "l": "[KEIS] untitled monkey game : rang au pic du jour",
    "src": "data/jours/2026-12-04.csv#L35"
   },
   "g.10777305926.pic": {
    "v": 49477,
    "d": "49 477",
-   "l": "untitled monkey game : pic de joueurs simultanés relevé",
+   "l": "[KEIS] untitled monkey game : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-04.csv#L35"
   },
   "g.10777305926.heure_pic": {
    "v": "20:55",
    "d": "20 h 55",
-   "l": "untitled monkey game : heure (Paris) du pic relevé",
+   "l": "[KEIS] untitled monkey game : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-04.csv#L35"
   },
   "g.10777305926.moy": {
    "v": 38271,
    "d": "38 271",
-   "l": "untitled monkey game : moyenne des joueurs simultanés sur la journée",
+   "l": "[KEIS] untitled monkey game : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-04.csv#L35"
   },
   "g.10777305926.createur": {
    "v": "The Real Verity",
    "d": "The Real Verity",
-   "l": "untitled monkey game : créateur",
+   "l": "[KEIS] untitled monkey game : créateur",
    "src": "data/jours/2026-12-04.csv#L35"
   },
   "g.10777305926.genre": {
    "v": "Survival",
    "d": "Survie",
-   "l": "untitled monkey game : genre",
+   "l": "[KEIS] untitled monkey game : genre",
    "src": "data/jours/2026-12-04.csv#L35"
   },
   "g.10777305926.var_veille": {
    "v": 0.1363,
    "d": "+13,6 %",
-   "l": "untitled monkey game : variation de la moyenne par rapport à la veille",
+   "l": "[KEIS] untitled monkey game : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-04.csv#L35"
   },
   "g.10777305926.moy_veille": {
    "v": 33679,
    "d": "33 679",
-   "l": "untitled monkey game : moyenne de la veille",
+   "l": "[KEIS] untitled monkey game : moyenne de la veille",
    "src": "data/jours/2026-12-04.csv#L35"
   },
   "g.10777305926.var_7j": {
    "v": 0.0397,
    "d": "+4,0 %",
-   "l": "untitled monkey game : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[KEIS] untitled monkey game : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L35"
   },
   "g.10777305926.moy_7j": {
    "v": 36811,
    "d": "36 811",
-   "l": "untitled monkey game : moyenne des 7 jours précédents",
+   "l": "[KEIS] untitled monkey game : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L35"
   },
   "g.10777305926.visites_24h": {
    "v": 5273501,
    "d": "5,27 millions",
-   "l": "untitled monkey game : visites gagnées en 24 h",
+   "l": "[KEIS] untitled monkey game : visites gagnées en 24 h",
    "src": "data/jours/2026-12-04.csv#L35"
   },
   "g.10777305926.visites_total": {
    "v": 40875080,
    "d": "40,88 millions",
-   "l": "untitled monkey game : visites cumulées depuis la création",
+   "l": "[KEIS] untitled monkey game : visites cumulées depuis la création",
    "src": "data/jours/2026-12-04.csv#L35"
   },
   "g.10777305926.note": {
    "v": 0.8173,
    "d": "81,7 %",
-   "l": "untitled monkey game : part de votes positifs",
+   "l": "[KEIS] untitled monkey game : part de votes positifs",
    "src": "data/jours/2026-12-04.csv#L35"
   },
   "g.10777305926.rang_veille": {
    "v": 34,
    "d": "34e",
-   "l": "untitled monkey game : rang la veille",
+   "l": "[KEIS] untitled monkey game : rang la veille",
    "src": "data/jours/2026-12-04.csv#L35"
   },
   "g.10777305926.rang_moy": {
    "v": 30,
    "d": "30e",
-   "l": "untitled monkey game : rang à la moyenne du jour",
+   "l": "[KEIS] untitled monkey game : rang à la moyenne du jour",
    "src": "data/jours/2026-12-04.csv#L35"
   },
   "g.10777305926.releves": {
    "v": 24,
    "d": "24",
-   "l": "untitled monkey game : relevés où le jeu a été mesuré",
+   "l": "[KEIS] untitled monkey game : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-04.csv#L35"
   },
   "g.10777305926.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "untitled monkey game : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[KEIS] untitled monkey game : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-04.csv#L35"
   },
   "g.10770730129.nom": {
@@ -4935,111 +4935,111 @@
    "src": "data/jours/2026-12-04.csv#L37"
   },
   "g.10777337522.nom": {
-   "v": "Crash Engine",
-   "d": "Crash Engine",
-   "l": "Crash Engine : nom",
+   "v": "[🌎] Crash Engine",
+   "d": "[🌎] Crash Engine",
+   "l": "[🌎] Crash Engine : nom",
    "src": "data/jours/2026-12-04.csv#L38"
   },
   "g.10777337522.rang": {
    "v": 37,
    "d": "37e",
-   "l": "Crash Engine : rang au pic du jour",
+   "l": "[🌎] Crash Engine : rang au pic du jour",
    "src": "data/jours/2026-12-04.csv#L38"
   },
   "g.10777337522.pic": {
    "v": 46752,
    "d": "46 752",
-   "l": "Crash Engine : pic de joueurs simultanés relevé",
+   "l": "[🌎] Crash Engine : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-04.csv#L38"
   },
   "g.10777337522.heure_pic": {
    "v": "17:06",
    "d": "17 h 06",
-   "l": "Crash Engine : heure (Paris) du pic relevé",
+   "l": "[🌎] Crash Engine : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-04.csv#L38"
   },
   "g.10777337522.moy": {
    "v": 30536,
    "d": "30 536",
-   "l": "Crash Engine : moyenne des joueurs simultanés sur la journée",
+   "l": "[🌎] Crash Engine : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-04.csv#L38"
   },
   "g.10777337522.createur": {
    "v": "Softbody Games",
    "d": "Softbody Games",
-   "l": "Crash Engine : créateur",
+   "l": "[🌎] Crash Engine : créateur",
    "src": "data/jours/2026-12-04.csv#L38"
   },
   "g.10777337522.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "Crash Engine : genre",
+   "l": "[🌎] Crash Engine : genre",
    "src": "data/jours/2026-12-04.csv#L38"
   },
   "g.10777337522.var_veille": {
    "v": 0.0427,
    "d": "+4,3 %",
-   "l": "Crash Engine : variation de la moyenne par rapport à la veille",
+   "l": "[🌎] Crash Engine : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-04.csv#L38"
   },
   "g.10777337522.moy_veille": {
    "v": 29286,
    "d": "29 286",
-   "l": "Crash Engine : moyenne de la veille",
+   "l": "[🌎] Crash Engine : moyenne de la veille",
    "src": "data/jours/2026-12-04.csv#L38"
   },
   "g.10777337522.var_7j": {
    "v": -0.1957,
    "d": "−19,6 %",
-   "l": "Crash Engine : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[🌎] Crash Engine : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L38"
   },
   "g.10777337522.moy_7j": {
    "v": 37965,
    "d": "37 965",
-   "l": "Crash Engine : moyenne des 7 jours précédents",
+   "l": "[🌎] Crash Engine : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L38"
   },
   "g.10777337522.visites_24h": {
    "v": 3567202,
    "d": "3,57 millions",
-   "l": "Crash Engine : visites gagnées en 24 h",
+   "l": "[🌎] Crash Engine : visites gagnées en 24 h",
    "src": "data/jours/2026-12-04.csv#L38"
   },
   "g.10777337522.visites_total": {
    "v": 30909573,
    "d": "30,91 millions",
-   "l": "Crash Engine : visites cumulées depuis la création",
+   "l": "[🌎] Crash Engine : visites cumulées depuis la création",
    "src": "data/jours/2026-12-04.csv#L38"
   },
   "g.10777337522.note": {
    "v": 0.8484,
    "d": "84,8 %",
-   "l": "Crash Engine : part de votes positifs",
+   "l": "[🌎] Crash Engine : part de votes positifs",
    "src": "data/jours/2026-12-04.csv#L38"
   },
   "g.10777337522.rang_veille": {
    "v": 36,
    "d": "36e",
-   "l": "Crash Engine : rang la veille",
+   "l": "[🌎] Crash Engine : rang la veille",
    "src": "data/jours/2026-12-04.csv#L38"
   },
   "g.10777337522.rang_moy": {
    "v": 38,
    "d": "38e",
-   "l": "Crash Engine : rang à la moyenne du jour",
+   "l": "[🌎] Crash Engine : rang à la moyenne du jour",
    "src": "data/jours/2026-12-04.csv#L38"
   },
   "g.10777337522.releves": {
    "v": 24,
    "d": "24",
-   "l": "Crash Engine : relevés où le jeu a été mesuré",
+   "l": "[🌎] Crash Engine : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-04.csv#L38"
   },
   "g.10777337522.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "Crash Engine : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[🌎] Crash Engine : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-04.csv#L38"
   },
   "g.7529591378.nom": {
@@ -6951,111 +6951,111 @@
    "src": "data/jours/2026-12-04.csv#L56"
   },
   "g.1202096104.nom": {
-   "v": "Driving Empire [✨NEW SSC LIMITED✨]",
-   "d": "Driving Empire [✨NEW SSC LIMITED✨]",
-   "l": "Driving Empire [✨NEW SSC LIMITED✨] : nom",
+   "v": "Driving Empire [🔎STAMP HUNT DAY2🔎]",
+   "d": "Driving Empire [🔎STAMP HUNT DAY2🔎]",
+   "l": "Driving Empire [🔎STAMP HUNT DAY2🔎] : nom",
    "src": "data/jours/2026-12-04.csv#L57"
   },
   "g.1202096104.rang": {
    "v": 56,
    "d": "56e",
-   "l": "Driving Empire [✨NEW SSC LIMITED✨] : rang au pic du jour",
+   "l": "Driving Empire [🔎STAMP HUNT DAY2🔎] : rang au pic du jour",
    "src": "data/jours/2026-12-04.csv#L57"
   },
   "g.1202096104.pic": {
    "v": 30925,
    "d": "30 925",
-   "l": "Driving Empire [✨NEW SSC LIMITED✨] : pic de joueurs simultanés relevé",
+   "l": "Driving Empire [🔎STAMP HUNT DAY2🔎] : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-04.csv#L57"
   },
   "g.1202096104.heure_pic": {
    "v": "20:55",
    "d": "20 h 55",
-   "l": "Driving Empire [✨NEW SSC LIMITED✨] : heure (Paris) du pic relevé",
+   "l": "Driving Empire [🔎STAMP HUNT DAY2🔎] : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-04.csv#L57"
   },
   "g.1202096104.moy": {
    "v": 24806,
    "d": "24 806",
-   "l": "Driving Empire [✨NEW SSC LIMITED✨] : moyenne des joueurs simultanés sur la journée",
+   "l": "Driving Empire [🔎STAMP HUNT DAY2🔎] : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-04.csv#L57"
   },
   "g.1202096104.createur": {
    "v": "Driving Empire by Voldex",
    "d": "Driving Empire by Voldex",
-   "l": "Driving Empire [✨NEW SSC LIMITED✨] : créateur",
+   "l": "Driving Empire [🔎STAMP HUNT DAY2🔎] : créateur",
    "src": "data/jours/2026-12-04.csv#L57"
   },
   "g.1202096104.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "Driving Empire [✨NEW SSC LIMITED✨] : genre",
+   "l": "Driving Empire [🔎STAMP HUNT DAY2🔎] : genre",
    "src": "data/jours/2026-12-04.csv#L57"
   },
   "g.1202096104.var_veille": {
    "v": 0.1964,
    "d": "+19,6 %",
-   "l": "Driving Empire [✨NEW SSC LIMITED✨] : variation de la moyenne par rapport à la veille",
+   "l": "Driving Empire [🔎STAMP HUNT DAY2🔎] : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-04.csv#L57"
   },
   "g.1202096104.moy_veille": {
    "v": 20733,
    "d": "20 733",
-   "l": "Driving Empire [✨NEW SSC LIMITED✨] : moyenne de la veille",
+   "l": "Driving Empire [🔎STAMP HUNT DAY2🔎] : moyenne de la veille",
    "src": "data/jours/2026-12-04.csv#L57"
   },
   "g.1202096104.var_7j": {
    "v": -0.1518,
    "d": "−15,2 %",
-   "l": "Driving Empire [✨NEW SSC LIMITED✨] : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "Driving Empire [🔎STAMP HUNT DAY2🔎] : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L57"
   },
   "g.1202096104.moy_7j": {
    "v": 29247,
    "d": "29 247",
-   "l": "Driving Empire [✨NEW SSC LIMITED✨] : moyenne des 7 jours précédents",
+   "l": "Driving Empire [🔎STAMP HUNT DAY2🔎] : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L57"
   },
   "g.1202096104.visites_24h": {
    "v": 2948300,
    "d": "2,95 millions",
-   "l": "Driving Empire [✨NEW SSC LIMITED✨] : visites gagnées en 24 h",
+   "l": "Driving Empire [🔎STAMP HUNT DAY2🔎] : visites gagnées en 24 h",
    "src": "data/jours/2026-12-04.csv#L57"
   },
   "g.1202096104.visites_total": {
    "v": 3495095658,
    "d": "3,5 milliards",
-   "l": "Driving Empire [✨NEW SSC LIMITED✨] : visites cumulées depuis la création",
+   "l": "Driving Empire [🔎STAMP HUNT DAY2🔎] : visites cumulées depuis la création",
    "src": "data/jours/2026-12-04.csv#L57"
   },
   "g.1202096104.note": {
    "v": 0.9296,
    "d": "93,0 %",
-   "l": "Driving Empire [✨NEW SSC LIMITED✨] : part de votes positifs",
+   "l": "Driving Empire [🔎STAMP HUNT DAY2🔎] : part de votes positifs",
    "src": "data/jours/2026-12-04.csv#L57"
   },
   "g.1202096104.rang_veille": {
    "v": 56,
    "d": "56e",
-   "l": "Driving Empire [✨NEW SSC LIMITED✨] : rang la veille",
+   "l": "Driving Empire [🔎STAMP HUNT DAY2🔎] : rang la veille",
    "src": "data/jours/2026-12-04.csv#L57"
   },
   "g.1202096104.rang_moy": {
    "v": 47,
    "d": "47e",
-   "l": "Driving Empire [✨NEW SSC LIMITED✨] : rang à la moyenne du jour",
+   "l": "Driving Empire [🔎STAMP HUNT DAY2🔎] : rang à la moyenne du jour",
    "src": "data/jours/2026-12-04.csv#L57"
   },
   "g.1202096104.releves": {
    "v": 24,
    "d": "24",
-   "l": "Driving Empire [✨NEW SSC LIMITED✨] : relevés où le jeu a été mesuré",
+   "l": "Driving Empire [🔎STAMP HUNT DAY2🔎] : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-04.csv#L57"
   },
   "g.1202096104.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "Driving Empire [✨NEW SSC LIMITED✨] : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "Driving Empire [🔎STAMP HUNT DAY2🔎] : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-04.csv#L57"
   },
   "g.10701622575.nom": {
@@ -11835,8 +11835,8 @@
    "src": "data/jours/2026-12-04.csv#L403"
   },
   "hausse.4.nom": {
-   "v": "[DAY 5 🎁] Adopt Me!",
-   "d": "[DAY 5 🎁] Adopt Me!",
+   "v": "[3X NOW!🎉] Adopt Me!",
+   "d": "[3X NOW!🎉] Adopt Me!",
    "l": "Hausse n° 4 : nom",
    "src": "data/jours/2026-12-04.csv#L3"
   },
@@ -12481,7 +12481,7 @@
      "valeur": 918644
     },
     {
-     "nom": "[DAY 5 🎁] Adopt Me!",
+     "nom": "[3X NOW!🎉] Adopt Me!",
      "valeur": 810417
     },
     {
@@ -12537,7 +12537,7 @@
      "valeur": 0.6624
     },
     {
-     "nom": "[DAY 5 🎁] Adopt Me!",
+     "nom": "[3X NOW!🎉] Adopt Me!",
      "valeur": 0.5413
     },
     {
