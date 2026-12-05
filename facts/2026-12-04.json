@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-04",
- "genere": "2026-12-05T14:33:14Z",
+ "genere": "2026-12-05T15:10:09Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -183,8 +183,8 @@
    "src": "data/jours/2026-12-04.csv#L2"
   },
   "top.2.nom": {
-   "v": "[3H🎉] Adopt Me!",
-   "d": "[3H🎉] Adopt Me!",
+   "v": "[2H🎉] Adopt Me!",
+   "d": "[2H🎉] Adopt Me!",
    "l": "N° 2 du jour : nom",
    "src": "data/jours/2026-12-04.csv#L3"
   },
@@ -1251,111 +1251,111 @@
    "src": "data/jours/2026-12-04.csv#L2"
   },
   "g.383310974.nom": {
-   "v": "[3H🎉] Adopt Me!",
-   "d": "[3H🎉] Adopt Me!",
-   "l": "[3H🎉] Adopt Me! : nom",
+   "v": "[2H🎉] Adopt Me!",
+   "d": "[2H🎉] Adopt Me!",
+   "l": "[2H🎉] Adopt Me! : nom",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.rang": {
    "v": 2,
    "d": "2e",
-   "l": "[3H🎉] Adopt Me! : rang au pic du jour",
+   "l": "[2H🎉] Adopt Me! : rang au pic du jour",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.pic": {
    "v": 810417,
    "d": "810 417",
-   "l": "[3H🎉] Adopt Me! : pic de joueurs simultanés relevé",
+   "l": "[2H🎉] Adopt Me! : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.heure_pic": {
    "v": "22:07",
    "d": "22 h 07",
-   "l": "[3H🎉] Adopt Me! : heure (Paris) du pic relevé",
+   "l": "[2H🎉] Adopt Me! : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.moy": {
    "v": 711665,
    "d": "711 665",
-   "l": "[3H🎉] Adopt Me! : moyenne des joueurs simultanés sur la journée",
+   "l": "[2H🎉] Adopt Me! : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.createur": {
    "v": "Uplift Games",
    "d": "Uplift Games",
-   "l": "[3H🎉] Adopt Me! : créateur",
+   "l": "[2H🎉] Adopt Me! : créateur",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.genre": {
    "v": "Roleplay & Avatar Sim",
    "d": "Jeu de rôle et avatar",
-   "l": "[3H🎉] Adopt Me! : genre",
+   "l": "[2H🎉] Adopt Me! : genre",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.var_veille": {
    "v": 0.2125,
    "d": "+21,2 %",
-   "l": "[3H🎉] Adopt Me! : variation de la moyenne par rapport à la veille",
+   "l": "[2H🎉] Adopt Me! : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.moy_veille": {
    "v": 586957,
    "d": "586 957",
-   "l": "[3H🎉] Adopt Me! : moyenne de la veille",
+   "l": "[2H🎉] Adopt Me! : moyenne de la veille",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.var_7j": {
    "v": 0.5413,
    "d": "+54,1 %",
-   "l": "[3H🎉] Adopt Me! : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[2H🎉] Adopt Me! : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.moy_7j": {
    "v": 461724,
    "d": "461 724",
-   "l": "[3H🎉] Adopt Me! : moyenne des 7 jours précédents",
+   "l": "[2H🎉] Adopt Me! : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.visites_24h": {
    "v": 17163001,
    "d": "17,16 millions",
-   "l": "[3H🎉] Adopt Me! : visites gagnées en 24 h",
+   "l": "[2H🎉] Adopt Me! : visites gagnées en 24 h",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.visites_total": {
    "v": 45616273951,
    "d": "45,62 milliards",
-   "l": "[3H🎉] Adopt Me! : visites cumulées depuis la création",
+   "l": "[2H🎉] Adopt Me! : visites cumulées depuis la création",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.note": {
    "v": 0.8644,
    "d": "86,4 %",
-   "l": "[3H🎉] Adopt Me! : part de votes positifs",
+   "l": "[2H🎉] Adopt Me! : part de votes positifs",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.rang_veille": {
    "v": 2,
    "d": "2e",
-   "l": "[3H🎉] Adopt Me! : rang la veille",
+   "l": "[2H🎉] Adopt Me! : rang la veille",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.rang_moy": {
    "v": 1,
    "d": "1er",
-   "l": "[3H🎉] Adopt Me! : rang à la moyenne du jour",
+   "l": "[2H🎉] Adopt Me! : rang à la moyenne du jour",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.releves": {
    "v": 24,
    "d": "24",
-   "l": "[3H🎉] Adopt Me! : relevés où le jeu a été mesuré",
+   "l": "[2H🎉] Adopt Me! : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[3H🎉] Adopt Me! : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[2H🎉] Adopt Me! : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.1686885941.nom": {
@@ -7059,111 +7059,111 @@
    "src": "data/jours/2026-12-04.csv#L57"
   },
   "g.10701622575.nom": {
-   "v": "Steal an Anime Pack",
-   "d": "Steal an Anime Pack",
-   "l": "Steal an Anime Pack : nom",
+   "v": "[🎄XMAS] Steal an Anime Pack",
+   "d": "[🎄XMAS] Steal an Anime Pack",
+   "l": "[🎄XMAS] Steal an Anime Pack : nom",
    "src": "data/jours/2026-12-04.csv#L58"
   },
   "g.10701622575.rang": {
    "v": 57,
    "d": "57e",
-   "l": "Steal an Anime Pack : rang au pic du jour",
+   "l": "[🎄XMAS] Steal an Anime Pack : rang au pic du jour",
    "src": "data/jours/2026-12-04.csv#L58"
   },
   "g.10701622575.pic": {
    "v": 30500,
    "d": "30 500",
-   "l": "Steal an Anime Pack : pic de joueurs simultanés relevé",
+   "l": "[🎄XMAS] Steal an Anime Pack : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-04.csv#L58"
   },
   "g.10701622575.heure_pic": {
    "v": "17:06",
    "d": "17 h 06",
-   "l": "Steal an Anime Pack : heure (Paris) du pic relevé",
+   "l": "[🎄XMAS] Steal an Anime Pack : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-04.csv#L58"
   },
   "g.10701622575.moy": {
    "v": 27832,
    "d": "27 832",
-   "l": "Steal an Anime Pack : moyenne des joueurs simultanés sur la journée",
+   "l": "[🎄XMAS] Steal an Anime Pack : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-04.csv#L58"
   },
   "g.10701622575.createur": {
    "v": "Anime Tuff Games",
    "d": "Anime Tuff Games",
-   "l": "Steal an Anime Pack : créateur",
+   "l": "[🎄XMAS] Steal an Anime Pack : créateur",
    "src": "data/jours/2026-12-04.csv#L58"
   },
   "g.10701622575.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "Steal an Anime Pack : genre",
+   "l": "[🎄XMAS] Steal an Anime Pack : genre",
    "src": "data/jours/2026-12-04.csv#L58"
   },
   "g.10701622575.var_veille": {
    "v": 0.0436,
    "d": "+4,4 %",
-   "l": "Steal an Anime Pack : variation de la moyenne par rapport à la veille",
+   "l": "[🎄XMAS] Steal an Anime Pack : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-04.csv#L58"
   },
   "g.10701622575.moy_veille": {
    "v": 26670,
    "d": "26 670",
-   "l": "Steal an Anime Pack : moyenne de la veille",
+   "l": "[🎄XMAS] Steal an Anime Pack : moyenne de la veille",
    "src": "data/jours/2026-12-04.csv#L58"
   },
   "g.10701622575.var_7j": {
    "v": 0.0965,
    "d": "+9,7 %",
-   "l": "Steal an Anime Pack : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[🎄XMAS] Steal an Anime Pack : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L58"
   },
   "g.10701622575.moy_7j": {
    "v": 25384,
    "d": "25 384",
-   "l": "Steal an Anime Pack : moyenne des 7 jours précédents",
+   "l": "[🎄XMAS] Steal an Anime Pack : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L58"
   },
   "g.10701622575.visites_24h": {
    "v": 899564,
    "d": "899 564",
-   "l": "Steal an Anime Pack : visites gagnées en 24 h",
+   "l": "[🎄XMAS] Steal an Anime Pack : visites gagnées en 24 h",
    "src": "data/jours/2026-12-04.csv#L58"
   },
   "g.10701622575.visites_total": {
    "v": 34924814,
    "d": "34,92 millions",
-   "l": "Steal an Anime Pack : visites cumulées depuis la création",
+   "l": "[🎄XMAS] Steal an Anime Pack : visites cumulées depuis la création",
    "src": "data/jours/2026-12-04.csv#L58"
   },
   "g.10701622575.note": {
    "v": 0.9625,
    "d": "96,2 %",
-   "l": "Steal an Anime Pack : part de votes positifs",
+   "l": "[🎄XMAS] Steal an Anime Pack : part de votes positifs",
    "src": "data/jours/2026-12-04.csv#L58"
   },
   "g.10701622575.rang_veille": {
    "v": 48,
    "d": "48e",
-   "l": "Steal an Anime Pack : rang la veille",
+   "l": "[🎄XMAS] Steal an Anime Pack : rang la veille",
    "src": "data/jours/2026-12-04.csv#L58"
   },
   "g.10701622575.rang_moy": {
    "v": 43,
    "d": "43e",
-   "l": "Steal an Anime Pack : rang à la moyenne du jour",
+   "l": "[🎄XMAS] Steal an Anime Pack : rang à la moyenne du jour",
    "src": "data/jours/2026-12-04.csv#L58"
   },
   "g.10701622575.releves": {
    "v": 24,
    "d": "24",
-   "l": "Steal an Anime Pack : relevés où le jeu a été mesuré",
+   "l": "[🎄XMAS] Steal an Anime Pack : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-04.csv#L58"
   },
   "g.10701622575.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "Steal an Anime Pack : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[🎄XMAS] Steal an Anime Pack : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-04.csv#L58"
   },
   "g.10773416193.nom": {
@@ -11835,8 +11835,8 @@
    "src": "data/jours/2026-12-04.csv#L403"
   },
   "hausse.4.nom": {
-   "v": "[3H🎉] Adopt Me!",
-   "d": "[3H🎉] Adopt Me!",
+   "v": "[2H🎉] Adopt Me!",
+   "d": "[2H🎉] Adopt Me!",
    "l": "Hausse n° 4 : nom",
    "src": "data/jours/2026-12-04.csv#L3"
   },
@@ -12481,7 +12481,7 @@
      "valeur": 918644
     },
     {
-     "nom": "[3H🎉] Adopt Me!",
+     "nom": "[2H🎉] Adopt Me!",
      "valeur": 810417
     },
     {
@@ -12537,7 +12537,7 @@
      "valeur": 0.6624
     },
     {
-     "nom": "[3H🎉] Adopt Me!",
+     "nom": "[2H🎉] Adopt Me!",
      "valeur": 0.5413
     },
     {
