@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-04",
- "genere": "2026-12-05T18:10:00Z",
+ "genere": "2026-12-05T19:10:10Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -4317,111 +4317,111 @@
    "src": "data/jours/2026-12-04.csv#L31"
   },
   "g.4778845442.nom": {
-   "v": "[🪙2x] Toilet Tower Defense",
-   "d": "[🪙2x] Toilet Tower Defense",
-   "l": "[🪙2x] Toilet Tower Defense : nom",
+   "v": "[🎄XMAS] Toilet Tower Defense",
+   "d": "[🎄XMAS] Toilet Tower Defense",
+   "l": "[🎄XMAS] Toilet Tower Defense : nom",
    "src": "data/jours/2026-12-04.csv#L32"
   },
   "g.4778845442.rang": {
    "v": 31,
    "d": "31e",
-   "l": "[🪙2x] Toilet Tower Defense : rang au pic du jour",
+   "l": "[🎄XMAS] Toilet Tower Defense : rang au pic du jour",
    "src": "data/jours/2026-12-04.csv#L32"
   },
   "g.4778845442.pic": {
    "v": 53149,
    "d": "53 149",
-   "l": "[🪙2x] Toilet Tower Defense : pic de joueurs simultanés relevé",
+   "l": "[🎄XMAS] Toilet Tower Defense : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-04.csv#L32"
   },
   "g.4778845442.heure_pic": {
    "v": "15:06",
    "d": "15 h 06",
-   "l": "[🪙2x] Toilet Tower Defense : heure (Paris) du pic relevé",
+   "l": "[🎄XMAS] Toilet Tower Defense : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-04.csv#L32"
   },
   "g.4778845442.moy": {
    "v": 39817,
    "d": "39 817",
-   "l": "[🪙2x] Toilet Tower Defense : moyenne des joueurs simultanés sur la journée",
+   "l": "[🎄XMAS] Toilet Tower Defense : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-04.csv#L32"
   },
   "g.4778845442.createur": {
    "v": "Telanthric Development",
    "d": "Telanthric Development",
-   "l": "[🪙2x] Toilet Tower Defense : créateur",
+   "l": "[🎄XMAS] Toilet Tower Defense : créateur",
    "src": "data/jours/2026-12-04.csv#L32"
   },
   "g.4778845442.genre": {
    "v": "Strategy",
    "d": "Stratégie",
-   "l": "[🪙2x] Toilet Tower Defense : genre",
+   "l": "[🎄XMAS] Toilet Tower Defense : genre",
    "src": "data/jours/2026-12-04.csv#L32"
   },
   "g.4778845442.var_veille": {
    "v": 0.0108,
    "d": "+1,1 %",
-   "l": "[🪙2x] Toilet Tower Defense : variation de la moyenne par rapport à la veille",
+   "l": "[🎄XMAS] Toilet Tower Defense : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-04.csv#L32"
   },
   "g.4778845442.moy_veille": {
    "v": 39391,
    "d": "39 391",
-   "l": "[🪙2x] Toilet Tower Defense : moyenne de la veille",
+   "l": "[🎄XMAS] Toilet Tower Defense : moyenne de la veille",
    "src": "data/jours/2026-12-04.csv#L32"
   },
   "g.4778845442.var_7j": {
    "v": -0.1261,
    "d": "−12,6 %",
-   "l": "[🪙2x] Toilet Tower Defense : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[🎄XMAS] Toilet Tower Defense : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L32"
   },
   "g.4778845442.moy_7j": {
    "v": 45564,
    "d": "45 564",
-   "l": "[🪙2x] Toilet Tower Defense : moyenne des 7 jours précédents",
+   "l": "[🎄XMAS] Toilet Tower Defense : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L32"
   },
   "g.4778845442.visites_24h": {
    "v": 3948647,
    "d": "3,95 millions",
-   "l": "[🪙2x] Toilet Tower Defense : visites gagnées en 24 h",
+   "l": "[🎄XMAS] Toilet Tower Defense : visites gagnées en 24 h",
    "src": "data/jours/2026-12-04.csv#L32"
   },
   "g.4778845442.visites_total": {
    "v": 6289200770,
    "d": "6,29 milliards",
-   "l": "[🪙2x] Toilet Tower Defense : visites cumulées depuis la création",
+   "l": "[🎄XMAS] Toilet Tower Defense : visites cumulées depuis la création",
    "src": "data/jours/2026-12-04.csv#L32"
   },
   "g.4778845442.note": {
    "v": 0.8634,
    "d": "86,3 %",
-   "l": "[🪙2x] Toilet Tower Defense : part de votes positifs",
+   "l": "[🎄XMAS] Toilet Tower Defense : part de votes positifs",
    "src": "data/jours/2026-12-04.csv#L32"
   },
   "g.4778845442.rang_veille": {
    "v": 30,
    "d": "30e",
-   "l": "[🪙2x] Toilet Tower Defense : rang la veille",
+   "l": "[🎄XMAS] Toilet Tower Defense : rang la veille",
    "src": "data/jours/2026-12-04.csv#L32"
   },
   "g.4778845442.rang_moy": {
    "v": 26,
    "d": "26e",
-   "l": "[🪙2x] Toilet Tower Defense : rang à la moyenne du jour",
+   "l": "[🎄XMAS] Toilet Tower Defense : rang à la moyenne du jour",
    "src": "data/jours/2026-12-04.csv#L32"
   },
   "g.4778845442.releves": {
    "v": 24,
    "d": "24",
-   "l": "[🪙2x] Toilet Tower Defense : relevés où le jeu a été mesuré",
+   "l": "[🎄XMAS] Toilet Tower Defense : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-04.csv#L32"
   },
   "g.4778845442.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[🪙2x] Toilet Tower Defense : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[🎄XMAS] Toilet Tower Defense : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-04.csv#L32"
   },
   "g.10770526777.nom": {
@@ -9915,111 +9915,111 @@
    "src": "data/jours/2026-12-04.csv#L84"
   },
   "g.9584852943.nom": {
-   "v": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate",
-   "d": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate",
-   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : nom",
+   "v": "[X20] +1 Speed Keyboard Escape | Candy & Chocolate",
+   "d": "[X20] +1 Speed Keyboard Escape | Candy & Chocolate",
+   "l": "[X20] +1 Speed Keyboard Escape | Candy & Chocolate : nom",
    "src": "data/jours/2026-12-04.csv#L85"
   },
   "g.9584852943.rang": {
    "v": 84,
    "d": "84e",
-   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : rang au pic du jour",
+   "l": "[X20] +1 Speed Keyboard Escape | Candy & Chocolate : rang au pic du jour",
    "src": "data/jours/2026-12-04.csv#L85"
   },
   "g.9584852943.pic": {
    "v": 22430,
    "d": "22 430",
-   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : pic de joueurs simultanés relevé",
+   "l": "[X20] +1 Speed Keyboard Escape | Candy & Chocolate : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-04.csv#L85"
   },
   "g.9584852943.heure_pic": {
    "v": "13:06",
    "d": "13 h 06",
-   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : heure (Paris) du pic relevé",
+   "l": "[X20] +1 Speed Keyboard Escape | Candy & Chocolate : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-04.csv#L85"
   },
   "g.9584852943.moy": {
    "v": 15935,
    "d": "15 935",
-   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des joueurs simultanés sur la journée",
+   "l": "[X20] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-04.csv#L85"
   },
   "g.9584852943.createur": {
    "v": "SecretVerse Studio",
    "d": "SecretVerse Studio",
-   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : créateur",
+   "l": "[X20] +1 Speed Keyboard Escape | Candy & Chocolate : créateur",
    "src": "data/jours/2026-12-04.csv#L85"
   },
   "g.9584852943.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : genre",
+   "l": "[X20] +1 Speed Keyboard Escape | Candy & Chocolate : genre",
    "src": "data/jours/2026-12-04.csv#L85"
   },
   "g.9584852943.var_veille": {
    "v": 0.0461,
    "d": "+4,6 %",
-   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport à la veille",
+   "l": "[X20] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-04.csv#L85"
   },
   "g.9584852943.moy_veille": {
    "v": 15233,
    "d": "15 233",
-   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne de la veille",
+   "l": "[X20] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne de la veille",
    "src": "data/jours/2026-12-04.csv#L85"
   },
   "g.9584852943.var_7j": {
    "v": -0.3738,
    "d": "−37,4 %",
-   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[X20] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L85"
   },
   "g.9584852943.moy_7j": {
    "v": 25446,
    "d": "25 446",
-   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des 7 jours précédents",
+   "l": "[X20] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L85"
   },
   "g.9584852943.visites_24h": {
    "v": 3112156,
    "d": "3,11 millions",
-   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : visites gagnées en 24 h",
+   "l": "[X20] +1 Speed Keyboard Escape | Candy & Chocolate : visites gagnées en 24 h",
    "src": "data/jours/2026-12-04.csv#L85"
   },
   "g.9584852943.visites_total": {
    "v": 6769607419,
    "d": "6,77 milliards",
-   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : visites cumulées depuis la création",
+   "l": "[X20] +1 Speed Keyboard Escape | Candy & Chocolate : visites cumulées depuis la création",
    "src": "data/jours/2026-12-04.csv#L85"
   },
   "g.9584852943.note": {
    "v": 0.9665,
    "d": "96,7 %",
-   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : part de votes positifs",
+   "l": "[X20] +1 Speed Keyboard Escape | Candy & Chocolate : part de votes positifs",
    "src": "data/jours/2026-12-04.csv#L85"
   },
   "g.9584852943.rang_veille": {
    "v": 64,
    "d": "64e",
-   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : rang la veille",
+   "l": "[X20] +1 Speed Keyboard Escape | Candy & Chocolate : rang la veille",
    "src": "data/jours/2026-12-04.csv#L85"
   },
   "g.9584852943.rang_moy": {
    "v": 73,
    "d": "73e",
-   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : rang à la moyenne du jour",
+   "l": "[X20] +1 Speed Keyboard Escape | Candy & Chocolate : rang à la moyenne du jour",
    "src": "data/jours/2026-12-04.csv#L85"
   },
   "g.9584852943.releves": {
    "v": 24,
    "d": "24",
-   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : relevés où le jeu a été mesuré",
+   "l": "[X20] +1 Speed Keyboard Escape | Candy & Chocolate : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-04.csv#L85"
   },
   "g.9584852943.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[X20] +1 Speed Keyboard Escape | Candy & Chocolate : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-04.csv#L85"
   },
   "g.8172250815.nom": {
