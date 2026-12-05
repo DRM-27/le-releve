@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-04",
- "genere": "2026-12-05T13:09:43Z",
+ "genere": "2026-12-05T14:09:45Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -183,8 +183,8 @@
    "src": "data/jours/2026-12-04.csv#L2"
   },
   "top.2.nom": {
-   "v": "[DAY 4 🎁] Adopt Me!",
-   "d": "[DAY 4 🎁] Adopt Me!",
+   "v": "[3H🎉] Adopt Me!",
+   "d": "[3H🎉] Adopt Me!",
    "l": "N° 2 du jour : nom",
    "src": "data/jours/2026-12-04.csv#L3"
   },
@@ -1251,111 +1251,111 @@
    "src": "data/jours/2026-12-04.csv#L2"
   },
   "g.383310974.nom": {
-   "v": "[DAY 4 🎁] Adopt Me!",
-   "d": "[DAY 4 🎁] Adopt Me!",
-   "l": "[DAY 4 🎁] Adopt Me! : nom",
+   "v": "[3H🎉] Adopt Me!",
+   "d": "[3H🎉] Adopt Me!",
+   "l": "[3H🎉] Adopt Me! : nom",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.rang": {
    "v": 2,
    "d": "2e",
-   "l": "[DAY 4 🎁] Adopt Me! : rang au pic du jour",
+   "l": "[3H🎉] Adopt Me! : rang au pic du jour",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.pic": {
    "v": 810417,
    "d": "810 417",
-   "l": "[DAY 4 🎁] Adopt Me! : pic de joueurs simultanés relevé",
+   "l": "[3H🎉] Adopt Me! : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.heure_pic": {
    "v": "22:07",
    "d": "22 h 07",
-   "l": "[DAY 4 🎁] Adopt Me! : heure (Paris) du pic relevé",
+   "l": "[3H🎉] Adopt Me! : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.moy": {
    "v": 711665,
    "d": "711 665",
-   "l": "[DAY 4 🎁] Adopt Me! : moyenne des joueurs simultanés sur la journée",
+   "l": "[3H🎉] Adopt Me! : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.createur": {
    "v": "Uplift Games",
    "d": "Uplift Games",
-   "l": "[DAY 4 🎁] Adopt Me! : créateur",
+   "l": "[3H🎉] Adopt Me! : créateur",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.genre": {
    "v": "Roleplay & Avatar Sim",
    "d": "Jeu de rôle et avatar",
-   "l": "[DAY 4 🎁] Adopt Me! : genre",
+   "l": "[3H🎉] Adopt Me! : genre",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.var_veille": {
    "v": 0.2125,
    "d": "+21,2 %",
-   "l": "[DAY 4 🎁] Adopt Me! : variation de la moyenne par rapport à la veille",
+   "l": "[3H🎉] Adopt Me! : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.moy_veille": {
    "v": 586957,
    "d": "586 957",
-   "l": "[DAY 4 🎁] Adopt Me! : moyenne de la veille",
+   "l": "[3H🎉] Adopt Me! : moyenne de la veille",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.var_7j": {
    "v": 0.5413,
    "d": "+54,1 %",
-   "l": "[DAY 4 🎁] Adopt Me! : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[3H🎉] Adopt Me! : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.moy_7j": {
    "v": 461724,
    "d": "461 724",
-   "l": "[DAY 4 🎁] Adopt Me! : moyenne des 7 jours précédents",
+   "l": "[3H🎉] Adopt Me! : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.visites_24h": {
    "v": 17163001,
    "d": "17,16 millions",
-   "l": "[DAY 4 🎁] Adopt Me! : visites gagnées en 24 h",
+   "l": "[3H🎉] Adopt Me! : visites gagnées en 24 h",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.visites_total": {
    "v": 45616273951,
    "d": "45,62 milliards",
-   "l": "[DAY 4 🎁] Adopt Me! : visites cumulées depuis la création",
+   "l": "[3H🎉] Adopt Me! : visites cumulées depuis la création",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.note": {
    "v": 0.8644,
    "d": "86,4 %",
-   "l": "[DAY 4 🎁] Adopt Me! : part de votes positifs",
+   "l": "[3H🎉] Adopt Me! : part de votes positifs",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.rang_veille": {
    "v": 2,
    "d": "2e",
-   "l": "[DAY 4 🎁] Adopt Me! : rang la veille",
+   "l": "[3H🎉] Adopt Me! : rang la veille",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.rang_moy": {
    "v": 1,
    "d": "1er",
-   "l": "[DAY 4 🎁] Adopt Me! : rang à la moyenne du jour",
+   "l": "[3H🎉] Adopt Me! : rang à la moyenne du jour",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.releves": {
    "v": 24,
    "d": "24",
-   "l": "[DAY 4 🎁] Adopt Me! : relevés où le jeu a été mesuré",
+   "l": "[3H🎉] Adopt Me! : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.383310974.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[DAY 4 🎁] Adopt Me! : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[3H🎉] Adopt Me! : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-04.csv#L3"
   },
   "g.1686885941.nom": {
@@ -2535,111 +2535,111 @@
    "src": "data/jours/2026-12-04.csv#L14"
   },
   "g.5750914919.nom": {
-   "v": "Fisch ❄️ [ADVENT]",
-   "d": "Fisch ❄️ [ADVENT]",
-   "l": "Fisch ❄️ [ADVENT] : nom",
+   "v": "Fisch ❄️ [SOON]",
+   "d": "Fisch ❄️ [SOON]",
+   "l": "Fisch ❄️ [SOON] : nom",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.rang": {
    "v": 14,
    "d": "14e",
-   "l": "Fisch ❄️ [ADVENT] : rang au pic du jour",
+   "l": "Fisch ❄️ [SOON] : rang au pic du jour",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.pic": {
    "v": 93816,
    "d": "93 816",
-   "l": "Fisch ❄️ [ADVENT] : pic de joueurs simultanés relevé",
+   "l": "Fisch ❄️ [SOON] : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.heure_pic": {
    "v": "15:06",
    "d": "15 h 06",
-   "l": "Fisch ❄️ [ADVENT] : heure (Paris) du pic relevé",
+   "l": "Fisch ❄️ [SOON] : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.moy": {
    "v": 72512,
    "d": "72 512",
-   "l": "Fisch ❄️ [ADVENT] : moyenne des joueurs simultanés sur la journée",
+   "l": "Fisch ❄️ [SOON] : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.createur": {
    "v": "Fisching",
    "d": "Fisching",
-   "l": "Fisch ❄️ [ADVENT] : créateur",
+   "l": "Fisch ❄️ [SOON] : créateur",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "Fisch ❄️ [ADVENT] : genre",
+   "l": "Fisch ❄️ [SOON] : genre",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.var_veille": {
    "v": 0.1075,
    "d": "+10,8 %",
-   "l": "Fisch ❄️ [ADVENT] : variation de la moyenne par rapport à la veille",
+   "l": "Fisch ❄️ [SOON] : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.moy_veille": {
    "v": 65475,
    "d": "65 475",
-   "l": "Fisch ❄️ [ADVENT] : moyenne de la veille",
+   "l": "Fisch ❄️ [SOON] : moyenne de la veille",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.var_7j": {
    "v": -0.0785,
    "d": "−7,8 %",
-   "l": "Fisch ❄️ [ADVENT] : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "Fisch ❄️ [SOON] : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.moy_7j": {
    "v": 78690,
    "d": "78 690",
-   "l": "Fisch ❄️ [ADVENT] : moyenne des 7 jours précédents",
+   "l": "Fisch ❄️ [SOON] : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.visites_24h": {
    "v": 4387305,
    "d": "4,39 millions",
-   "l": "Fisch ❄️ [ADVENT] : visites gagnées en 24 h",
+   "l": "Fisch ❄️ [SOON] : visites gagnées en 24 h",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.visites_total": {
    "v": 5209855555,
    "d": "5,21 milliards",
-   "l": "Fisch ❄️ [ADVENT] : visites cumulées depuis la création",
+   "l": "Fisch ❄️ [SOON] : visites cumulées depuis la création",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.note": {
    "v": 0.9089,
    "d": "90,9 %",
-   "l": "Fisch ❄️ [ADVENT] : part de votes positifs",
+   "l": "Fisch ❄️ [SOON] : part de votes positifs",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.rang_veille": {
    "v": 15,
    "d": "15e",
-   "l": "Fisch ❄️ [ADVENT] : rang la veille",
+   "l": "Fisch ❄️ [SOON] : rang la veille",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.rang_moy": {
    "v": 15,
    "d": "15e",
-   "l": "Fisch ❄️ [ADVENT] : rang à la moyenne du jour",
+   "l": "Fisch ❄️ [SOON] : rang à la moyenne du jour",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.releves": {
    "v": 24,
    "d": "24",
-   "l": "Fisch ❄️ [ADVENT] : relevés où le jeu a été mesuré",
+   "l": "Fisch ❄️ [SOON] : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.5750914919.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "Fisch ❄️ [ADVENT] : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "Fisch ❄️ [SOON] : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-04.csv#L15"
   },
   "g.7709344486.nom": {
@@ -8643,99 +8643,99 @@
    "src": "data/jours/2026-12-04.csv#L72"
   },
   "g.10771877027.nom": {
-   "v": "[⌛5 MIN] Toilet Masters Tower Defense",
-   "d": "[⌛5 MIN] Toilet Masters Tower Defense",
-   "l": "[⌛5 MIN] Toilet Masters Tower Defense : nom",
+   "v": "[📺NEW] Toilet Masters Tower Defense",
+   "d": "[📺NEW] Toilet Masters Tower Defense",
+   "l": "[📺NEW] Toilet Masters Tower Defense : nom",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.rang": {
    "v": 72,
    "d": "72e",
-   "l": "[⌛5 MIN] Toilet Masters Tower Defense : rang au pic du jour",
+   "l": "[📺NEW] Toilet Masters Tower Defense : rang au pic du jour",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.pic": {
    "v": 25190,
    "d": "25 190",
-   "l": "[⌛5 MIN] Toilet Masters Tower Defense : pic de joueurs simultanés relevé",
+   "l": "[📺NEW] Toilet Masters Tower Defense : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.heure_pic": {
    "v": "15:06",
    "d": "15 h 06",
-   "l": "[⌛5 MIN] Toilet Masters Tower Defense : heure (Paris) du pic relevé",
+   "l": "[📺NEW] Toilet Masters Tower Defense : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.moy": {
    "v": 6355,
    "d": "6 355",
-   "l": "[⌛5 MIN] Toilet Masters Tower Defense : moyenne des joueurs simultanés sur la journée",
+   "l": "[📺NEW] Toilet Masters Tower Defense : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.createur": {
    "v": "Toilet Masters Studio",
    "d": "Toilet Masters Studio",
-   "l": "[⌛5 MIN] Toilet Masters Tower Defense : créateur",
+   "l": "[📺NEW] Toilet Masters Tower Defense : créateur",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.genre": {
    "v": "Strategy",
    "d": "Stratégie",
-   "l": "[⌛5 MIN] Toilet Masters Tower Defense : genre",
+   "l": "[📺NEW] Toilet Masters Tower Defense : genre",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.var_veille": {
    "v": 0.6647,
    "d": "+66,5 %",
-   "l": "[⌛5 MIN] Toilet Masters Tower Defense : variation de la moyenne par rapport à la veille",
+   "l": "[📺NEW] Toilet Masters Tower Defense : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.moy_veille": {
    "v": 3818,
    "d": "3 818",
-   "l": "[⌛5 MIN] Toilet Masters Tower Defense : moyenne de la veille",
+   "l": "[📺NEW] Toilet Masters Tower Defense : moyenne de la veille",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.visites_24h": {
    "v": 795576,
    "d": "795 576",
-   "l": "[⌛5 MIN] Toilet Masters Tower Defense : visites gagnées en 24 h",
+   "l": "[📺NEW] Toilet Masters Tower Defense : visites gagnées en 24 h",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.visites_total": {
    "v": 7679335,
    "d": "7,68 millions",
-   "l": "[⌛5 MIN] Toilet Masters Tower Defense : visites cumulées depuis la création",
+   "l": "[📺NEW] Toilet Masters Tower Defense : visites cumulées depuis la création",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.note": {
    "v": 0.9697,
    "d": "97,0 %",
-   "l": "[⌛5 MIN] Toilet Masters Tower Defense : part de votes positifs",
+   "l": "[📺NEW] Toilet Masters Tower Defense : part de votes positifs",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.rang_veille": {
    "v": 300,
    "d": "300e",
-   "l": "[⌛5 MIN] Toilet Masters Tower Defense : rang la veille",
+   "l": "[📺NEW] Toilet Masters Tower Defense : rang la veille",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.rang_moy": {
    "v": 210,
    "d": "210e",
-   "l": "[⌛5 MIN] Toilet Masters Tower Defense : rang à la moyenne du jour",
+   "l": "[📺NEW] Toilet Masters Tower Defense : rang à la moyenne du jour",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.releves": {
    "v": 24,
    "d": "24",
-   "l": "[⌛5 MIN] Toilet Masters Tower Defense : relevés où le jeu a été mesuré",
+   "l": "[📺NEW] Toilet Masters Tower Defense : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[⌛5 MIN] Toilet Masters Tower Defense : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[📺NEW] Toilet Masters Tower Defense : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.372226183.nom": {
@@ -11835,8 +11835,8 @@
    "src": "data/jours/2026-12-04.csv#L403"
   },
   "hausse.4.nom": {
-   "v": "[DAY 4 🎁] Adopt Me!",
-   "d": "[DAY 4 🎁] Adopt Me!",
+   "v": "[3H🎉] Adopt Me!",
+   "d": "[3H🎉] Adopt Me!",
    "l": "Hausse n° 4 : nom",
    "src": "data/jours/2026-12-04.csv#L3"
   },
@@ -12481,7 +12481,7 @@
      "valeur": 918644
     },
     {
-     "nom": "[DAY 4 🎁] Adopt Me!",
+     "nom": "[3H🎉] Adopt Me!",
      "valeur": 810417
     },
     {
@@ -12537,7 +12537,7 @@
      "valeur": 0.6624
     },
     {
-     "nom": "[DAY 4 🎁] Adopt Me!",
+     "nom": "[3H🎉] Adopt Me!",
      "valeur": 0.5413
     },
     {
