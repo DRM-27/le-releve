@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-04",
- "genere": "2026-12-05T12:09:42Z",
+ "genere": "2026-12-05T13:09:43Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -8643,99 +8643,99 @@
    "src": "data/jours/2026-12-04.csv#L72"
   },
   "g.10771877027.nom": {
-   "v": "[⌛30 MIN] Toilet Masters Tower Defense",
-   "d": "[⌛30 MIN] Toilet Masters Tower Defense",
-   "l": "[⌛30 MIN] Toilet Masters Tower Defense : nom",
+   "v": "[⌛5 MIN] Toilet Masters Tower Defense",
+   "d": "[⌛5 MIN] Toilet Masters Tower Defense",
+   "l": "[⌛5 MIN] Toilet Masters Tower Defense : nom",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.rang": {
    "v": 72,
    "d": "72e",
-   "l": "[⌛30 MIN] Toilet Masters Tower Defense : rang au pic du jour",
+   "l": "[⌛5 MIN] Toilet Masters Tower Defense : rang au pic du jour",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.pic": {
    "v": 25190,
    "d": "25 190",
-   "l": "[⌛30 MIN] Toilet Masters Tower Defense : pic de joueurs simultanés relevé",
+   "l": "[⌛5 MIN] Toilet Masters Tower Defense : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.heure_pic": {
    "v": "15:06",
    "d": "15 h 06",
-   "l": "[⌛30 MIN] Toilet Masters Tower Defense : heure (Paris) du pic relevé",
+   "l": "[⌛5 MIN] Toilet Masters Tower Defense : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.moy": {
    "v": 6355,
    "d": "6 355",
-   "l": "[⌛30 MIN] Toilet Masters Tower Defense : moyenne des joueurs simultanés sur la journée",
+   "l": "[⌛5 MIN] Toilet Masters Tower Defense : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.createur": {
    "v": "Toilet Masters Studio",
    "d": "Toilet Masters Studio",
-   "l": "[⌛30 MIN] Toilet Masters Tower Defense : créateur",
+   "l": "[⌛5 MIN] Toilet Masters Tower Defense : créateur",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.genre": {
    "v": "Strategy",
    "d": "Stratégie",
-   "l": "[⌛30 MIN] Toilet Masters Tower Defense : genre",
+   "l": "[⌛5 MIN] Toilet Masters Tower Defense : genre",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.var_veille": {
    "v": 0.6647,
    "d": "+66,5 %",
-   "l": "[⌛30 MIN] Toilet Masters Tower Defense : variation de la moyenne par rapport à la veille",
+   "l": "[⌛5 MIN] Toilet Masters Tower Defense : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.moy_veille": {
    "v": 3818,
    "d": "3 818",
-   "l": "[⌛30 MIN] Toilet Masters Tower Defense : moyenne de la veille",
+   "l": "[⌛5 MIN] Toilet Masters Tower Defense : moyenne de la veille",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.visites_24h": {
    "v": 795576,
    "d": "795 576",
-   "l": "[⌛30 MIN] Toilet Masters Tower Defense : visites gagnées en 24 h",
+   "l": "[⌛5 MIN] Toilet Masters Tower Defense : visites gagnées en 24 h",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.visites_total": {
    "v": 7679335,
    "d": "7,68 millions",
-   "l": "[⌛30 MIN] Toilet Masters Tower Defense : visites cumulées depuis la création",
+   "l": "[⌛5 MIN] Toilet Masters Tower Defense : visites cumulées depuis la création",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.note": {
    "v": 0.9697,
    "d": "97,0 %",
-   "l": "[⌛30 MIN] Toilet Masters Tower Defense : part de votes positifs",
+   "l": "[⌛5 MIN] Toilet Masters Tower Defense : part de votes positifs",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.rang_veille": {
    "v": 300,
    "d": "300e",
-   "l": "[⌛30 MIN] Toilet Masters Tower Defense : rang la veille",
+   "l": "[⌛5 MIN] Toilet Masters Tower Defense : rang la veille",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.rang_moy": {
    "v": 210,
    "d": "210e",
-   "l": "[⌛30 MIN] Toilet Masters Tower Defense : rang à la moyenne du jour",
+   "l": "[⌛5 MIN] Toilet Masters Tower Defense : rang à la moyenne du jour",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.releves": {
    "v": 24,
    "d": "24",
-   "l": "[⌛30 MIN] Toilet Masters Tower Defense : relevés où le jeu a été mesuré",
+   "l": "[⌛5 MIN] Toilet Masters Tower Defense : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[⌛30 MIN] Toilet Masters Tower Defense : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[⌛5 MIN] Toilet Masters Tower Defense : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.372226183.nom": {
