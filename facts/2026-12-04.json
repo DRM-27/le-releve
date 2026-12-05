@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-04",
- "genere": "2026-12-04T23:08:24Z",
+ "genere": "2026-12-05T00:10:59Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -4317,111 +4317,111 @@
    "src": "data/jours/2026-12-04.csv#L31"
   },
   "g.4778845442.nom": {
-   "v": "[⚡2x SPEED] Toilet Tower Defense",
-   "d": "[⚡2x SPEED] Toilet Tower Defense",
-   "l": "[⚡2x SPEED] Toilet Tower Defense : nom",
+   "v": "[🪙2x] Toilet Tower Defense",
+   "d": "[🪙2x] Toilet Tower Defense",
+   "l": "[🪙2x] Toilet Tower Defense : nom",
    "src": "data/jours/2026-12-04.csv#L32"
   },
   "g.4778845442.rang": {
    "v": 31,
    "d": "31e",
-   "l": "[⚡2x SPEED] Toilet Tower Defense : rang au pic du jour",
+   "l": "[🪙2x] Toilet Tower Defense : rang au pic du jour",
    "src": "data/jours/2026-12-04.csv#L32"
   },
   "g.4778845442.pic": {
    "v": 53149,
    "d": "53 149",
-   "l": "[⚡2x SPEED] Toilet Tower Defense : pic de joueurs simultanés relevé",
+   "l": "[🪙2x] Toilet Tower Defense : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-04.csv#L32"
   },
   "g.4778845442.heure_pic": {
    "v": "15:06",
    "d": "15 h 06",
-   "l": "[⚡2x SPEED] Toilet Tower Defense : heure (Paris) du pic relevé",
+   "l": "[🪙2x] Toilet Tower Defense : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-04.csv#L32"
   },
   "g.4778845442.moy": {
    "v": 39817,
    "d": "39 817",
-   "l": "[⚡2x SPEED] Toilet Tower Defense : moyenne des joueurs simultanés sur la journée",
+   "l": "[🪙2x] Toilet Tower Defense : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-04.csv#L32"
   },
   "g.4778845442.createur": {
    "v": "Telanthric Development",
    "d": "Telanthric Development",
-   "l": "[⚡2x SPEED] Toilet Tower Defense : créateur",
+   "l": "[🪙2x] Toilet Tower Defense : créateur",
    "src": "data/jours/2026-12-04.csv#L32"
   },
   "g.4778845442.genre": {
    "v": "Strategy",
    "d": "Stratégie",
-   "l": "[⚡2x SPEED] Toilet Tower Defense : genre",
+   "l": "[🪙2x] Toilet Tower Defense : genre",
    "src": "data/jours/2026-12-04.csv#L32"
   },
   "g.4778845442.var_veille": {
    "v": 0.0108,
    "d": "+1,1 %",
-   "l": "[⚡2x SPEED] Toilet Tower Defense : variation de la moyenne par rapport à la veille",
+   "l": "[🪙2x] Toilet Tower Defense : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-04.csv#L32"
   },
   "g.4778845442.moy_veille": {
    "v": 39391,
    "d": "39 391",
-   "l": "[⚡2x SPEED] Toilet Tower Defense : moyenne de la veille",
+   "l": "[🪙2x] Toilet Tower Defense : moyenne de la veille",
    "src": "data/jours/2026-12-04.csv#L32"
   },
   "g.4778845442.var_7j": {
    "v": -0.1261,
    "d": "−12,6 %",
-   "l": "[⚡2x SPEED] Toilet Tower Defense : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[🪙2x] Toilet Tower Defense : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L32"
   },
   "g.4778845442.moy_7j": {
    "v": 45564,
    "d": "45 564",
-   "l": "[⚡2x SPEED] Toilet Tower Defense : moyenne des 7 jours précédents",
+   "l": "[🪙2x] Toilet Tower Defense : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L32"
   },
   "g.4778845442.visites_24h": {
    "v": 3948647,
    "d": "3,95 millions",
-   "l": "[⚡2x SPEED] Toilet Tower Defense : visites gagnées en 24 h",
+   "l": "[🪙2x] Toilet Tower Defense : visites gagnées en 24 h",
    "src": "data/jours/2026-12-04.csv#L32"
   },
   "g.4778845442.visites_total": {
    "v": 6289200770,
    "d": "6,29 milliards",
-   "l": "[⚡2x SPEED] Toilet Tower Defense : visites cumulées depuis la création",
+   "l": "[🪙2x] Toilet Tower Defense : visites cumulées depuis la création",
    "src": "data/jours/2026-12-04.csv#L32"
   },
   "g.4778845442.note": {
    "v": 0.8634,
    "d": "86,3 %",
-   "l": "[⚡2x SPEED] Toilet Tower Defense : part de votes positifs",
+   "l": "[🪙2x] Toilet Tower Defense : part de votes positifs",
    "src": "data/jours/2026-12-04.csv#L32"
   },
   "g.4778845442.rang_veille": {
    "v": 30,
    "d": "30e",
-   "l": "[⚡2x SPEED] Toilet Tower Defense : rang la veille",
+   "l": "[🪙2x] Toilet Tower Defense : rang la veille",
    "src": "data/jours/2026-12-04.csv#L32"
   },
   "g.4778845442.rang_moy": {
    "v": 26,
    "d": "26e",
-   "l": "[⚡2x SPEED] Toilet Tower Defense : rang à la moyenne du jour",
+   "l": "[🪙2x] Toilet Tower Defense : rang à la moyenne du jour",
    "src": "data/jours/2026-12-04.csv#L32"
   },
   "g.4778845442.releves": {
    "v": 24,
    "d": "24",
-   "l": "[⚡2x SPEED] Toilet Tower Defense : relevés où le jeu a été mesuré",
+   "l": "[🪙2x] Toilet Tower Defense : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-04.csv#L32"
   },
   "g.4778845442.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[⚡2x SPEED] Toilet Tower Defense : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[🪙2x] Toilet Tower Defense : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-04.csv#L32"
   },
   "g.10770526777.nom": {
@@ -8643,99 +8643,99 @@
    "src": "data/jours/2026-12-04.csv#L72"
   },
   "g.10771877027.nom": {
-   "v": "[⌛2 HOURS] Toilet Masters Tower Defense",
-   "d": "[⌛2 HOURS] Toilet Masters Tower Defense",
-   "l": "[⌛2 HOURS] Toilet Masters Tower Defense : nom",
+   "v": "[⌛30 MIN] Toilet Masters Tower Defense",
+   "d": "[⌛30 MIN] Toilet Masters Tower Defense",
+   "l": "[⌛30 MIN] Toilet Masters Tower Defense : nom",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.rang": {
    "v": 72,
    "d": "72e",
-   "l": "[⌛2 HOURS] Toilet Masters Tower Defense : rang au pic du jour",
+   "l": "[⌛30 MIN] Toilet Masters Tower Defense : rang au pic du jour",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.pic": {
    "v": 25190,
    "d": "25 190",
-   "l": "[⌛2 HOURS] Toilet Masters Tower Defense : pic de joueurs simultanés relevé",
+   "l": "[⌛30 MIN] Toilet Masters Tower Defense : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.heure_pic": {
    "v": "15:06",
    "d": "15 h 06",
-   "l": "[⌛2 HOURS] Toilet Masters Tower Defense : heure (Paris) du pic relevé",
+   "l": "[⌛30 MIN] Toilet Masters Tower Defense : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.moy": {
    "v": 6355,
    "d": "6 355",
-   "l": "[⌛2 HOURS] Toilet Masters Tower Defense : moyenne des joueurs simultanés sur la journée",
+   "l": "[⌛30 MIN] Toilet Masters Tower Defense : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.createur": {
    "v": "Toilet Masters Studio",
    "d": "Toilet Masters Studio",
-   "l": "[⌛2 HOURS] Toilet Masters Tower Defense : créateur",
+   "l": "[⌛30 MIN] Toilet Masters Tower Defense : créateur",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.genre": {
    "v": "Strategy",
    "d": "Stratégie",
-   "l": "[⌛2 HOURS] Toilet Masters Tower Defense : genre",
+   "l": "[⌛30 MIN] Toilet Masters Tower Defense : genre",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.var_veille": {
    "v": 0.6647,
    "d": "+66,5 %",
-   "l": "[⌛2 HOURS] Toilet Masters Tower Defense : variation de la moyenne par rapport à la veille",
+   "l": "[⌛30 MIN] Toilet Masters Tower Defense : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.moy_veille": {
    "v": 3818,
    "d": "3 818",
-   "l": "[⌛2 HOURS] Toilet Masters Tower Defense : moyenne de la veille",
+   "l": "[⌛30 MIN] Toilet Masters Tower Defense : moyenne de la veille",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.visites_24h": {
    "v": 795576,
    "d": "795 576",
-   "l": "[⌛2 HOURS] Toilet Masters Tower Defense : visites gagnées en 24 h",
+   "l": "[⌛30 MIN] Toilet Masters Tower Defense : visites gagnées en 24 h",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.visites_total": {
    "v": 7679335,
    "d": "7,68 millions",
-   "l": "[⌛2 HOURS] Toilet Masters Tower Defense : visites cumulées depuis la création",
+   "l": "[⌛30 MIN] Toilet Masters Tower Defense : visites cumulées depuis la création",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.note": {
    "v": 0.9697,
    "d": "97,0 %",
-   "l": "[⌛2 HOURS] Toilet Masters Tower Defense : part de votes positifs",
+   "l": "[⌛30 MIN] Toilet Masters Tower Defense : part de votes positifs",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.rang_veille": {
    "v": 300,
    "d": "300e",
-   "l": "[⌛2 HOURS] Toilet Masters Tower Defense : rang la veille",
+   "l": "[⌛30 MIN] Toilet Masters Tower Defense : rang la veille",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.rang_moy": {
    "v": 210,
    "d": "210e",
-   "l": "[⌛2 HOURS] Toilet Masters Tower Defense : rang à la moyenne du jour",
+   "l": "[⌛30 MIN] Toilet Masters Tower Defense : rang à la moyenne du jour",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.releves": {
    "v": 24,
    "d": "24",
-   "l": "[⌛2 HOURS] Toilet Masters Tower Defense : relevés où le jeu a été mesuré",
+   "l": "[⌛30 MIN] Toilet Masters Tower Defense : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.10771877027.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[⌛2 HOURS] Toilet Masters Tower Defense : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[⌛30 MIN] Toilet Masters Tower Defense : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-04.csv#L73"
   },
   "g.372226183.nom": {
@@ -11079,111 +11079,111 @@
    "src": "data/jours/2026-12-04.csv#L95"
   },
   "g.2619619496.nom": {
-   "v": "[🚨SOON] BedWars",
-   "d": "[🚨SOON] BedWars",
-   "l": "[🚨SOON] BedWars : nom",
+   "v": "[❄️ ADVENT] BedWars",
+   "d": "[❄️ ADVENT] BedWars",
+   "l": "[❄️ ADVENT] BedWars : nom",
    "src": "data/jours/2026-12-04.csv#L96"
   },
   "g.2619619496.rang": {
    "v": 95,
    "d": "95e",
-   "l": "[🚨SOON] BedWars : rang au pic du jour",
+   "l": "[❄️ ADVENT] BedWars : rang au pic du jour",
    "src": "data/jours/2026-12-04.csv#L96"
   },
   "g.2619619496.pic": {
    "v": 21061,
    "d": "21 061",
-   "l": "[🚨SOON] BedWars : pic de joueurs simultanés relevé",
+   "l": "[❄️ ADVENT] BedWars : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-04.csv#L96"
   },
   "g.2619619496.heure_pic": {
    "v": "23:38",
    "d": "23 h 38",
-   "l": "[🚨SOON] BedWars : heure (Paris) du pic relevé",
+   "l": "[❄️ ADVENT] BedWars : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-04.csv#L96"
   },
   "g.2619619496.moy": {
    "v": 15871,
    "d": "15 871",
-   "l": "[🚨SOON] BedWars : moyenne des joueurs simultanés sur la journée",
+   "l": "[❄️ ADVENT] BedWars : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-04.csv#L96"
   },
   "g.2619619496.createur": {
    "v": "Easy.gg",
    "d": "Easy.gg",
-   "l": "[🚨SOON] BedWars : créateur",
+   "l": "[❄️ ADVENT] BedWars : créateur",
    "src": "data/jours/2026-12-04.csv#L96"
   },
   "g.2619619496.genre": {
    "v": "Action",
    "d": "Action",
-   "l": "[🚨SOON] BedWars : genre",
+   "l": "[❄️ ADVENT] BedWars : genre",
    "src": "data/jours/2026-12-04.csv#L96"
   },
   "g.2619619496.var_veille": {
    "v": 0.2183,
    "d": "+21,8 %",
-   "l": "[🚨SOON] BedWars : variation de la moyenne par rapport à la veille",
+   "l": "[❄️ ADVENT] BedWars : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-04.csv#L96"
   },
   "g.2619619496.moy_veille": {
    "v": 13027,
    "d": "13 027",
-   "l": "[🚨SOON] BedWars : moyenne de la veille",
+   "l": "[❄️ ADVENT] BedWars : moyenne de la veille",
    "src": "data/jours/2026-12-04.csv#L96"
   },
   "g.2619619496.var_7j": {
    "v": -0.2708,
    "d": "−27,1 %",
-   "l": "[🚨SOON] BedWars : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[❄️ ADVENT] BedWars : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L96"
   },
   "g.2619619496.moy_7j": {
    "v": 21764,
    "d": "21 764",
-   "l": "[🚨SOON] BedWars : moyenne des 7 jours précédents",
+   "l": "[❄️ ADVENT] BedWars : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-04.csv#L96"
   },
   "g.2619619496.visites_24h": {
    "v": 1703946,
    "d": "1,7 million",
-   "l": "[🚨SOON] BedWars : visites gagnées en 24 h",
+   "l": "[❄️ ADVENT] BedWars : visites gagnées en 24 h",
    "src": "data/jours/2026-12-04.csv#L96"
   },
   "g.2619619496.visites_total": {
    "v": 11884485626,
    "d": "11,88 milliards",
-   "l": "[🚨SOON] BedWars : visites cumulées depuis la création",
+   "l": "[❄️ ADVENT] BedWars : visites cumulées depuis la création",
    "src": "data/jours/2026-12-04.csv#L96"
   },
   "g.2619619496.note": {
    "v": 0.8232,
    "d": "82,3 %",
-   "l": "[🚨SOON] BedWars : part de votes positifs",
+   "l": "[❄️ ADVENT] BedWars : part de votes positifs",
    "src": "data/jours/2026-12-04.csv#L96"
   },
   "g.2619619496.rang_veille": {
    "v": 90,
    "d": "90e",
-   "l": "[🚨SOON] BedWars : rang la veille",
+   "l": "[❄️ ADVENT] BedWars : rang la veille",
    "src": "data/jours/2026-12-04.csv#L96"
   },
   "g.2619619496.rang_moy": {
    "v": 74,
    "d": "74e",
-   "l": "[🚨SOON] BedWars : rang à la moyenne du jour",
+   "l": "[❄️ ADVENT] BedWars : rang à la moyenne du jour",
    "src": "data/jours/2026-12-04.csv#L96"
   },
   "g.2619619496.releves": {
    "v": 24,
    "d": "24",
-   "l": "[🚨SOON] BedWars : relevés où le jeu a été mesuré",
+   "l": "[❄️ ADVENT] BedWars : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-04.csv#L96"
   },
   "g.2619619496.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[🚨SOON] BedWars : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[❄️ ADVENT] BedWars : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-04.csv#L96"
   },
   "g.10774303559.nom": {
