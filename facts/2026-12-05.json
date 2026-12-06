@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-05",
- "genere": "2026-12-06T16:11:56Z",
+ "genere": "2026-12-06T17:11:59Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -1035,8 +1035,8 @@
    "src": "data/jours/2026-12-05.csv#L10"
   },
   "top.10.nom": {
-   "v": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate",
-   "d": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate",
+   "v": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate",
+   "d": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate",
    "l": "N° 10 du jour : nom",
    "src": "data/jours/2026-12-05.csv#L11"
   },
@@ -2103,111 +2103,111 @@
    "src": "data/jours/2026-12-05.csv#L10"
   },
   "g.9584852943.nom": {
-   "v": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate",
-   "d": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate",
-   "l": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate : nom",
+   "v": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate",
+   "d": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : nom",
    "src": "data/jours/2026-12-05.csv#L11"
   },
   "g.9584852943.rang": {
    "v": 10,
    "d": "10e",
-   "l": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate : rang au pic du jour",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : rang au pic du jour",
    "src": "data/jours/2026-12-05.csv#L11"
   },
   "g.9584852943.pic": {
    "v": 345439,
    "d": "345 439",
-   "l": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate : pic de joueurs simultanés relevé",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-05.csv#L11"
   },
   "g.9584852943.heure_pic": {
    "v": "20:34",
    "d": "20 h 34",
-   "l": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate : heure (Paris) du pic relevé",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-05.csv#L11"
   },
   "g.9584852943.moy": {
    "v": 42026,
    "d": "42 026",
-   "l": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des joueurs simultanés sur la journée",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-05.csv#L11"
   },
   "g.9584852943.createur": {
    "v": "SecretVerse Studio",
    "d": "SecretVerse Studio",
-   "l": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate : créateur",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : créateur",
    "src": "data/jours/2026-12-05.csv#L11"
   },
   "g.9584852943.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate : genre",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : genre",
    "src": "data/jours/2026-12-05.csv#L11"
   },
   "g.9584852943.var_veille": {
    "v": 1.6373,
    "d": "+163,7 %",
-   "l": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport à la veille",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-05.csv#L11"
   },
   "g.9584852943.moy_veille": {
    "v": 15935,
    "d": "15 935",
-   "l": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne de la veille",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne de la veille",
    "src": "data/jours/2026-12-05.csv#L11"
   },
   "g.9584852943.var_7j": {
    "v": 0.6967,
    "d": "+69,7 %",
-   "l": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-05.csv#L11"
   },
   "g.9584852943.moy_7j": {
    "v": 24770,
    "d": "24 770",
-   "l": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des 7 jours précédents",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-05.csv#L11"
   },
   "g.9584852943.visites_24h": {
    "v": 5785739,
    "d": "5,79 millions",
-   "l": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate : visites gagnées en 24 h",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : visites gagnées en 24 h",
    "src": "data/jours/2026-12-05.csv#L11"
   },
   "g.9584852943.visites_total": {
    "v": 6775393158,
    "d": "6,78 milliards",
-   "l": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate : visites cumulées depuis la création",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : visites cumulées depuis la création",
    "src": "data/jours/2026-12-05.csv#L11"
   },
   "g.9584852943.note": {
    "v": 0.9665,
    "d": "96,7 %",
-   "l": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate : part de votes positifs",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : part de votes positifs",
    "src": "data/jours/2026-12-05.csv#L11"
   },
   "g.9584852943.rang_veille": {
    "v": 84,
    "d": "84e",
-   "l": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate : rang la veille",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : rang la veille",
    "src": "data/jours/2026-12-05.csv#L11"
   },
   "g.9584852943.rang_moy": {
    "v": 35,
    "d": "35e",
-   "l": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate : rang à la moyenne du jour",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : rang à la moyenne du jour",
    "src": "data/jours/2026-12-05.csv#L11"
   },
   "g.9584852943.releves": {
    "v": 24,
    "d": "24",
-   "l": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate : relevés où le jeu a été mesuré",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-05.csv#L11"
   },
   "g.9584852943.pic_isole": {
    "v": true,
    "d": "oui",
-   "l": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-05.csv#L11"
   },
   "g.3317771874.nom": {
@@ -3399,111 +3399,111 @@
    "src": "data/jours/2026-12-05.csv#L22"
   },
   "g.10004244222.nom": {
-   "v": "[☃️X8] Kick a Lucky Block",
-   "d": "[☃️X8] Kick a Lucky Block",
-   "l": "[☃️X8] Kick a Lucky Block : nom",
+   "v": "[⛷️🎄] Kick a Lucky Block",
+   "d": "[⛷️🎄] Kick a Lucky Block",
+   "l": "[⛷️🎄] Kick a Lucky Block : nom",
    "src": "data/jours/2026-12-05.csv#L23"
   },
   "g.10004244222.rang": {
    "v": 22,
    "d": "22e",
-   "l": "[☃️X8] Kick a Lucky Block : rang au pic du jour",
+   "l": "[⛷️🎄] Kick a Lucky Block : rang au pic du jour",
    "src": "data/jours/2026-12-05.csv#L23"
   },
   "g.10004244222.pic": {
    "v": 92145,
    "d": "92 145",
-   "l": "[☃️X8] Kick a Lucky Block : pic de joueurs simultanés relevé",
+   "l": "[⛷️🎄] Kick a Lucky Block : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-05.csv#L23"
   },
   "g.10004244222.heure_pic": {
    "v": "14:08",
    "d": "14 h 08",
-   "l": "[☃️X8] Kick a Lucky Block : heure (Paris) du pic relevé",
+   "l": "[⛷️🎄] Kick a Lucky Block : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-05.csv#L23"
   },
   "g.10004244222.moy": {
    "v": 15508,
    "d": "15 508",
-   "l": "[☃️X8] Kick a Lucky Block : moyenne des joueurs simultanés sur la journée",
+   "l": "[⛷️🎄] Kick a Lucky Block : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-05.csv#L23"
   },
   "g.10004244222.createur": {
    "v": "No More Flops",
    "d": "No More Flops",
-   "l": "[☃️X8] Kick a Lucky Block : créateur",
+   "l": "[⛷️🎄] Kick a Lucky Block : créateur",
    "src": "data/jours/2026-12-05.csv#L23"
   },
   "g.10004244222.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[☃️X8] Kick a Lucky Block : genre",
+   "l": "[⛷️🎄] Kick a Lucky Block : genre",
    "src": "data/jours/2026-12-05.csv#L23"
   },
   "g.10004244222.var_veille": {
    "v": 1.0368,
    "d": "+103,7 %",
-   "l": "[☃️X8] Kick a Lucky Block : variation de la moyenne par rapport à la veille",
+   "l": "[⛷️🎄] Kick a Lucky Block : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-05.csv#L23"
   },
   "g.10004244222.moy_veille": {
    "v": 7614,
    "d": "7 614",
-   "l": "[☃️X8] Kick a Lucky Block : moyenne de la veille",
+   "l": "[⛷️🎄] Kick a Lucky Block : moyenne de la veille",
    "src": "data/jours/2026-12-05.csv#L23"
   },
   "g.10004244222.var_7j": {
    "v": 0.4306,
    "d": "+43,1 %",
-   "l": "[☃️X8] Kick a Lucky Block : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[⛷️🎄] Kick a Lucky Block : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-05.csv#L23"
   },
   "g.10004244222.moy_7j": {
    "v": 10840,
    "d": "10 840",
-   "l": "[☃️X8] Kick a Lucky Block : moyenne des 7 jours précédents",
+   "l": "[⛷️🎄] Kick a Lucky Block : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-05.csv#L23"
   },
   "g.10004244222.visites_24h": {
    "v": 2172121,
    "d": "2,17 millions",
-   "l": "[☃️X8] Kick a Lucky Block : visites gagnées en 24 h",
+   "l": "[⛷️🎄] Kick a Lucky Block : visites gagnées en 24 h",
    "src": "data/jours/2026-12-05.csv#L23"
   },
   "g.10004244222.visites_total": {
    "v": 1992071508,
    "d": "1,99 milliard",
-   "l": "[☃️X8] Kick a Lucky Block : visites cumulées depuis la création",
+   "l": "[⛷️🎄] Kick a Lucky Block : visites cumulées depuis la création",
    "src": "data/jours/2026-12-05.csv#L23"
   },
   "g.10004244222.note": {
    "v": 0.9491,
    "d": "94,9 %",
-   "l": "[☃️X8] Kick a Lucky Block : part de votes positifs",
+   "l": "[⛷️🎄] Kick a Lucky Block : part de votes positifs",
    "src": "data/jours/2026-12-05.csv#L23"
   },
   "g.10004244222.rang_veille": {
    "v": 192,
    "d": "192e",
-   "l": "[☃️X8] Kick a Lucky Block : rang la veille",
+   "l": "[⛷️🎄] Kick a Lucky Block : rang la veille",
    "src": "data/jours/2026-12-05.csv#L23"
   },
   "g.10004244222.rang_moy": {
    "v": 112,
    "d": "112e",
-   "l": "[☃️X8] Kick a Lucky Block : rang à la moyenne du jour",
+   "l": "[⛷️🎄] Kick a Lucky Block : rang à la moyenne du jour",
    "src": "data/jours/2026-12-05.csv#L23"
   },
   "g.10004244222.releves": {
    "v": 24,
    "d": "24",
-   "l": "[☃️X8] Kick a Lucky Block : relevés où le jeu a été mesuré",
+   "l": "[⛷️🎄] Kick a Lucky Block : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-05.csv#L23"
   },
   "g.10004244222.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[☃️X8] Kick a Lucky Block : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[⛷️🎄] Kick a Lucky Block : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-05.csv#L23"
   },
   "g.2711375305.nom": {
@@ -12141,8 +12141,8 @@
    "src": "data/jours/2026-12-05.csv"
   },
   "entree.1.nom": {
-   "v": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate",
-   "d": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate",
+   "v": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate",
+   "d": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate",
    "l": "Entrée n° 1 : nom",
    "src": "data/jours/2026-12-05.csv#L11"
   },
@@ -12249,8 +12249,8 @@
    "src": "data/games.csv"
   },
   "entree.3.nom": {
-   "v": "[☃️X8] Kick a Lucky Block",
-   "d": "[☃️X8] Kick a Lucky Block",
+   "v": "[⛷️🎄] Kick a Lucky Block",
+   "d": "[⛷️🎄] Kick a Lucky Block",
    "l": "Entrée n° 3 : nom",
    "src": "data/jours/2026-12-05.csv#L23"
   },
@@ -12645,7 +12645,7 @@
      "valeur": 389639
     },
     {
-     "nom": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate",
+     "nom": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate",
      "valeur": 345439
     }
    ],
