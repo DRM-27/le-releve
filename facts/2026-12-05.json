@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-05",
- "genere": "2026-12-06T01:19:06Z",
+ "genere": "2026-12-06T02:11:20Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -4155,111 +4155,111 @@
    "src": "data/jours/2026-12-05.csv#L29"
   },
   "g.6701277882.nom": {
-   "v": "[1 HOUR] Fish It! 🐟",
-   "d": "[1 HOUR] Fish It! 🐟",
-   "l": "[1 HOUR] Fish It! 🐟 : nom",
+   "v": "[NOW] Fish It! 🐟",
+   "d": "[NOW] Fish It! 🐟",
+   "l": "[NOW] Fish It! 🐟 : nom",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.rang": {
    "v": 29,
    "d": "29e",
-   "l": "[1 HOUR] Fish It! 🐟 : rang au pic du jour",
+   "l": "[NOW] Fish It! 🐟 : rang au pic du jour",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.pic": {
    "v": 78363,
    "d": "78 363",
-   "l": "[1 HOUR] Fish It! 🐟 : pic de joueurs simultanés relevé",
+   "l": "[NOW] Fish It! 🐟 : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.heure_pic": {
    "v": "19:09",
    "d": "19 h 09",
-   "l": "[1 HOUR] Fish It! 🐟 : heure (Paris) du pic relevé",
+   "l": "[NOW] Fish It! 🐟 : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.moy": {
    "v": 76399,
    "d": "76 399",
-   "l": "[1 HOUR] Fish It! 🐟 : moyenne des joueurs simultanés sur la journée",
+   "l": "[NOW] Fish It! 🐟 : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.createur": {
    "v": "Fish Atelier",
    "d": "Fish Atelier",
-   "l": "[1 HOUR] Fish It! 🐟 : créateur",
+   "l": "[NOW] Fish It! 🐟 : créateur",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[1 HOUR] Fish It! 🐟 : genre",
+   "l": "[NOW] Fish It! 🐟 : genre",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.var_veille": {
    "v": 0.0358,
    "d": "+3,6 %",
-   "l": "[1 HOUR] Fish It! 🐟 : variation de la moyenne par rapport à la veille",
+   "l": "[NOW] Fish It! 🐟 : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.moy_veille": {
    "v": 73758,
    "d": "73 758",
-   "l": "[1 HOUR] Fish It! 🐟 : moyenne de la veille",
+   "l": "[NOW] Fish It! 🐟 : moyenne de la veille",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.var_7j": {
    "v": 0.0202,
    "d": "+2,0 %",
-   "l": "[1 HOUR] Fish It! 🐟 : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[NOW] Fish It! 🐟 : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.moy_7j": {
    "v": 74883,
    "d": "74 883",
-   "l": "[1 HOUR] Fish It! 🐟 : moyenne des 7 jours précédents",
+   "l": "[NOW] Fish It! 🐟 : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.visites_24h": {
    "v": 1384738,
    "d": "1,38 million",
-   "l": "[1 HOUR] Fish It! 🐟 : visites gagnées en 24 h",
+   "l": "[NOW] Fish It! 🐟 : visites gagnées en 24 h",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.visites_total": {
    "v": 4853247765,
    "d": "4,85 milliards",
-   "l": "[1 HOUR] Fish It! 🐟 : visites cumulées depuis la création",
+   "l": "[NOW] Fish It! 🐟 : visites cumulées depuis la création",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.note": {
    "v": 0.8284,
    "d": "82,8 %",
-   "l": "[1 HOUR] Fish It! 🐟 : part de votes positifs",
+   "l": "[NOW] Fish It! 🐟 : part de votes positifs",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.rang_veille": {
    "v": 17,
    "d": "17e",
-   "l": "[1 HOUR] Fish It! 🐟 : rang la veille",
+   "l": "[NOW] Fish It! 🐟 : rang la veille",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.rang_moy": {
    "v": 17,
    "d": "17e",
-   "l": "[1 HOUR] Fish It! 🐟 : rang à la moyenne du jour",
+   "l": "[NOW] Fish It! 🐟 : rang à la moyenne du jour",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.releves": {
    "v": 24,
    "d": "24",
-   "l": "[1 HOUR] Fish It! 🐟 : relevés où le jeu a été mesuré",
+   "l": "[NOW] Fish It! 🐟 : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[1 HOUR] Fish It! 🐟 : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[NOW] Fish It! 🐟 : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.10773149360.nom": {
@@ -6795,111 +6795,111 @@
    "src": "data/jours/2026-12-05.csv#L54"
   },
   "g.10638886777.nom": {
-   "v": "[🦃] 🧈 Stack A Butter Squishy [ASMR]",
-   "d": "[🦃] 🧈 Stack A Butter Squishy [ASMR]",
-   "l": "[🦃] 🧈 Stack A Butter Squishy [ASMR] : nom",
+   "v": "[🎄] 🧈 Stack A Butter Squishy [ASMR]",
+   "d": "[🎄] 🧈 Stack A Butter Squishy [ASMR]",
+   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : nom",
    "src": "data/jours/2026-12-05.csv#L55"
   },
   "g.10638886777.rang": {
    "v": 54,
    "d": "54e",
-   "l": "[🦃] 🧈 Stack A Butter Squishy [ASMR] : rang au pic du jour",
+   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : rang au pic du jour",
    "src": "data/jours/2026-12-05.csv#L55"
   },
   "g.10638886777.pic": {
    "v": 46218,
    "d": "46 218",
-   "l": "[🦃] 🧈 Stack A Butter Squishy [ASMR] : pic de joueurs simultanés relevé",
+   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-05.csv#L55"
   },
   "g.10638886777.heure_pic": {
    "v": "21:09",
    "d": "21 h 09",
-   "l": "[🦃] 🧈 Stack A Butter Squishy [ASMR] : heure (Paris) du pic relevé",
+   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-05.csv#L55"
   },
   "g.10638886777.moy": {
    "v": 16970,
    "d": "16 970",
-   "l": "[🦃] 🧈 Stack A Butter Squishy [ASMR] : moyenne des joueurs simultanés sur la journée",
+   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-05.csv#L55"
   },
   "g.10638886777.createur": {
    "v": "Team Lychee!",
    "d": "Team Lychee!",
-   "l": "[🦃] 🧈 Stack A Butter Squishy [ASMR] : créateur",
+   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : créateur",
    "src": "data/jours/2026-12-05.csv#L55"
   },
   "g.10638886777.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[🦃] 🧈 Stack A Butter Squishy [ASMR] : genre",
+   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : genre",
    "src": "data/jours/2026-12-05.csv#L55"
   },
   "g.10638886777.var_veille": {
    "v": 0.5044,
    "d": "+50,4 %",
-   "l": "[🦃] 🧈 Stack A Butter Squishy [ASMR] : variation de la moyenne par rapport à la veille",
+   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-05.csv#L55"
   },
   "g.10638886777.moy_veille": {
    "v": 11280,
    "d": "11 280",
-   "l": "[🦃] 🧈 Stack A Butter Squishy [ASMR] : moyenne de la veille",
+   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : moyenne de la veille",
    "src": "data/jours/2026-12-05.csv#L55"
   },
   "g.10638886777.var_7j": {
    "v": 0.2326,
    "d": "+23,3 %",
-   "l": "[🦃] 🧈 Stack A Butter Squishy [ASMR] : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-05.csv#L55"
   },
   "g.10638886777.moy_7j": {
    "v": 13768,
    "d": "13 768",
-   "l": "[🦃] 🧈 Stack A Butter Squishy [ASMR] : moyenne des 7 jours précédents",
+   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-05.csv#L55"
   },
   "g.10638886777.visites_24h": {
    "v": 1879771,
    "d": "1,88 million",
-   "l": "[🦃] 🧈 Stack A Butter Squishy [ASMR] : visites gagnées en 24 h",
+   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : visites gagnées en 24 h",
    "src": "data/jours/2026-12-05.csv#L55"
   },
   "g.10638886777.visites_total": {
    "v": 76123564,
    "d": "76,12 millions",
-   "l": "[🦃] 🧈 Stack A Butter Squishy [ASMR] : visites cumulées depuis la création",
+   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : visites cumulées depuis la création",
    "src": "data/jours/2026-12-05.csv#L55"
   },
   "g.10638886777.note": {
    "v": 0.8975,
    "d": "89,8 %",
-   "l": "[🦃] 🧈 Stack A Butter Squishy [ASMR] : part de votes positifs",
+   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : part de votes positifs",
    "src": "data/jours/2026-12-05.csv#L55"
   },
   "g.10638886777.rang_veille": {
    "v": 155,
    "d": "155e",
-   "l": "[🦃] 🧈 Stack A Butter Squishy [ASMR] : rang la veille",
+   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : rang la veille",
    "src": "data/jours/2026-12-05.csv#L55"
   },
   "g.10638886777.rang_moy": {
    "v": 100,
    "d": "100e",
-   "l": "[🦃] 🧈 Stack A Butter Squishy [ASMR] : rang à la moyenne du jour",
+   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : rang à la moyenne du jour",
    "src": "data/jours/2026-12-05.csv#L55"
   },
   "g.10638886777.releves": {
    "v": 24,
    "d": "24",
-   "l": "[🦃] 🧈 Stack A Butter Squishy [ASMR] : relevés où le jeu a été mesuré",
+   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-05.csv#L55"
   },
   "g.10638886777.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[🦃] 🧈 Stack A Butter Squishy [ASMR] : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-05.csv#L55"
   },
   "g.4839802560.nom": {
