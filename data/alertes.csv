@@ -2122,3 +2122,4 @@ ts_utc,type,universe_id,nom,avant,maintenant,variation,rang,rang_avant,releve
 2026-12-06T07:10:19Z,forte_hausse,2992873140,Emergency Hamburg,2588,4932,0.9057,292,441,data/snapshots/2026/12/06/07.csv
 2026-12-06T08:10:22Z,forte_hausse,1393178180,[☃️EVENT] Polish Car Driving,1329,2897,1.1798,406,546,data/snapshots/2026/12/06/08.csv
 2026-12-06T09:10:30Z,forte_hausse,10422038064,Launch a Lucky Block,1395,2992,1.1448,401,542,data/snapshots/2026/12/06/09.csv
+2026-12-06T09:31:25Z,forte_hausse,4260784961,Napoleonic Wars,357,2020,4.6583,484,665,data/snapshots/2026/12/06/09.csv
