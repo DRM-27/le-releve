@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-05",
- "genere": "2026-12-06T06:11:03Z",
+ "genere": "2026-12-06T07:11:47Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -3831,111 +3831,111 @@
    "src": "data/jours/2026-12-05.csv#L26"
   },
   "g.10701622575.nom": {
-   "v": "[❄️] Steal an Anime Pack",
-   "d": "[❄️] Steal an Anime Pack",
-   "l": "[❄️] Steal an Anime Pack : nom",
+   "v": "[❄️X2] Steal an Anime Pack",
+   "d": "[❄️X2] Steal an Anime Pack",
+   "l": "[❄️X2] Steal an Anime Pack : nom",
    "src": "data/jours/2026-12-05.csv#L27"
   },
   "g.10701622575.rang": {
    "v": 26,
    "d": "26e",
-   "l": "[❄️] Steal an Anime Pack : rang au pic du jour",
+   "l": "[❄️X2] Steal an Anime Pack : rang au pic du jour",
    "src": "data/jours/2026-12-05.csv#L27"
   },
   "g.10701622575.pic": {
    "v": 79072,
    "d": "79 072",
-   "l": "[❄️] Steal an Anime Pack : pic de joueurs simultanés relevé",
+   "l": "[❄️X2] Steal an Anime Pack : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-05.csv#L27"
   },
   "g.10701622575.heure_pic": {
    "v": "15:32",
    "d": "15 h 32",
-   "l": "[❄️] Steal an Anime Pack : heure (Paris) du pic relevé",
+   "l": "[❄️X2] Steal an Anime Pack : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-05.csv#L27"
   },
   "g.10701622575.moy": {
    "v": 37327,
    "d": "37 327",
-   "l": "[❄️] Steal an Anime Pack : moyenne des joueurs simultanés sur la journée",
+   "l": "[❄️X2] Steal an Anime Pack : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-05.csv#L27"
   },
   "g.10701622575.createur": {
    "v": "Anime Tuff Games",
    "d": "Anime Tuff Games",
-   "l": "[❄️] Steal an Anime Pack : créateur",
+   "l": "[❄️X2] Steal an Anime Pack : créateur",
    "src": "data/jours/2026-12-05.csv#L27"
   },
   "g.10701622575.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[❄️] Steal an Anime Pack : genre",
+   "l": "[❄️X2] Steal an Anime Pack : genre",
    "src": "data/jours/2026-12-05.csv#L27"
   },
   "g.10701622575.var_veille": {
    "v": 0.3411,
    "d": "+34,1 %",
-   "l": "[❄️] Steal an Anime Pack : variation de la moyenne par rapport à la veille",
+   "l": "[❄️X2] Steal an Anime Pack : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-05.csv#L27"
   },
   "g.10701622575.moy_veille": {
    "v": 27832,
    "d": "27 832",
-   "l": "[❄️] Steal an Anime Pack : moyenne de la veille",
+   "l": "[❄️X2] Steal an Anime Pack : moyenne de la veille",
    "src": "data/jours/2026-12-05.csv#L27"
   },
   "g.10701622575.var_7j": {
    "v": 0.3738,
    "d": "+37,4 %",
-   "l": "[❄️] Steal an Anime Pack : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[❄️X2] Steal an Anime Pack : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-05.csv#L27"
   },
   "g.10701622575.moy_7j": {
    "v": 27171,
    "d": "27 171",
-   "l": "[❄️] Steal an Anime Pack : moyenne des 7 jours précédents",
+   "l": "[❄️X2] Steal an Anime Pack : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-05.csv#L27"
   },
   "g.10701622575.visites_24h": {
    "v": 1506011,
    "d": "1,51 million",
-   "l": "[❄️] Steal an Anime Pack : visites gagnées en 24 h",
+   "l": "[❄️X2] Steal an Anime Pack : visites gagnées en 24 h",
    "src": "data/jours/2026-12-05.csv#L27"
   },
   "g.10701622575.visites_total": {
    "v": 36430825,
    "d": "36,43 millions",
-   "l": "[❄️] Steal an Anime Pack : visites cumulées depuis la création",
+   "l": "[❄️X2] Steal an Anime Pack : visites cumulées depuis la création",
    "src": "data/jours/2026-12-05.csv#L27"
   },
   "g.10701622575.note": {
    "v": 0.9622,
    "d": "96,2 %",
-   "l": "[❄️] Steal an Anime Pack : part de votes positifs",
+   "l": "[❄️X2] Steal an Anime Pack : part de votes positifs",
    "src": "data/jours/2026-12-05.csv#L27"
   },
   "g.10701622575.rang_veille": {
    "v": 57,
    "d": "57e",
-   "l": "[❄️] Steal an Anime Pack : rang la veille",
+   "l": "[❄️X2] Steal an Anime Pack : rang la veille",
    "src": "data/jours/2026-12-05.csv#L27"
   },
   "g.10701622575.rang_moy": {
    "v": 41,
    "d": "41e",
-   "l": "[❄️] Steal an Anime Pack : rang à la moyenne du jour",
+   "l": "[❄️X2] Steal an Anime Pack : rang à la moyenne du jour",
    "src": "data/jours/2026-12-05.csv#L27"
   },
   "g.10701622575.releves": {
    "v": 24,
    "d": "24",
-   "l": "[❄️] Steal an Anime Pack : relevés où le jeu a été mesuré",
+   "l": "[❄️X2] Steal an Anime Pack : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-05.csv#L27"
   },
   "g.10701622575.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[❄️] Steal an Anime Pack : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[❄️X2] Steal an Anime Pack : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-05.csv#L27"
   },
   "g.7219654364.nom": {
@@ -9471,111 +9471,111 @@
    "src": "data/jours/2026-12-05.csv#L79"
   },
   "g.9885372266.nom": {
-   "v": "Unseen Liminality",
-   "d": "Unseen Liminality",
-   "l": "Unseen Liminality : nom",
+   "v": "[UPD] Unseen Liminality",
+   "d": "[UPD] Unseen Liminality",
+   "l": "[UPD] Unseen Liminality : nom",
    "src": "data/jours/2026-12-05.csv#L80"
   },
   "g.9885372266.rang": {
    "v": 79,
    "d": "79e",
-   "l": "Unseen Liminality : rang au pic du jour",
+   "l": "[UPD] Unseen Liminality : rang au pic du jour",
    "src": "data/jours/2026-12-05.csv#L80"
   },
   "g.9885372266.pic": {
    "v": 32387,
    "d": "32 387",
-   "l": "Unseen Liminality : pic de joueurs simultanés relevé",
+   "l": "[UPD] Unseen Liminality : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-05.csv#L80"
   },
   "g.9885372266.heure_pic": {
    "v": "00:07",
    "d": "0 h 07",
-   "l": "Unseen Liminality : heure (Paris) du pic relevé",
+   "l": "[UPD] Unseen Liminality : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-05.csv#L80"
   },
   "g.9885372266.moy": {
    "v": 15754,
    "d": "15 754",
-   "l": "Unseen Liminality : moyenne des joueurs simultanés sur la journée",
+   "l": "[UPD] Unseen Liminality : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-05.csv#L80"
   },
   "g.9885372266.createur": {
    "v": "The Unseen Zone",
    "d": "The Unseen Zone",
-   "l": "Unseen Liminality : créateur",
+   "l": "[UPD] Unseen Liminality : créateur",
    "src": "data/jours/2026-12-05.csv#L80"
   },
   "g.9885372266.genre": {
    "v": "Adventure",
    "d": "Aventure",
-   "l": "Unseen Liminality : genre",
+   "l": "[UPD] Unseen Liminality : genre",
    "src": "data/jours/2026-12-05.csv#L80"
   },
   "g.9885372266.var_veille": {
    "v": 1.4875,
    "d": "+148,8 %",
-   "l": "Unseen Liminality : variation de la moyenne par rapport à la veille",
+   "l": "[UPD] Unseen Liminality : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-05.csv#L80"
   },
   "g.9885372266.moy_veille": {
    "v": 6333,
    "d": "6 333",
-   "l": "Unseen Liminality : moyenne de la veille",
+   "l": "[UPD] Unseen Liminality : moyenne de la veille",
    "src": "data/jours/2026-12-05.csv#L80"
   },
   "g.9885372266.var_7j": {
    "v": 1.6596,
    "d": "+166,0 %",
-   "l": "Unseen Liminality : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[UPD] Unseen Liminality : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-05.csv#L80"
   },
   "g.9885372266.moy_7j": {
    "v": 5923,
    "d": "5 923",
-   "l": "Unseen Liminality : moyenne des 7 jours précédents",
+   "l": "[UPD] Unseen Liminality : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-05.csv#L80"
   },
   "g.9885372266.visites_24h": {
    "v": 1351515,
    "d": "1,35 million",
-   "l": "Unseen Liminality : visites gagnées en 24 h",
+   "l": "[UPD] Unseen Liminality : visites gagnées en 24 h",
    "src": "data/jours/2026-12-05.csv#L80"
   },
   "g.9885372266.visites_total": {
    "v": 117972810,
    "d": "117,97 millions",
-   "l": "Unseen Liminality : visites cumulées depuis la création",
+   "l": "[UPD] Unseen Liminality : visites cumulées depuis la création",
    "src": "data/jours/2026-12-05.csv#L80"
   },
   "g.9885372266.note": {
    "v": 0.9438,
    "d": "94,4 %",
-   "l": "Unseen Liminality : part de votes positifs",
+   "l": "[UPD] Unseen Liminality : part de votes positifs",
    "src": "data/jours/2026-12-05.csv#L80"
   },
   "g.9885372266.rang_veille": {
    "v": 41,
    "d": "41e",
-   "l": "Unseen Liminality : rang la veille",
+   "l": "[UPD] Unseen Liminality : rang la veille",
    "src": "data/jours/2026-12-05.csv#L80"
   },
   "g.9885372266.rang_moy": {
    "v": 110,
    "d": "110e",
-   "l": "Unseen Liminality : rang à la moyenne du jour",
+   "l": "[UPD] Unseen Liminality : rang à la moyenne du jour",
    "src": "data/jours/2026-12-05.csv#L80"
   },
   "g.9885372266.releves": {
    "v": 24,
    "d": "24",
-   "l": "Unseen Liminality : relevés où le jeu a été mesuré",
+   "l": "[UPD] Unseen Liminality : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-05.csv#L80"
   },
   "g.9885372266.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "Unseen Liminality : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[UPD] Unseen Liminality : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-05.csv#L80"
   },
   "g.10764627709.nom": {
@@ -11847,8 +11847,8 @@
    "src": "data/jours/2026-12-05.csv#L4"
   },
   "hausse.3.nom": {
-   "v": "Unseen Liminality",
-   "d": "Unseen Liminality",
+   "v": "[UPD] Unseen Liminality",
+   "d": "[UPD] Unseen Liminality",
    "l": "Hausse n° 3 : nom",
    "src": "data/jours/2026-12-05.csv#L80"
   },
@@ -12357,8 +12357,8 @@
    "src": "data/games.csv"
   },
   "entree.5.nom": {
-   "v": "[❄️] Steal an Anime Pack",
-   "d": "[❄️] Steal an Anime Pack",
+   "v": "[❄️X2] Steal an Anime Pack",
+   "d": "[❄️X2] Steal an Anime Pack",
    "l": "Entrée n° 5 : nom",
    "src": "data/jours/2026-12-05.csv#L27"
   },
@@ -12665,7 +12665,7 @@
      "valeur": 2.1419
     },
     {
-     "nom": "Unseen Liminality",
+     "nom": "[UPD] Unseen Liminality",
      "valeur": 1.6596
     },
     {
