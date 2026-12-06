@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-05",
- "genere": "2026-12-06T21:12:19Z",
+ "genere": "2026-12-06T21:59:00Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -8499,111 +8499,111 @@
    "src": "data/jours/2026-12-05.csv#L70"
   },
   "g.10773416193.nom": {
-   "v": "Voxel Wars",
-   "d": "Voxel Wars",
-   "l": "Voxel Wars : nom",
+   "v": "[🛡️CLANS] Voxel Wars",
+   "d": "[🛡️CLANS] Voxel Wars",
+   "l": "[🛡️CLANS] Voxel Wars : nom",
    "src": "data/jours/2026-12-05.csv#L71"
   },
   "g.10773416193.rang": {
    "v": 70,
    "d": "70e",
-   "l": "Voxel Wars : rang au pic du jour",
+   "l": "[🛡️CLANS] Voxel Wars : rang au pic du jour",
    "src": "data/jours/2026-12-05.csv#L71"
   },
   "g.10773416193.pic": {
    "v": 35136,
    "d": "35 136",
-   "l": "Voxel Wars : pic de joueurs simultanés relevé",
+   "l": "[🛡️CLANS] Voxel Wars : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-05.csv#L71"
   },
   "g.10773416193.heure_pic": {
    "v": "15:32",
    "d": "15 h 32",
-   "l": "Voxel Wars : heure (Paris) du pic relevé",
+   "l": "[🛡️CLANS] Voxel Wars : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-05.csv#L71"
   },
   "g.10773416193.moy": {
    "v": 28384,
    "d": "28 384",
-   "l": "Voxel Wars : moyenne des joueurs simultanés sur la journée",
+   "l": "[🛡️CLANS] Voxel Wars : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-05.csv#L71"
   },
   "g.10773416193.createur": {
    "v": "Voxel Front",
    "d": "Voxel Front",
-   "l": "Voxel Wars : créateur",
+   "l": "[🛡️CLANS] Voxel Wars : créateur",
    "src": "data/jours/2026-12-05.csv#L71"
   },
   "g.10773416193.genre": {
    "v": "Shooter",
    "d": "Tir",
-   "l": "Voxel Wars : genre",
+   "l": "[🛡️CLANS] Voxel Wars : genre",
    "src": "data/jours/2026-12-05.csv#L71"
   },
   "g.10773416193.var_veille": {
    "v": 0.271,
    "d": "+27,1 %",
-   "l": "Voxel Wars : variation de la moyenne par rapport à la veille",
+   "l": "[🛡️CLANS] Voxel Wars : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-05.csv#L71"
   },
   "g.10773416193.moy_veille": {
    "v": 22331,
    "d": "22 331",
-   "l": "Voxel Wars : moyenne de la veille",
+   "l": "[🛡️CLANS] Voxel Wars : moyenne de la veille",
    "src": "data/jours/2026-12-05.csv#L71"
   },
   "g.10773416193.var_7j": {
    "v": 0.0914,
    "d": "+9,1 %",
-   "l": "Voxel Wars : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[🛡️CLANS] Voxel Wars : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-05.csv#L71"
   },
   "g.10773416193.moy_7j": {
    "v": 26006,
    "d": "26 006",
-   "l": "Voxel Wars : moyenne des 7 jours précédents",
+   "l": "[🛡️CLANS] Voxel Wars : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-05.csv#L71"
   },
   "g.10773416193.visites_24h": {
    "v": 2670556,
    "d": "2,67 millions",
-   "l": "Voxel Wars : visites gagnées en 24 h",
+   "l": "[🛡️CLANS] Voxel Wars : visites gagnées en 24 h",
    "src": "data/jours/2026-12-05.csv#L71"
   },
   "g.10773416193.visites_total": {
    "v": 49254603,
    "d": "49,25 millions",
-   "l": "Voxel Wars : visites cumulées depuis la création",
+   "l": "[🛡️CLANS] Voxel Wars : visites cumulées depuis la création",
    "src": "data/jours/2026-12-05.csv#L71"
   },
   "g.10773416193.note": {
    "v": 0.8153,
    "d": "81,5 %",
-   "l": "Voxel Wars : part de votes positifs",
+   "l": "[🛡️CLANS] Voxel Wars : part de votes positifs",
    "src": "data/jours/2026-12-05.csv#L71"
   },
   "g.10773416193.rang_veille": {
    "v": 58,
    "d": "58e",
-   "l": "Voxel Wars : rang la veille",
+   "l": "[🛡️CLANS] Voxel Wars : rang la veille",
    "src": "data/jours/2026-12-05.csv#L71"
   },
   "g.10773416193.rang_moy": {
    "v": 56,
    "d": "56e",
-   "l": "Voxel Wars : rang à la moyenne du jour",
+   "l": "[🛡️CLANS] Voxel Wars : rang à la moyenne du jour",
    "src": "data/jours/2026-12-05.csv#L71"
   },
   "g.10773416193.releves": {
    "v": 24,
    "d": "24",
-   "l": "Voxel Wars : relevés où le jeu a été mesuré",
+   "l": "[🛡️CLANS] Voxel Wars : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-05.csv#L71"
   },
   "g.10773416193.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "Voxel Wars : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[🛡️CLANS] Voxel Wars : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-05.csv#L71"
   },
   "g.703124385.nom": {
