@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-05",
- "genere": "2026-12-06T02:11:20Z",
+ "genere": "2026-12-06T03:11:11Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -4155,111 +4155,111 @@
    "src": "data/jours/2026-12-05.csv#L29"
   },
   "g.6701277882.nom": {
-   "v": "[NOW] Fish It! 🐟",
-   "d": "[NOW] Fish It! 🐟",
-   "l": "[NOW] Fish It! 🐟 : nom",
+   "v": "[☁️UPD] Fish It! 🐟",
+   "d": "[☁️UPD] Fish It! 🐟",
+   "l": "[☁️UPD] Fish It! 🐟 : nom",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.rang": {
    "v": 29,
    "d": "29e",
-   "l": "[NOW] Fish It! 🐟 : rang au pic du jour",
+   "l": "[☁️UPD] Fish It! 🐟 : rang au pic du jour",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.pic": {
    "v": 78363,
    "d": "78 363",
-   "l": "[NOW] Fish It! 🐟 : pic de joueurs simultanés relevé",
+   "l": "[☁️UPD] Fish It! 🐟 : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.heure_pic": {
    "v": "19:09",
    "d": "19 h 09",
-   "l": "[NOW] Fish It! 🐟 : heure (Paris) du pic relevé",
+   "l": "[☁️UPD] Fish It! 🐟 : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.moy": {
    "v": 76399,
    "d": "76 399",
-   "l": "[NOW] Fish It! 🐟 : moyenne des joueurs simultanés sur la journée",
+   "l": "[☁️UPD] Fish It! 🐟 : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.createur": {
    "v": "Fish Atelier",
    "d": "Fish Atelier",
-   "l": "[NOW] Fish It! 🐟 : créateur",
+   "l": "[☁️UPD] Fish It! 🐟 : créateur",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[NOW] Fish It! 🐟 : genre",
+   "l": "[☁️UPD] Fish It! 🐟 : genre",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.var_veille": {
    "v": 0.0358,
    "d": "+3,6 %",
-   "l": "[NOW] Fish It! 🐟 : variation de la moyenne par rapport à la veille",
+   "l": "[☁️UPD] Fish It! 🐟 : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.moy_veille": {
    "v": 73758,
    "d": "73 758",
-   "l": "[NOW] Fish It! 🐟 : moyenne de la veille",
+   "l": "[☁️UPD] Fish It! 🐟 : moyenne de la veille",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.var_7j": {
    "v": 0.0202,
    "d": "+2,0 %",
-   "l": "[NOW] Fish It! 🐟 : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[☁️UPD] Fish It! 🐟 : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.moy_7j": {
    "v": 74883,
    "d": "74 883",
-   "l": "[NOW] Fish It! 🐟 : moyenne des 7 jours précédents",
+   "l": "[☁️UPD] Fish It! 🐟 : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.visites_24h": {
    "v": 1384738,
    "d": "1,38 million",
-   "l": "[NOW] Fish It! 🐟 : visites gagnées en 24 h",
+   "l": "[☁️UPD] Fish It! 🐟 : visites gagnées en 24 h",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.visites_total": {
    "v": 4853247765,
    "d": "4,85 milliards",
-   "l": "[NOW] Fish It! 🐟 : visites cumulées depuis la création",
+   "l": "[☁️UPD] Fish It! 🐟 : visites cumulées depuis la création",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.note": {
    "v": 0.8284,
    "d": "82,8 %",
-   "l": "[NOW] Fish It! 🐟 : part de votes positifs",
+   "l": "[☁️UPD] Fish It! 🐟 : part de votes positifs",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.rang_veille": {
    "v": 17,
    "d": "17e",
-   "l": "[NOW] Fish It! 🐟 : rang la veille",
+   "l": "[☁️UPD] Fish It! 🐟 : rang la veille",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.rang_moy": {
    "v": 17,
    "d": "17e",
-   "l": "[NOW] Fish It! 🐟 : rang à la moyenne du jour",
+   "l": "[☁️UPD] Fish It! 🐟 : rang à la moyenne du jour",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.releves": {
    "v": 24,
    "d": "24",
-   "l": "[NOW] Fish It! 🐟 : relevés où le jeu a été mesuré",
+   "l": "[☁️UPD] Fish It! 🐟 : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[NOW] Fish It! 🐟 : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[☁️UPD] Fish It! 🐟 : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.10773149360.nom": {
