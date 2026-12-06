@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-05",
- "genere": "2026-12-06T04:04:40Z",
+ "genere": "2026-12-06T05:11:09Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -9579,111 +9579,111 @@
    "src": "data/jours/2026-12-05.csv#L80"
   },
   "g.10764627709.nom": {
-   "v": "Huss Valley [❄️ JOURNEY]",
-   "d": "Huss Valley [❄️ JOURNEY]",
-   "l": "Huss Valley [❄️ JOURNEY] : nom",
+   "v": "Huss Valley",
+   "d": "Huss Valley",
+   "l": "Huss Valley : nom",
    "src": "data/jours/2026-12-05.csv#L81"
   },
   "g.10764627709.rang": {
    "v": 80,
    "d": "80e",
-   "l": "Huss Valley [❄️ JOURNEY] : rang au pic du jour",
+   "l": "Huss Valley : rang au pic du jour",
    "src": "data/jours/2026-12-05.csv#L81"
   },
   "g.10764627709.pic": {
    "v": 32133,
    "d": "32 133",
-   "l": "Huss Valley [❄️ JOURNEY] : pic de joueurs simultanés relevé",
+   "l": "Huss Valley : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-05.csv#L81"
   },
   "g.10764627709.heure_pic": {
    "v": "21:09",
    "d": "21 h 09",
-   "l": "Huss Valley [❄️ JOURNEY] : heure (Paris) du pic relevé",
+   "l": "Huss Valley : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-05.csv#L81"
   },
   "g.10764627709.moy": {
    "v": 24874,
    "d": "24 874",
-   "l": "Huss Valley [❄️ JOURNEY] : moyenne des joueurs simultanés sur la journée",
+   "l": "Huss Valley : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-05.csv#L81"
   },
   "g.10764627709.createur": {
    "v": "Huss Valley Official",
    "d": "Huss Valley Official",
-   "l": "Huss Valley [❄️ JOURNEY] : créateur",
+   "l": "Huss Valley : créateur",
    "src": "data/jours/2026-12-05.csv#L81"
   },
   "g.10764627709.genre": {
    "v": "Action",
    "d": "Action",
-   "l": "Huss Valley [❄️ JOURNEY] : genre",
+   "l": "Huss Valley : genre",
    "src": "data/jours/2026-12-05.csv#L81"
   },
   "g.10764627709.var_veille": {
    "v": 0.3768,
    "d": "+37,7 %",
-   "l": "Huss Valley [❄️ JOURNEY] : variation de la moyenne par rapport à la veille",
+   "l": "Huss Valley : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-05.csv#L81"
   },
   "g.10764627709.moy_veille": {
    "v": 18066,
    "d": "18 066",
-   "l": "Huss Valley [❄️ JOURNEY] : moyenne de la veille",
+   "l": "Huss Valley : moyenne de la veille",
    "src": "data/jours/2026-12-05.csv#L81"
   },
   "g.10764627709.var_7j": {
    "v": 0.1832,
    "d": "+18,3 %",
-   "l": "Huss Valley [❄️ JOURNEY] : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "Huss Valley : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-05.csv#L81"
   },
   "g.10764627709.moy_7j": {
    "v": 21023,
    "d": "21 023",
-   "l": "Huss Valley [❄️ JOURNEY] : moyenne des 7 jours précédents",
+   "l": "Huss Valley : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-05.csv#L81"
   },
   "g.10764627709.visites_24h": {
    "v": 3827917,
    "d": "3,83 millions",
-   "l": "Huss Valley [❄️ JOURNEY] : visites gagnées en 24 h",
+   "l": "Huss Valley : visites gagnées en 24 h",
    "src": "data/jours/2026-12-05.csv#L81"
   },
   "g.10764627709.visites_total": {
    "v": 343042242,
    "d": "343,04 millions",
-   "l": "Huss Valley [❄️ JOURNEY] : visites cumulées depuis la création",
+   "l": "Huss Valley : visites cumulées depuis la création",
    "src": "data/jours/2026-12-05.csv#L81"
   },
   "g.10764627709.note": {
    "v": 0.8649,
    "d": "86,5 %",
-   "l": "Huss Valley [❄️ JOURNEY] : part de votes positifs",
+   "l": "Huss Valley : part de votes positifs",
    "src": "data/jours/2026-12-05.csv#L81"
   },
   "g.10764627709.rang_veille": {
    "v": 82,
    "d": "82e",
-   "l": "Huss Valley [❄️ JOURNEY] : rang la veille",
+   "l": "Huss Valley : rang la veille",
    "src": "data/jours/2026-12-05.csv#L81"
   },
   "g.10764627709.rang_moy": {
    "v": 67,
    "d": "67e",
-   "l": "Huss Valley [❄️ JOURNEY] : rang à la moyenne du jour",
+   "l": "Huss Valley : rang à la moyenne du jour",
    "src": "data/jours/2026-12-05.csv#L81"
   },
   "g.10764627709.releves": {
    "v": 24,
    "d": "24",
-   "l": "Huss Valley [❄️ JOURNEY] : relevés où le jeu a été mesuré",
+   "l": "Huss Valley : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-05.csv#L81"
   },
   "g.10764627709.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "Huss Valley [❄️ JOURNEY] : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "Huss Valley : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-05.csv#L81"
   },
   "g.10767012496.nom": {
