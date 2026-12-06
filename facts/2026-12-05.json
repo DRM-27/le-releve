@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-05",
- "genere": "2026-12-06T17:11:59Z",
+ "genere": "2026-12-06T18:12:15Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -183,8 +183,8 @@
    "src": "data/jours/2026-12-05.csv#L2"
   },
   "top.2.nom": {
-   "v": "[DAY 5 🎁] Adopt Me!",
-   "d": "[DAY 5 🎁] Adopt Me!",
+   "v": "[DAY 6 🎁] Adopt Me!",
+   "d": "[DAY 6 🎁] Adopt Me!",
    "l": "N° 2 du jour : nom",
    "src": "data/jours/2026-12-05.csv#L3"
   },
@@ -1251,111 +1251,111 @@
    "src": "data/jours/2026-12-05.csv#L2"
   },
   "g.383310974.nom": {
-   "v": "[DAY 5 🎁] Adopt Me!",
-   "d": "[DAY 5 🎁] Adopt Me!",
-   "l": "[DAY 5 🎁] Adopt Me! : nom",
+   "v": "[DAY 6 🎁] Adopt Me!",
+   "d": "[DAY 6 🎁] Adopt Me!",
+   "l": "[DAY 6 🎁] Adopt Me! : nom",
    "src": "data/jours/2026-12-05.csv#L3"
   },
   "g.383310974.rang": {
    "v": 2,
    "d": "2e",
-   "l": "[DAY 5 🎁] Adopt Me! : rang au pic du jour",
+   "l": "[DAY 6 🎁] Adopt Me! : rang au pic du jour",
    "src": "data/jours/2026-12-05.csv#L3"
   },
   "g.383310974.pic": {
    "v": 1990550,
    "d": "1 990 550",
-   "l": "[DAY 5 🎁] Adopt Me! : pic de joueurs simultanés relevé",
+   "l": "[DAY 6 🎁] Adopt Me! : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-05.csv#L3"
   },
   "g.383310974.heure_pic": {
    "v": "18:09",
    "d": "18 h 09",
-   "l": "[DAY 5 🎁] Adopt Me! : heure (Paris) du pic relevé",
+   "l": "[DAY 6 🎁] Adopt Me! : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-05.csv#L3"
   },
   "g.383310974.moy": {
    "v": 960284,
    "d": "960 284",
-   "l": "[DAY 5 🎁] Adopt Me! : moyenne des joueurs simultanés sur la journée",
+   "l": "[DAY 6 🎁] Adopt Me! : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-05.csv#L3"
   },
   "g.383310974.createur": {
    "v": "Uplift Games",
    "d": "Uplift Games",
-   "l": "[DAY 5 🎁] Adopt Me! : créateur",
+   "l": "[DAY 6 🎁] Adopt Me! : créateur",
    "src": "data/jours/2026-12-05.csv#L3"
   },
   "g.383310974.genre": {
    "v": "Roleplay & Avatar Sim",
    "d": "Jeu de rôle et avatar",
-   "l": "[DAY 5 🎁] Adopt Me! : genre",
+   "l": "[DAY 6 🎁] Adopt Me! : genre",
    "src": "data/jours/2026-12-05.csv#L3"
   },
   "g.383310974.var_veille": {
    "v": 0.3493,
    "d": "+34,9 %",
-   "l": "[DAY 5 🎁] Adopt Me! : variation de la moyenne par rapport à la veille",
+   "l": "[DAY 6 🎁] Adopt Me! : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-05.csv#L3"
   },
   "g.383310974.moy_veille": {
    "v": 711665,
    "d": "711 665",
-   "l": "[DAY 5 🎁] Adopt Me! : moyenne de la veille",
+   "l": "[DAY 6 🎁] Adopt Me! : moyenne de la veille",
    "src": "data/jours/2026-12-05.csv#L3"
   },
   "g.383310974.var_7j": {
    "v": 0.7413,
    "d": "+74,1 %",
-   "l": "[DAY 5 🎁] Adopt Me! : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[DAY 6 🎁] Adopt Me! : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-05.csv#L3"
   },
   "g.383310974.moy_7j": {
    "v": 551462,
    "d": "551 462",
-   "l": "[DAY 5 🎁] Adopt Me! : moyenne des 7 jours précédents",
+   "l": "[DAY 6 🎁] Adopt Me! : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-05.csv#L3"
   },
   "g.383310974.visites_24h": {
    "v": 24034930,
    "d": "24,03 millions",
-   "l": "[DAY 5 🎁] Adopt Me! : visites gagnées en 24 h",
+   "l": "[DAY 6 🎁] Adopt Me! : visites gagnées en 24 h",
    "src": "data/jours/2026-12-05.csv#L3"
   },
   "g.383310974.visites_total": {
    "v": 45640308881,
    "d": "45,64 milliards",
-   "l": "[DAY 5 🎁] Adopt Me! : visites cumulées depuis la création",
+   "l": "[DAY 6 🎁] Adopt Me! : visites cumulées depuis la création",
    "src": "data/jours/2026-12-05.csv#L3"
   },
   "g.383310974.note": {
    "v": 0.8644,
    "d": "86,4 %",
-   "l": "[DAY 5 🎁] Adopt Me! : part de votes positifs",
+   "l": "[DAY 6 🎁] Adopt Me! : part de votes positifs",
    "src": "data/jours/2026-12-05.csv#L3"
   },
   "g.383310974.rang_veille": {
    "v": 2,
    "d": "2e",
-   "l": "[DAY 5 🎁] Adopt Me! : rang la veille",
+   "l": "[DAY 6 🎁] Adopt Me! : rang la veille",
    "src": "data/jours/2026-12-05.csv#L3"
   },
   "g.383310974.rang_moy": {
    "v": 2,
    "d": "2e",
-   "l": "[DAY 5 🎁] Adopt Me! : rang à la moyenne du jour",
+   "l": "[DAY 6 🎁] Adopt Me! : rang à la moyenne du jour",
    "src": "data/jours/2026-12-05.csv#L3"
   },
   "g.383310974.releves": {
    "v": 24,
    "d": "24",
-   "l": "[DAY 5 🎁] Adopt Me! : relevés où le jeu a été mesuré",
+   "l": "[DAY 6 🎁] Adopt Me! : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-05.csv#L3"
   },
   "g.383310974.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[DAY 5 🎁] Adopt Me! : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[DAY 6 🎁] Adopt Me! : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-05.csv#L3"
   },
   "g.7709344486.nom": {
@@ -4899,111 +4899,111 @@
    "src": "data/jours/2026-12-05.csv#L36"
   },
   "g.10777305926.nom": {
-   "v": "[KEIS] untitled monkey game",
-   "d": "[KEIS] untitled monkey game",
-   "l": "[KEIS] untitled monkey game : nom",
+   "v": "untitled monkey game",
+   "d": "untitled monkey game",
+   "l": "untitled monkey game : nom",
    "src": "data/jours/2026-12-05.csv#L37"
   },
   "g.10777305926.rang": {
    "v": 36,
    "d": "36e",
-   "l": "[KEIS] untitled monkey game : rang au pic du jour",
+   "l": "untitled monkey game : rang au pic du jour",
    "src": "data/jours/2026-12-05.csv#L37"
   },
   "g.10777305926.pic": {
    "v": 66416,
    "d": "66 416",
-   "l": "[KEIS] untitled monkey game : pic de joueurs simultanés relevé",
+   "l": "untitled monkey game : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-05.csv#L37"
   },
   "g.10777305926.heure_pic": {
    "v": "18:09",
    "d": "18 h 09",
-   "l": "[KEIS] untitled monkey game : heure (Paris) du pic relevé",
+   "l": "untitled monkey game : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-05.csv#L37"
   },
   "g.10777305926.moy": {
    "v": 49317,
    "d": "49 317",
-   "l": "[KEIS] untitled monkey game : moyenne des joueurs simultanés sur la journée",
+   "l": "untitled monkey game : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-05.csv#L37"
   },
   "g.10777305926.createur": {
    "v": "The Real Verity",
    "d": "The Real Verity",
-   "l": "[KEIS] untitled monkey game : créateur",
+   "l": "untitled monkey game : créateur",
    "src": "data/jours/2026-12-05.csv#L37"
   },
   "g.10777305926.genre": {
    "v": "Survival",
    "d": "Survie",
-   "l": "[KEIS] untitled monkey game : genre",
+   "l": "untitled monkey game : genre",
    "src": "data/jours/2026-12-05.csv#L37"
   },
   "g.10777305926.var_veille": {
    "v": 0.2886,
    "d": "+28,9 %",
-   "l": "[KEIS] untitled monkey game : variation de la moyenne par rapport à la veille",
+   "l": "untitled monkey game : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-05.csv#L37"
   },
   "g.10777305926.moy_veille": {
    "v": 38271,
    "d": "38 271",
-   "l": "[KEIS] untitled monkey game : moyenne de la veille",
+   "l": "untitled monkey game : moyenne de la veille",
    "src": "data/jours/2026-12-05.csv#L37"
   },
   "g.10777305926.var_7j": {
    "v": 0.2232,
    "d": "+22,3 %",
-   "l": "[KEIS] untitled monkey game : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "untitled monkey game : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-05.csv#L37"
   },
   "g.10777305926.moy_7j": {
    "v": 40318,
    "d": "40 318",
-   "l": "[KEIS] untitled monkey game : moyenne des 7 jours précédents",
+   "l": "untitled monkey game : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-05.csv#L37"
   },
   "g.10777305926.visites_24h": {
    "v": 6686444,
    "d": "6,69 millions",
-   "l": "[KEIS] untitled monkey game : visites gagnées en 24 h",
+   "l": "untitled monkey game : visites gagnées en 24 h",
    "src": "data/jours/2026-12-05.csv#L37"
   },
   "g.10777305926.visites_total": {
    "v": 47561524,
    "d": "47,56 millions",
-   "l": "[KEIS] untitled monkey game : visites cumulées depuis la création",
+   "l": "untitled monkey game : visites cumulées depuis la création",
    "src": "data/jours/2026-12-05.csv#L37"
   },
   "g.10777305926.note": {
    "v": 0.8204,
    "d": "82,0 %",
-   "l": "[KEIS] untitled monkey game : part de votes positifs",
+   "l": "untitled monkey game : part de votes positifs",
    "src": "data/jours/2026-12-05.csv#L37"
   },
   "g.10777305926.rang_veille": {
    "v": 34,
    "d": "34e",
-   "l": "[KEIS] untitled monkey game : rang la veille",
+   "l": "untitled monkey game : rang la veille",
    "src": "data/jours/2026-12-05.csv#L37"
   },
   "g.10777305926.rang_moy": {
    "v": 29,
    "d": "29e",
-   "l": "[KEIS] untitled monkey game : rang à la moyenne du jour",
+   "l": "untitled monkey game : rang à la moyenne du jour",
    "src": "data/jours/2026-12-05.csv#L37"
   },
   "g.10777305926.releves": {
    "v": 24,
    "d": "24",
-   "l": "[KEIS] untitled monkey game : relevés où le jeu a été mesuré",
+   "l": "untitled monkey game : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-05.csv#L37"
   },
   "g.10777305926.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[KEIS] untitled monkey game : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "untitled monkey game : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-05.csv#L37"
   },
   "g.3647333358.nom": {
@@ -12613,7 +12613,7 @@
      "valeur": 5861254
     },
     {
-     "nom": "[DAY 5 🎁] Adopt Me!",
+     "nom": "[DAY 6 🎁] Adopt Me!",
      "valeur": 1990550
     },
     {
