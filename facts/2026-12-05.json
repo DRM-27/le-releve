@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-05",
- "genere": "2026-12-06T12:11:38Z",
+ "genere": "2026-12-06T13:11:53Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -3831,111 +3831,111 @@
    "src": "data/jours/2026-12-05.csv#L26"
   },
   "g.10701622575.nom": {
-   "v": "[❄️X2] Steal an Anime Pack",
-   "d": "[❄️X2] Steal an Anime Pack",
-   "l": "[❄️X2] Steal an Anime Pack : nom",
+   "v": "[❄️] Steal an Anime Pack",
+   "d": "[❄️] Steal an Anime Pack",
+   "l": "[❄️] Steal an Anime Pack : nom",
    "src": "data/jours/2026-12-05.csv#L27"
   },
   "g.10701622575.rang": {
    "v": 26,
    "d": "26e",
-   "l": "[❄️X2] Steal an Anime Pack : rang au pic du jour",
+   "l": "[❄️] Steal an Anime Pack : rang au pic du jour",
    "src": "data/jours/2026-12-05.csv#L27"
   },
   "g.10701622575.pic": {
    "v": 79072,
    "d": "79 072",
-   "l": "[❄️X2] Steal an Anime Pack : pic de joueurs simultanés relevé",
+   "l": "[❄️] Steal an Anime Pack : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-05.csv#L27"
   },
   "g.10701622575.heure_pic": {
    "v": "15:32",
    "d": "15 h 32",
-   "l": "[❄️X2] Steal an Anime Pack : heure (Paris) du pic relevé",
+   "l": "[❄️] Steal an Anime Pack : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-05.csv#L27"
   },
   "g.10701622575.moy": {
    "v": 37327,
    "d": "37 327",
-   "l": "[❄️X2] Steal an Anime Pack : moyenne des joueurs simultanés sur la journée",
+   "l": "[❄️] Steal an Anime Pack : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-05.csv#L27"
   },
   "g.10701622575.createur": {
    "v": "Anime Tuff Games",
    "d": "Anime Tuff Games",
-   "l": "[❄️X2] Steal an Anime Pack : créateur",
+   "l": "[❄️] Steal an Anime Pack : créateur",
    "src": "data/jours/2026-12-05.csv#L27"
   },
   "g.10701622575.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[❄️X2] Steal an Anime Pack : genre",
+   "l": "[❄️] Steal an Anime Pack : genre",
    "src": "data/jours/2026-12-05.csv#L27"
   },
   "g.10701622575.var_veille": {
    "v": 0.3411,
    "d": "+34,1 %",
-   "l": "[❄️X2] Steal an Anime Pack : variation de la moyenne par rapport à la veille",
+   "l": "[❄️] Steal an Anime Pack : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-05.csv#L27"
   },
   "g.10701622575.moy_veille": {
    "v": 27832,
    "d": "27 832",
-   "l": "[❄️X2] Steal an Anime Pack : moyenne de la veille",
+   "l": "[❄️] Steal an Anime Pack : moyenne de la veille",
    "src": "data/jours/2026-12-05.csv#L27"
   },
   "g.10701622575.var_7j": {
    "v": 0.3738,
    "d": "+37,4 %",
-   "l": "[❄️X2] Steal an Anime Pack : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[❄️] Steal an Anime Pack : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-05.csv#L27"
   },
   "g.10701622575.moy_7j": {
    "v": 27171,
    "d": "27 171",
-   "l": "[❄️X2] Steal an Anime Pack : moyenne des 7 jours précédents",
+   "l": "[❄️] Steal an Anime Pack : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-05.csv#L27"
   },
   "g.10701622575.visites_24h": {
    "v": 1506011,
    "d": "1,51 million",
-   "l": "[❄️X2] Steal an Anime Pack : visites gagnées en 24 h",
+   "l": "[❄️] Steal an Anime Pack : visites gagnées en 24 h",
    "src": "data/jours/2026-12-05.csv#L27"
   },
   "g.10701622575.visites_total": {
    "v": 36430825,
    "d": "36,43 millions",
-   "l": "[❄️X2] Steal an Anime Pack : visites cumulées depuis la création",
+   "l": "[❄️] Steal an Anime Pack : visites cumulées depuis la création",
    "src": "data/jours/2026-12-05.csv#L27"
   },
   "g.10701622575.note": {
    "v": 0.9622,
    "d": "96,2 %",
-   "l": "[❄️X2] Steal an Anime Pack : part de votes positifs",
+   "l": "[❄️] Steal an Anime Pack : part de votes positifs",
    "src": "data/jours/2026-12-05.csv#L27"
   },
   "g.10701622575.rang_veille": {
    "v": 57,
    "d": "57e",
-   "l": "[❄️X2] Steal an Anime Pack : rang la veille",
+   "l": "[❄️] Steal an Anime Pack : rang la veille",
    "src": "data/jours/2026-12-05.csv#L27"
   },
   "g.10701622575.rang_moy": {
    "v": 41,
    "d": "41e",
-   "l": "[❄️X2] Steal an Anime Pack : rang à la moyenne du jour",
+   "l": "[❄️] Steal an Anime Pack : rang à la moyenne du jour",
    "src": "data/jours/2026-12-05.csv#L27"
   },
   "g.10701622575.releves": {
    "v": 24,
    "d": "24",
-   "l": "[❄️X2] Steal an Anime Pack : relevés où le jeu a été mesuré",
+   "l": "[❄️] Steal an Anime Pack : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-05.csv#L27"
   },
   "g.10701622575.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[❄️X2] Steal an Anime Pack : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[❄️] Steal an Anime Pack : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-05.csv#L27"
   },
   "g.7219654364.nom": {
@@ -12357,8 +12357,8 @@
    "src": "data/games.csv"
   },
   "entree.5.nom": {
-   "v": "[❄️X2] Steal an Anime Pack",
-   "d": "[❄️X2] Steal an Anime Pack",
+   "v": "[❄️] Steal an Anime Pack",
+   "d": "[❄️] Steal an Anime Pack",
    "l": "Entrée n° 5 : nom",
    "src": "data/jours/2026-12-05.csv#L27"
   },
