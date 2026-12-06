@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-05",
- "genere": "2026-12-06T20:12:23Z",
+ "genere": "2026-12-06T21:12:19Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -4047,111 +4047,111 @@
    "src": "data/jours/2026-12-05.csv#L28"
   },
   "g.5203828273.nom": {
-   "v": "[🦃] Dress To Impress",
-   "d": "[🦃] Dress To Impress",
-   "l": "[🦃] Dress To Impress : nom",
+   "v": "Dress To Impress ⭐",
+   "d": "Dress To Impress ⭐",
+   "l": "Dress To Impress ⭐ : nom",
    "src": "data/jours/2026-12-05.csv#L29"
   },
   "g.5203828273.rang": {
    "v": 28,
    "d": "28e",
-   "l": "[🦃] Dress To Impress : rang au pic du jour",
+   "l": "Dress To Impress ⭐ : rang au pic du jour",
    "src": "data/jours/2026-12-05.csv#L29"
   },
   "g.5203828273.pic": {
    "v": 78405,
    "d": "78 405",
-   "l": "[🦃] Dress To Impress : pic de joueurs simultanés relevé",
+   "l": "Dress To Impress ⭐ : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-05.csv#L29"
   },
   "g.5203828273.heure_pic": {
    "v": "17:08",
    "d": "17 h 08",
-   "l": "[🦃] Dress To Impress : heure (Paris) du pic relevé",
+   "l": "Dress To Impress ⭐ : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-05.csv#L29"
   },
   "g.5203828273.moy": {
    "v": 57798,
    "d": "57 798",
-   "l": "[🦃] Dress To Impress : moyenne des joueurs simultanés sur la journée",
+   "l": "Dress To Impress ⭐ : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-05.csv#L29"
   },
   "g.5203828273.createur": {
    "v": "Dress To Impress Group",
    "d": "Dress To Impress Group",
-   "l": "[🦃] Dress To Impress : créateur",
+   "l": "Dress To Impress ⭐ : créateur",
    "src": "data/jours/2026-12-05.csv#L29"
   },
   "g.5203828273.genre": {
    "v": "Roleplay & Avatar Sim",
    "d": "Jeu de rôle et avatar",
-   "l": "[🦃] Dress To Impress : genre",
+   "l": "Dress To Impress ⭐ : genre",
    "src": "data/jours/2026-12-05.csv#L29"
   },
   "g.5203828273.var_veille": {
    "v": 0.3724,
    "d": "+37,2 %",
-   "l": "[🦃] Dress To Impress : variation de la moyenne par rapport à la veille",
+   "l": "Dress To Impress ⭐ : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-05.csv#L29"
   },
   "g.5203828273.moy_veille": {
    "v": 42116,
    "d": "42 116",
-   "l": "[🦃] Dress To Impress : moyenne de la veille",
+   "l": "Dress To Impress ⭐ : moyenne de la veille",
    "src": "data/jours/2026-12-05.csv#L29"
   },
   "g.5203828273.var_7j": {
    "v": 0.0697,
    "d": "+7,0 %",
-   "l": "[🦃] Dress To Impress : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "Dress To Impress ⭐ : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-05.csv#L29"
   },
   "g.5203828273.moy_7j": {
    "v": 54033,
    "d": "54 033",
-   "l": "[🦃] Dress To Impress : moyenne des 7 jours précédents",
+   "l": "Dress To Impress ⭐ : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-05.csv#L29"
   },
   "g.5203828273.visites_24h": {
    "v": 5640155,
    "d": "5,64 millions",
-   "l": "[🦃] Dress To Impress : visites gagnées en 24 h",
+   "l": "Dress To Impress ⭐ : visites gagnées en 24 h",
    "src": "data/jours/2026-12-05.csv#L29"
   },
   "g.5203828273.visites_total": {
    "v": 11445262210,
    "d": "11,45 milliards",
-   "l": "[🦃] Dress To Impress : visites cumulées depuis la création",
+   "l": "Dress To Impress ⭐ : visites cumulées depuis la création",
    "src": "data/jours/2026-12-05.csv#L29"
   },
   "g.5203828273.note": {
    "v": 0.9054,
    "d": "90,5 %",
-   "l": "[🦃] Dress To Impress : part de votes positifs",
+   "l": "Dress To Impress ⭐ : part de votes positifs",
    "src": "data/jours/2026-12-05.csv#L29"
   },
   "g.5203828273.rang_veille": {
    "v": 26,
    "d": "26e",
-   "l": "[🦃] Dress To Impress : rang la veille",
+   "l": "Dress To Impress ⭐ : rang la veille",
    "src": "data/jours/2026-12-05.csv#L29"
   },
   "g.5203828273.rang_moy": {
    "v": 24,
    "d": "24e",
-   "l": "[🦃] Dress To Impress : rang à la moyenne du jour",
+   "l": "Dress To Impress ⭐ : rang à la moyenne du jour",
    "src": "data/jours/2026-12-05.csv#L29"
   },
   "g.5203828273.releves": {
    "v": 24,
    "d": "24",
-   "l": "[🦃] Dress To Impress : relevés où le jeu a été mesuré",
+   "l": "Dress To Impress ⭐ : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-05.csv#L29"
   },
   "g.5203828273.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[🦃] Dress To Impress : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "Dress To Impress ⭐ : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-05.csv#L29"
   },
   "g.6701277882.nom": {
@@ -7659,111 +7659,111 @@
    "src": "data/jours/2026-12-05.csv#L62"
   },
   "g.1202096104.nom": {
-   "v": "Driving Empire [🔎STAMP HUNT DAY2🔎]",
-   "d": "Driving Empire [🔎STAMP HUNT DAY2🔎]",
-   "l": "Driving Empire [🔎STAMP HUNT DAY2🔎] : nom",
+   "v": "Driving Empire [🔎STAMP HUNT DAY3🔎]",
+   "d": "Driving Empire [🔎STAMP HUNT DAY3🔎]",
+   "l": "Driving Empire [🔎STAMP HUNT DAY3🔎] : nom",
    "src": "data/jours/2026-12-05.csv#L63"
   },
   "g.1202096104.rang": {
    "v": 62,
    "d": "62e",
-   "l": "Driving Empire [🔎STAMP HUNT DAY2🔎] : rang au pic du jour",
+   "l": "Driving Empire [🔎STAMP HUNT DAY3🔎] : rang au pic du jour",
    "src": "data/jours/2026-12-05.csv#L63"
   },
   "g.1202096104.pic": {
    "v": 40930,
    "d": "40 930",
-   "l": "Driving Empire [🔎STAMP HUNT DAY2🔎] : pic de joueurs simultanés relevé",
+   "l": "Driving Empire [🔎STAMP HUNT DAY3🔎] : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-05.csv#L63"
   },
   "g.1202096104.heure_pic": {
    "v": "17:08",
    "d": "17 h 08",
-   "l": "Driving Empire [🔎STAMP HUNT DAY2🔎] : heure (Paris) du pic relevé",
+   "l": "Driving Empire [🔎STAMP HUNT DAY3🔎] : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-05.csv#L63"
   },
   "g.1202096104.moy": {
    "v": 34000,
    "d": "34 000",
-   "l": "Driving Empire [🔎STAMP HUNT DAY2🔎] : moyenne des joueurs simultanés sur la journée",
+   "l": "Driving Empire [🔎STAMP HUNT DAY3🔎] : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-05.csv#L63"
   },
   "g.1202096104.createur": {
    "v": "Driving Empire by Voldex",
    "d": "Driving Empire by Voldex",
-   "l": "Driving Empire [🔎STAMP HUNT DAY2🔎] : créateur",
+   "l": "Driving Empire [🔎STAMP HUNT DAY3🔎] : créateur",
    "src": "data/jours/2026-12-05.csv#L63"
   },
   "g.1202096104.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "Driving Empire [🔎STAMP HUNT DAY2🔎] : genre",
+   "l": "Driving Empire [🔎STAMP HUNT DAY3🔎] : genre",
    "src": "data/jours/2026-12-05.csv#L63"
   },
   "g.1202096104.var_veille": {
    "v": 0.3707,
    "d": "+37,1 %",
-   "l": "Driving Empire [🔎STAMP HUNT DAY2🔎] : variation de la moyenne par rapport à la veille",
+   "l": "Driving Empire [🔎STAMP HUNT DAY3🔎] : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-05.csv#L63"
   },
   "g.1202096104.moy_veille": {
    "v": 24806,
    "d": "24 806",
-   "l": "Driving Empire [🔎STAMP HUNT DAY2🔎] : moyenne de la veille",
+   "l": "Driving Empire [🔎STAMP HUNT DAY3🔎] : moyenne de la veille",
    "src": "data/jours/2026-12-05.csv#L63"
   },
   "g.1202096104.var_7j": {
    "v": 0.196,
    "d": "+19,6 %",
-   "l": "Driving Empire [🔎STAMP HUNT DAY2🔎] : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "Driving Empire [🔎STAMP HUNT DAY3🔎] : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-05.csv#L63"
   },
   "g.1202096104.moy_7j": {
    "v": 28429,
    "d": "28 429",
-   "l": "Driving Empire [🔎STAMP HUNT DAY2🔎] : moyenne des 7 jours précédents",
+   "l": "Driving Empire [🔎STAMP HUNT DAY3🔎] : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-05.csv#L63"
   },
   "g.1202096104.visites_24h": {
    "v": 3960168,
    "d": "3,96 millions",
-   "l": "Driving Empire [🔎STAMP HUNT DAY2🔎] : visites gagnées en 24 h",
+   "l": "Driving Empire [🔎STAMP HUNT DAY3🔎] : visites gagnées en 24 h",
    "src": "data/jours/2026-12-05.csv#L63"
   },
   "g.1202096104.visites_total": {
    "v": 3499055826,
    "d": "3,5 milliards",
-   "l": "Driving Empire [🔎STAMP HUNT DAY2🔎] : visites cumulées depuis la création",
+   "l": "Driving Empire [🔎STAMP HUNT DAY3🔎] : visites cumulées depuis la création",
    "src": "data/jours/2026-12-05.csv#L63"
   },
   "g.1202096104.note": {
    "v": 0.9296,
    "d": "93,0 %",
-   "l": "Driving Empire [🔎STAMP HUNT DAY2🔎] : part de votes positifs",
+   "l": "Driving Empire [🔎STAMP HUNT DAY3🔎] : part de votes positifs",
    "src": "data/jours/2026-12-05.csv#L63"
   },
   "g.1202096104.rang_veille": {
    "v": 56,
    "d": "56e",
-   "l": "Driving Empire [🔎STAMP HUNT DAY2🔎] : rang la veille",
+   "l": "Driving Empire [🔎STAMP HUNT DAY3🔎] : rang la veille",
    "src": "data/jours/2026-12-05.csv#L63"
   },
   "g.1202096104.rang_moy": {
    "v": 49,
    "d": "49e",
-   "l": "Driving Empire [🔎STAMP HUNT DAY2🔎] : rang à la moyenne du jour",
+   "l": "Driving Empire [🔎STAMP HUNT DAY3🔎] : rang à la moyenne du jour",
    "src": "data/jours/2026-12-05.csv#L63"
   },
   "g.1202096104.releves": {
    "v": 24,
    "d": "24",
-   "l": "Driving Empire [🔎STAMP HUNT DAY2🔎] : relevés où le jeu a été mesuré",
+   "l": "Driving Empire [🔎STAMP HUNT DAY3🔎] : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-05.csv#L63"
   },
   "g.1202096104.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "Driving Empire [🔎STAMP HUNT DAY2🔎] : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "Driving Empire [🔎STAMP HUNT DAY3🔎] : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-05.csv#L63"
   },
   "g.1451439645.nom": {
