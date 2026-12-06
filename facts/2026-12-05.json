@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-05",
- "genere": "2026-12-05T23:10:33Z",
+ "genere": "2026-12-06T00:13:46Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -4155,111 +4155,111 @@
    "src": "data/jours/2026-12-05.csv#L29"
   },
   "g.6701277882.nom": {
-   "v": "[3 HRS] Fish It! 🐟",
-   "d": "[3 HRS] Fish It! 🐟",
-   "l": "[3 HRS] Fish It! 🐟 : nom",
+   "v": "[2 HRS] Fish It! 🐟",
+   "d": "[2 HRS] Fish It! 🐟",
+   "l": "[2 HRS] Fish It! 🐟 : nom",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.rang": {
    "v": 29,
    "d": "29e",
-   "l": "[3 HRS] Fish It! 🐟 : rang au pic du jour",
+   "l": "[2 HRS] Fish It! 🐟 : rang au pic du jour",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.pic": {
    "v": 78363,
    "d": "78 363",
-   "l": "[3 HRS] Fish It! 🐟 : pic de joueurs simultanés relevé",
+   "l": "[2 HRS] Fish It! 🐟 : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.heure_pic": {
    "v": "19:09",
    "d": "19 h 09",
-   "l": "[3 HRS] Fish It! 🐟 : heure (Paris) du pic relevé",
+   "l": "[2 HRS] Fish It! 🐟 : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.moy": {
    "v": 76399,
    "d": "76 399",
-   "l": "[3 HRS] Fish It! 🐟 : moyenne des joueurs simultanés sur la journée",
+   "l": "[2 HRS] Fish It! 🐟 : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.createur": {
    "v": "Fish Atelier",
    "d": "Fish Atelier",
-   "l": "[3 HRS] Fish It! 🐟 : créateur",
+   "l": "[2 HRS] Fish It! 🐟 : créateur",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[3 HRS] Fish It! 🐟 : genre",
+   "l": "[2 HRS] Fish It! 🐟 : genre",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.var_veille": {
    "v": 0.0358,
    "d": "+3,6 %",
-   "l": "[3 HRS] Fish It! 🐟 : variation de la moyenne par rapport à la veille",
+   "l": "[2 HRS] Fish It! 🐟 : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.moy_veille": {
    "v": 73758,
    "d": "73 758",
-   "l": "[3 HRS] Fish It! 🐟 : moyenne de la veille",
+   "l": "[2 HRS] Fish It! 🐟 : moyenne de la veille",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.var_7j": {
    "v": 0.0202,
    "d": "+2,0 %",
-   "l": "[3 HRS] Fish It! 🐟 : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[2 HRS] Fish It! 🐟 : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.moy_7j": {
    "v": 74883,
    "d": "74 883",
-   "l": "[3 HRS] Fish It! 🐟 : moyenne des 7 jours précédents",
+   "l": "[2 HRS] Fish It! 🐟 : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.visites_24h": {
    "v": 1384738,
    "d": "1,38 million",
-   "l": "[3 HRS] Fish It! 🐟 : visites gagnées en 24 h",
+   "l": "[2 HRS] Fish It! 🐟 : visites gagnées en 24 h",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.visites_total": {
    "v": 4853247765,
    "d": "4,85 milliards",
-   "l": "[3 HRS] Fish It! 🐟 : visites cumulées depuis la création",
+   "l": "[2 HRS] Fish It! 🐟 : visites cumulées depuis la création",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.note": {
    "v": 0.8284,
    "d": "82,8 %",
-   "l": "[3 HRS] Fish It! 🐟 : part de votes positifs",
+   "l": "[2 HRS] Fish It! 🐟 : part de votes positifs",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.rang_veille": {
    "v": 17,
    "d": "17e",
-   "l": "[3 HRS] Fish It! 🐟 : rang la veille",
+   "l": "[2 HRS] Fish It! 🐟 : rang la veille",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.rang_moy": {
    "v": 17,
    "d": "17e",
-   "l": "[3 HRS] Fish It! 🐟 : rang à la moyenne du jour",
+   "l": "[2 HRS] Fish It! 🐟 : rang à la moyenne du jour",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.releves": {
    "v": 24,
    "d": "24",
-   "l": "[3 HRS] Fish It! 🐟 : relevés où le jeu a été mesuré",
+   "l": "[2 HRS] Fish It! 🐟 : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.6701277882.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[3 HRS] Fish It! 🐟 : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[2 HRS] Fish It! 🐟 : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-05.csv#L30"
   },
   "g.10773149360.nom": {
@@ -9255,111 +9255,111 @@
    "src": "data/jours/2026-12-05.csv#L77"
   },
   "g.8172250815.nom": {
-   "v": "[UPD 1.5] STAND OUT",
-   "d": "[UPD 1.5] STAND OUT",
-   "l": "[UPD 1.5] STAND OUT : nom",
+   "v": "[UPD 2] STAND OUT",
+   "d": "[UPD 2] STAND OUT",
+   "l": "[UPD 2] STAND OUT : nom",
    "src": "data/jours/2026-12-05.csv#L78"
   },
   "g.8172250815.rang": {
    "v": 77,
    "d": "77e",
-   "l": "[UPD 1.5] STAND OUT : rang au pic du jour",
+   "l": "[UPD 2] STAND OUT : rang au pic du jour",
    "src": "data/jours/2026-12-05.csv#L78"
   },
   "g.8172250815.pic": {
    "v": 32802,
    "d": "32 802",
-   "l": "[UPD 1.5] STAND OUT : pic de joueurs simultanés relevé",
+   "l": "[UPD 2] STAND OUT : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-05.csv#L78"
   },
   "g.8172250815.heure_pic": {
    "v": "21:09",
    "d": "21 h 09",
-   "l": "[UPD 1.5] STAND OUT : heure (Paris) du pic relevé",
+   "l": "[UPD 2] STAND OUT : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-05.csv#L78"
   },
   "g.8172250815.moy": {
    "v": 23567,
    "d": "23 567",
-   "l": "[UPD 1.5] STAND OUT : moyenne des joueurs simultanés sur la journée",
+   "l": "[UPD 2] STAND OUT : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-05.csv#L78"
   },
   "g.8172250815.createur": {
    "v": "Studio Umbra: Europa",
    "d": "Studio Umbra: Europa",
-   "l": "[UPD 1.5] STAND OUT : créateur",
+   "l": "[UPD 2] STAND OUT : créateur",
    "src": "data/jours/2026-12-05.csv#L78"
   },
   "g.8172250815.genre": {
    "v": "RPG",
    "d": "RPG",
-   "l": "[UPD 1.5] STAND OUT : genre",
+   "l": "[UPD 2] STAND OUT : genre",
    "src": "data/jours/2026-12-05.csv#L78"
   },
   "g.8172250815.var_veille": {
    "v": 0.3169,
    "d": "+31,7 %",
-   "l": "[UPD 1.5] STAND OUT : variation de la moyenne par rapport à la veille",
+   "l": "[UPD 2] STAND OUT : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-05.csv#L78"
   },
   "g.8172250815.moy_veille": {
    "v": 17896,
    "d": "17 896",
-   "l": "[UPD 1.5] STAND OUT : moyenne de la veille",
+   "l": "[UPD 2] STAND OUT : moyenne de la veille",
    "src": "data/jours/2026-12-05.csv#L78"
   },
   "g.8172250815.var_7j": {
    "v": -0.1369,
    "d": "−13,7 %",
-   "l": "[UPD 1.5] STAND OUT : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[UPD 2] STAND OUT : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-05.csv#L78"
   },
   "g.8172250815.moy_7j": {
    "v": 27306,
    "d": "27 306",
-   "l": "[UPD 1.5] STAND OUT : moyenne des 7 jours précédents",
+   "l": "[UPD 2] STAND OUT : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-05.csv#L78"
   },
   "g.8172250815.visites_24h": {
    "v": 2611691,
    "d": "2,61 millions",
-   "l": "[UPD 1.5] STAND OUT : visites gagnées en 24 h",
+   "l": "[UPD 2] STAND OUT : visites gagnées en 24 h",
    "src": "data/jours/2026-12-05.csv#L78"
   },
   "g.8172250815.visites_total": {
    "v": 61064145,
    "d": "61,06 millions",
-   "l": "[UPD 1.5] STAND OUT : visites cumulées depuis la création",
+   "l": "[UPD 2] STAND OUT : visites cumulées depuis la création",
    "src": "data/jours/2026-12-05.csv#L78"
   },
   "g.8172250815.note": {
    "v": 0.9649,
    "d": "96,5 %",
-   "l": "[UPD 1.5] STAND OUT : part de votes positifs",
+   "l": "[UPD 2] STAND OUT : part de votes positifs",
    "src": "data/jours/2026-12-05.csv#L78"
   },
   "g.8172250815.rang_veille": {
    "v": 85,
    "d": "85e",
-   "l": "[UPD 1.5] STAND OUT : rang la veille",
+   "l": "[UPD 2] STAND OUT : rang la veille",
    "src": "data/jours/2026-12-05.csv#L78"
   },
   "g.8172250815.rang_moy": {
    "v": 69,
    "d": "69e",
-   "l": "[UPD 1.5] STAND OUT : rang à la moyenne du jour",
+   "l": "[UPD 2] STAND OUT : rang à la moyenne du jour",
    "src": "data/jours/2026-12-05.csv#L78"
   },
   "g.8172250815.releves": {
    "v": 24,
    "d": "24",
-   "l": "[UPD 1.5] STAND OUT : relevés où le jeu a été mesuré",
+   "l": "[UPD 2] STAND OUT : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-05.csv#L78"
   },
   "g.8172250815.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[UPD 1.5] STAND OUT : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[UPD 2] STAND OUT : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-05.csv#L78"
   },
   "g.6774320049.nom": {
@@ -10311,99 +10311,99 @@
    "src": "data/jours/2026-12-05.csv#L87"
   },
   "g.10778750266.nom": {
-   "v": "Jupiter Incident: 2011",
-   "d": "Jupiter Incident: 2011",
-   "l": "Jupiter Incident: 2011 : nom",
+   "v": "[CHAPTER 2] Jupiter Incident: 2011",
+   "d": "[CHAPTER 2] Jupiter Incident: 2011",
+   "l": "[CHAPTER 2] Jupiter Incident: 2011 : nom",
    "src": "data/jours/2026-12-05.csv#L88"
   },
   "g.10778750266.rang": {
    "v": 87,
    "d": "87e",
-   "l": "Jupiter Incident: 2011 : rang au pic du jour",
+   "l": "[CHAPTER 2] Jupiter Incident: 2011 : rang au pic du jour",
    "src": "data/jours/2026-12-05.csv#L88"
   },
   "g.10778750266.pic": {
    "v": 29734,
    "d": "29 734",
-   "l": "Jupiter Incident: 2011 : pic de joueurs simultanés relevé",
+   "l": "[CHAPTER 2] Jupiter Incident: 2011 : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-05.csv#L88"
   },
   "g.10778750266.heure_pic": {
    "v": "21:09",
    "d": "21 h 09",
-   "l": "Jupiter Incident: 2011 : heure (Paris) du pic relevé",
+   "l": "[CHAPTER 2] Jupiter Incident: 2011 : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-05.csv#L88"
   },
   "g.10778750266.moy": {
    "v": 20534,
    "d": "20 534",
-   "l": "Jupiter Incident: 2011 : moyenne des joueurs simultanés sur la journée",
+   "l": "[CHAPTER 2] Jupiter Incident: 2011 : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-05.csv#L88"
   },
   "g.10778750266.createur": {
    "v": "Motor64D Games",
    "d": "Motor64D Games",
-   "l": "Jupiter Incident: 2011 : créateur",
+   "l": "[CHAPTER 2] Jupiter Incident: 2011 : créateur",
    "src": "data/jours/2026-12-05.csv#L88"
   },
   "g.10778750266.genre": {
    "v": "Survival",
    "d": "Survie",
-   "l": "Jupiter Incident: 2011 : genre",
+   "l": "[CHAPTER 2] Jupiter Incident: 2011 : genre",
    "src": "data/jours/2026-12-05.csv#L88"
   },
   "g.10778750266.var_veille": {
    "v": 0.7248,
    "d": "+72,5 %",
-   "l": "Jupiter Incident: 2011 : variation de la moyenne par rapport à la veille",
+   "l": "[CHAPTER 2] Jupiter Incident: 2011 : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-05.csv#L88"
   },
   "g.10778750266.moy_veille": {
    "v": 11905,
    "d": "11 905",
-   "l": "Jupiter Incident: 2011 : moyenne de la veille",
+   "l": "[CHAPTER 2] Jupiter Incident: 2011 : moyenne de la veille",
    "src": "data/jours/2026-12-05.csv#L88"
   },
   "g.10778750266.visites_24h": {
    "v": 2701356,
    "d": "2,7 millions",
-   "l": "Jupiter Incident: 2011 : visites gagnées en 24 h",
+   "l": "[CHAPTER 2] Jupiter Incident: 2011 : visites gagnées en 24 h",
    "src": "data/jours/2026-12-05.csv#L88"
   },
   "g.10778750266.visites_total": {
    "v": 7368976,
    "d": "7,37 millions",
-   "l": "Jupiter Incident: 2011 : visites cumulées depuis la création",
+   "l": "[CHAPTER 2] Jupiter Incident: 2011 : visites cumulées depuis la création",
    "src": "data/jours/2026-12-05.csv#L88"
   },
   "g.10778750266.note": {
    "v": 0.8575,
    "d": "85,8 %",
-   "l": "Jupiter Incident: 2011 : part de votes positifs",
+   "l": "[CHAPTER 2] Jupiter Incident: 2011 : part de votes positifs",
    "src": "data/jours/2026-12-05.csv#L88"
   },
   "g.10778750266.rang_veille": {
    "v": 134,
    "d": "134e",
-   "l": "Jupiter Incident: 2011 : rang la veille",
+   "l": "[CHAPTER 2] Jupiter Incident: 2011 : rang la veille",
    "src": "data/jours/2026-12-05.csv#L88"
   },
   "g.10778750266.rang_moy": {
    "v": 83,
    "d": "83e",
-   "l": "Jupiter Incident: 2011 : rang à la moyenne du jour",
+   "l": "[CHAPTER 2] Jupiter Incident: 2011 : rang à la moyenne du jour",
    "src": "data/jours/2026-12-05.csv#L88"
   },
   "g.10778750266.releves": {
    "v": 24,
    "d": "24",
-   "l": "Jupiter Incident: 2011 : relevés où le jeu a été mesuré",
+   "l": "[CHAPTER 2] Jupiter Incident: 2011 : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-05.csv#L88"
   },
   "g.10778750266.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "Jupiter Incident: 2011 : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[CHAPTER 2] Jupiter Incident: 2011 : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-05.csv#L88"
   },
   "g.10700618962.nom": {
