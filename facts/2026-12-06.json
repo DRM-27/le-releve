@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-06",
- "genere": "2026-12-07T06:13:02Z",
+ "genere": "2026-12-07T07:13:08Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -11259,99 +11259,99 @@
    "src": "data/jours/2026-12-06.csv#L96"
   },
   "g.10769419495.nom": {
-   "v": "[🔴 LIVE] Ability Craft",
-   "d": "[🔴 LIVE] Ability Craft",
-   "l": "[🔴 LIVE] Ability Craft : nom",
+   "v": "[💥RIVALS] Ability Craft",
+   "d": "[💥RIVALS] Ability Craft",
+   "l": "[💥RIVALS] Ability Craft : nom",
    "src": "data/jours/2026-12-06.csv#L97"
   },
   "g.10769419495.rang": {
    "v": 96,
    "d": "96e",
-   "l": "[🔴 LIVE] Ability Craft : rang au pic du jour",
+   "l": "[💥RIVALS] Ability Craft : rang au pic du jour",
    "src": "data/jours/2026-12-06.csv#L97"
   },
   "g.10769419495.pic": {
    "v": 25564,
    "d": "25 564",
-   "l": "[🔴 LIVE] Ability Craft : pic de joueurs simultanés relevé",
+   "l": "[💥RIVALS] Ability Craft : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-06.csv#L97"
   },
   "g.10769419495.heure_pic": {
    "v": "14:44",
    "d": "14 h 44",
-   "l": "[🔴 LIVE] Ability Craft : heure (Paris) du pic relevé",
+   "l": "[💥RIVALS] Ability Craft : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-06.csv#L97"
   },
   "g.10769419495.moy": {
    "v": 20635,
    "d": "20 635",
-   "l": "[🔴 LIVE] Ability Craft : moyenne des joueurs simultanés sur la journée",
+   "l": "[💥RIVALS] Ability Craft : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-06.csv#L97"
   },
   "g.10769419495.createur": {
    "v": "hella aura",
    "d": "hella aura",
-   "l": "[🔴 LIVE] Ability Craft : créateur",
+   "l": "[💥RIVALS] Ability Craft : créateur",
    "src": "data/jours/2026-12-06.csv#L97"
   },
   "g.10769419495.genre": {
    "v": "Action",
    "d": "Action",
-   "l": "[🔴 LIVE] Ability Craft : genre",
+   "l": "[💥RIVALS] Ability Craft : genre",
    "src": "data/jours/2026-12-06.csv#L97"
   },
   "g.10769419495.var_veille": {
    "v": 0.4266,
    "d": "+42,7 %",
-   "l": "[🔴 LIVE] Ability Craft : variation de la moyenne par rapport à la veille",
+   "l": "[💥RIVALS] Ability Craft : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-06.csv#L97"
   },
   "g.10769419495.moy_veille": {
    "v": 14464,
    "d": "14 464",
-   "l": "[🔴 LIVE] Ability Craft : moyenne de la veille",
+   "l": "[💥RIVALS] Ability Craft : moyenne de la veille",
    "src": "data/jours/2026-12-06.csv#L97"
   },
   "g.10769419495.visites_24h": {
    "v": 1542995,
    "d": "1,54 million",
-   "l": "[🔴 LIVE] Ability Craft : visites gagnées en 24 h",
+   "l": "[💥RIVALS] Ability Craft : visites gagnées en 24 h",
    "src": "data/jours/2026-12-06.csv#L97"
   },
   "g.10769419495.visites_total": {
    "v": 3860009,
    "d": "3,86 millions",
-   "l": "[🔴 LIVE] Ability Craft : visites cumulées depuis la création",
+   "l": "[💥RIVALS] Ability Craft : visites cumulées depuis la création",
    "src": "data/jours/2026-12-06.csv#L97"
   },
   "g.10769419495.note": {
    "v": 0.7179,
    "d": "71,8 %",
-   "l": "[🔴 LIVE] Ability Craft : part de votes positifs",
+   "l": "[💥RIVALS] Ability Craft : part de votes positifs",
    "src": "data/jours/2026-12-06.csv#L97"
   },
   "g.10769419495.rang_veille": {
    "v": 126,
    "d": "126e",
-   "l": "[🔴 LIVE] Ability Craft : rang la veille",
+   "l": "[💥RIVALS] Ability Craft : rang la veille",
    "src": "data/jours/2026-12-06.csv#L97"
   },
   "g.10769419495.rang_moy": {
    "v": 81,
    "d": "81e",
-   "l": "[🔴 LIVE] Ability Craft : rang à la moyenne du jour",
+   "l": "[💥RIVALS] Ability Craft : rang à la moyenne du jour",
    "src": "data/jours/2026-12-06.csv#L97"
   },
   "g.10769419495.releves": {
    "v": 24,
    "d": "24",
-   "l": "[🔴 LIVE] Ability Craft : relevés où le jeu a été mesuré",
+   "l": "[💥RIVALS] Ability Craft : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-06.csv#L97"
   },
   "g.10769419495.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[🔴 LIVE] Ability Craft : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[💥RIVALS] Ability Craft : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-06.csv#L97"
   },
   "g.10767012496.nom": {
