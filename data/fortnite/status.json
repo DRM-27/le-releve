@@ -1,26 +1,13 @@
 {
  "dailyAt": "2026-12-07T00:12Z",
- "lastRunAt": "2026-12-07T00:12Z",
+ "lastRunAt": "2026-12-07T00:44Z",
  "dernier": {
-  "ecosysteme_nouvelles_heures": 1,
+  "ecosysteme_nouvelles_heures": 0,
   "genres": 13,
-  "classements_ecrits": 1,
-  "nouvelles_iles": 9,
-  "jours_ecrits": 1
+  "classements_ecrits": 0,
+  "nouvelles_iles": 0
  },
- "erreurs": [
-  "429 /islands/0139-3385-7999/metrics/hour/peak-ccu",
-  "429 /islands/0732-8996-9071/metrics/day",
-  "429 /islands/1865-4829-7018/metrics/hour/peak-ccu",
-  "429 /islands/2416-0300-9005/metrics/hour/peak-ccu",
-  "429 /islands/2686-6743-3697/metrics/hour/peak-ccu",
-  "429 /islands/2900-1456-5306/metrics/hour/peak-ccu",
-  "429 /islands/5186-2785-2420/metrics/hour/peak-ccu",
-  "429 /islands/5751-9962-6439/metrics/hour/peak-ccu",
-  "429 /islands/7996-5597-0868/metrics/day",
-  "429 /islands/8299-6662-9330/metrics/hour/peak-ccu",
-  "429 /islands/8532-9413-6963/metrics/hour/peak-ccu"
- ],
- "nbErreurs": 11,
+ "erreurs": [],
+ "nbErreurs": 0,
  "ilesSuivies": 9982
 }
