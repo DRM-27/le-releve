@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-06",
- "genere": "2026-12-07T15:50:13Z",
+ "genere": "2026-12-07T16:14:07Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -75,8 +75,8 @@
    "src": "data/snapshots/2026/12"
   },
   "top.1.nom": {
-   "v": "[DAY 6 🎁] Adopt Me!",
-   "d": "[DAY 6 🎁] Adopt Me!",
+   "v": "[DAY 7 🎁] Adopt Me!",
+   "d": "[DAY 7 🎁] Adopt Me!",
    "l": "N° 1 du jour : nom",
    "src": "data/jours/2026-12-06.csv#L2"
   },
@@ -1155,111 +1155,111 @@
    "src": "data/jours/2026-12-06.csv#L11"
   },
   "g.383310974.nom": {
-   "v": "[DAY 6 🎁] Adopt Me!",
-   "d": "[DAY 6 🎁] Adopt Me!",
-   "l": "[DAY 6 🎁] Adopt Me! : nom",
+   "v": "[DAY 7 🎁] Adopt Me!",
+   "d": "[DAY 7 🎁] Adopt Me!",
+   "l": "[DAY 7 🎁] Adopt Me! : nom",
    "src": "data/jours/2026-12-06.csv#L2"
   },
   "g.383310974.rang": {
    "v": 1,
    "d": "1er",
-   "l": "[DAY 6 🎁] Adopt Me! : rang au pic du jour",
+   "l": "[DAY 7 🎁] Adopt Me! : rang au pic du jour",
    "src": "data/jours/2026-12-06.csv#L2"
   },
   "g.383310974.pic": {
    "v": 1728611,
    "d": "1 728 611",
-   "l": "[DAY 6 🎁] Adopt Me! : pic de joueurs simultanés relevé",
+   "l": "[DAY 7 🎁] Adopt Me! : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-06.csv#L2"
   },
   "g.383310974.heure_pic": {
    "v": "19:19",
    "d": "19 h 19",
-   "l": "[DAY 6 🎁] Adopt Me! : heure (Paris) du pic relevé",
+   "l": "[DAY 7 🎁] Adopt Me! : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-06.csv#L2"
   },
   "g.383310974.moy": {
    "v": 1446516,
    "d": "1 446 516",
-   "l": "[DAY 6 🎁] Adopt Me! : moyenne des joueurs simultanés sur la journée",
+   "l": "[DAY 7 🎁] Adopt Me! : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-06.csv#L2"
   },
   "g.383310974.createur": {
    "v": "Uplift Games",
    "d": "Uplift Games",
-   "l": "[DAY 6 🎁] Adopt Me! : créateur",
+   "l": "[DAY 7 🎁] Adopt Me! : créateur",
    "src": "data/jours/2026-12-06.csv#L2"
   },
   "g.383310974.genre": {
    "v": "Roleplay & Avatar Sim",
    "d": "Jeu de rôle et avatar",
-   "l": "[DAY 6 🎁] Adopt Me! : genre",
+   "l": "[DAY 7 🎁] Adopt Me! : genre",
    "src": "data/jours/2026-12-06.csv#L2"
   },
   "g.383310974.var_veille": {
    "v": 0.5063,
    "d": "+50,6 %",
-   "l": "[DAY 6 🎁] Adopt Me! : variation de la moyenne par rapport à la veille",
+   "l": "[DAY 7 🎁] Adopt Me! : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-06.csv#L2"
   },
   "g.383310974.moy_veille": {
    "v": 960284,
    "d": "960 284",
-   "l": "[DAY 6 🎁] Adopt Me! : moyenne de la veille",
+   "l": "[DAY 7 🎁] Adopt Me! : moyenne de la veille",
    "src": "data/jours/2026-12-06.csv#L2"
   },
   "g.383310974.var_7j": {
    "v": 1.2455,
    "d": "+124,6 %",
-   "l": "[DAY 6 🎁] Adopt Me! : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[DAY 7 🎁] Adopt Me! : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-06.csv#L2"
   },
   "g.383310974.moy_7j": {
    "v": 644190,
    "d": "644 190",
-   "l": "[DAY 6 🎁] Adopt Me! : moyenne des 7 jours précédents",
+   "l": "[DAY 7 🎁] Adopt Me! : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-06.csv#L2"
   },
   "g.383310974.visites_24h": {
    "v": 26397629,
    "d": "26,4 millions",
-   "l": "[DAY 6 🎁] Adopt Me! : visites gagnées en 24 h",
+   "l": "[DAY 7 🎁] Adopt Me! : visites gagnées en 24 h",
    "src": "data/jours/2026-12-06.csv#L2"
   },
   "g.383310974.visites_total": {
    "v": 45666706510,
    "d": "45,67 milliards",
-   "l": "[DAY 6 🎁] Adopt Me! : visites cumulées depuis la création",
+   "l": "[DAY 7 🎁] Adopt Me! : visites cumulées depuis la création",
    "src": "data/jours/2026-12-06.csv#L2"
   },
   "g.383310974.note": {
    "v": 0.8645,
    "d": "86,5 %",
-   "l": "[DAY 6 🎁] Adopt Me! : part de votes positifs",
+   "l": "[DAY 7 🎁] Adopt Me! : part de votes positifs",
    "src": "data/jours/2026-12-06.csv#L2"
   },
   "g.383310974.rang_veille": {
    "v": 2,
    "d": "2e",
-   "l": "[DAY 6 🎁] Adopt Me! : rang la veille",
+   "l": "[DAY 7 🎁] Adopt Me! : rang la veille",
    "src": "data/jours/2026-12-06.csv#L2"
   },
   "g.383310974.rang_moy": {
    "v": 1,
    "d": "1er",
-   "l": "[DAY 6 🎁] Adopt Me! : rang à la moyenne du jour",
+   "l": "[DAY 7 🎁] Adopt Me! : rang à la moyenne du jour",
    "src": "data/jours/2026-12-06.csv#L2"
   },
   "g.383310974.releves": {
    "v": 24,
    "d": "24",
-   "l": "[DAY 6 🎁] Adopt Me! : relevés où le jeu a été mesuré",
+   "l": "[DAY 7 🎁] Adopt Me! : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-06.csv#L2"
   },
   "g.383310974.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[DAY 6 🎁] Adopt Me! : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[DAY 7 🎁] Adopt Me! : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-06.csv#L2"
   },
   "g.10563114921.nom": {
@@ -11829,8 +11829,8 @@
    "src": "data/jours/2026-12-06.csv#L84"
   },
   "hausse.3.nom": {
-   "v": "[DAY 6 🎁] Adopt Me!",
-   "d": "[DAY 6 🎁] Adopt Me!",
+   "v": "[DAY 7 🎁] Adopt Me!",
+   "d": "[DAY 7 🎁] Adopt Me!",
    "l": "Hausse n° 3 : nom",
    "src": "data/jours/2026-12-06.csv#L2"
   },
@@ -12591,7 +12591,7 @@
    "unite": "joueurs",
    "rows": [
     {
-     "nom": "[DAY 6 🎁] Adopt Me!",
+     "nom": "[DAY 7 🎁] Adopt Me!",
      "valeur": 1728611
     },
     {
@@ -12647,7 +12647,7 @@
      "valeur": 1.273
     },
     {
-     "nom": "[DAY 6 🎁] Adopt Me!",
+     "nom": "[DAY 7 🎁] Adopt Me!",
      "valeur": 1.2455
     },
     {
@@ -13270,7 +13270,7 @@
    "csv": "facts/graphiques/2026-12-06/cumul.csv"
   },
   "courbe-top1": {
-   "titre": "[DAY 6 🎁] Adopt Me! : joueurs en ligne, relevés horaires",
+   "titre": "[DAY 7 🎁] Adopt Me! : joueurs en ligne, relevés horaires",
    "unite": "joueurs",
    "points": [
     [
