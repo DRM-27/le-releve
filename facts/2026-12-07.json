@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-07",
- "genere": "2026-12-08T20:08:11Z",
+ "genere": "2026-12-08T20:58:15Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -4935,111 +4935,111 @@
    "src": "data/jours/2026-12-07.csv#L37"
   },
   "g.10770526777.nom": {
-   "v": "100 Miles Down the River",
-   "d": "100 Miles Down the River",
-   "l": "100 Miles Down the River : nom",
+   "v": "[🎄] 100 Miles Down the River",
+   "d": "[🎄] 100 Miles Down the River",
+   "l": "[🎄] 100 Miles Down the River : nom",
    "src": "data/jours/2026-12-07.csv#L38"
   },
   "g.10770526777.rang": {
    "v": 37,
    "d": "37e",
-   "l": "100 Miles Down the River : rang au pic du jour",
+   "l": "[🎄] 100 Miles Down the River : rang au pic du jour",
    "src": "data/jours/2026-12-07.csv#L38"
   },
   "g.10770526777.pic": {
    "v": 47015,
    "d": "47 015",
-   "l": "100 Miles Down the River : pic de joueurs simultanés relevé",
+   "l": "[🎄] 100 Miles Down the River : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-07.csv#L38"
   },
   "g.10770526777.heure_pic": {
    "v": "00:11",
    "d": "0 h 11",
-   "l": "100 Miles Down the River : heure (Paris) du pic relevé",
+   "l": "[🎄] 100 Miles Down the River : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-07.csv#L38"
   },
   "g.10770526777.moy": {
    "v": 33635,
    "d": "33 635",
-   "l": "100 Miles Down the River : moyenne des joueurs simultanés sur la journée",
+   "l": "[🎄] 100 Miles Down the River : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-07.csv#L38"
   },
   "g.10770526777.createur": {
    "v": "goin with the flow",
    "d": "goin with the flow",
-   "l": "100 Miles Down the River : créateur",
+   "l": "[🎄] 100 Miles Down the River : créateur",
    "src": "data/jours/2026-12-07.csv#L38"
   },
   "g.10770526777.genre": {
    "v": "Survival",
    "d": "Survie",
-   "l": "100 Miles Down the River : genre",
+   "l": "[🎄] 100 Miles Down the River : genre",
    "src": "data/jours/2026-12-07.csv#L38"
   },
   "g.10770526777.var_veille": {
    "v": -0.3759,
    "d": "−37,6 %",
-   "l": "100 Miles Down the River : variation de la moyenne par rapport à la veille",
+   "l": "[🎄] 100 Miles Down the River : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-07.csv#L38"
   },
   "g.10770526777.moy_veille": {
    "v": 53891,
    "d": "53 891",
-   "l": "100 Miles Down the River : moyenne de la veille",
+   "l": "[🎄] 100 Miles Down the River : moyenne de la veille",
    "src": "data/jours/2026-12-07.csv#L38"
   },
   "g.10770526777.var_7j": {
    "v": -0.1919,
    "d": "−19,2 %",
-   "l": "100 Miles Down the River : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[🎄] 100 Miles Down the River : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-07.csv#L38"
   },
   "g.10770526777.moy_7j": {
    "v": 41624,
    "d": "41 624",
-   "l": "100 Miles Down the River : moyenne des 7 jours précédents",
+   "l": "[🎄] 100 Miles Down the River : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-07.csv#L38"
   },
   "g.10770526777.visites_24h": {
    "v": 2792958,
    "d": "2,79 millions",
-   "l": "100 Miles Down the River : visites gagnées en 24 h",
+   "l": "[🎄] 100 Miles Down the River : visites gagnées en 24 h",
    "src": "data/jours/2026-12-07.csv#L38"
   },
   "g.10770526777.visites_total": {
    "v": 64147104,
    "d": "64,15 millions",
-   "l": "100 Miles Down the River : visites cumulées depuis la création",
+   "l": "[🎄] 100 Miles Down the River : visites cumulées depuis la création",
    "src": "data/jours/2026-12-07.csv#L38"
   },
   "g.10770526777.note": {
    "v": 0.955,
    "d": "95,5 %",
-   "l": "100 Miles Down the River : part de votes positifs",
+   "l": "[🎄] 100 Miles Down the River : part de votes positifs",
    "src": "data/jours/2026-12-07.csv#L38"
   },
   "g.10770526777.rang_veille": {
    "v": 29,
    "d": "29e",
-   "l": "100 Miles Down the River : rang la veille",
+   "l": "[🎄] 100 Miles Down the River : rang la veille",
    "src": "data/jours/2026-12-07.csv#L38"
   },
   "g.10770526777.rang_moy": {
    "v": 38,
    "d": "38e",
-   "l": "100 Miles Down the River : rang à la moyenne du jour",
+   "l": "[🎄] 100 Miles Down the River : rang à la moyenne du jour",
    "src": "data/jours/2026-12-07.csv#L38"
   },
   "g.10770526777.releves": {
    "v": 24,
    "d": "24",
-   "l": "100 Miles Down the River : relevés où le jeu a été mesuré",
+   "l": "[🎄] 100 Miles Down the River : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-07.csv#L38"
   },
   "g.10770526777.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "100 Miles Down the River : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[🎄] 100 Miles Down the River : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-07.csv#L38"
   },
   "g.6331902150.nom": {
