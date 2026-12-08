@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-07",
- "genere": "2026-12-08T00:07:19Z",
+ "genere": "2026-12-08T01:04:56Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -4329,111 +4329,111 @@
    "src": "data/jours/2026-12-07.csv#L31"
   },
   "g.5361032378.nom": {
-   "v": "[PLUS DAYS]Sol's RNG x Ado",
-   "d": "[PLUS DAYS]Sol's RNG x Ado",
-   "l": "[PLUS DAYS]Sol's RNG x Ado : nom",
+   "v": "Sol's RNG x Ado",
+   "d": "Sol's RNG x Ado",
+   "l": "Sol's RNG x Ado : nom",
    "src": "data/jours/2026-12-07.csv#L32"
   },
   "g.5361032378.rang": {
    "v": 31,
    "d": "31e",
-   "l": "[PLUS DAYS]Sol's RNG x Ado : rang au pic du jour",
+   "l": "Sol's RNG x Ado : rang au pic du jour",
    "src": "data/jours/2026-12-07.csv#L32"
   },
   "g.5361032378.pic": {
    "v": 53807,
    "d": "53 807",
-   "l": "[PLUS DAYS]Sol's RNG x Ado : pic de joueurs simultanés relevé",
+   "l": "Sol's RNG x Ado : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-07.csv#L32"
   },
   "g.5361032378.heure_pic": {
    "v": "12:12",
    "d": "12 h 12",
-   "l": "[PLUS DAYS]Sol's RNG x Ado : heure (Paris) du pic relevé",
+   "l": "Sol's RNG x Ado : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-07.csv#L32"
   },
   "g.5361032378.moy": {
    "v": 49973,
    "d": "49 973",
-   "l": "[PLUS DAYS]Sol's RNG x Ado : moyenne des joueurs simultanés sur la journée",
+   "l": "Sol's RNG x Ado : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-07.csv#L32"
   },
   "g.5361032378.createur": {
    "v": "Sol's Studio",
    "d": "Sol's Studio",
-   "l": "[PLUS DAYS]Sol's RNG x Ado : créateur",
+   "l": "Sol's RNG x Ado : créateur",
    "src": "data/jours/2026-12-07.csv#L32"
   },
   "g.5361032378.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[PLUS DAYS]Sol's RNG x Ado : genre",
+   "l": "Sol's RNG x Ado : genre",
    "src": "data/jours/2026-12-07.csv#L32"
   },
   "g.5361032378.var_veille": {
    "v": -0.0833,
    "d": "−8,3 %",
-   "l": "[PLUS DAYS]Sol's RNG x Ado : variation de la moyenne par rapport à la veille",
+   "l": "Sol's RNG x Ado : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-07.csv#L32"
   },
   "g.5361032378.moy_veille": {
    "v": 54514,
    "d": "54 514",
-   "l": "[PLUS DAYS]Sol's RNG x Ado : moyenne de la veille",
+   "l": "Sol's RNG x Ado : moyenne de la veille",
    "src": "data/jours/2026-12-07.csv#L32"
   },
   "g.5361032378.var_7j": {
    "v": -0.0997,
    "d": "−10,0 %",
-   "l": "[PLUS DAYS]Sol's RNG x Ado : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "Sol's RNG x Ado : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-07.csv#L32"
   },
   "g.5361032378.moy_7j": {
    "v": 55508,
    "d": "55 508",
-   "l": "[PLUS DAYS]Sol's RNG x Ado : moyenne des 7 jours précédents",
+   "l": "Sol's RNG x Ado : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-07.csv#L32"
   },
   "g.5361032378.visites_24h": {
    "v": 2376242,
    "d": "2,38 millions",
-   "l": "[PLUS DAYS]Sol's RNG x Ado : visites gagnées en 24 h",
+   "l": "Sol's RNG x Ado : visites gagnées en 24 h",
    "src": "data/jours/2026-12-07.csv#L32"
   },
   "g.5361032378.visites_total": {
    "v": 2348543741,
    "d": "2,35 milliards",
-   "l": "[PLUS DAYS]Sol's RNG x Ado : visites cumulées depuis la création",
+   "l": "Sol's RNG x Ado : visites cumulées depuis la création",
    "src": "data/jours/2026-12-07.csv#L32"
   },
   "g.5361032378.note": {
    "v": 0.915,
    "d": "91,5 %",
-   "l": "[PLUS DAYS]Sol's RNG x Ado : part de votes positifs",
+   "l": "Sol's RNG x Ado : part de votes positifs",
    "src": "data/jours/2026-12-07.csv#L32"
   },
   "g.5361032378.rang_veille": {
    "v": 42,
    "d": "42e",
-   "l": "[PLUS DAYS]Sol's RNG x Ado : rang la veille",
+   "l": "Sol's RNG x Ado : rang la veille",
    "src": "data/jours/2026-12-07.csv#L32"
   },
   "g.5361032378.rang_moy": {
    "v": 24,
    "d": "24e",
-   "l": "[PLUS DAYS]Sol's RNG x Ado : rang à la moyenne du jour",
+   "l": "Sol's RNG x Ado : rang à la moyenne du jour",
    "src": "data/jours/2026-12-07.csv#L32"
   },
   "g.5361032378.releves": {
    "v": 24,
    "d": "24",
-   "l": "[PLUS DAYS]Sol's RNG x Ado : relevés où le jeu a été mesuré",
+   "l": "Sol's RNG x Ado : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-07.csv#L32"
   },
   "g.5361032378.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[PLUS DAYS]Sol's RNG x Ado : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "Sol's RNG x Ado : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-07.csv#L32"
   },
   "g.6931042565.nom": {
