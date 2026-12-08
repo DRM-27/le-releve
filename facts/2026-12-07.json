@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-07",
- "genere": "2026-12-08T16:06:28Z",
+ "genere": "2026-12-08T16:56:32Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -9261,111 +9261,111 @@
    "src": "data/jours/2026-12-07.csv#L78"
   },
   "g.10774112978.nom": {
-   "v": "[🗣️TALKS BACK] Raise a Baby 🍼 Family RP",
-   "d": "[🗣️TALKS BACK] Raise a Baby 🍼 Family RP",
-   "l": "[🗣️TALKS BACK] Raise a Baby 🍼 Family RP : nom",
+   "v": "[🎄 CHRISTMAS] Raise a Baby 🍼 Family RP",
+   "d": "[🎄 CHRISTMAS] Raise a Baby 🍼 Family RP",
+   "l": "[🎄 CHRISTMAS] Raise a Baby 🍼 Family RP : nom",
    "src": "data/jours/2026-12-07.csv#L79"
   },
   "g.10774112978.rang": {
    "v": 78,
    "d": "78e",
-   "l": "[🗣️TALKS BACK] Raise a Baby 🍼 Family RP : rang au pic du jour",
+   "l": "[🎄 CHRISTMAS] Raise a Baby 🍼 Family RP : rang au pic du jour",
    "src": "data/jours/2026-12-07.csv#L79"
   },
   "g.10774112978.pic": {
    "v": 23668,
    "d": "23 668",
-   "l": "[🗣️TALKS BACK] Raise a Baby 🍼 Family RP : pic de joueurs simultanés relevé",
+   "l": "[🎄 CHRISTMAS] Raise a Baby 🍼 Family RP : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-07.csv#L79"
   },
   "g.10774112978.heure_pic": {
    "v": "00:11",
    "d": "0 h 11",
-   "l": "[🗣️TALKS BACK] Raise a Baby 🍼 Family RP : heure (Paris) du pic relevé",
+   "l": "[🎄 CHRISTMAS] Raise a Baby 🍼 Family RP : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-07.csv#L79"
   },
   "g.10774112978.moy": {
    "v": 12764,
    "d": "12 764",
-   "l": "[🗣️TALKS BACK] Raise a Baby 🍼 Family RP : moyenne des joueurs simultanés sur la journée",
+   "l": "[🎄 CHRISTMAS] Raise a Baby 🍼 Family RP : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-07.csv#L79"
   },
   "g.10774112978.createur": {
    "v": "lj_dude",
    "d": "lj_dude",
-   "l": "[🗣️TALKS BACK] Raise a Baby 🍼 Family RP : créateur",
+   "l": "[🎄 CHRISTMAS] Raise a Baby 🍼 Family RP : créateur",
    "src": "data/jours/2026-12-07.csv#L79"
   },
   "g.10774112978.genre": {
    "v": "Roleplay & Avatar Sim",
    "d": "Jeu de rôle et avatar",
-   "l": "[🗣️TALKS BACK] Raise a Baby 🍼 Family RP : genre",
+   "l": "[🎄 CHRISTMAS] Raise a Baby 🍼 Family RP : genre",
    "src": "data/jours/2026-12-07.csv#L79"
   },
   "g.10774112978.var_veille": {
    "v": -0.3182,
    "d": "−31,8 %",
-   "l": "[🗣️TALKS BACK] Raise a Baby 🍼 Family RP : variation de la moyenne par rapport à la veille",
+   "l": "[🎄 CHRISTMAS] Raise a Baby 🍼 Family RP : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-07.csv#L79"
   },
   "g.10774112978.moy_veille": {
    "v": 18723,
    "d": "18 723",
-   "l": "[🗣️TALKS BACK] Raise a Baby 🍼 Family RP : moyenne de la veille",
+   "l": "[🎄 CHRISTMAS] Raise a Baby 🍼 Family RP : moyenne de la veille",
    "src": "data/jours/2026-12-07.csv#L79"
   },
   "g.10774112978.var_7j": {
    "v": 0.1267,
    "d": "+12,7 %",
-   "l": "[🗣️TALKS BACK] Raise a Baby 🍼 Family RP : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[🎄 CHRISTMAS] Raise a Baby 🍼 Family RP : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-07.csv#L79"
   },
   "g.10774112978.moy_7j": {
    "v": 11329,
    "d": "11 329",
-   "l": "[🗣️TALKS BACK] Raise a Baby 🍼 Family RP : moyenne des 7 jours précédents",
+   "l": "[🎄 CHRISTMAS] Raise a Baby 🍼 Family RP : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-07.csv#L79"
   },
   "g.10774112978.visites_24h": {
    "v": 869116,
    "d": "869 116",
-   "l": "[🗣️TALKS BACK] Raise a Baby 🍼 Family RP : visites gagnées en 24 h",
+   "l": "[🎄 CHRISTMAS] Raise a Baby 🍼 Family RP : visites gagnées en 24 h",
    "src": "data/jours/2026-12-07.csv#L79"
   },
   "g.10774112978.visites_total": {
    "v": 13181193,
    "d": "13,18 millions",
-   "l": "[🗣️TALKS BACK] Raise a Baby 🍼 Family RP : visites cumulées depuis la création",
+   "l": "[🎄 CHRISTMAS] Raise a Baby 🍼 Family RP : visites cumulées depuis la création",
    "src": "data/jours/2026-12-07.csv#L79"
   },
   "g.10774112978.note": {
    "v": 0.8115,
    "d": "81,2 %",
-   "l": "[🗣️TALKS BACK] Raise a Baby 🍼 Family RP : part de votes positifs",
+   "l": "[🎄 CHRISTMAS] Raise a Baby 🍼 Family RP : part de votes positifs",
    "src": "data/jours/2026-12-07.csv#L79"
   },
   "g.10774112978.rang_veille": {
    "v": 81,
    "d": "81e",
-   "l": "[🗣️TALKS BACK] Raise a Baby 🍼 Family RP : rang la veille",
+   "l": "[🎄 CHRISTMAS] Raise a Baby 🍼 Family RP : rang la veille",
    "src": "data/jours/2026-12-07.csv#L79"
   },
   "g.10774112978.rang_moy": {
    "v": 110,
    "d": "110e",
-   "l": "[🗣️TALKS BACK] Raise a Baby 🍼 Family RP : rang à la moyenne du jour",
+   "l": "[🎄 CHRISTMAS] Raise a Baby 🍼 Family RP : rang à la moyenne du jour",
    "src": "data/jours/2026-12-07.csv#L79"
   },
   "g.10774112978.releves": {
    "v": 24,
    "d": "24",
-   "l": "[🗣️TALKS BACK] Raise a Baby 🍼 Family RP : relevés où le jeu a été mesuré",
+   "l": "[🎄 CHRISTMAS] Raise a Baby 🍼 Family RP : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-07.csv#L79"
   },
   "g.10774112978.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[🗣️TALKS BACK] Raise a Baby 🍼 Family RP : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[🎄 CHRISTMAS] Raise a Baby 🍼 Family RP : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-07.csv#L79"
   },
   "g.10773898062.nom": {
