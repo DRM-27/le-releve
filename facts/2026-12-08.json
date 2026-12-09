@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-08",
- "genere": "2026-12-09T17:03:31Z",
+ "genere": "2026-12-09T18:09:16Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -7455,111 +7455,111 @@
    "src": "data/jours/2026-12-08.csv#L60"
   },
   "g.1202096104.nom": {
-   "v": "Driving Empire [🔎STAMP HUNT DAY5🔎]",
-   "d": "Driving Empire [🔎STAMP HUNT DAY5🔎]",
-   "l": "Driving Empire [🔎STAMP HUNT DAY5🔎] : nom",
+   "v": "Driving Empire [🔎STAMP HUNT DAY6🔎]",
+   "d": "Driving Empire [🔎STAMP HUNT DAY6🔎]",
+   "l": "Driving Empire [🔎STAMP HUNT DAY6🔎] : nom",
    "src": "data/jours/2026-12-08.csv#L61"
   },
   "g.1202096104.rang": {
    "v": 60,
    "d": "60e",
-   "l": "Driving Empire [🔎STAMP HUNT DAY5🔎] : rang au pic du jour",
+   "l": "Driving Empire [🔎STAMP HUNT DAY6🔎] : rang au pic du jour",
    "src": "data/jours/2026-12-08.csv#L61"
   },
   "g.1202096104.pic": {
    "v": 27301,
    "d": "27 301",
-   "l": "Driving Empire [🔎STAMP HUNT DAY5🔎] : pic de joueurs simultanés relevé",
+   "l": "Driving Empire [🔎STAMP HUNT DAY6🔎] : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-08.csv#L61"
   },
   "g.1202096104.heure_pic": {
    "v": "17:55",
    "d": "17 h 55",
-   "l": "Driving Empire [🔎STAMP HUNT DAY5🔎] : heure (Paris) du pic relevé",
+   "l": "Driving Empire [🔎STAMP HUNT DAY6🔎] : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-08.csv#L61"
   },
   "g.1202096104.moy": {
    "v": 22787,
    "d": "22 787",
-   "l": "Driving Empire [🔎STAMP HUNT DAY5🔎] : moyenne des joueurs simultanés sur la journée",
+   "l": "Driving Empire [🔎STAMP HUNT DAY6🔎] : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-08.csv#L61"
   },
   "g.1202096104.createur": {
    "v": "Driving Empire by Voldex",
    "d": "Driving Empire by Voldex",
-   "l": "Driving Empire [🔎STAMP HUNT DAY5🔎] : créateur",
+   "l": "Driving Empire [🔎STAMP HUNT DAY6🔎] : créateur",
    "src": "data/jours/2026-12-08.csv#L61"
   },
   "g.1202096104.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "Driving Empire [🔎STAMP HUNT DAY5🔎] : genre",
+   "l": "Driving Empire [🔎STAMP HUNT DAY6🔎] : genre",
    "src": "data/jours/2026-12-08.csv#L61"
   },
   "g.1202096104.var_veille": {
    "v": -0.0591,
    "d": "−5,9 %",
-   "l": "Driving Empire [🔎STAMP HUNT DAY5🔎] : variation de la moyenne par rapport à la veille",
+   "l": "Driving Empire [🔎STAMP HUNT DAY6🔎] : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-08.csv#L61"
   },
   "g.1202096104.moy_veille": {
    "v": 24217,
    "d": "24 217",
-   "l": "Driving Empire [🔎STAMP HUNT DAY5🔎] : moyenne de la veille",
+   "l": "Driving Empire [🔎STAMP HUNT DAY6🔎] : moyenne de la veille",
    "src": "data/jours/2026-12-08.csv#L61"
   },
   "g.1202096104.var_7j": {
    "v": -0.1703,
    "d": "−17,0 %",
-   "l": "Driving Empire [🔎STAMP HUNT DAY5🔎] : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "Driving Empire [🔎STAMP HUNT DAY6🔎] : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-08.csv#L61"
   },
   "g.1202096104.moy_7j": {
    "v": 27465,
    "d": "27 465",
-   "l": "Driving Empire [🔎STAMP HUNT DAY5🔎] : moyenne des 7 jours précédents",
+   "l": "Driving Empire [🔎STAMP HUNT DAY6🔎] : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-08.csv#L61"
   },
   "g.1202096104.visites_24h": {
    "v": 2374029,
    "d": "2,37 millions",
-   "l": "Driving Empire [🔎STAMP HUNT DAY5🔎] : visites gagnées en 24 h",
+   "l": "Driving Empire [🔎STAMP HUNT DAY6🔎] : visites gagnées en 24 h",
    "src": "data/jours/2026-12-08.csv#L61"
   },
   "g.1202096104.visites_total": {
    "v": 3507748447,
    "d": "3,51 milliards",
-   "l": "Driving Empire [🔎STAMP HUNT DAY5🔎] : visites cumulées depuis la création",
+   "l": "Driving Empire [🔎STAMP HUNT DAY6🔎] : visites cumulées depuis la création",
    "src": "data/jours/2026-12-08.csv#L61"
   },
   "g.1202096104.note": {
    "v": 0.9295,
    "d": "93,0 %",
-   "l": "Driving Empire [🔎STAMP HUNT DAY5🔎] : part de votes positifs",
+   "l": "Driving Empire [🔎STAMP HUNT DAY6🔎] : part de votes positifs",
    "src": "data/jours/2026-12-08.csv#L61"
   },
   "g.1202096104.rang_veille": {
    "v": 65,
    "d": "65e",
-   "l": "Driving Empire [🔎STAMP HUNT DAY5🔎] : rang la veille",
+   "l": "Driving Empire [🔎STAMP HUNT DAY6🔎] : rang la veille",
    "src": "data/jours/2026-12-08.csv#L61"
   },
   "g.1202096104.rang_moy": {
    "v": 48,
    "d": "48e",
-   "l": "Driving Empire [🔎STAMP HUNT DAY5🔎] : rang à la moyenne du jour",
+   "l": "Driving Empire [🔎STAMP HUNT DAY6🔎] : rang à la moyenne du jour",
    "src": "data/jours/2026-12-08.csv#L61"
   },
   "g.1202096104.releves": {
    "v": 24,
    "d": "24",
-   "l": "Driving Empire [🔎STAMP HUNT DAY5🔎] : relevés où le jeu a été mesuré",
+   "l": "Driving Empire [🔎STAMP HUNT DAY6🔎] : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-08.csv#L61"
   },
   "g.1202096104.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "Driving Empire [🔎STAMP HUNT DAY5🔎] : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "Driving Empire [🔎STAMP HUNT DAY6🔎] : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-08.csv#L61"
   },
   "g.372226183.nom": {
