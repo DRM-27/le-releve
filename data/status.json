@@ -1,7 +1,7 @@
 {
  "echecsConsecutifs": 0,
- "dernierSucces": "2026-12-10T21:10:45Z",
- "lastRunAt": "2026-12-10T21:10:45Z",
+ "dernierSucces": "2026-12-10T22:10:57Z",
+ "lastRunAt": "2026-12-10T22:10:57Z",
  "ok": true,
  "sorts": {
   "top-trending": 97,
@@ -10,8 +10,8 @@
   "fun-with-friends": 92,
   "top-revisited": 87
  },
- "gamesTracked": 762,
- "gamesMeasured": 720,
+ "gamesTracked": 766,
+ "gamesMeasured": 724,
  "jeuxNonMesures": {
   "nb": 0,
   "part": 0.0,
