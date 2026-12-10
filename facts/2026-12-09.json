@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-09",
- "genere": "2026-12-10T10:02:04Z",
+ "genere": "2026-12-10T11:10:55Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -10623,111 +10623,111 @@
    "src": "data/jours/2026-12-09.csv#L90"
   },
   "g.88070565.nom": {
-   "v": "[❄️] Welcome to Bloxburg ",
-   "d": "[❄️] Welcome to Bloxburg ",
-   "l": "[❄️] Welcome to Bloxburg  : nom",
+   "v": "[🛠️] Welcome to Bloxburg ",
+   "d": "[🛠️] Welcome to Bloxburg ",
+   "l": "[🛠️] Welcome to Bloxburg  : nom",
    "src": "data/jours/2026-12-09.csv#L91"
   },
   "g.88070565.rang": {
    "v": 90,
    "d": "90e",
-   "l": "[❄️] Welcome to Bloxburg  : rang au pic du jour",
+   "l": "[🛠️] Welcome to Bloxburg  : rang au pic du jour",
    "src": "data/jours/2026-12-09.csv#L91"
   },
   "g.88070565.pic": {
    "v": 18925,
    "d": "18 925",
-   "l": "[❄️] Welcome to Bloxburg  : pic de joueurs simultanés relevé",
+   "l": "[🛠️] Welcome to Bloxburg  : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-09.csv#L91"
   },
   "g.88070565.heure_pic": {
    "v": "02:06",
    "d": "2 h 06",
-   "l": "[❄️] Welcome to Bloxburg  : heure (Paris) du pic relevé",
+   "l": "[🛠️] Welcome to Bloxburg  : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-09.csv#L91"
   },
   "g.88070565.moy": {
    "v": 13562,
    "d": "13 562",
-   "l": "[❄️] Welcome to Bloxburg  : moyenne des joueurs simultanés sur la journée",
+   "l": "[🛠️] Welcome to Bloxburg  : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-09.csv#L91"
   },
   "g.88070565.createur": {
    "v": "Bloxburg Development",
    "d": "Bloxburg Development",
-   "l": "[❄️] Welcome to Bloxburg  : créateur",
+   "l": "[🛠️] Welcome to Bloxburg  : créateur",
    "src": "data/jours/2026-12-09.csv#L91"
   },
   "g.88070565.genre": {
    "v": "Roleplay & Avatar Sim",
    "d": "Jeu de rôle et avatar",
-   "l": "[❄️] Welcome to Bloxburg  : genre",
+   "l": "[🛠️] Welcome to Bloxburg  : genre",
    "src": "data/jours/2026-12-09.csv#L91"
   },
   "g.88070565.var_veille": {
    "v": -0.0665,
    "d": "−6,7 %",
-   "l": "[❄️] Welcome to Bloxburg  : variation de la moyenne par rapport à la veille",
+   "l": "[🛠️] Welcome to Bloxburg  : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-09.csv#L91"
   },
   "g.88070565.moy_veille": {
    "v": 14527,
    "d": "14 527",
-   "l": "[❄️] Welcome to Bloxburg  : moyenne de la veille",
+   "l": "[🛠️] Welcome to Bloxburg  : moyenne de la veille",
    "src": "data/jours/2026-12-09.csv#L91"
   },
   "g.88070565.var_7j": {
    "v": -0.1928,
    "d": "−19,3 %",
-   "l": "[❄️] Welcome to Bloxburg  : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[🛠️] Welcome to Bloxburg  : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-09.csv#L91"
   },
   "g.88070565.moy_7j": {
    "v": 16801,
    "d": "16 801",
-   "l": "[❄️] Welcome to Bloxburg  : moyenne des 7 jours précédents",
+   "l": "[🛠️] Welcome to Bloxburg  : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-09.csv#L91"
   },
   "g.88070565.visites_24h": {
    "v": 874243,
    "d": "874 243",
-   "l": "[❄️] Welcome to Bloxburg  : visites gagnées en 24 h",
+   "l": "[🛠️] Welcome to Bloxburg  : visites gagnées en 24 h",
    "src": "data/jours/2026-12-09.csv#L91"
   },
   "g.88070565.visites_total": {
    "v": 10190047440,
    "d": "10,19 milliards",
-   "l": "[❄️] Welcome to Bloxburg  : visites cumulées depuis la création",
+   "l": "[🛠️] Welcome to Bloxburg  : visites cumulées depuis la création",
    "src": "data/jours/2026-12-09.csv#L91"
   },
   "g.88070565.note": {
    "v": 0.8852,
    "d": "88,5 %",
-   "l": "[❄️] Welcome to Bloxburg  : part de votes positifs",
+   "l": "[🛠️] Welcome to Bloxburg  : part de votes positifs",
    "src": "data/jours/2026-12-09.csv#L91"
   },
   "g.88070565.rang_veille": {
    "v": 79,
    "d": "79e",
-   "l": "[❄️] Welcome to Bloxburg  : rang la veille",
+   "l": "[🛠️] Welcome to Bloxburg  : rang la veille",
    "src": "data/jours/2026-12-09.csv#L91"
   },
   "g.88070565.rang_moy": {
    "v": 88,
    "d": "88e",
-   "l": "[❄️] Welcome to Bloxburg  : rang à la moyenne du jour",
+   "l": "[🛠️] Welcome to Bloxburg  : rang à la moyenne du jour",
    "src": "data/jours/2026-12-09.csv#L91"
   },
   "g.88070565.releves": {
    "v": 24,
    "d": "24",
-   "l": "[❄️] Welcome to Bloxburg  : relevés où le jeu a été mesuré",
+   "l": "[🛠️] Welcome to Bloxburg  : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-09.csv#L91"
   },
   "g.88070565.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[❄️] Welcome to Bloxburg  : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[🛠️] Welcome to Bloxburg  : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-09.csv#L91"
   },
   "g.7554119808.nom": {
