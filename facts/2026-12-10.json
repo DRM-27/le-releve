@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-10",
- "genere": "2026-12-11T19:13:52Z",
+ "genere": "2026-12-11T20:13:57Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -3021,111 +3021,111 @@
    "src": "data/jours/2026-12-10.csv#L19"
   },
   "g.5569032992.nom": {
-   "v": "🌻 Dandy's World [1.0]",
-   "d": "🌻 Dandy's World [1.0]",
-   "l": "🌻 Dandy's World [1.0] : nom",
+   "v": "🎁 Dandy's World [1.0]",
+   "d": "🎁 Dandy's World [1.0]",
+   "l": "🎁 Dandy's World [1.0] : nom",
    "src": "data/jours/2026-12-10.csv#L20"
   },
   "g.5569032992.rang": {
    "v": 19,
    "d": "19e",
-   "l": "🌻 Dandy's World [1.0] : rang au pic du jour",
+   "l": "🎁 Dandy's World [1.0] : rang au pic du jour",
    "src": "data/jours/2026-12-10.csv#L20"
   },
   "g.5569032992.pic": {
    "v": 72698,
    "d": "72 698",
-   "l": "🌻 Dandy's World [1.0] : pic de joueurs simultanés relevé",
+   "l": "🎁 Dandy's World [1.0] : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-10.csv#L20"
   },
   "g.5569032992.heure_pic": {
    "v": "02:08",
    "d": "2 h 08",
-   "l": "🌻 Dandy's World [1.0] : heure (Paris) du pic relevé",
+   "l": "🎁 Dandy's World [1.0] : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-10.csv#L20"
   },
   "g.5569032992.moy": {
    "v": 55625,
    "d": "55 625",
-   "l": "🌻 Dandy's World [1.0] : moyenne des joueurs simultanés sur la journée",
+   "l": "🎁 Dandy's World [1.0] : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-10.csv#L20"
   },
   "g.5569032992.createur": {
    "v": "BlushCrunch Studio",
    "d": "BlushCrunch Studio",
-   "l": "🌻 Dandy's World [1.0] : créateur",
+   "l": "🎁 Dandy's World [1.0] : créateur",
    "src": "data/jours/2026-12-10.csv#L20"
   },
   "g.5569032992.genre": {
    "v": "Survival",
    "d": "Survie",
-   "l": "🌻 Dandy's World [1.0] : genre",
+   "l": "🎁 Dandy's World [1.0] : genre",
    "src": "data/jours/2026-12-10.csv#L20"
   },
   "g.5569032992.var_veille": {
    "v": 0.0275,
    "d": "+2,8 %",
-   "l": "🌻 Dandy's World [1.0] : variation de la moyenne par rapport à la veille",
+   "l": "🎁 Dandy's World [1.0] : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-10.csv#L20"
   },
   "g.5569032992.moy_veille": {
    "v": 54139,
    "d": "54 139",
-   "l": "🌻 Dandy's World [1.0] : moyenne de la veille",
+   "l": "🎁 Dandy's World [1.0] : moyenne de la veille",
    "src": "data/jours/2026-12-10.csv#L20"
   },
   "g.5569032992.var_7j": {
    "v": -0.1657,
    "d": "−16,6 %",
-   "l": "🌻 Dandy's World [1.0] : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "🎁 Dandy's World [1.0] : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-10.csv#L20"
   },
   "g.5569032992.moy_7j": {
    "v": 66672,
    "d": "66 672",
-   "l": "🌻 Dandy's World [1.0] : moyenne des 7 jours précédents",
+   "l": "🎁 Dandy's World [1.0] : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-10.csv#L20"
   },
   "g.5569032992.visites_24h": {
    "v": 5484546,
    "d": "5,48 millions",
-   "l": "🌻 Dandy's World [1.0] : visites gagnées en 24 h",
+   "l": "🎁 Dandy's World [1.0] : visites gagnées en 24 h",
    "src": "data/jours/2026-12-10.csv#L20"
   },
   "g.5569032992.visites_total": {
    "v": 8176358002,
    "d": "8,18 milliards",
-   "l": "🌻 Dandy's World [1.0] : visites cumulées depuis la création",
+   "l": "🎁 Dandy's World [1.0] : visites cumulées depuis la création",
    "src": "data/jours/2026-12-10.csv#L20"
   },
   "g.5569032992.note": {
    "v": 0.8925,
    "d": "89,2 %",
-   "l": "🌻 Dandy's World [1.0] : part de votes positifs",
+   "l": "🎁 Dandy's World [1.0] : part de votes positifs",
    "src": "data/jours/2026-12-10.csv#L20"
   },
   "g.5569032992.rang_veille": {
    "v": 17,
    "d": "17e",
-   "l": "🌻 Dandy's World [1.0] : rang la veille",
+   "l": "🎁 Dandy's World [1.0] : rang la veille",
    "src": "data/jours/2026-12-10.csv#L20"
   },
   "g.5569032992.rang_moy": {
    "v": 21,
    "d": "21e",
-   "l": "🌻 Dandy's World [1.0] : rang à la moyenne du jour",
+   "l": "🎁 Dandy's World [1.0] : rang à la moyenne du jour",
    "src": "data/jours/2026-12-10.csv#L20"
   },
   "g.5569032992.releves": {
    "v": 24,
    "d": "24",
-   "l": "🌻 Dandy's World [1.0] : relevés où le jeu a été mesuré",
+   "l": "🎁 Dandy's World [1.0] : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-10.csv#L20"
   },
   "g.5569032992.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "🌻 Dandy's World [1.0] : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "🎁 Dandy's World [1.0] : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-10.csv#L20"
   },
   "g.7660436108.nom": {
@@ -4857,111 +4857,111 @@
    "src": "data/jours/2026-12-10.csv#L36"
   },
   "g.10323282681.nom": {
-   "v": "[⛄] Roburbia [WINTER UPDATE]",
-   "d": "[⛄] Roburbia [WINTER UPDATE]",
-   "l": "[⛄] Roburbia [WINTER UPDATE] : nom",
+   "v": "[🍵] Roburbia [WELL-BEING UPDATE]",
+   "d": "[🍵] Roburbia [WELL-BEING UPDATE]",
+   "l": "[🍵] Roburbia [WELL-BEING UPDATE] : nom",
    "src": "data/jours/2026-12-10.csv#L37"
   },
   "g.10323282681.rang": {
    "v": 36,
    "d": "36e",
-   "l": "[⛄] Roburbia [WINTER UPDATE] : rang au pic du jour",
+   "l": "[🍵] Roburbia [WELL-BEING UPDATE] : rang au pic du jour",
    "src": "data/jours/2026-12-10.csv#L37"
   },
   "g.10323282681.pic": {
    "v": 46935,
    "d": "46 935",
-   "l": "[⛄] Roburbia [WINTER UPDATE] : pic de joueurs simultanés relevé",
+   "l": "[🍵] Roburbia [WELL-BEING UPDATE] : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-10.csv#L37"
   },
   "g.10323282681.heure_pic": {
    "v": "15:10",
    "d": "15 h 10",
-   "l": "[⛄] Roburbia [WINTER UPDATE] : heure (Paris) du pic relevé",
+   "l": "[🍵] Roburbia [WELL-BEING UPDATE] : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-10.csv#L37"
   },
   "g.10323282681.moy": {
    "v": 36904,
    "d": "36 904",
-   "l": "[⛄] Roburbia [WINTER UPDATE] : moyenne des joueurs simultanés sur la journée",
+   "l": "[🍵] Roburbia [WELL-BEING UPDATE] : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-10.csv#L37"
   },
   "g.10323282681.createur": {
    "v": "Lúmen Studio",
    "d": "Lúmen Studio",
-   "l": "[⛄] Roburbia [WINTER UPDATE] : créateur",
+   "l": "[🍵] Roburbia [WELL-BEING UPDATE] : créateur",
    "src": "data/jours/2026-12-10.csv#L37"
   },
   "g.10323282681.genre": {
    "v": "Roleplay & Avatar Sim",
    "d": "Jeu de rôle et avatar",
-   "l": "[⛄] Roburbia [WINTER UPDATE] : genre",
+   "l": "[🍵] Roburbia [WELL-BEING UPDATE] : genre",
    "src": "data/jours/2026-12-10.csv#L37"
   },
   "g.10323282681.var_veille": {
    "v": 0.1664,
    "d": "+16,6 %",
-   "l": "[⛄] Roburbia [WINTER UPDATE] : variation de la moyenne par rapport à la veille",
+   "l": "[🍵] Roburbia [WELL-BEING UPDATE] : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-10.csv#L37"
   },
   "g.10323282681.moy_veille": {
    "v": 31640,
    "d": "31 640",
-   "l": "[⛄] Roburbia [WINTER UPDATE] : moyenne de la veille",
+   "l": "[🍵] Roburbia [WELL-BEING UPDATE] : moyenne de la veille",
    "src": "data/jours/2026-12-10.csv#L37"
   },
   "g.10323282681.var_7j": {
    "v": 0.4368,
    "d": "+43,7 %",
-   "l": "[⛄] Roburbia [WINTER UPDATE] : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[🍵] Roburbia [WELL-BEING UPDATE] : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-10.csv#L37"
   },
   "g.10323282681.moy_7j": {
    "v": 25685,
    "d": "25 685",
-   "l": "[⛄] Roburbia [WINTER UPDATE] : moyenne des 7 jours précédents",
+   "l": "[🍵] Roburbia [WELL-BEING UPDATE] : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-10.csv#L37"
   },
   "g.10323282681.visites_24h": {
    "v": 2176508,
    "d": "2,18 millions",
-   "l": "[⛄] Roburbia [WINTER UPDATE] : visites gagnées en 24 h",
+   "l": "[🍵] Roburbia [WELL-BEING UPDATE] : visites gagnées en 24 h",
    "src": "data/jours/2026-12-10.csv#L37"
   },
   "g.10323282681.visites_total": {
    "v": 31255486,
    "d": "31,26 millions",
-   "l": "[⛄] Roburbia [WINTER UPDATE] : visites cumulées depuis la création",
+   "l": "[🍵] Roburbia [WELL-BEING UPDATE] : visites cumulées depuis la création",
    "src": "data/jours/2026-12-10.csv#L37"
   },
   "g.10323282681.note": {
    "v": 0.8975,
    "d": "89,8 %",
-   "l": "[⛄] Roburbia [WINTER UPDATE] : part de votes positifs",
+   "l": "[🍵] Roburbia [WELL-BEING UPDATE] : part de votes positifs",
    "src": "data/jours/2026-12-10.csv#L37"
   },
   "g.10323282681.rang_veille": {
    "v": 39,
    "d": "39e",
-   "l": "[⛄] Roburbia [WINTER UPDATE] : rang la veille",
+   "l": "[🍵] Roburbia [WELL-BEING UPDATE] : rang la veille",
    "src": "data/jours/2026-12-10.csv#L37"
   },
   "g.10323282681.rang_moy": {
    "v": 30,
    "d": "30e",
-   "l": "[⛄] Roburbia [WINTER UPDATE] : rang à la moyenne du jour",
+   "l": "[🍵] Roburbia [WELL-BEING UPDATE] : rang à la moyenne du jour",
    "src": "data/jours/2026-12-10.csv#L37"
   },
   "g.10323282681.releves": {
    "v": 24,
    "d": "24",
-   "l": "[⛄] Roburbia [WINTER UPDATE] : relevés où le jeu a été mesuré",
+   "l": "[🍵] Roburbia [WELL-BEING UPDATE] : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-10.csv#L37"
   },
   "g.10323282681.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[⛄] Roburbia [WINTER UPDATE] : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[🍵] Roburbia [WELL-BEING UPDATE] : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-10.csv#L37"
   },
   "g.7529591378.nom": {
