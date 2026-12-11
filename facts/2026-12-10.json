@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-10",
- "genere": "2026-12-11T15:13:33Z",
+ "genere": "2026-12-11T16:13:36Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -291,8 +291,8 @@
    "src": "data/jours/2026-12-10.csv#L3"
   },
   "top.3.nom": {
-   "v": "[DAY 10 🎁] Adopt Me!",
-   "d": "[DAY 10 🎁] Adopt Me!",
+   "v": "[DAY 11 🎁] Adopt Me!",
+   "d": "[DAY 11 🎁] Adopt Me!",
    "l": "N° 3 du jour : nom",
    "src": "data/jours/2026-12-10.csv#L4"
   },
@@ -1347,111 +1347,111 @@
    "src": "data/jours/2026-12-10.csv#L3"
   },
   "g.383310974.nom": {
-   "v": "[DAY 10 🎁] Adopt Me!",
-   "d": "[DAY 10 🎁] Adopt Me!",
-   "l": "[DAY 10 🎁] Adopt Me! : nom",
+   "v": "[DAY 11 🎁] Adopt Me!",
+   "d": "[DAY 11 🎁] Adopt Me!",
+   "l": "[DAY 11 🎁] Adopt Me! : nom",
    "src": "data/jours/2026-12-10.csv#L4"
   },
   "g.383310974.rang": {
    "v": 3,
    "d": "3e",
-   "l": "[DAY 10 🎁] Adopt Me! : rang au pic du jour",
+   "l": "[DAY 11 🎁] Adopt Me! : rang au pic du jour",
    "src": "data/jours/2026-12-10.csv#L4"
   },
   "g.383310974.pic": {
    "v": 478397,
    "d": "478 397",
-   "l": "[DAY 10 🎁] Adopt Me! : pic de joueurs simultanés relevé",
+   "l": "[DAY 11 🎁] Adopt Me! : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-10.csv#L4"
   },
   "g.383310974.heure_pic": {
    "v": "19:10",
    "d": "19 h 10",
-   "l": "[DAY 10 🎁] Adopt Me! : heure (Paris) du pic relevé",
+   "l": "[DAY 11 🎁] Adopt Me! : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-10.csv#L4"
   },
   "g.383310974.moy": {
    "v": 341674,
    "d": "341 674",
-   "l": "[DAY 10 🎁] Adopt Me! : moyenne des joueurs simultanés sur la journée",
+   "l": "[DAY 11 🎁] Adopt Me! : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-10.csv#L4"
   },
   "g.383310974.createur": {
    "v": "Uplift Games",
    "d": "Uplift Games",
-   "l": "[DAY 10 🎁] Adopt Me! : créateur",
+   "l": "[DAY 11 🎁] Adopt Me! : créateur",
    "src": "data/jours/2026-12-10.csv#L4"
   },
   "g.383310974.genre": {
    "v": "Roleplay & Avatar Sim",
    "d": "Jeu de rôle et avatar",
-   "l": "[DAY 10 🎁] Adopt Me! : genre",
+   "l": "[DAY 11 🎁] Adopt Me! : genre",
    "src": "data/jours/2026-12-10.csv#L4"
   },
   "g.383310974.var_veille": {
    "v": -0.0104,
    "d": "−1,0 %",
-   "l": "[DAY 10 🎁] Adopt Me! : variation de la moyenne par rapport à la veille",
+   "l": "[DAY 11 🎁] Adopt Me! : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-10.csv#L4"
   },
   "g.383310974.moy_veille": {
    "v": 345267,
    "d": "345 267",
-   "l": "[DAY 10 🎁] Adopt Me! : moyenne de la veille",
+   "l": "[DAY 11 🎁] Adopt Me! : moyenne de la veille",
    "src": "data/jours/2026-12-10.csv#L4"
   },
   "g.383310974.var_7j": {
    "v": -0.5639,
    "d": "−56,4 %",
-   "l": "[DAY 10 🎁] Adopt Me! : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[DAY 11 🎁] Adopt Me! : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-10.csv#L4"
   },
   "g.383310974.moy_7j": {
    "v": 783412,
    "d": "783 412",
-   "l": "[DAY 10 🎁] Adopt Me! : moyenne des 7 jours précédents",
+   "l": "[DAY 11 🎁] Adopt Me! : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-10.csv#L4"
   },
   "g.383310974.visites_24h": {
    "v": 17618215,
    "d": "17,62 millions",
-   "l": "[DAY 10 🎁] Adopt Me! : visites gagnées en 24 h",
+   "l": "[DAY 11 🎁] Adopt Me! : visites gagnées en 24 h",
    "src": "data/jours/2026-12-10.csv#L4"
   },
   "g.383310974.visites_total": {
    "v": 45740346702,
    "d": "45,74 milliards",
-   "l": "[DAY 10 🎁] Adopt Me! : visites cumulées depuis la création",
+   "l": "[DAY 11 🎁] Adopt Me! : visites cumulées depuis la création",
    "src": "data/jours/2026-12-10.csv#L4"
   },
   "g.383310974.note": {
    "v": 0.8646,
    "d": "86,5 %",
-   "l": "[DAY 10 🎁] Adopt Me! : part de votes positifs",
+   "l": "[DAY 11 🎁] Adopt Me! : part de votes positifs",
    "src": "data/jours/2026-12-10.csv#L4"
   },
   "g.383310974.rang_veille": {
    "v": 6,
    "d": "6e",
-   "l": "[DAY 10 🎁] Adopt Me! : rang la veille",
+   "l": "[DAY 11 🎁] Adopt Me! : rang la veille",
    "src": "data/jours/2026-12-10.csv#L4"
   },
   "g.383310974.rang_moy": {
    "v": 3,
    "d": "3e",
-   "l": "[DAY 10 🎁] Adopt Me! : rang à la moyenne du jour",
+   "l": "[DAY 11 🎁] Adopt Me! : rang à la moyenne du jour",
    "src": "data/jours/2026-12-10.csv#L4"
   },
   "g.383310974.releves": {
    "v": 24,
    "d": "24",
-   "l": "[DAY 10 🎁] Adopt Me! : relevés où le jeu a été mesuré",
+   "l": "[DAY 11 🎁] Adopt Me! : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-10.csv#L4"
   },
   "g.383310974.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[DAY 10 🎁] Adopt Me! : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[DAY 11 🎁] Adopt Me! : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-10.csv#L4"
   },
   "g.1686885941.nom": {
@@ -7641,111 +7641,111 @@
    "src": "data/jours/2026-12-10.csv#L62"
   },
   "g.1202096104.nom": {
-   "v": "Driving Empire [🚨LAST DAY STAMP HUNT 🚨]",
-   "d": "Driving Empire [🚨LAST DAY STAMP HUNT 🚨]",
-   "l": "Driving Empire [🚨LAST DAY STAMP HUNT 🚨] : nom",
+   "v": "Driving Empire [✈️ SOON]",
+   "d": "Driving Empire [✈️ SOON]",
+   "l": "Driving Empire [✈️ SOON] : nom",
    "src": "data/jours/2026-12-10.csv#L63"
   },
   "g.1202096104.rang": {
    "v": 62,
    "d": "62e",
-   "l": "Driving Empire [🚨LAST DAY STAMP HUNT 🚨] : rang au pic du jour",
+   "l": "Driving Empire [✈️ SOON] : rang au pic du jour",
    "src": "data/jours/2026-12-10.csv#L63"
   },
   "g.1202096104.pic": {
    "v": 26720,
    "d": "26 720",
-   "l": "Driving Empire [🚨LAST DAY STAMP HUNT 🚨] : pic de joueurs simultanés relevé",
+   "l": "Driving Empire [✈️ SOON] : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-10.csv#L63"
   },
   "g.1202096104.heure_pic": {
    "v": "18:10",
    "d": "18 h 10",
-   "l": "Driving Empire [🚨LAST DAY STAMP HUNT 🚨] : heure (Paris) du pic relevé",
+   "l": "Driving Empire [✈️ SOON] : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-10.csv#L63"
   },
   "g.1202096104.moy": {
    "v": 22493,
    "d": "22 493",
-   "l": "Driving Empire [🚨LAST DAY STAMP HUNT 🚨] : moyenne des joueurs simultanés sur la journée",
+   "l": "Driving Empire [✈️ SOON] : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-10.csv#L63"
   },
   "g.1202096104.createur": {
    "v": "Driving Empire by Voldex",
    "d": "Driving Empire by Voldex",
-   "l": "Driving Empire [🚨LAST DAY STAMP HUNT 🚨] : créateur",
+   "l": "Driving Empire [✈️ SOON] : créateur",
    "src": "data/jours/2026-12-10.csv#L63"
   },
   "g.1202096104.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "Driving Empire [🚨LAST DAY STAMP HUNT 🚨] : genre",
+   "l": "Driving Empire [✈️ SOON] : genre",
    "src": "data/jours/2026-12-10.csv#L63"
   },
   "g.1202096104.var_veille": {
    "v": 0.0303,
    "d": "+3,0 %",
-   "l": "Driving Empire [🚨LAST DAY STAMP HUNT 🚨] : variation de la moyenne par rapport à la veille",
+   "l": "Driving Empire [✈️ SOON] : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-10.csv#L63"
   },
   "g.1202096104.moy_veille": {
    "v": 21831,
    "d": "21 831",
-   "l": "Driving Empire [🚨LAST DAY STAMP HUNT 🚨] : moyenne de la veille",
+   "l": "Driving Empire [✈️ SOON] : moyenne de la veille",
    "src": "data/jours/2026-12-10.csv#L63"
   },
   "g.1202096104.var_7j": {
    "v": -0.1346,
    "d": "−13,5 %",
-   "l": "Driving Empire [🚨LAST DAY STAMP HUNT 🚨] : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "Driving Empire [✈️ SOON] : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-10.csv#L63"
   },
   "g.1202096104.moy_7j": {
    "v": 25992,
    "d": "25 992",
-   "l": "Driving Empire [🚨LAST DAY STAMP HUNT 🚨] : moyenne des 7 jours précédents",
+   "l": "Driving Empire [✈️ SOON] : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-10.csv#L63"
   },
   "g.1202096104.visites_24h": {
    "v": 2357352,
    "d": "2,36 millions",
-   "l": "Driving Empire [🚨LAST DAY STAMP HUNT 🚨] : visites gagnées en 24 h",
+   "l": "Driving Empire [✈️ SOON] : visites gagnées en 24 h",
    "src": "data/jours/2026-12-10.csv#L63"
   },
   "g.1202096104.visites_total": {
    "v": 3512386649,
    "d": "3,51 milliards",
-   "l": "Driving Empire [🚨LAST DAY STAMP HUNT 🚨] : visites cumulées depuis la création",
+   "l": "Driving Empire [✈️ SOON] : visites cumulées depuis la création",
    "src": "data/jours/2026-12-10.csv#L63"
   },
   "g.1202096104.note": {
    "v": 0.9295,
    "d": "93,0 %",
-   "l": "Driving Empire [🚨LAST DAY STAMP HUNT 🚨] : part de votes positifs",
+   "l": "Driving Empire [✈️ SOON] : part de votes positifs",
    "src": "data/jours/2026-12-10.csv#L63"
   },
   "g.1202096104.rang_veille": {
    "v": 59,
    "d": "59e",
-   "l": "Driving Empire [🚨LAST DAY STAMP HUNT 🚨] : rang la veille",
+   "l": "Driving Empire [✈️ SOON] : rang la veille",
    "src": "data/jours/2026-12-10.csv#L63"
   },
   "g.1202096104.rang_moy": {
    "v": 52,
    "d": "52e",
-   "l": "Driving Empire [🚨LAST DAY STAMP HUNT 🚨] : rang à la moyenne du jour",
+   "l": "Driving Empire [✈️ SOON] : rang à la moyenne du jour",
    "src": "data/jours/2026-12-10.csv#L63"
   },
   "g.1202096104.releves": {
    "v": 24,
    "d": "24",
-   "l": "Driving Empire [🚨LAST DAY STAMP HUNT 🚨] : relevés où le jeu a été mesuré",
+   "l": "Driving Empire [✈️ SOON] : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-10.csv#L63"
   },
   "g.1202096104.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "Driving Empire [🚨LAST DAY STAMP HUNT 🚨] : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "Driving Empire [✈️ SOON] : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-10.csv#L63"
   },
   "g.10773416193.nom": {
@@ -12425,7 +12425,7 @@
      "valeur": 799423
     },
     {
-     "nom": "[DAY 10 🎁] Adopt Me!",
+     "nom": "[DAY 11 🎁] Adopt Me!",
      "valeur": 478397
     },
     {
