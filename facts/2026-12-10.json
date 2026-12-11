@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-10",
- "genere": "2026-12-11T17:13:30Z",
+ "genere": "2026-12-11T18:13:46Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -6897,111 +6897,111 @@
    "src": "data/jours/2026-12-10.csv#L55"
   },
   "g.6504986360.nom": {
-   "v": "[🎄UPD] Bubble Gum Simulator INFINITY",
-   "d": "[🎄UPD] Bubble Gum Simulator INFINITY",
-   "l": "[🎄UPD] Bubble Gum Simulator INFINITY : nom",
+   "v": "[SOON] Bubble Gum Simulator INFINITY",
+   "d": "[SOON] Bubble Gum Simulator INFINITY",
+   "l": "[SOON] Bubble Gum Simulator INFINITY : nom",
    "src": "data/jours/2026-12-10.csv#L56"
   },
   "g.6504986360.rang": {
    "v": 55,
    "d": "55e",
-   "l": "[🎄UPD] Bubble Gum Simulator INFINITY : rang au pic du jour",
+   "l": "[SOON] Bubble Gum Simulator INFINITY : rang au pic du jour",
    "src": "data/jours/2026-12-10.csv#L56"
   },
   "g.6504986360.pic": {
    "v": 28017,
    "d": "28 017",
-   "l": "[🎄UPD] Bubble Gum Simulator INFINITY : pic de joueurs simultanés relevé",
+   "l": "[SOON] Bubble Gum Simulator INFINITY : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-10.csv#L56"
   },
   "g.6504986360.heure_pic": {
    "v": "15:10",
    "d": "15 h 10",
-   "l": "[🎄UPD] Bubble Gum Simulator INFINITY : heure (Paris) du pic relevé",
+   "l": "[SOON] Bubble Gum Simulator INFINITY : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-10.csv#L56"
   },
   "g.6504986360.moy": {
    "v": 14247,
    "d": "14 247",
-   "l": "[🎄UPD] Bubble Gum Simulator INFINITY : moyenne des joueurs simultanés sur la journée",
+   "l": "[SOON] Bubble Gum Simulator INFINITY : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-10.csv#L56"
   },
   "g.6504986360.createur": {
    "v": "Rumble Studios",
    "d": "Rumble Studios",
-   "l": "[🎄UPD] Bubble Gum Simulator INFINITY : créateur",
+   "l": "[SOON] Bubble Gum Simulator INFINITY : créateur",
    "src": "data/jours/2026-12-10.csv#L56"
   },
   "g.6504986360.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[🎄UPD] Bubble Gum Simulator INFINITY : genre",
+   "l": "[SOON] Bubble Gum Simulator INFINITY : genre",
    "src": "data/jours/2026-12-10.csv#L56"
   },
   "g.6504986360.var_veille": {
    "v": 0.3179,
    "d": "+31,8 %",
-   "l": "[🎄UPD] Bubble Gum Simulator INFINITY : variation de la moyenne par rapport à la veille",
+   "l": "[SOON] Bubble Gum Simulator INFINITY : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-10.csv#L56"
   },
   "g.6504986360.moy_veille": {
    "v": 10811,
    "d": "10 811",
-   "l": "[🎄UPD] Bubble Gum Simulator INFINITY : moyenne de la veille",
+   "l": "[SOON] Bubble Gum Simulator INFINITY : moyenne de la veille",
    "src": "data/jours/2026-12-10.csv#L56"
   },
   "g.6504986360.var_7j": {
    "v": 0.5357,
    "d": "+53,6 %",
-   "l": "[🎄UPD] Bubble Gum Simulator INFINITY : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[SOON] Bubble Gum Simulator INFINITY : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-10.csv#L56"
   },
   "g.6504986360.moy_7j": {
    "v": 9277,
    "d": "9 277",
-   "l": "[🎄UPD] Bubble Gum Simulator INFINITY : moyenne des 7 jours précédents",
+   "l": "[SOON] Bubble Gum Simulator INFINITY : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-10.csv#L56"
   },
   "g.6504986360.visites_24h": {
    "v": 401895,
    "d": "401 895",
-   "l": "[🎄UPD] Bubble Gum Simulator INFINITY : visites gagnées en 24 h",
+   "l": "[SOON] Bubble Gum Simulator INFINITY : visites gagnées en 24 h",
    "src": "data/jours/2026-12-10.csv#L56"
   },
   "g.6504986360.visites_total": {
    "v": 636517993,
    "d": "636,52 millions",
-   "l": "[🎄UPD] Bubble Gum Simulator INFINITY : visites cumulées depuis la création",
+   "l": "[SOON] Bubble Gum Simulator INFINITY : visites cumulées depuis la création",
    "src": "data/jours/2026-12-10.csv#L56"
   },
   "g.6504986360.note": {
    "v": 0.9677,
    "d": "96,8 %",
-   "l": "[🎄UPD] Bubble Gum Simulator INFINITY : part de votes positifs",
+   "l": "[SOON] Bubble Gum Simulator INFINITY : part de votes positifs",
    "src": "data/jours/2026-12-10.csv#L56"
   },
   "g.6504986360.rang_veille": {
    "v": 150,
    "d": "150e",
-   "l": "[🎄UPD] Bubble Gum Simulator INFINITY : rang la veille",
+   "l": "[SOON] Bubble Gum Simulator INFINITY : rang la veille",
    "src": "data/jours/2026-12-10.csv#L56"
   },
   "g.6504986360.rang_moy": {
    "v": 85,
    "d": "85e",
-   "l": "[🎄UPD] Bubble Gum Simulator INFINITY : rang à la moyenne du jour",
+   "l": "[SOON] Bubble Gum Simulator INFINITY : rang à la moyenne du jour",
    "src": "data/jours/2026-12-10.csv#L56"
   },
   "g.6504986360.releves": {
    "v": 24,
    "d": "24",
-   "l": "[🎄UPD] Bubble Gum Simulator INFINITY : relevés où le jeu a été mesuré",
+   "l": "[SOON] Bubble Gum Simulator INFINITY : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-10.csv#L56"
   },
   "g.6504986360.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[🎄UPD] Bubble Gum Simulator INFINITY : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[SOON] Bubble Gum Simulator INFINITY : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-10.csv#L56"
   },
   "g.1451439645.nom": {
@@ -11661,99 +11661,99 @@
    "src": "data/jours/2026-12-10.csv#L100"
   },
   "g.10774945867.nom": {
-   "v": "[🐶PETS] Flood a House",
-   "d": "[🐶PETS] Flood a House",
-   "l": "[🐶PETS] Flood a House : nom",
+   "v": "[💧] Flood a House",
+   "d": "[💧] Flood a House",
+   "l": "[💧] Flood a House : nom",
    "src": "data/jours/2026-12-10.csv#L101"
   },
   "g.10774945867.rang": {
    "v": 100,
    "d": "100e",
-   "l": "[🐶PETS] Flood a House : rang au pic du jour",
+   "l": "[💧] Flood a House : rang au pic du jour",
    "src": "data/jours/2026-12-10.csv#L101"
   },
   "g.10774945867.pic": {
    "v": 18166,
    "d": "18 166",
-   "l": "[🐶PETS] Flood a House : pic de joueurs simultanés relevé",
+   "l": "[💧] Flood a House : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-10.csv#L101"
   },
   "g.10774945867.heure_pic": {
    "v": "19:10",
    "d": "19 h 10",
-   "l": "[🐶PETS] Flood a House : heure (Paris) du pic relevé",
+   "l": "[💧] Flood a House : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-10.csv#L101"
   },
   "g.10774945867.moy": {
    "v": 13909,
    "d": "13 909",
-   "l": "[🐶PETS] Flood a House : moyenne des joueurs simultanés sur la journée",
+   "l": "[💧] Flood a House : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-10.csv#L101"
   },
   "g.10774945867.createur": {
    "v": "Broken Wand Studios",
    "d": "Broken Wand Studios",
-   "l": "[🐶PETS] Flood a House : créateur",
+   "l": "[💧] Flood a House : créateur",
    "src": "data/jours/2026-12-10.csv#L101"
   },
   "g.10774945867.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[🐶PETS] Flood a House : genre",
+   "l": "[💧] Flood a House : genre",
    "src": "data/jours/2026-12-10.csv#L101"
   },
   "g.10774945867.var_veille": {
    "v": 0.0804,
    "d": "+8,0 %",
-   "l": "[🐶PETS] Flood a House : variation de la moyenne par rapport à la veille",
+   "l": "[💧] Flood a House : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-10.csv#L101"
   },
   "g.10774945867.moy_veille": {
    "v": 12874,
    "d": "12 874",
-   "l": "[🐶PETS] Flood a House : moyenne de la veille",
+   "l": "[💧] Flood a House : moyenne de la veille",
    "src": "data/jours/2026-12-10.csv#L101"
   },
   "g.10774945867.visites_24h": {
    "v": 1896697,
    "d": "1,9 million",
-   "l": "[🐶PETS] Flood a House : visites gagnées en 24 h",
+   "l": "[💧] Flood a House : visites gagnées en 24 h",
    "src": "data/jours/2026-12-10.csv#L101"
   },
   "g.10774945867.visites_total": {
    "v": 11586935,
    "d": "11,59 millions",
-   "l": "[🐶PETS] Flood a House : visites cumulées depuis la création",
+   "l": "[💧] Flood a House : visites cumulées depuis la création",
    "src": "data/jours/2026-12-10.csv#L101"
   },
   "g.10774945867.note": {
    "v": 0.9605,
    "d": "96,0 %",
-   "l": "[🐶PETS] Flood a House : part de votes positifs",
+   "l": "[💧] Flood a House : part de votes positifs",
    "src": "data/jours/2026-12-10.csv#L101"
   },
   "g.10774945867.rang_veille": {
    "v": 100,
    "d": "100e",
-   "l": "[🐶PETS] Flood a House : rang la veille",
+   "l": "[💧] Flood a House : rang la veille",
    "src": "data/jours/2026-12-10.csv#L101"
   },
   "g.10774945867.rang_moy": {
    "v": 88,
    "d": "88e",
-   "l": "[🐶PETS] Flood a House : rang à la moyenne du jour",
+   "l": "[💧] Flood a House : rang à la moyenne du jour",
    "src": "data/jours/2026-12-10.csv#L101"
   },
   "g.10774945867.releves": {
    "v": 24,
    "d": "24",
-   "l": "[🐶PETS] Flood a House : relevés où le jeu a été mesuré",
+   "l": "[💧] Flood a House : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-10.csv#L101"
   },
   "g.10774945867.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[🐶PETS] Flood a House : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[💧] Flood a House : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-10.csv#L101"
   },
   "mouv.reference": {
