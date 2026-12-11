@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-10",
- "genere": "2026-12-10T23:11:56Z",
+ "genere": "2026-12-11T00:14:25Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -75,8 +75,8 @@
    "src": "data/snapshots/2026/12"
   },
   "top.1.nom": {
-   "v": "[UPD3] Anime Pixel Legends",
-   "d": "[UPD3] Anime Pixel Legends",
+   "v": "Anime Pixel Legends",
+   "d": "Anime Pixel Legends",
    "l": "N° 1 du jour : nom",
    "src": "data/jours/2026-12-10.csv#L2"
   },
@@ -1131,111 +1131,111 @@
    "src": "data/jours/2026-12-10.csv#L11"
   },
   "g.10774764208.nom": {
-   "v": "[UPD3] Anime Pixel Legends",
-   "d": "[UPD3] Anime Pixel Legends",
-   "l": "[UPD3] Anime Pixel Legends : nom",
+   "v": "Anime Pixel Legends",
+   "d": "Anime Pixel Legends",
+   "l": "Anime Pixel Legends : nom",
    "src": "data/jours/2026-12-10.csv#L2"
   },
   "g.10774764208.rang": {
    "v": 1,
    "d": "1er",
-   "l": "[UPD3] Anime Pixel Legends : rang au pic du jour",
+   "l": "Anime Pixel Legends : rang au pic du jour",
    "src": "data/jours/2026-12-10.csv#L2"
   },
   "g.10774764208.pic": {
    "v": 1098087,
    "d": "1 098 087",
-   "l": "[UPD3] Anime Pixel Legends : pic de joueurs simultanés relevé",
+   "l": "Anime Pixel Legends : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-10.csv#L2"
   },
   "g.10774764208.heure_pic": {
    "v": "23:10",
    "d": "23 h 10",
-   "l": "[UPD3] Anime Pixel Legends : heure (Paris) du pic relevé",
+   "l": "Anime Pixel Legends : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-10.csv#L2"
   },
   "g.10774764208.moy": {
    "v": 784922,
    "d": "784 922",
-   "l": "[UPD3] Anime Pixel Legends : moyenne des joueurs simultanés sur la journée",
+   "l": "Anime Pixel Legends : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-10.csv#L2"
   },
   "g.10774764208.createur": {
    "v": "FairsGames",
    "d": "FairsGames",
-   "l": "[UPD3] Anime Pixel Legends : créateur",
+   "l": "Anime Pixel Legends : créateur",
    "src": "data/jours/2026-12-10.csv#L2"
   },
   "g.10774764208.genre": {
    "v": "RPG",
    "d": "RPG",
-   "l": "[UPD3] Anime Pixel Legends : genre",
+   "l": "Anime Pixel Legends : genre",
    "src": "data/jours/2026-12-10.csv#L2"
   },
   "g.10774764208.var_veille": {
    "v": 0.1736,
    "d": "+17,4 %",
-   "l": "[UPD3] Anime Pixel Legends : variation de la moyenne par rapport à la veille",
+   "l": "Anime Pixel Legends : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-10.csv#L2"
   },
   "g.10774764208.moy_veille": {
    "v": 668798,
    "d": "668 798",
-   "l": "[UPD3] Anime Pixel Legends : moyenne de la veille",
+   "l": "Anime Pixel Legends : moyenne de la veille",
    "src": "data/jours/2026-12-10.csv#L2"
   },
   "g.10774764208.var_7j": {
    "v": 3.3461,
    "d": "+334,6 %",
-   "l": "[UPD3] Anime Pixel Legends : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "Anime Pixel Legends : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-10.csv#L2"
   },
   "g.10774764208.moy_7j": {
    "v": 180603,
    "d": "180 603",
-   "l": "[UPD3] Anime Pixel Legends : moyenne des 7 jours précédents",
+   "l": "Anime Pixel Legends : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-10.csv#L2"
   },
   "g.10774764208.visites_24h": {
    "v": 17933757,
    "d": "17,93 millions",
-   "l": "[UPD3] Anime Pixel Legends : visites gagnées en 24 h",
+   "l": "Anime Pixel Legends : visites gagnées en 24 h",
    "src": "data/jours/2026-12-10.csv#L2"
   },
   "g.10774764208.visites_total": {
    "v": 56176217,
    "d": "56,18 millions",
-   "l": "[UPD3] Anime Pixel Legends : visites cumulées depuis la création",
+   "l": "Anime Pixel Legends : visites cumulées depuis la création",
    "src": "data/jours/2026-12-10.csv#L2"
   },
   "g.10774764208.note": {
    "v": 0.9435,
    "d": "94,3 %",
-   "l": "[UPD3] Anime Pixel Legends : part de votes positifs",
+   "l": "Anime Pixel Legends : part de votes positifs",
    "src": "data/jours/2026-12-10.csv#L2"
   },
   "g.10774764208.rang_veille": {
    "v": 2,
    "d": "2e",
-   "l": "[UPD3] Anime Pixel Legends : rang la veille",
+   "l": "Anime Pixel Legends : rang la veille",
    "src": "data/jours/2026-12-10.csv#L2"
   },
   "g.10774764208.rang_moy": {
    "v": 1,
    "d": "1er",
-   "l": "[UPD3] Anime Pixel Legends : rang à la moyenne du jour",
+   "l": "Anime Pixel Legends : rang à la moyenne du jour",
    "src": "data/jours/2026-12-10.csv#L2"
   },
   "g.10774764208.releves": {
    "v": 24,
    "d": "24",
-   "l": "[UPD3] Anime Pixel Legends : relevés où le jeu a été mesuré",
+   "l": "Anime Pixel Legends : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-10.csv#L2"
   },
   "g.10774764208.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[UPD3] Anime Pixel Legends : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "Anime Pixel Legends : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-10.csv#L2"
   },
   "g.10563114921.nom": {
@@ -11769,8 +11769,8 @@
    "src": "data/jours/2026-12-10.csv"
   },
   "hausse.1.nom": {
-   "v": "[UPD3] Anime Pixel Legends",
-   "d": "[UPD3] Anime Pixel Legends",
+   "v": "Anime Pixel Legends",
+   "d": "Anime Pixel Legends",
    "l": "Hausse n° 1 : nom",
    "src": "data/jours/2026-12-10.csv#L2"
   },
@@ -12339,8 +12339,8 @@
    "src": "data/jours/2026-12-10.csv"
   },
   "recent.1.nom": {
-   "v": "[UPD3] Anime Pixel Legends",
-   "d": "[UPD3] Anime Pixel Legends",
+   "v": "Anime Pixel Legends",
+   "d": "Anime Pixel Legends",
    "l": "Jeu récent le mieux classé : nom",
    "src": "data/jours/2026-12-10.csv#L2"
   },
@@ -12417,7 +12417,7 @@
    "unite": "joueurs",
    "rows": [
     {
-     "nom": "[UPD3] Anime Pixel Legends",
+     "nom": "Anime Pixel Legends",
      "valeur": 1098087
     },
     {
@@ -12465,7 +12465,7 @@
    "reference": "les 7 jours précédents",
    "rows": [
     {
-     "nom": "[UPD3] Anime Pixel Legends",
+     "nom": "Anime Pixel Legends",
      "valeur": 3.3461
     },
     {
@@ -13188,7 +13188,7 @@
    "csv": "facts/graphiques/2026-12-10/cumul.csv"
   },
   "courbe-top1": {
-   "titre": "[UPD3] Anime Pixel Legends : joueurs en ligne, relevés horaires",
+   "titre": "Anime Pixel Legends : joueurs en ligne, relevés horaires",
    "unite": "joueurs",
    "points": [
     [
