@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-10",
- "genere": "2026-12-11T21:32:27Z",
+ "genere": "2026-12-11T22:14:00Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -10593,111 +10593,111 @@
    "src": "data/jours/2026-12-10.csv#L90"
   },
   "g.2619619496.nom": {
-   "v": "[❄️ ADVENT] BedWars",
-   "d": "[❄️ ADVENT] BedWars",
-   "l": "[❄️ ADVENT] BedWars : nom",
+   "v": "[🚨SOON] BedWars",
+   "d": "[🚨SOON] BedWars",
+   "l": "[🚨SOON] BedWars : nom",
    "src": "data/jours/2026-12-10.csv#L91"
   },
   "g.2619619496.rang": {
    "v": 90,
    "d": "90e",
-   "l": "[❄️ ADVENT] BedWars : rang au pic du jour",
+   "l": "[🚨SOON] BedWars : rang au pic du jour",
    "src": "data/jours/2026-12-10.csv#L91"
   },
   "g.2619619496.pic": {
    "v": 19488,
    "d": "19 488",
-   "l": "[❄️ ADVENT] BedWars : pic de joueurs simultanés relevé",
+   "l": "[🚨SOON] BedWars : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-10.csv#L91"
   },
   "g.2619619496.heure_pic": {
    "v": "02:08",
    "d": "2 h 08",
-   "l": "[❄️ ADVENT] BedWars : heure (Paris) du pic relevé",
+   "l": "[🚨SOON] BedWars : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-10.csv#L91"
   },
   "g.2619619496.moy": {
    "v": 14252,
    "d": "14 252",
-   "l": "[❄️ ADVENT] BedWars : moyenne des joueurs simultanés sur la journée",
+   "l": "[🚨SOON] BedWars : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-10.csv#L91"
   },
   "g.2619619496.createur": {
    "v": "[ Content Deleted 5774246 ]",
    "d": "[ Content Deleted 5774246 ]",
-   "l": "[❄️ ADVENT] BedWars : créateur",
+   "l": "[🚨SOON] BedWars : créateur",
    "src": "data/jours/2026-12-10.csv#L91"
   },
   "g.2619619496.genre": {
    "v": "Action",
    "d": "Action",
-   "l": "[❄️ ADVENT] BedWars : genre",
+   "l": "[🚨SOON] BedWars : genre",
    "src": "data/jours/2026-12-10.csv#L91"
   },
   "g.2619619496.var_veille": {
    "v": 0.0047,
    "d": "+0,5 %",
-   "l": "[❄️ ADVENT] BedWars : variation de la moyenne par rapport à la veille",
+   "l": "[🚨SOON] BedWars : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-10.csv#L91"
   },
   "g.2619619496.moy_veille": {
    "v": 14185,
    "d": "14 185",
-   "l": "[❄️ ADVENT] BedWars : moyenne de la veille",
+   "l": "[🚨SOON] BedWars : moyenne de la veille",
    "src": "data/jours/2026-12-10.csv#L91"
   },
   "g.2619619496.var_7j": {
    "v": -0.223,
    "d": "−22,3 %",
-   "l": "[❄️ ADVENT] BedWars : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[🚨SOON] BedWars : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-10.csv#L91"
   },
   "g.2619619496.moy_7j": {
    "v": 18343,
    "d": "18 343",
-   "l": "[❄️ ADVENT] BedWars : moyenne des 7 jours précédents",
+   "l": "[🚨SOON] BedWars : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-10.csv#L91"
   },
   "g.2619619496.visites_24h": {
    "v": 1580417,
    "d": "1,58 million",
-   "l": "[❄️ ADVENT] BedWars : visites gagnées en 24 h",
+   "l": "[🚨SOON] BedWars : visites gagnées en 24 h",
    "src": "data/jours/2026-12-10.csv#L91"
   },
   "g.2619619496.visites_total": {
    "v": 11896994015,
    "d": "11,9 milliards",
-   "l": "[❄️ ADVENT] BedWars : visites cumulées depuis la création",
+   "l": "[🚨SOON] BedWars : visites cumulées depuis la création",
    "src": "data/jours/2026-12-10.csv#L91"
   },
   "g.2619619496.note": {
    "v": 0.8232,
    "d": "82,3 %",
-   "l": "[❄️ ADVENT] BedWars : part de votes positifs",
+   "l": "[🚨SOON] BedWars : part de votes positifs",
    "src": "data/jours/2026-12-10.csv#L91"
   },
   "g.2619619496.rang_veille": {
    "v": 87,
    "d": "87e",
-   "l": "[❄️ ADVENT] BedWars : rang la veille",
+   "l": "[🚨SOON] BedWars : rang la veille",
    "src": "data/jours/2026-12-10.csv#L91"
   },
   "g.2619619496.rang_moy": {
    "v": 84,
    "d": "84e",
-   "l": "[❄️ ADVENT] BedWars : rang à la moyenne du jour",
+   "l": "[🚨SOON] BedWars : rang à la moyenne du jour",
    "src": "data/jours/2026-12-10.csv#L91"
   },
   "g.2619619496.releves": {
    "v": 24,
    "d": "24",
-   "l": "[❄️ ADVENT] BedWars : relevés où le jeu a été mesuré",
+   "l": "[🚨SOON] BedWars : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-10.csv#L91"
   },
   "g.2619619496.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[❄️ ADVENT] BedWars : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[🚨SOON] BedWars : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-10.csv#L91"
   },
   "g.6325068386.nom": {
