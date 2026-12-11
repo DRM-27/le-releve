@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-10",
- "genere": "2026-12-11T18:13:46Z",
+ "genere": "2026-12-11T19:13:52Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -6465,111 +6465,111 @@
    "src": "data/jours/2026-12-10.csv#L51"
   },
   "g.10638886777.nom": {
-   "v": "[🎄] 🧈 Stack A Butter Squishy [ASMR]",
-   "d": "[🎄] 🧈 Stack A Butter Squishy [ASMR]",
-   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : nom",
+   "v": "[⏳ 24H] 🧈 Stack A Butter Squishy [ASMR]",
+   "d": "[⏳ 24H] 🧈 Stack A Butter Squishy [ASMR]",
+   "l": "[⏳ 24H] 🧈 Stack A Butter Squishy [ASMR] : nom",
    "src": "data/jours/2026-12-10.csv#L52"
   },
   "g.10638886777.rang": {
    "v": 51,
    "d": "51e",
-   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : rang au pic du jour",
+   "l": "[⏳ 24H] 🧈 Stack A Butter Squishy [ASMR] : rang au pic du jour",
    "src": "data/jours/2026-12-10.csv#L52"
   },
   "g.10638886777.pic": {
    "v": 29870,
    "d": "29 870",
-   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : pic de joueurs simultanés relevé",
+   "l": "[⏳ 24H] 🧈 Stack A Butter Squishy [ASMR] : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-10.csv#L52"
   },
   "g.10638886777.heure_pic": {
    "v": "02:08",
    "d": "2 h 08",
-   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : heure (Paris) du pic relevé",
+   "l": "[⏳ 24H] 🧈 Stack A Butter Squishy [ASMR] : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-10.csv#L52"
   },
   "g.10638886777.moy": {
    "v": 12303,
    "d": "12 303",
-   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : moyenne des joueurs simultanés sur la journée",
+   "l": "[⏳ 24H] 🧈 Stack A Butter Squishy [ASMR] : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-10.csv#L52"
   },
   "g.10638886777.createur": {
    "v": "Team Lychee!",
    "d": "Team Lychee!",
-   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : créateur",
+   "l": "[⏳ 24H] 🧈 Stack A Butter Squishy [ASMR] : créateur",
    "src": "data/jours/2026-12-10.csv#L52"
   },
   "g.10638886777.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : genre",
+   "l": "[⏳ 24H] 🧈 Stack A Butter Squishy [ASMR] : genre",
    "src": "data/jours/2026-12-10.csv#L52"
   },
   "g.10638886777.var_veille": {
    "v": 0.0972,
    "d": "+9,7 %",
-   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : variation de la moyenne par rapport à la veille",
+   "l": "[⏳ 24H] 🧈 Stack A Butter Squishy [ASMR] : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-10.csv#L52"
   },
   "g.10638886777.moy_veille": {
    "v": 11213,
    "d": "11 213",
-   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : moyenne de la veille",
+   "l": "[⏳ 24H] 🧈 Stack A Butter Squishy [ASMR] : moyenne de la veille",
    "src": "data/jours/2026-12-10.csv#L52"
   },
   "g.10638886777.var_7j": {
    "v": -0.0758,
    "d": "−7,6 %",
-   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[⏳ 24H] 🧈 Stack A Butter Squishy [ASMR] : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-10.csv#L52"
   },
   "g.10638886777.moy_7j": {
    "v": 13312,
    "d": "13 312",
-   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : moyenne des 7 jours précédents",
+   "l": "[⏳ 24H] 🧈 Stack A Butter Squishy [ASMR] : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-10.csv#L52"
   },
   "g.10638886777.visites_24h": {
    "v": 1347251,
    "d": "1,35 million",
-   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : visites gagnées en 24 h",
+   "l": "[⏳ 24H] 🧈 Stack A Butter Squishy [ASMR] : visites gagnées en 24 h",
    "src": "data/jours/2026-12-10.csv#L52"
   },
   "g.10638886777.visites_total": {
    "v": 83690573,
    "d": "83,69 millions",
-   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : visites cumulées depuis la création",
+   "l": "[⏳ 24H] 🧈 Stack A Butter Squishy [ASMR] : visites cumulées depuis la création",
    "src": "data/jours/2026-12-10.csv#L52"
   },
   "g.10638886777.note": {
    "v": 0.8988,
    "d": "89,9 %",
-   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : part de votes positifs",
+   "l": "[⏳ 24H] 🧈 Stack A Butter Squishy [ASMR] : part de votes positifs",
    "src": "data/jours/2026-12-10.csv#L52"
   },
   "g.10638886777.rang_veille": {
    "v": 137,
    "d": "137e",
-   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : rang la veille",
+   "l": "[⏳ 24H] 🧈 Stack A Butter Squishy [ASMR] : rang la veille",
    "src": "data/jours/2026-12-10.csv#L52"
   },
   "g.10638886777.rang_moy": {
    "v": 109,
    "d": "109e",
-   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : rang à la moyenne du jour",
+   "l": "[⏳ 24H] 🧈 Stack A Butter Squishy [ASMR] : rang à la moyenne du jour",
    "src": "data/jours/2026-12-10.csv#L52"
   },
   "g.10638886777.releves": {
    "v": 24,
    "d": "24",
-   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : relevés où le jeu a été mesuré",
+   "l": "[⏳ 24H] 🧈 Stack A Butter Squishy [ASMR] : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-10.csv#L52"
   },
   "g.10638886777.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[⏳ 24H] 🧈 Stack A Butter Squishy [ASMR] : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-10.csv#L52"
   },
   "g.10769851460.nom": {
@@ -6897,111 +6897,111 @@
    "src": "data/jours/2026-12-10.csv#L55"
   },
   "g.6504986360.nom": {
-   "v": "[SOON] Bubble Gum Simulator INFINITY",
-   "d": "[SOON] Bubble Gum Simulator INFINITY",
-   "l": "[SOON] Bubble Gum Simulator INFINITY : nom",
+   "v": "[🌌PT2] Bubble Gum Simulator INFINITY",
+   "d": "[🌌PT2] Bubble Gum Simulator INFINITY",
+   "l": "[🌌PT2] Bubble Gum Simulator INFINITY : nom",
    "src": "data/jours/2026-12-10.csv#L56"
   },
   "g.6504986360.rang": {
    "v": 55,
    "d": "55e",
-   "l": "[SOON] Bubble Gum Simulator INFINITY : rang au pic du jour",
+   "l": "[🌌PT2] Bubble Gum Simulator INFINITY : rang au pic du jour",
    "src": "data/jours/2026-12-10.csv#L56"
   },
   "g.6504986360.pic": {
    "v": 28017,
    "d": "28 017",
-   "l": "[SOON] Bubble Gum Simulator INFINITY : pic de joueurs simultanés relevé",
+   "l": "[🌌PT2] Bubble Gum Simulator INFINITY : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-10.csv#L56"
   },
   "g.6504986360.heure_pic": {
    "v": "15:10",
    "d": "15 h 10",
-   "l": "[SOON] Bubble Gum Simulator INFINITY : heure (Paris) du pic relevé",
+   "l": "[🌌PT2] Bubble Gum Simulator INFINITY : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-10.csv#L56"
   },
   "g.6504986360.moy": {
    "v": 14247,
    "d": "14 247",
-   "l": "[SOON] Bubble Gum Simulator INFINITY : moyenne des joueurs simultanés sur la journée",
+   "l": "[🌌PT2] Bubble Gum Simulator INFINITY : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-10.csv#L56"
   },
   "g.6504986360.createur": {
    "v": "Rumble Studios",
    "d": "Rumble Studios",
-   "l": "[SOON] Bubble Gum Simulator INFINITY : créateur",
+   "l": "[🌌PT2] Bubble Gum Simulator INFINITY : créateur",
    "src": "data/jours/2026-12-10.csv#L56"
   },
   "g.6504986360.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[SOON] Bubble Gum Simulator INFINITY : genre",
+   "l": "[🌌PT2] Bubble Gum Simulator INFINITY : genre",
    "src": "data/jours/2026-12-10.csv#L56"
   },
   "g.6504986360.var_veille": {
    "v": 0.3179,
    "d": "+31,8 %",
-   "l": "[SOON] Bubble Gum Simulator INFINITY : variation de la moyenne par rapport à la veille",
+   "l": "[🌌PT2] Bubble Gum Simulator INFINITY : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-10.csv#L56"
   },
   "g.6504986360.moy_veille": {
    "v": 10811,
    "d": "10 811",
-   "l": "[SOON] Bubble Gum Simulator INFINITY : moyenne de la veille",
+   "l": "[🌌PT2] Bubble Gum Simulator INFINITY : moyenne de la veille",
    "src": "data/jours/2026-12-10.csv#L56"
   },
   "g.6504986360.var_7j": {
    "v": 0.5357,
    "d": "+53,6 %",
-   "l": "[SOON] Bubble Gum Simulator INFINITY : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[🌌PT2] Bubble Gum Simulator INFINITY : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-10.csv#L56"
   },
   "g.6504986360.moy_7j": {
    "v": 9277,
    "d": "9 277",
-   "l": "[SOON] Bubble Gum Simulator INFINITY : moyenne des 7 jours précédents",
+   "l": "[🌌PT2] Bubble Gum Simulator INFINITY : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-10.csv#L56"
   },
   "g.6504986360.visites_24h": {
    "v": 401895,
    "d": "401 895",
-   "l": "[SOON] Bubble Gum Simulator INFINITY : visites gagnées en 24 h",
+   "l": "[🌌PT2] Bubble Gum Simulator INFINITY : visites gagnées en 24 h",
    "src": "data/jours/2026-12-10.csv#L56"
   },
   "g.6504986360.visites_total": {
    "v": 636517993,
    "d": "636,52 millions",
-   "l": "[SOON] Bubble Gum Simulator INFINITY : visites cumulées depuis la création",
+   "l": "[🌌PT2] Bubble Gum Simulator INFINITY : visites cumulées depuis la création",
    "src": "data/jours/2026-12-10.csv#L56"
   },
   "g.6504986360.note": {
    "v": 0.9677,
    "d": "96,8 %",
-   "l": "[SOON] Bubble Gum Simulator INFINITY : part de votes positifs",
+   "l": "[🌌PT2] Bubble Gum Simulator INFINITY : part de votes positifs",
    "src": "data/jours/2026-12-10.csv#L56"
   },
   "g.6504986360.rang_veille": {
    "v": 150,
    "d": "150e",
-   "l": "[SOON] Bubble Gum Simulator INFINITY : rang la veille",
+   "l": "[🌌PT2] Bubble Gum Simulator INFINITY : rang la veille",
    "src": "data/jours/2026-12-10.csv#L56"
   },
   "g.6504986360.rang_moy": {
    "v": 85,
    "d": "85e",
-   "l": "[SOON] Bubble Gum Simulator INFINITY : rang à la moyenne du jour",
+   "l": "[🌌PT2] Bubble Gum Simulator INFINITY : rang à la moyenne du jour",
    "src": "data/jours/2026-12-10.csv#L56"
   },
   "g.6504986360.releves": {
    "v": 24,
    "d": "24",
-   "l": "[SOON] Bubble Gum Simulator INFINITY : relevés où le jeu a été mesuré",
+   "l": "[🌌PT2] Bubble Gum Simulator INFINITY : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-10.csv#L56"
   },
   "g.6504986360.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[SOON] Bubble Gum Simulator INFINITY : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[🌌PT2] Bubble Gum Simulator INFINITY : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-10.csv#L56"
   },
   "g.1451439645.nom": {
@@ -7641,111 +7641,111 @@
    "src": "data/jours/2026-12-10.csv#L62"
   },
   "g.1202096104.nom": {
-   "v": "Driving Empire [✈️ SOON]",
-   "d": "Driving Empire [✈️ SOON]",
-   "l": "Driving Empire [✈️ SOON] : nom",
+   "v": "Driving Empire [AIR UPDATE ✈️🚁]",
+   "d": "Driving Empire [AIR UPDATE ✈️🚁]",
+   "l": "Driving Empire [AIR UPDATE ✈️🚁] : nom",
    "src": "data/jours/2026-12-10.csv#L63"
   },
   "g.1202096104.rang": {
    "v": 62,
    "d": "62e",
-   "l": "Driving Empire [✈️ SOON] : rang au pic du jour",
+   "l": "Driving Empire [AIR UPDATE ✈️🚁] : rang au pic du jour",
    "src": "data/jours/2026-12-10.csv#L63"
   },
   "g.1202096104.pic": {
    "v": 26720,
    "d": "26 720",
-   "l": "Driving Empire [✈️ SOON] : pic de joueurs simultanés relevé",
+   "l": "Driving Empire [AIR UPDATE ✈️🚁] : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-10.csv#L63"
   },
   "g.1202096104.heure_pic": {
    "v": "18:10",
    "d": "18 h 10",
-   "l": "Driving Empire [✈️ SOON] : heure (Paris) du pic relevé",
+   "l": "Driving Empire [AIR UPDATE ✈️🚁] : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-10.csv#L63"
   },
   "g.1202096104.moy": {
    "v": 22493,
    "d": "22 493",
-   "l": "Driving Empire [✈️ SOON] : moyenne des joueurs simultanés sur la journée",
+   "l": "Driving Empire [AIR UPDATE ✈️🚁] : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-10.csv#L63"
   },
   "g.1202096104.createur": {
    "v": "Driving Empire by Voldex",
    "d": "Driving Empire by Voldex",
-   "l": "Driving Empire [✈️ SOON] : créateur",
+   "l": "Driving Empire [AIR UPDATE ✈️🚁] : créateur",
    "src": "data/jours/2026-12-10.csv#L63"
   },
   "g.1202096104.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "Driving Empire [✈️ SOON] : genre",
+   "l": "Driving Empire [AIR UPDATE ✈️🚁] : genre",
    "src": "data/jours/2026-12-10.csv#L63"
   },
   "g.1202096104.var_veille": {
    "v": 0.0303,
    "d": "+3,0 %",
-   "l": "Driving Empire [✈️ SOON] : variation de la moyenne par rapport à la veille",
+   "l": "Driving Empire [AIR UPDATE ✈️🚁] : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-10.csv#L63"
   },
   "g.1202096104.moy_veille": {
    "v": 21831,
    "d": "21 831",
-   "l": "Driving Empire [✈️ SOON] : moyenne de la veille",
+   "l": "Driving Empire [AIR UPDATE ✈️🚁] : moyenne de la veille",
    "src": "data/jours/2026-12-10.csv#L63"
   },
   "g.1202096104.var_7j": {
    "v": -0.1346,
    "d": "−13,5 %",
-   "l": "Driving Empire [✈️ SOON] : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "Driving Empire [AIR UPDATE ✈️🚁] : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-10.csv#L63"
   },
   "g.1202096104.moy_7j": {
    "v": 25992,
    "d": "25 992",
-   "l": "Driving Empire [✈️ SOON] : moyenne des 7 jours précédents",
+   "l": "Driving Empire [AIR UPDATE ✈️🚁] : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-10.csv#L63"
   },
   "g.1202096104.visites_24h": {
    "v": 2357352,
    "d": "2,36 millions",
-   "l": "Driving Empire [✈️ SOON] : visites gagnées en 24 h",
+   "l": "Driving Empire [AIR UPDATE ✈️🚁] : visites gagnées en 24 h",
    "src": "data/jours/2026-12-10.csv#L63"
   },
   "g.1202096104.visites_total": {
    "v": 3512386649,
    "d": "3,51 milliards",
-   "l": "Driving Empire [✈️ SOON] : visites cumulées depuis la création",
+   "l": "Driving Empire [AIR UPDATE ✈️🚁] : visites cumulées depuis la création",
    "src": "data/jours/2026-12-10.csv#L63"
   },
   "g.1202096104.note": {
    "v": 0.9295,
    "d": "93,0 %",
-   "l": "Driving Empire [✈️ SOON] : part de votes positifs",
+   "l": "Driving Empire [AIR UPDATE ✈️🚁] : part de votes positifs",
    "src": "data/jours/2026-12-10.csv#L63"
   },
   "g.1202096104.rang_veille": {
    "v": 59,
    "d": "59e",
-   "l": "Driving Empire [✈️ SOON] : rang la veille",
+   "l": "Driving Empire [AIR UPDATE ✈️🚁] : rang la veille",
    "src": "data/jours/2026-12-10.csv#L63"
   },
   "g.1202096104.rang_moy": {
    "v": 52,
    "d": "52e",
-   "l": "Driving Empire [✈️ SOON] : rang à la moyenne du jour",
+   "l": "Driving Empire [AIR UPDATE ✈️🚁] : rang à la moyenne du jour",
    "src": "data/jours/2026-12-10.csv#L63"
   },
   "g.1202096104.releves": {
    "v": 24,
    "d": "24",
-   "l": "Driving Empire [✈️ SOON] : relevés où le jeu a été mesuré",
+   "l": "Driving Empire [AIR UPDATE ✈️🚁] : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-10.csv#L63"
   },
   "g.1202096104.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "Driving Empire [✈️ SOON] : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "Driving Empire [AIR UPDATE ✈️🚁] : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-10.csv#L63"
   },
   "g.10773416193.nom": {
