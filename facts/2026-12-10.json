@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-10",
- "genere": "2026-12-11T08:13:11Z",
+ "genere": "2026-12-11T09:12:55Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -5073,99 +5073,99 @@
    "src": "data/jours/2026-12-10.csv#L38"
   },
   "g.10776505075.nom": {
-   "v": "Build an AI",
-   "d": "Build an AI",
-   "l": "Build an AI : nom",
+   "v": "[UPD] Build an AI",
+   "d": "[UPD] Build an AI",
+   "l": "[UPD] Build an AI : nom",
    "src": "data/jours/2026-12-10.csv#L39"
   },
   "g.10776505075.rang": {
    "v": 38,
    "d": "38e",
-   "l": "Build an AI : rang au pic du jour",
+   "l": "[UPD] Build an AI : rang au pic du jour",
    "src": "data/jours/2026-12-10.csv#L39"
   },
   "g.10776505075.pic": {
    "v": 46315,
    "d": "46 315",
-   "l": "Build an AI : pic de joueurs simultanés relevé",
+   "l": "[UPD] Build an AI : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-10.csv#L39"
   },
   "g.10776505075.heure_pic": {
    "v": "18:10",
    "d": "18 h 10",
-   "l": "Build an AI : heure (Paris) du pic relevé",
+   "l": "[UPD] Build an AI : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-10.csv#L39"
   },
   "g.10776505075.moy": {
    "v": 32107,
    "d": "32 107",
-   "l": "Build an AI : moyenne des joueurs simultanés sur la journée",
+   "l": "[UPD] Build an AI : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-10.csv#L39"
   },
   "g.10776505075.createur": {
    "v": "dog go brrrrr",
    "d": "dog go brrrrr",
-   "l": "Build an AI : créateur",
+   "l": "[UPD] Build an AI : créateur",
    "src": "data/jours/2026-12-10.csv#L39"
   },
   "g.10776505075.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "Build an AI : genre",
+   "l": "[UPD] Build an AI : genre",
    "src": "data/jours/2026-12-10.csv#L39"
   },
   "g.10776505075.var_veille": {
    "v": 0.1638,
    "d": "+16,4 %",
-   "l": "Build an AI : variation de la moyenne par rapport à la veille",
+   "l": "[UPD] Build an AI : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-10.csv#L39"
   },
   "g.10776505075.moy_veille": {
    "v": 27588,
    "d": "27 588",
-   "l": "Build an AI : moyenne de la veille",
+   "l": "[UPD] Build an AI : moyenne de la veille",
    "src": "data/jours/2026-12-10.csv#L39"
   },
   "g.10776505075.visites_24h": {
    "v": 1640921,
    "d": "1,64 million",
-   "l": "Build an AI : visites gagnées en 24 h",
+   "l": "[UPD] Build an AI : visites gagnées en 24 h",
    "src": "data/jours/2026-12-10.csv#L39"
   },
   "g.10776505075.visites_total": {
    "v": 6155539,
    "d": "6,16 millions",
-   "l": "Build an AI : visites cumulées depuis la création",
+   "l": "[UPD] Build an AI : visites cumulées depuis la création",
    "src": "data/jours/2026-12-10.csv#L39"
   },
   "g.10776505075.note": {
    "v": 0.8764,
    "d": "87,6 %",
-   "l": "Build an AI : part de votes positifs",
+   "l": "[UPD] Build an AI : part de votes positifs",
    "src": "data/jours/2026-12-10.csv#L39"
   },
   "g.10776505075.rang_veille": {
    "v": 38,
    "d": "38e",
-   "l": "Build an AI : rang la veille",
+   "l": "[UPD] Build an AI : rang la veille",
    "src": "data/jours/2026-12-10.csv#L39"
   },
   "g.10776505075.rang_moy": {
    "v": 36,
    "d": "36e",
-   "l": "Build an AI : rang à la moyenne du jour",
+   "l": "[UPD] Build an AI : rang à la moyenne du jour",
    "src": "data/jours/2026-12-10.csv#L39"
   },
   "g.10776505075.releves": {
    "v": 24,
    "d": "24",
-   "l": "Build an AI : relevés où le jeu a été mesuré",
+   "l": "[UPD] Build an AI : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-10.csv#L39"
   },
   "g.10776505075.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "Build an AI : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[UPD] Build an AI : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-10.csv#L39"
   },
   "g.10775233577.nom": {
