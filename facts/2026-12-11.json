@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-11",
- "genere": "2026-12-12T19:05:32Z",
+ "genere": "2026-12-12T20:05:51Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -7875,111 +7875,111 @@
    "src": "data/jours/2026-12-11.csv#L64"
   },
   "g.10769419495.nom": {
-   "v": "[🔴 LIVE] Ability Craft",
-   "d": "[🔴 LIVE] Ability Craft",
-   "l": "[🔴 LIVE] Ability Craft : nom",
+   "v": "[🛡️CLANS] Ability Craft",
+   "d": "[🛡️CLANS] Ability Craft",
+   "l": "[🛡️CLANS] Ability Craft : nom",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.rang": {
    "v": 64,
    "d": "64e",
-   "l": "[🔴 LIVE] Ability Craft : rang au pic du jour",
+   "l": "[🛡️CLANS] Ability Craft : rang au pic du jour",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.pic": {
    "v": 27940,
    "d": "27 940",
-   "l": "[🔴 LIVE] Ability Craft : pic de joueurs simultanés relevé",
+   "l": "[🛡️CLANS] Ability Craft : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.heure_pic": {
    "v": "14:12",
    "d": "14 h 12",
-   "l": "[🔴 LIVE] Ability Craft : heure (Paris) du pic relevé",
+   "l": "[🛡️CLANS] Ability Craft : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.moy": {
    "v": 20852,
    "d": "20 852",
-   "l": "[🔴 LIVE] Ability Craft : moyenne des joueurs simultanés sur la journée",
+   "l": "[🛡️CLANS] Ability Craft : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.createur": {
    "v": "hella aura",
    "d": "hella aura",
-   "l": "[🔴 LIVE] Ability Craft : créateur",
+   "l": "[🛡️CLANS] Ability Craft : créateur",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.genre": {
    "v": "Action",
    "d": "Action",
-   "l": "[🔴 LIVE] Ability Craft : genre",
+   "l": "[🛡️CLANS] Ability Craft : genre",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.var_veille": {
    "v": 0.0569,
    "d": "+5,7 %",
-   "l": "[🔴 LIVE] Ability Craft : variation de la moyenne par rapport à la veille",
+   "l": "[🛡️CLANS] Ability Craft : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.moy_veille": {
    "v": 19729,
    "d": "19 729",
-   "l": "[🔴 LIVE] Ability Craft : moyenne de la veille",
+   "l": "[🛡️CLANS] Ability Craft : moyenne de la veille",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.var_7j": {
    "v": 0.1099,
    "d": "+11,0 %",
-   "l": "[🔴 LIVE] Ability Craft : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[🛡️CLANS] Ability Craft : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.moy_7j": {
    "v": 18787,
    "d": "18 787",
-   "l": "[🔴 LIVE] Ability Craft : moyenne des 7 jours précédents",
+   "l": "[🛡️CLANS] Ability Craft : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.visites_24h": {
    "v": 1887776,
    "d": "1,89 million",
-   "l": "[🔴 LIVE] Ability Craft : visites gagnées en 24 h",
+   "l": "[🛡️CLANS] Ability Craft : visites gagnées en 24 h",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.visites_total": {
    "v": 12697432,
    "d": "12,7 millions",
-   "l": "[🔴 LIVE] Ability Craft : visites cumulées depuis la création",
+   "l": "[🛡️CLANS] Ability Craft : visites cumulées depuis la création",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.note": {
    "v": 0.7267,
    "d": "72,7 %",
-   "l": "[🔴 LIVE] Ability Craft : part de votes positifs",
+   "l": "[🛡️CLANS] Ability Craft : part de votes positifs",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.rang_veille": {
    "v": 60,
    "d": "60e",
-   "l": "[🔴 LIVE] Ability Craft : rang la veille",
+   "l": "[🛡️CLANS] Ability Craft : rang la veille",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.rang_moy": {
    "v": 59,
    "d": "59e",
-   "l": "[🔴 LIVE] Ability Craft : rang à la moyenne du jour",
+   "l": "[🛡️CLANS] Ability Craft : rang à la moyenne du jour",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.releves": {
    "v": 24,
    "d": "24",
-   "l": "[🔴 LIVE] Ability Craft : relevés où le jeu a été mesuré",
+   "l": "[🛡️CLANS] Ability Craft : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[🔴 LIVE] Ability Craft : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[🛡️CLANS] Ability Craft : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10764627709.nom": {
@@ -10311,207 +10311,207 @@
    "src": "data/jours/2026-12-11.csv#L87"
   },
   "g.9584852943.nom": {
-   "v": "[X25] +1 Speed Keyboard Escape | Candy & Chocolate",
-   "d": "[X25] +1 Speed Keyboard Escape | Candy & Chocolate",
-   "l": "[X25] +1 Speed Keyboard Escape | Candy & Chocolate : nom",
+   "v": "[NOW] +1 Speed Keyboard Escape | Candy & Chocolate",
+   "d": "[NOW] +1 Speed Keyboard Escape | Candy & Chocolate",
+   "l": "[NOW] +1 Speed Keyboard Escape | Candy & Chocolate : nom",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.rang": {
    "v": 87,
    "d": "87e",
-   "l": "[X25] +1 Speed Keyboard Escape | Candy & Chocolate : rang au pic du jour",
+   "l": "[NOW] +1 Speed Keyboard Escape | Candy & Chocolate : rang au pic du jour",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.pic": {
    "v": 22155,
    "d": "22 155",
-   "l": "[X25] +1 Speed Keyboard Escape | Candy & Chocolate : pic de joueurs simultanés relevé",
+   "l": "[NOW] +1 Speed Keyboard Escape | Candy & Chocolate : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.heure_pic": {
    "v": "13:12",
    "d": "13 h 12",
-   "l": "[X25] +1 Speed Keyboard Escape | Candy & Chocolate : heure (Paris) du pic relevé",
+   "l": "[NOW] +1 Speed Keyboard Escape | Candy & Chocolate : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.moy": {
    "v": 14358,
    "d": "14 358",
-   "l": "[X25] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des joueurs simultanés sur la journée",
+   "l": "[NOW] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.createur": {
    "v": "SecretVerse Studio",
    "d": "SecretVerse Studio",
-   "l": "[X25] +1 Speed Keyboard Escape | Candy & Chocolate : créateur",
+   "l": "[NOW] +1 Speed Keyboard Escape | Candy & Chocolate : créateur",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[X25] +1 Speed Keyboard Escape | Candy & Chocolate : genre",
+   "l": "[NOW] +1 Speed Keyboard Escape | Candy & Chocolate : genre",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.var_veille": {
    "v": 0.0072,
    "d": "+0,7 %",
-   "l": "[X25] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport à la veille",
+   "l": "[NOW] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.moy_veille": {
    "v": 14256,
    "d": "14 256",
-   "l": "[X25] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne de la veille",
+   "l": "[NOW] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne de la veille",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.var_7j": {
    "v": -0.2496,
    "d": "−25,0 %",
-   "l": "[X25] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[NOW] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.moy_7j": {
    "v": 19134,
    "d": "19 134",
-   "l": "[X25] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des 7 jours précédents",
+   "l": "[NOW] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.visites_24h": {
    "v": 2570842,
    "d": "2,57 millions",
-   "l": "[X25] +1 Speed Keyboard Escape | Candy & Chocolate : visites gagnées en 24 h",
+   "l": "[NOW] +1 Speed Keyboard Escape | Candy & Chocolate : visites gagnées en 24 h",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.visites_total": {
    "v": 6791649188,
    "d": "6,79 milliards",
-   "l": "[X25] +1 Speed Keyboard Escape | Candy & Chocolate : visites cumulées depuis la création",
+   "l": "[NOW] +1 Speed Keyboard Escape | Candy & Chocolate : visites cumulées depuis la création",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.note": {
    "v": 0.9664,
    "d": "96,6 %",
-   "l": "[X25] +1 Speed Keyboard Escape | Candy & Chocolate : part de votes positifs",
+   "l": "[NOW] +1 Speed Keyboard Escape | Candy & Chocolate : part de votes positifs",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.rang_veille": {
    "v": 82,
    "d": "82e",
-   "l": "[X25] +1 Speed Keyboard Escape | Candy & Chocolate : rang la veille",
+   "l": "[NOW] +1 Speed Keyboard Escape | Candy & Chocolate : rang la veille",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.rang_moy": {
    "v": 97,
    "d": "97e",
-   "l": "[X25] +1 Speed Keyboard Escape | Candy & Chocolate : rang à la moyenne du jour",
+   "l": "[NOW] +1 Speed Keyboard Escape | Candy & Chocolate : rang à la moyenne du jour",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.releves": {
    "v": 24,
    "d": "24",
-   "l": "[X25] +1 Speed Keyboard Escape | Candy & Chocolate : relevés où le jeu a été mesuré",
+   "l": "[NOW] +1 Speed Keyboard Escape | Candy & Chocolate : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[X25] +1 Speed Keyboard Escape | Candy & Chocolate : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[NOW] +1 Speed Keyboard Escape | Candy & Chocolate : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.10767440283.nom": {
-   "v": "[2x WEEKEND] Farm Egg Evolution",
-   "d": "[2x WEEKEND] Farm Egg Evolution",
-   "l": "[2x WEEKEND] Farm Egg Evolution : nom",
+   "v": "Farm Egg Evolution",
+   "d": "Farm Egg Evolution",
+   "l": "Farm Egg Evolution : nom",
    "src": "data/jours/2026-12-11.csv#L89"
   },
   "g.10767440283.rang": {
    "v": 88,
    "d": "88e",
-   "l": "[2x WEEKEND] Farm Egg Evolution : rang au pic du jour",
+   "l": "Farm Egg Evolution : rang au pic du jour",
    "src": "data/jours/2026-12-11.csv#L89"
   },
   "g.10767440283.pic": {
    "v": 22043,
    "d": "22 043",
-   "l": "[2x WEEKEND] Farm Egg Evolution : pic de joueurs simultanés relevé",
+   "l": "Farm Egg Evolution : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-11.csv#L89"
   },
   "g.10767440283.heure_pic": {
    "v": "14:12",
    "d": "14 h 12",
-   "l": "[2x WEEKEND] Farm Egg Evolution : heure (Paris) du pic relevé",
+   "l": "Farm Egg Evolution : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-11.csv#L89"
   },
   "g.10767440283.moy": {
    "v": 15827,
    "d": "15 827",
-   "l": "[2x WEEKEND] Farm Egg Evolution : moyenne des joueurs simultanés sur la journée",
+   "l": "Farm Egg Evolution : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-11.csv#L89"
   },
   "g.10767440283.createur": {
    "v": "SRT Makes Games",
    "d": "SRT Makes Games",
-   "l": "[2x WEEKEND] Farm Egg Evolution : créateur",
+   "l": "Farm Egg Evolution : créateur",
    "src": "data/jours/2026-12-11.csv#L89"
   },
   "g.10767440283.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[2x WEEKEND] Farm Egg Evolution : genre",
+   "l": "Farm Egg Evolution : genre",
    "src": "data/jours/2026-12-11.csv#L89"
   },
   "g.10767440283.var_veille": {
    "v": 0.1901,
    "d": "+19,0 %",
-   "l": "[2x WEEKEND] Farm Egg Evolution : variation de la moyenne par rapport à la veille",
+   "l": "Farm Egg Evolution : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-11.csv#L89"
   },
   "g.10767440283.moy_veille": {
    "v": 13299,
    "d": "13 299",
-   "l": "[2x WEEKEND] Farm Egg Evolution : moyenne de la veille",
+   "l": "Farm Egg Evolution : moyenne de la veille",
    "src": "data/jours/2026-12-11.csv#L89"
   },
   "g.10767440283.visites_24h": {
    "v": 2219418,
    "d": "2,22 millions",
-   "l": "[2x WEEKEND] Farm Egg Evolution : visites gagnées en 24 h",
+   "l": "Farm Egg Evolution : visites gagnées en 24 h",
    "src": "data/jours/2026-12-11.csv#L89"
   },
   "g.10767440283.visites_total": {
    "v": 9090971,
    "d": "9,09 millions",
-   "l": "[2x WEEKEND] Farm Egg Evolution : visites cumulées depuis la création",
+   "l": "Farm Egg Evolution : visites cumulées depuis la création",
    "src": "data/jours/2026-12-11.csv#L89"
   },
   "g.10767440283.note": {
    "v": 0.8263,
    "d": "82,6 %",
-   "l": "[2x WEEKEND] Farm Egg Evolution : part de votes positifs",
+   "l": "Farm Egg Evolution : part de votes positifs",
    "src": "data/jours/2026-12-11.csv#L89"
   },
   "g.10767440283.rang_veille": {
    "v": 97,
    "d": "97e",
-   "l": "[2x WEEKEND] Farm Egg Evolution : rang la veille",
+   "l": "Farm Egg Evolution : rang la veille",
    "src": "data/jours/2026-12-11.csv#L89"
   },
   "g.10767440283.rang_moy": {
    "v": 81,
    "d": "81e",
-   "l": "[2x WEEKEND] Farm Egg Evolution : rang à la moyenne du jour",
+   "l": "Farm Egg Evolution : rang à la moyenne du jour",
    "src": "data/jours/2026-12-11.csv#L89"
   },
   "g.10767440283.releves": {
    "v": 24,
    "d": "24",
-   "l": "[2x WEEKEND] Farm Egg Evolution : relevés où le jeu a été mesuré",
+   "l": "Farm Egg Evolution : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-11.csv#L89"
   },
   "g.10767440283.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[2x WEEKEND] Farm Egg Evolution : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "Farm Egg Evolution : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-11.csv#L89"
   },
   "g.7398552394.nom": {
