@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-11",
- "genere": "2026-12-12T16:05:23Z",
+ "genere": "2026-12-12T17:05:35Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -291,8 +291,8 @@
    "src": "data/jours/2026-12-11.csv#L3"
   },
   "top.3.nom": {
-   "v": "[1H🎉] Adopt Me!",
-   "d": "[1H🎉] Adopt Me!",
+   "v": "[SOON! 🎉] Adopt Me!",
+   "d": "[SOON! 🎉] Adopt Me!",
    "l": "N° 3 du jour : nom",
    "src": "data/jours/2026-12-11.csv#L4"
   },
@@ -1359,111 +1359,111 @@
    "src": "data/jours/2026-12-11.csv#L3"
   },
   "g.383310974.nom": {
-   "v": "[1H🎉] Adopt Me!",
-   "d": "[1H🎉] Adopt Me!",
-   "l": "[1H🎉] Adopt Me! : nom",
+   "v": "[SOON! 🎉] Adopt Me!",
+   "d": "[SOON! 🎉] Adopt Me!",
+   "l": "[SOON! 🎉] Adopt Me! : nom",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.rang": {
    "v": 3,
    "d": "3e",
-   "l": "[1H🎉] Adopt Me! : rang au pic du jour",
+   "l": "[SOON! 🎉] Adopt Me! : rang au pic du jour",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.pic": {
    "v": 796002,
    "d": "796 002",
-   "l": "[1H🎉] Adopt Me! : pic de joueurs simultanés relevé",
+   "l": "[SOON! 🎉] Adopt Me! : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.heure_pic": {
    "v": "22:31",
    "d": "22 h 31",
-   "l": "[1H🎉] Adopt Me! : heure (Paris) du pic relevé",
+   "l": "[SOON! 🎉] Adopt Me! : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.moy": {
    "v": 458983,
    "d": "458 983",
-   "l": "[1H🎉] Adopt Me! : moyenne des joueurs simultanés sur la journée",
+   "l": "[SOON! 🎉] Adopt Me! : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.createur": {
    "v": "Uplift Games",
    "d": "Uplift Games",
-   "l": "[1H🎉] Adopt Me! : créateur",
+   "l": "[SOON! 🎉] Adopt Me! : créateur",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.genre": {
    "v": "Roleplay & Avatar Sim",
    "d": "Jeu de rôle et avatar",
-   "l": "[1H🎉] Adopt Me! : genre",
+   "l": "[SOON! 🎉] Adopt Me! : genre",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.var_veille": {
    "v": 0.3433,
    "d": "+34,3 %",
-   "l": "[1H🎉] Adopt Me! : variation de la moyenne par rapport à la veille",
+   "l": "[SOON! 🎉] Adopt Me! : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.moy_veille": {
    "v": 341674,
    "d": "341 674",
-   "l": "[1H🎉] Adopt Me! : moyenne de la veille",
+   "l": "[SOON! 🎉] Adopt Me! : moyenne de la veille",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.var_7j": {
    "v": -0.3867,
    "d": "−38,7 %",
-   "l": "[1H🎉] Adopt Me! : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[SOON! 🎉] Adopt Me! : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.moy_7j": {
    "v": 748372,
    "d": "748 372",
-   "l": "[1H🎉] Adopt Me! : moyenne des 7 jours précédents",
+   "l": "[SOON! 🎉] Adopt Me! : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.visites_24h": {
    "v": 20082045,
    "d": "20,08 millions",
-   "l": "[1H🎉] Adopt Me! : visites gagnées en 24 h",
+   "l": "[SOON! 🎉] Adopt Me! : visites gagnées en 24 h",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.visites_total": {
    "v": 45760428747,
    "d": "45,76 milliards",
-   "l": "[1H🎉] Adopt Me! : visites cumulées depuis la création",
+   "l": "[SOON! 🎉] Adopt Me! : visites cumulées depuis la création",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.note": {
    "v": 0.8646,
    "d": "86,5 %",
-   "l": "[1H🎉] Adopt Me! : part de votes positifs",
+   "l": "[SOON! 🎉] Adopt Me! : part de votes positifs",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.rang_veille": {
    "v": 3,
    "d": "3e",
-   "l": "[1H🎉] Adopt Me! : rang la veille",
+   "l": "[SOON! 🎉] Adopt Me! : rang la veille",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.rang_moy": {
    "v": 3,
    "d": "3e",
-   "l": "[1H🎉] Adopt Me! : rang à la moyenne du jour",
+   "l": "[SOON! 🎉] Adopt Me! : rang à la moyenne du jour",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.releves": {
    "v": 24,
    "d": "24",
-   "l": "[1H🎉] Adopt Me! : relevés où le jeu a été mesuré",
+   "l": "[SOON! 🎉] Adopt Me! : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[1H🎉] Adopt Me! : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[SOON! 🎉] Adopt Me! : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.5569032992.nom": {
@@ -2307,111 +2307,111 @@
    "src": "data/jours/2026-12-11.csv#L12"
   },
   "g.5750914919.nom": {
-   "v": "Fisch ❄️ [SOON]",
-   "d": "Fisch ❄️ [SOON]",
-   "l": "Fisch ❄️ [SOON] : nom",
+   "v": "Fisch 🎄 [NOW]",
+   "d": "Fisch 🎄 [NOW]",
+   "l": "Fisch 🎄 [NOW] : nom",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.rang": {
    "v": 12,
    "d": "12e",
-   "l": "Fisch ❄️ [SOON] : rang au pic du jour",
+   "l": "Fisch 🎄 [NOW] : rang au pic du jour",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.pic": {
    "v": 111370,
    "d": "111 370",
-   "l": "Fisch ❄️ [SOON] : pic de joueurs simultanés relevé",
+   "l": "Fisch 🎄 [NOW] : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.heure_pic": {
    "v": "15:12",
    "d": "15 h 12",
-   "l": "Fisch ❄️ [SOON] : heure (Paris) du pic relevé",
+   "l": "Fisch 🎄 [NOW] : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.moy": {
    "v": 86966,
    "d": "86 966",
-   "l": "Fisch ❄️ [SOON] : moyenne des joueurs simultanés sur la journée",
+   "l": "Fisch 🎄 [NOW] : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.createur": {
    "v": "Fisching",
    "d": "Fisching",
-   "l": "Fisch ❄️ [SOON] : créateur",
+   "l": "Fisch 🎄 [NOW] : créateur",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "Fisch ❄️ [SOON] : genre",
+   "l": "Fisch 🎄 [NOW] : genre",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.var_veille": {
    "v": 0.0596,
    "d": "+6,0 %",
-   "l": "Fisch ❄️ [SOON] : variation de la moyenne par rapport à la veille",
+   "l": "Fisch 🎄 [NOW] : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.moy_veille": {
    "v": 82071,
    "d": "82 071",
-   "l": "Fisch ❄️ [SOON] : moyenne de la veille",
+   "l": "Fisch 🎄 [NOW] : moyenne de la veille",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.var_7j": {
    "v": -0.0442,
    "d": "−4,4 %",
-   "l": "Fisch ❄️ [SOON] : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "Fisch 🎄 [NOW] : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.moy_7j": {
    "v": 90989,
    "d": "90 989",
-   "l": "Fisch ❄️ [SOON] : moyenne des 7 jours précédents",
+   "l": "Fisch 🎄 [NOW] : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.visites_24h": {
    "v": 5048330,
    "d": "5,05 millions",
-   "l": "Fisch ❄️ [SOON] : visites gagnées en 24 h",
+   "l": "Fisch 🎄 [NOW] : visites gagnées en 24 h",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.visites_total": {
    "v": 5248023718,
    "d": "5,25 milliards",
-   "l": "Fisch ❄️ [SOON] : visites cumulées depuis la création",
+   "l": "Fisch 🎄 [NOW] : visites cumulées depuis la création",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.note": {
    "v": 0.9093,
    "d": "90,9 %",
-   "l": "Fisch ❄️ [SOON] : part de votes positifs",
+   "l": "Fisch 🎄 [NOW] : part de votes positifs",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.rang_veille": {
    "v": 13,
    "d": "13e",
-   "l": "Fisch ❄️ [SOON] : rang la veille",
+   "l": "Fisch 🎄 [NOW] : rang la veille",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.rang_moy": {
    "v": 13,
    "d": "13e",
-   "l": "Fisch ❄️ [SOON] : rang à la moyenne du jour",
+   "l": "Fisch 🎄 [NOW] : rang à la moyenne du jour",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.releves": {
    "v": 24,
    "d": "24",
-   "l": "Fisch ❄️ [SOON] : relevés où le jeu a été mesuré",
+   "l": "Fisch 🎄 [NOW] : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "Fisch ❄️ [SOON] : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "Fisch 🎄 [NOW] : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.3508322461.nom": {
@@ -4107,111 +4107,111 @@
    "src": "data/jours/2026-12-11.csv#L29"
   },
   "g.5203828273.nom": {
-   "v": "[⏳] Dress To Impress",
-   "d": "[⏳] Dress To Impress",
-   "l": "[⏳] Dress To Impress : nom",
+   "v": "[DAY 1 🎁] Dress To Impress",
+   "d": "[DAY 1 🎁] Dress To Impress",
+   "l": "[DAY 1 🎁] Dress To Impress : nom",
    "src": "data/jours/2026-12-11.csv#L30"
   },
   "g.5203828273.rang": {
    "v": 29,
    "d": "29e",
-   "l": "[⏳] Dress To Impress : rang au pic du jour",
+   "l": "[DAY 1 🎁] Dress To Impress : rang au pic du jour",
    "src": "data/jours/2026-12-11.csv#L30"
   },
   "g.5203828273.pic": {
    "v": 62998,
    "d": "62 998",
-   "l": "[⏳] Dress To Impress : pic de joueurs simultanés relevé",
+   "l": "[DAY 1 🎁] Dress To Impress : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-11.csv#L30"
   },
   "g.5203828273.heure_pic": {
    "v": "19:12",
    "d": "19 h 12",
-   "l": "[⏳] Dress To Impress : heure (Paris) du pic relevé",
+   "l": "[DAY 1 🎁] Dress To Impress : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-11.csv#L30"
   },
   "g.5203828273.moy": {
    "v": 44347,
    "d": "44 347",
-   "l": "[⏳] Dress To Impress : moyenne des joueurs simultanés sur la journée",
+   "l": "[DAY 1 🎁] Dress To Impress : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-11.csv#L30"
   },
   "g.5203828273.createur": {
    "v": "Dress To Impress Group",
    "d": "Dress To Impress Group",
-   "l": "[⏳] Dress To Impress : créateur",
+   "l": "[DAY 1 🎁] Dress To Impress : créateur",
    "src": "data/jours/2026-12-11.csv#L30"
   },
   "g.5203828273.genre": {
    "v": "Roleplay & Avatar Sim",
    "d": "Jeu de rôle et avatar",
-   "l": "[⏳] Dress To Impress : genre",
+   "l": "[DAY 1 🎁] Dress To Impress : genre",
    "src": "data/jours/2026-12-11.csv#L30"
   },
   "g.5203828273.var_veille": {
    "v": 0.1517,
    "d": "+15,2 %",
-   "l": "[⏳] Dress To Impress : variation de la moyenne par rapport à la veille",
+   "l": "[DAY 1 🎁] Dress To Impress : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-11.csv#L30"
   },
   "g.5203828273.moy_veille": {
    "v": 38505,
    "d": "38 505",
-   "l": "[⏳] Dress To Impress : moyenne de la veille",
+   "l": "[DAY 1 🎁] Dress To Impress : moyenne de la veille",
    "src": "data/jours/2026-12-11.csv#L30"
   },
   "g.5203828273.var_7j": {
    "v": -0.0115,
    "d": "−1,1 %",
-   "l": "[⏳] Dress To Impress : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[DAY 1 🎁] Dress To Impress : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L30"
   },
   "g.5203828273.moy_7j": {
    "v": 44861,
    "d": "44 861",
-   "l": "[⏳] Dress To Impress : moyenne des 7 jours précédents",
+   "l": "[DAY 1 🎁] Dress To Impress : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L30"
   },
   "g.5203828273.visites_24h": {
    "v": 4081993,
    "d": "4,08 millions",
-   "l": "[⏳] Dress To Impress : visites gagnées en 24 h",
+   "l": "[DAY 1 🎁] Dress To Impress : visites gagnées en 24 h",
    "src": "data/jours/2026-12-11.csv#L30"
   },
   "g.5203828273.visites_total": {
    "v": 11470073988,
    "d": "11,47 milliards",
-   "l": "[⏳] Dress To Impress : visites cumulées depuis la création",
+   "l": "[DAY 1 🎁] Dress To Impress : visites cumulées depuis la création",
    "src": "data/jours/2026-12-11.csv#L30"
   },
   "g.5203828273.note": {
    "v": 0.9054,
    "d": "90,5 %",
-   "l": "[⏳] Dress To Impress : part de votes positifs",
+   "l": "[DAY 1 🎁] Dress To Impress : part de votes positifs",
    "src": "data/jours/2026-12-11.csv#L30"
   },
   "g.5203828273.rang_veille": {
    "v": 29,
    "d": "29e",
-   "l": "[⏳] Dress To Impress : rang la veille",
+   "l": "[DAY 1 🎁] Dress To Impress : rang la veille",
    "src": "data/jours/2026-12-11.csv#L30"
   },
   "g.5203828273.rang_moy": {
    "v": 28,
    "d": "28e",
-   "l": "[⏳] Dress To Impress : rang à la moyenne du jour",
+   "l": "[DAY 1 🎁] Dress To Impress : rang à la moyenne du jour",
    "src": "data/jours/2026-12-11.csv#L30"
   },
   "g.5203828273.releves": {
    "v": 24,
    "d": "24",
-   "l": "[⏳] Dress To Impress : relevés où le jeu a été mesuré",
+   "l": "[DAY 1 🎁] Dress To Impress : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-11.csv#L30"
   },
   "g.5203828273.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[⏳] Dress To Impress : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[DAY 1 🎁] Dress To Impress : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-11.csv#L30"
   },
   "g.10323282681.nom": {
@@ -5511,111 +5511,111 @@
    "src": "data/jours/2026-12-11.csv#L42"
   },
   "g.10777305926.nom": {
-   "v": "untitled monkey game",
-   "d": "untitled monkey game",
-   "l": "untitled monkey game : nom",
+   "v": "[ASYLUM] untitled monkey game",
+   "d": "[ASYLUM] untitled monkey game",
+   "l": "[ASYLUM] untitled monkey game : nom",
    "src": "data/jours/2026-12-11.csv#L43"
   },
   "g.10777305926.rang": {
    "v": 42,
    "d": "42e",
-   "l": "untitled monkey game : rang au pic du jour",
+   "l": "[ASYLUM] untitled monkey game : rang au pic du jour",
    "src": "data/jours/2026-12-11.csv#L43"
   },
   "g.10777305926.pic": {
    "v": 45806,
    "d": "45 806",
-   "l": "untitled monkey game : pic de joueurs simultanés relevé",
+   "l": "[ASYLUM] untitled monkey game : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-11.csv#L43"
   },
   "g.10777305926.heure_pic": {
    "v": "20:12",
    "d": "20 h 12",
-   "l": "untitled monkey game : heure (Paris) du pic relevé",
+   "l": "[ASYLUM] untitled monkey game : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-11.csv#L43"
   },
   "g.10777305926.moy": {
    "v": 33551,
    "d": "33 551",
-   "l": "untitled monkey game : moyenne des joueurs simultanés sur la journée",
+   "l": "[ASYLUM] untitled monkey game : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-11.csv#L43"
   },
   "g.10777305926.createur": {
    "v": "The Real Verity",
    "d": "The Real Verity",
-   "l": "untitled monkey game : créateur",
+   "l": "[ASYLUM] untitled monkey game : créateur",
    "src": "data/jours/2026-12-11.csv#L43"
   },
   "g.10777305926.genre": {
    "v": "Survival",
    "d": "Survie",
-   "l": "untitled monkey game : genre",
+   "l": "[ASYLUM] untitled monkey game : genre",
    "src": "data/jours/2026-12-11.csv#L43"
   },
   "g.10777305926.var_veille": {
    "v": 0.0882,
    "d": "+8,8 %",
-   "l": "untitled monkey game : variation de la moyenne par rapport à la veille",
+   "l": "[ASYLUM] untitled monkey game : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-11.csv#L43"
   },
   "g.10777305926.moy_veille": {
    "v": 30831,
    "d": "30 831",
-   "l": "untitled monkey game : moyenne de la veille",
+   "l": "[ASYLUM] untitled monkey game : moyenne de la veille",
    "src": "data/jours/2026-12-11.csv#L43"
   },
   "g.10777305926.var_7j": {
    "v": -0.1256,
    "d": "−12,6 %",
-   "l": "untitled monkey game : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[ASYLUM] untitled monkey game : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L43"
   },
   "g.10777305926.moy_7j": {
    "v": 38371,
    "d": "38 371",
-   "l": "untitled monkey game : moyenne des 7 jours précédents",
+   "l": "[ASYLUM] untitled monkey game : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L43"
   },
   "g.10777305926.visites_24h": {
    "v": 4498388,
    "d": "4,5 millions",
-   "l": "untitled monkey game : visites gagnées en 24 h",
+   "l": "[ASYLUM] untitled monkey game : visites gagnées en 24 h",
    "src": "data/jours/2026-12-11.csv#L43"
   },
   "g.10777305926.visites_total": {
    "v": 76097992,
    "d": "76,1 millions",
-   "l": "untitled monkey game : visites cumulées depuis la création",
+   "l": "[ASYLUM] untitled monkey game : visites cumulées depuis la création",
    "src": "data/jours/2026-12-11.csv#L43"
   },
   "g.10777305926.note": {
    "v": 0.8357,
    "d": "83,6 %",
-   "l": "untitled monkey game : part de votes positifs",
+   "l": "[ASYLUM] untitled monkey game : part de votes positifs",
    "src": "data/jours/2026-12-11.csv#L43"
   },
   "g.10777305926.rang_veille": {
    "v": 40,
    "d": "40e",
-   "l": "untitled monkey game : rang la veille",
+   "l": "[ASYLUM] untitled monkey game : rang la veille",
    "src": "data/jours/2026-12-11.csv#L43"
   },
   "g.10777305926.rang_moy": {
    "v": 38,
    "d": "38e",
-   "l": "untitled monkey game : rang à la moyenne du jour",
+   "l": "[ASYLUM] untitled monkey game : rang à la moyenne du jour",
    "src": "data/jours/2026-12-11.csv#L43"
   },
   "g.10777305926.releves": {
    "v": 24,
    "d": "24",
-   "l": "untitled monkey game : relevés où le jeu a été mesuré",
+   "l": "[ASYLUM] untitled monkey game : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-11.csv#L43"
   },
   "g.10777305926.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "untitled monkey game : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[ASYLUM] untitled monkey game : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-11.csv#L43"
   },
   "g.6331902150.nom": {
@@ -5835,111 +5835,111 @@
    "src": "data/jours/2026-12-11.csv#L45"
   },
   "g.10770526777.nom": {
-   "v": "[🎄] 100 Miles Down the River",
-   "d": "[🎄] 100 Miles Down the River",
-   "l": "[🎄] 100 Miles Down the River : nom",
+   "v": "[UPD] 100 Miles Down the River",
+   "d": "[UPD] 100 Miles Down the River",
+   "l": "[UPD] 100 Miles Down the River : nom",
    "src": "data/jours/2026-12-11.csv#L46"
   },
   "g.10770526777.rang": {
    "v": 45,
    "d": "45e",
-   "l": "[🎄] 100 Miles Down the River : rang au pic du jour",
+   "l": "[UPD] 100 Miles Down the River : rang au pic du jour",
    "src": "data/jours/2026-12-11.csv#L46"
   },
   "g.10770526777.pic": {
    "v": 41079,
    "d": "41 079",
-   "l": "[🎄] 100 Miles Down the River : pic de joueurs simultanés relevé",
+   "l": "[UPD] 100 Miles Down the River : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-11.csv#L46"
   },
   "g.10770526777.heure_pic": {
    "v": "18:12",
    "d": "18 h 12",
-   "l": "[🎄] 100 Miles Down the River : heure (Paris) du pic relevé",
+   "l": "[UPD] 100 Miles Down the River : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-11.csv#L46"
   },
   "g.10770526777.moy": {
    "v": 27350,
    "d": "27 350",
-   "l": "[🎄] 100 Miles Down the River : moyenne des joueurs simultanés sur la journée",
+   "l": "[UPD] 100 Miles Down the River : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-11.csv#L46"
   },
   "g.10770526777.createur": {
    "v": "goin with the flow",
    "d": "goin with the flow",
-   "l": "[🎄] 100 Miles Down the River : créateur",
+   "l": "[UPD] 100 Miles Down the River : créateur",
    "src": "data/jours/2026-12-11.csv#L46"
   },
   "g.10770526777.genre": {
    "v": "Survival",
    "d": "Survie",
-   "l": "[🎄] 100 Miles Down the River : genre",
+   "l": "[UPD] 100 Miles Down the River : genre",
    "src": "data/jours/2026-12-11.csv#L46"
   },
   "g.10770526777.var_veille": {
    "v": 0.0563,
    "d": "+5,6 %",
-   "l": "[🎄] 100 Miles Down the River : variation de la moyenne par rapport à la veille",
+   "l": "[UPD] 100 Miles Down the River : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-11.csv#L46"
   },
   "g.10770526777.moy_veille": {
    "v": 25893,
    "d": "25 893",
-   "l": "[🎄] 100 Miles Down the River : moyenne de la veille",
+   "l": "[UPD] 100 Miles Down the River : moyenne de la veille",
    "src": "data/jours/2026-12-11.csv#L46"
   },
   "g.10770526777.var_7j": {
    "v": -0.2516,
    "d": "−25,2 %",
-   "l": "[🎄] 100 Miles Down the River : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[UPD] 100 Miles Down the River : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L46"
   },
   "g.10770526777.moy_7j": {
    "v": 36545,
    "d": "36 545",
-   "l": "[🎄] 100 Miles Down the River : moyenne des 7 jours précédents",
+   "l": "[UPD] 100 Miles Down the River : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L46"
   },
   "g.10770526777.visites_24h": {
    "v": 2282680,
    "d": "2,28 millions",
-   "l": "[🎄] 100 Miles Down the River : visites gagnées en 24 h",
+   "l": "[UPD] 100 Miles Down the River : visites gagnées en 24 h",
    "src": "data/jours/2026-12-11.csv#L46"
   },
   "g.10770526777.visites_total": {
    "v": 73579021,
    "d": "73,58 millions",
-   "l": "[🎄] 100 Miles Down the River : visites cumulées depuis la création",
+   "l": "[UPD] 100 Miles Down the River : visites cumulées depuis la création",
    "src": "data/jours/2026-12-11.csv#L46"
   },
   "g.10770526777.note": {
    "v": 0.9539,
    "d": "95,4 %",
-   "l": "[🎄] 100 Miles Down the River : part de votes positifs",
+   "l": "[UPD] 100 Miles Down the River : part de votes positifs",
    "src": "data/jours/2026-12-11.csv#L46"
   },
   "g.10770526777.rang_veille": {
    "v": 43,
    "d": "43e",
-   "l": "[🎄] 100 Miles Down the River : rang la veille",
+   "l": "[UPD] 100 Miles Down the River : rang la veille",
    "src": "data/jours/2026-12-11.csv#L46"
   },
   "g.10770526777.rang_moy": {
    "v": 48,
    "d": "48e",
-   "l": "[🎄] 100 Miles Down the River : rang à la moyenne du jour",
+   "l": "[UPD] 100 Miles Down the River : rang à la moyenne du jour",
    "src": "data/jours/2026-12-11.csv#L46"
   },
   "g.10770526777.releves": {
    "v": 24,
    "d": "24",
-   "l": "[🎄] 100 Miles Down the River : relevés où le jeu a été mesuré",
+   "l": "[UPD] 100 Miles Down the River : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-11.csv#L46"
   },
   "g.10770526777.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[🎄] 100 Miles Down the River : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[UPD] 100 Miles Down the River : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-11.csv#L46"
   },
   "g.10775233577.nom": {
@@ -7875,111 +7875,111 @@
    "src": "data/jours/2026-12-11.csv#L64"
   },
   "g.10769419495.nom": {
-   "v": "[⏳ 3H] Ability Craft",
-   "d": "[⏳ 3H] Ability Craft",
-   "l": "[⏳ 3H] Ability Craft : nom",
+   "v": "[⏳ 2H] Ability Craft",
+   "d": "[⏳ 2H] Ability Craft",
+   "l": "[⏳ 2H] Ability Craft : nom",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.rang": {
    "v": 64,
    "d": "64e",
-   "l": "[⏳ 3H] Ability Craft : rang au pic du jour",
+   "l": "[⏳ 2H] Ability Craft : rang au pic du jour",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.pic": {
    "v": 27940,
    "d": "27 940",
-   "l": "[⏳ 3H] Ability Craft : pic de joueurs simultanés relevé",
+   "l": "[⏳ 2H] Ability Craft : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.heure_pic": {
    "v": "14:12",
    "d": "14 h 12",
-   "l": "[⏳ 3H] Ability Craft : heure (Paris) du pic relevé",
+   "l": "[⏳ 2H] Ability Craft : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.moy": {
    "v": 20852,
    "d": "20 852",
-   "l": "[⏳ 3H] Ability Craft : moyenne des joueurs simultanés sur la journée",
+   "l": "[⏳ 2H] Ability Craft : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.createur": {
    "v": "hella aura",
    "d": "hella aura",
-   "l": "[⏳ 3H] Ability Craft : créateur",
+   "l": "[⏳ 2H] Ability Craft : créateur",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.genre": {
    "v": "Action",
    "d": "Action",
-   "l": "[⏳ 3H] Ability Craft : genre",
+   "l": "[⏳ 2H] Ability Craft : genre",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.var_veille": {
    "v": 0.0569,
    "d": "+5,7 %",
-   "l": "[⏳ 3H] Ability Craft : variation de la moyenne par rapport à la veille",
+   "l": "[⏳ 2H] Ability Craft : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.moy_veille": {
    "v": 19729,
    "d": "19 729",
-   "l": "[⏳ 3H] Ability Craft : moyenne de la veille",
+   "l": "[⏳ 2H] Ability Craft : moyenne de la veille",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.var_7j": {
    "v": 0.1099,
    "d": "+11,0 %",
-   "l": "[⏳ 3H] Ability Craft : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[⏳ 2H] Ability Craft : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.moy_7j": {
    "v": 18787,
    "d": "18 787",
-   "l": "[⏳ 3H] Ability Craft : moyenne des 7 jours précédents",
+   "l": "[⏳ 2H] Ability Craft : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.visites_24h": {
    "v": 1887776,
    "d": "1,89 million",
-   "l": "[⏳ 3H] Ability Craft : visites gagnées en 24 h",
+   "l": "[⏳ 2H] Ability Craft : visites gagnées en 24 h",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.visites_total": {
    "v": 12697432,
    "d": "12,7 millions",
-   "l": "[⏳ 3H] Ability Craft : visites cumulées depuis la création",
+   "l": "[⏳ 2H] Ability Craft : visites cumulées depuis la création",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.note": {
    "v": 0.7267,
    "d": "72,7 %",
-   "l": "[⏳ 3H] Ability Craft : part de votes positifs",
+   "l": "[⏳ 2H] Ability Craft : part de votes positifs",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.rang_veille": {
    "v": 60,
    "d": "60e",
-   "l": "[⏳ 3H] Ability Craft : rang la veille",
+   "l": "[⏳ 2H] Ability Craft : rang la veille",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.rang_moy": {
    "v": 59,
    "d": "59e",
-   "l": "[⏳ 3H] Ability Craft : rang à la moyenne du jour",
+   "l": "[⏳ 2H] Ability Craft : rang à la moyenne du jour",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.releves": {
    "v": 24,
    "d": "24",
-   "l": "[⏳ 3H] Ability Craft : relevés où le jeu a été mesuré",
+   "l": "[⏳ 2H] Ability Craft : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[⏳ 3H] Ability Craft : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[⏳ 2H] Ability Craft : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10764627709.nom": {
@@ -10311,111 +10311,111 @@
    "src": "data/jours/2026-12-11.csv#L87"
   },
   "g.9584852943.nom": {
-   "v": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate",
-   "d": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : nom",
+   "v": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate",
+   "d": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate",
+   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : nom",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.rang": {
    "v": 87,
    "d": "87e",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : rang au pic du jour",
+   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : rang au pic du jour",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.pic": {
    "v": 22155,
    "d": "22 155",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : pic de joueurs simultanés relevé",
+   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.heure_pic": {
    "v": "13:12",
    "d": "13 h 12",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : heure (Paris) du pic relevé",
+   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.moy": {
    "v": 14358,
    "d": "14 358",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des joueurs simultanés sur la journée",
+   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.createur": {
    "v": "SecretVerse Studio",
    "d": "SecretVerse Studio",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : créateur",
+   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : créateur",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : genre",
+   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : genre",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.var_veille": {
    "v": 0.0072,
    "d": "+0,7 %",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport à la veille",
+   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.moy_veille": {
    "v": 14256,
    "d": "14 256",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne de la veille",
+   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne de la veille",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.var_7j": {
    "v": -0.2496,
    "d": "−25,0 %",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.moy_7j": {
    "v": 19134,
    "d": "19 134",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des 7 jours précédents",
+   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.visites_24h": {
    "v": 2570842,
    "d": "2,57 millions",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : visites gagnées en 24 h",
+   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : visites gagnées en 24 h",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.visites_total": {
    "v": 6791649188,
    "d": "6,79 milliards",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : visites cumulées depuis la création",
+   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : visites cumulées depuis la création",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.note": {
    "v": 0.9664,
    "d": "96,6 %",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : part de votes positifs",
+   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : part de votes positifs",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.rang_veille": {
    "v": 82,
    "d": "82e",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : rang la veille",
+   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : rang la veille",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.rang_moy": {
    "v": 97,
    "d": "97e",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : rang à la moyenne du jour",
+   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : rang à la moyenne du jour",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.releves": {
    "v": 24,
    "d": "24",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : relevés où le jeu a été mesuré",
+   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.10767440283.nom": {
@@ -11223,111 +11223,111 @@
    "src": "data/jours/2026-12-11.csv#L96"
   },
   "g.8178086002.nom": {
-   "v": "[UPD] Lethal Ape Experience",
-   "d": "[UPD] Lethal Ape Experience",
-   "l": "[UPD] Lethal Ape Experience : nom",
+   "v": "Lethal Ape Experience",
+   "d": "Lethal Ape Experience",
+   "l": "Lethal Ape Experience : nom",
    "src": "data/jours/2026-12-11.csv#L97"
   },
   "g.8178086002.rang": {
    "v": 96,
    "d": "96e",
-   "l": "[UPD] Lethal Ape Experience : rang au pic du jour",
+   "l": "Lethal Ape Experience : rang au pic du jour",
    "src": "data/jours/2026-12-11.csv#L97"
   },
   "g.8178086002.pic": {
    "v": 20320,
    "d": "20 320",
-   "l": "[UPD] Lethal Ape Experience : pic de joueurs simultanés relevé",
+   "l": "Lethal Ape Experience : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-11.csv#L97"
   },
   "g.8178086002.heure_pic": {
    "v": "14:12",
    "d": "14 h 12",
-   "l": "[UPD] Lethal Ape Experience : heure (Paris) du pic relevé",
+   "l": "Lethal Ape Experience : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-11.csv#L97"
   },
   "g.8178086002.moy": {
    "v": 16187,
    "d": "16 187",
-   "l": "[UPD] Lethal Ape Experience : moyenne des joueurs simultanés sur la journée",
+   "l": "Lethal Ape Experience : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-11.csv#L97"
   },
   "g.8178086002.createur": {
    "v": "Breet Studios",
    "d": "Breet Studios",
-   "l": "[UPD] Lethal Ape Experience : créateur",
+   "l": "Lethal Ape Experience : créateur",
    "src": "data/jours/2026-12-11.csv#L97"
   },
   "g.8178086002.genre": {
    "v": "Survival",
    "d": "Survie",
-   "l": "[UPD] Lethal Ape Experience : genre",
+   "l": "Lethal Ape Experience : genre",
    "src": "data/jours/2026-12-11.csv#L97"
   },
   "g.8178086002.var_veille": {
    "v": 0.0733,
    "d": "+7,3 %",
-   "l": "[UPD] Lethal Ape Experience : variation de la moyenne par rapport à la veille",
+   "l": "Lethal Ape Experience : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-11.csv#L97"
   },
   "g.8178086002.moy_veille": {
    "v": 15081,
    "d": "15 081",
-   "l": "[UPD] Lethal Ape Experience : moyenne de la veille",
+   "l": "Lethal Ape Experience : moyenne de la veille",
    "src": "data/jours/2026-12-11.csv#L97"
   },
   "g.8178086002.var_7j": {
    "v": -0.0693,
    "d": "−6,9 %",
-   "l": "[UPD] Lethal Ape Experience : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "Lethal Ape Experience : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L97"
   },
   "g.8178086002.moy_7j": {
    "v": 17393,
    "d": "17 393",
-   "l": "[UPD] Lethal Ape Experience : moyenne des 7 jours précédents",
+   "l": "Lethal Ape Experience : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L97"
   },
   "g.8178086002.visites_24h": {
    "v": 1960110,
    "d": "1,96 million",
-   "l": "[UPD] Lethal Ape Experience : visites gagnées en 24 h",
+   "l": "Lethal Ape Experience : visites gagnées en 24 h",
    "src": "data/jours/2026-12-11.csv#L97"
   },
   "g.8178086002.visites_total": {
    "v": 234623923,
    "d": "234,62 millions",
-   "l": "[UPD] Lethal Ape Experience : visites cumulées depuis la création",
+   "l": "Lethal Ape Experience : visites cumulées depuis la création",
    "src": "data/jours/2026-12-11.csv#L97"
   },
   "g.8178086002.note": {
    "v": 0.9346,
    "d": "93,5 %",
-   "l": "[UPD] Lethal Ape Experience : part de votes positifs",
+   "l": "Lethal Ape Experience : part de votes positifs",
    "src": "data/jours/2026-12-11.csv#L97"
   },
   "g.8178086002.rang_veille": {
    "v": 102,
    "d": "102e",
-   "l": "[UPD] Lethal Ape Experience : rang la veille",
+   "l": "Lethal Ape Experience : rang la veille",
    "src": "data/jours/2026-12-11.csv#L97"
   },
   "g.8178086002.rang_moy": {
    "v": 77,
    "d": "77e",
-   "l": "[UPD] Lethal Ape Experience : rang à la moyenne du jour",
+   "l": "Lethal Ape Experience : rang à la moyenne du jour",
    "src": "data/jours/2026-12-11.csv#L97"
   },
   "g.8178086002.releves": {
    "v": 24,
    "d": "24",
-   "l": "[UPD] Lethal Ape Experience : relevés où le jeu a été mesuré",
+   "l": "Lethal Ape Experience : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-11.csv#L97"
   },
   "g.8178086002.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[UPD] Lethal Ape Experience : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "Lethal Ape Experience : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-11.csv#L97"
   },
   "g.7633926880.nom": {
@@ -12443,7 +12443,7 @@
      "valeur": 850743
     },
     {
-     "nom": "[1H🎉] Adopt Me!",
+     "nom": "[SOON! 🎉] Adopt Me!",
      "valeur": 796002
     },
     {
