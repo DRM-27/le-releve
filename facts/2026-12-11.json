@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-11",
- "genere": "2026-12-12T21:05:58Z",
+ "genere": "2026-12-12T22:06:05Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -3063,111 +3063,111 @@
    "src": "data/jours/2026-12-11.csv#L19"
   },
   "g.6701277882.nom": {
-   "v": "[5 HRS] Fish It! 🐟",
-   "d": "[5 HRS] Fish It! 🐟",
-   "l": "[5 HRS] Fish It! 🐟 : nom",
+   "v": "[4 HRS] Fish It! 🐟",
+   "d": "[4 HRS] Fish It! 🐟",
+   "l": "[4 HRS] Fish It! 🐟 : nom",
    "src": "data/jours/2026-12-11.csv#L20"
   },
   "g.6701277882.rang": {
    "v": 19,
    "d": "19e",
-   "l": "[5 HRS] Fish It! 🐟 : rang au pic du jour",
+   "l": "[4 HRS] Fish It! 🐟 : rang au pic du jour",
    "src": "data/jours/2026-12-11.csv#L20"
   },
   "g.6701277882.pic": {
    "v": 81453,
    "d": "81 453",
-   "l": "[5 HRS] Fish It! 🐟 : pic de joueurs simultanés relevé",
+   "l": "[4 HRS] Fish It! 🐟 : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-11.csv#L20"
   },
   "g.6701277882.heure_pic": {
    "v": "18:12",
    "d": "18 h 12",
-   "l": "[5 HRS] Fish It! 🐟 : heure (Paris) du pic relevé",
+   "l": "[4 HRS] Fish It! 🐟 : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-11.csv#L20"
   },
   "g.6701277882.moy": {
    "v": 79479,
    "d": "79 479",
-   "l": "[5 HRS] Fish It! 🐟 : moyenne des joueurs simultanés sur la journée",
+   "l": "[4 HRS] Fish It! 🐟 : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-11.csv#L20"
   },
   "g.6701277882.createur": {
    "v": "Fish Atelier",
    "d": "Fish Atelier",
-   "l": "[5 HRS] Fish It! 🐟 : créateur",
+   "l": "[4 HRS] Fish It! 🐟 : créateur",
    "src": "data/jours/2026-12-11.csv#L20"
   },
   "g.6701277882.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[5 HRS] Fish It! 🐟 : genre",
+   "l": "[4 HRS] Fish It! 🐟 : genre",
    "src": "data/jours/2026-12-11.csv#L20"
   },
   "g.6701277882.var_veille": {
    "v": 0.0179,
    "d": "+1,8 %",
-   "l": "[5 HRS] Fish It! 🐟 : variation de la moyenne par rapport à la veille",
+   "l": "[4 HRS] Fish It! 🐟 : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-11.csv#L20"
   },
   "g.6701277882.moy_veille": {
    "v": 78082,
    "d": "78 082",
-   "l": "[5 HRS] Fish It! 🐟 : moyenne de la veille",
+   "l": "[4 HRS] Fish It! 🐟 : moyenne de la veille",
    "src": "data/jours/2026-12-11.csv#L20"
   },
   "g.6701277882.var_7j": {
    "v": 0.0108,
    "d": "+1,1 %",
-   "l": "[5 HRS] Fish It! 🐟 : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[4 HRS] Fish It! 🐟 : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L20"
   },
   "g.6701277882.moy_7j": {
    "v": 78631,
    "d": "78 631",
-   "l": "[5 HRS] Fish It! 🐟 : moyenne des 7 jours précédents",
+   "l": "[4 HRS] Fish It! 🐟 : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L20"
   },
   "g.6701277882.visites_24h": {
    "v": 1447935,
    "d": "1,45 million",
-   "l": "[5 HRS] Fish It! 🐟 : visites gagnées en 24 h",
+   "l": "[4 HRS] Fish It! 🐟 : visites gagnées en 24 h",
    "src": "data/jours/2026-12-11.csv#L20"
   },
   "g.6701277882.visites_total": {
    "v": 4862772034,
    "d": "4,86 milliards",
-   "l": "[5 HRS] Fish It! 🐟 : visites cumulées depuis la création",
+   "l": "[4 HRS] Fish It! 🐟 : visites cumulées depuis la création",
    "src": "data/jours/2026-12-11.csv#L20"
   },
   "g.6701277882.note": {
    "v": 0.8284,
    "d": "82,8 %",
-   "l": "[5 HRS] Fish It! 🐟 : part de votes positifs",
+   "l": "[4 HRS] Fish It! 🐟 : part de votes positifs",
    "src": "data/jours/2026-12-11.csv#L20"
   },
   "g.6701277882.rang_veille": {
    "v": 17,
    "d": "17e",
-   "l": "[5 HRS] Fish It! 🐟 : rang la veille",
+   "l": "[4 HRS] Fish It! 🐟 : rang la veille",
    "src": "data/jours/2026-12-11.csv#L20"
   },
   "g.6701277882.rang_moy": {
    "v": 14,
    "d": "14e",
-   "l": "[5 HRS] Fish It! 🐟 : rang à la moyenne du jour",
+   "l": "[4 HRS] Fish It! 🐟 : rang à la moyenne du jour",
    "src": "data/jours/2026-12-11.csv#L20"
   },
   "g.6701277882.releves": {
    "v": 24,
    "d": "24",
-   "l": "[5 HRS] Fish It! 🐟 : relevés où le jeu a été mesuré",
+   "l": "[4 HRS] Fish It! 🐟 : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-11.csv#L20"
   },
   "g.6701277882.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[5 HRS] Fish It! 🐟 : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[4 HRS] Fish It! 🐟 : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-11.csv#L20"
   },
   "g.601130232.nom": {
@@ -9891,111 +9891,111 @@
    "src": "data/jours/2026-12-11.csv#L83"
   },
   "g.10774945867.nom": {
-   "v": "[🏚️CH2] Flood a House",
-   "d": "[🏚️CH2] Flood a House",
-   "l": "[🏚️CH2] Flood a House : nom",
+   "v": "[💧] Flood a House",
+   "d": "[💧] Flood a House",
+   "l": "[💧] Flood a House : nom",
    "src": "data/jours/2026-12-11.csv#L84"
   },
   "g.10774945867.rang": {
    "v": 83,
    "d": "83e",
-   "l": "[🏚️CH2] Flood a House : rang au pic du jour",
+   "l": "[💧] Flood a House : rang au pic du jour",
    "src": "data/jours/2026-12-11.csv#L84"
   },
   "g.10774945867.pic": {
    "v": 23131,
    "d": "23 131",
-   "l": "[🏚️CH2] Flood a House : pic de joueurs simultanés relevé",
+   "l": "[💧] Flood a House : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-11.csv#L84"
   },
   "g.10774945867.heure_pic": {
    "v": "19:12",
    "d": "19 h 12",
-   "l": "[🏚️CH2] Flood a House : heure (Paris) du pic relevé",
+   "l": "[💧] Flood a House : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-11.csv#L84"
   },
   "g.10774945867.moy": {
    "v": 16462,
    "d": "16 462",
-   "l": "[🏚️CH2] Flood a House : moyenne des joueurs simultanés sur la journée",
+   "l": "[💧] Flood a House : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-11.csv#L84"
   },
   "g.10774945867.createur": {
    "v": "Broken Wand Studios",
    "d": "Broken Wand Studios",
-   "l": "[🏚️CH2] Flood a House : créateur",
+   "l": "[💧] Flood a House : créateur",
    "src": "data/jours/2026-12-11.csv#L84"
   },
   "g.10774945867.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[🏚️CH2] Flood a House : genre",
+   "l": "[💧] Flood a House : genre",
    "src": "data/jours/2026-12-11.csv#L84"
   },
   "g.10774945867.var_veille": {
    "v": 0.1836,
    "d": "+18,4 %",
-   "l": "[🏚️CH2] Flood a House : variation de la moyenne par rapport à la veille",
+   "l": "[💧] Flood a House : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-11.csv#L84"
   },
   "g.10774945867.moy_veille": {
    "v": 13909,
    "d": "13 909",
-   "l": "[🏚️CH2] Flood a House : moyenne de la veille",
+   "l": "[💧] Flood a House : moyenne de la veille",
    "src": "data/jours/2026-12-11.csv#L84"
   },
   "g.10774945867.var_7j": {
    "v": 0.2457,
    "d": "+24,6 %",
-   "l": "[🏚️CH2] Flood a House : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[💧] Flood a House : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L84"
   },
   "g.10774945867.moy_7j": {
    "v": 13215,
    "d": "13 215",
-   "l": "[🏚️CH2] Flood a House : moyenne des 7 jours précédents",
+   "l": "[💧] Flood a House : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L84"
   },
   "g.10774945867.visites_24h": {
    "v": 2248060,
    "d": "2,25 millions",
-   "l": "[🏚️CH2] Flood a House : visites gagnées en 24 h",
+   "l": "[💧] Flood a House : visites gagnées en 24 h",
    "src": "data/jours/2026-12-11.csv#L84"
   },
   "g.10774945867.visites_total": {
    "v": 13834995,
    "d": "13,83 millions",
-   "l": "[🏚️CH2] Flood a House : visites cumulées depuis la création",
+   "l": "[💧] Flood a House : visites cumulées depuis la création",
    "src": "data/jours/2026-12-11.csv#L84"
   },
   "g.10774945867.note": {
    "v": 0.962,
    "d": "96,2 %",
-   "l": "[🏚️CH2] Flood a House : part de votes positifs",
+   "l": "[💧] Flood a House : part de votes positifs",
    "src": "data/jours/2026-12-11.csv#L84"
   },
   "g.10774945867.rang_veille": {
    "v": 100,
    "d": "100e",
-   "l": "[🏚️CH2] Flood a House : rang la veille",
+   "l": "[💧] Flood a House : rang la veille",
    "src": "data/jours/2026-12-11.csv#L84"
   },
   "g.10774945867.rang_moy": {
    "v": 74,
    "d": "74e",
-   "l": "[🏚️CH2] Flood a House : rang à la moyenne du jour",
+   "l": "[💧] Flood a House : rang à la moyenne du jour",
    "src": "data/jours/2026-12-11.csv#L84"
   },
   "g.10774945867.releves": {
    "v": 24,
    "d": "24",
-   "l": "[🏚️CH2] Flood a House : relevés où le jeu a été mesuré",
+   "l": "[💧] Flood a House : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-11.csv#L84"
   },
   "g.10774945867.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[🏚️CH2] Flood a House : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[💧] Flood a House : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-11.csv#L84"
   },
   "g.10776249452.nom": {
@@ -10311,111 +10311,111 @@
    "src": "data/jours/2026-12-11.csv#L87"
   },
   "g.9584852943.nom": {
-   "v": "[NOW] +1 Speed Keyboard Escape | Candy & Chocolate",
-   "d": "[NOW] +1 Speed Keyboard Escape | Candy & Chocolate",
-   "l": "[NOW] +1 Speed Keyboard Escape | Candy & Chocolate : nom",
+   "v": "+1 Speed Keyboard Escape | Candy & Chocolate",
+   "d": "+1 Speed Keyboard Escape | Candy & Chocolate",
+   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : nom",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.rang": {
    "v": 87,
    "d": "87e",
-   "l": "[NOW] +1 Speed Keyboard Escape | Candy & Chocolate : rang au pic du jour",
+   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : rang au pic du jour",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.pic": {
    "v": 22155,
    "d": "22 155",
-   "l": "[NOW] +1 Speed Keyboard Escape | Candy & Chocolate : pic de joueurs simultanés relevé",
+   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.heure_pic": {
    "v": "13:12",
    "d": "13 h 12",
-   "l": "[NOW] +1 Speed Keyboard Escape | Candy & Chocolate : heure (Paris) du pic relevé",
+   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.moy": {
    "v": 14358,
    "d": "14 358",
-   "l": "[NOW] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des joueurs simultanés sur la journée",
+   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.createur": {
    "v": "SecretVerse Studio",
    "d": "SecretVerse Studio",
-   "l": "[NOW] +1 Speed Keyboard Escape | Candy & Chocolate : créateur",
+   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : créateur",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[NOW] +1 Speed Keyboard Escape | Candy & Chocolate : genre",
+   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : genre",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.var_veille": {
    "v": 0.0072,
    "d": "+0,7 %",
-   "l": "[NOW] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport à la veille",
+   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.moy_veille": {
    "v": 14256,
    "d": "14 256",
-   "l": "[NOW] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne de la veille",
+   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : moyenne de la veille",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.var_7j": {
    "v": -0.2496,
    "d": "−25,0 %",
-   "l": "[NOW] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.moy_7j": {
    "v": 19134,
    "d": "19 134",
-   "l": "[NOW] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des 7 jours précédents",
+   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.visites_24h": {
    "v": 2570842,
    "d": "2,57 millions",
-   "l": "[NOW] +1 Speed Keyboard Escape | Candy & Chocolate : visites gagnées en 24 h",
+   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : visites gagnées en 24 h",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.visites_total": {
    "v": 6791649188,
    "d": "6,79 milliards",
-   "l": "[NOW] +1 Speed Keyboard Escape | Candy & Chocolate : visites cumulées depuis la création",
+   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : visites cumulées depuis la création",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.note": {
    "v": 0.9664,
    "d": "96,6 %",
-   "l": "[NOW] +1 Speed Keyboard Escape | Candy & Chocolate : part de votes positifs",
+   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : part de votes positifs",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.rang_veille": {
    "v": 82,
    "d": "82e",
-   "l": "[NOW] +1 Speed Keyboard Escape | Candy & Chocolate : rang la veille",
+   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : rang la veille",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.rang_moy": {
    "v": 97,
    "d": "97e",
-   "l": "[NOW] +1 Speed Keyboard Escape | Candy & Chocolate : rang à la moyenne du jour",
+   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : rang à la moyenne du jour",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.releves": {
    "v": 24,
    "d": "24",
-   "l": "[NOW] +1 Speed Keyboard Escape | Candy & Chocolate : relevés où le jeu a été mesuré",
+   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[NOW] +1 Speed Keyboard Escape | Candy & Chocolate : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.10767440283.nom": {
