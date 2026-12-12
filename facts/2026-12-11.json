@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-11",
- "genere": "2026-12-12T17:05:35Z",
+ "genere": "2026-12-12T18:05:39Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -291,8 +291,8 @@
    "src": "data/jours/2026-12-11.csv#L3"
   },
   "top.3.nom": {
-   "v": "[SOON! 🎉] Adopt Me!",
-   "d": "[SOON! 🎉] Adopt Me!",
+   "v": "[DAY 12 🎁] Adopt Me!",
+   "d": "[DAY 12 🎁] Adopt Me!",
    "l": "N° 3 du jour : nom",
    "src": "data/jours/2026-12-11.csv#L4"
   },
@@ -1359,111 +1359,111 @@
    "src": "data/jours/2026-12-11.csv#L3"
   },
   "g.383310974.nom": {
-   "v": "[SOON! 🎉] Adopt Me!",
-   "d": "[SOON! 🎉] Adopt Me!",
-   "l": "[SOON! 🎉] Adopt Me! : nom",
+   "v": "[DAY 12 🎁] Adopt Me!",
+   "d": "[DAY 12 🎁] Adopt Me!",
+   "l": "[DAY 12 🎁] Adopt Me! : nom",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.rang": {
    "v": 3,
    "d": "3e",
-   "l": "[SOON! 🎉] Adopt Me! : rang au pic du jour",
+   "l": "[DAY 12 🎁] Adopt Me! : rang au pic du jour",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.pic": {
    "v": 796002,
    "d": "796 002",
-   "l": "[SOON! 🎉] Adopt Me! : pic de joueurs simultanés relevé",
+   "l": "[DAY 12 🎁] Adopt Me! : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.heure_pic": {
    "v": "22:31",
    "d": "22 h 31",
-   "l": "[SOON! 🎉] Adopt Me! : heure (Paris) du pic relevé",
+   "l": "[DAY 12 🎁] Adopt Me! : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.moy": {
    "v": 458983,
    "d": "458 983",
-   "l": "[SOON! 🎉] Adopt Me! : moyenne des joueurs simultanés sur la journée",
+   "l": "[DAY 12 🎁] Adopt Me! : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.createur": {
    "v": "Uplift Games",
    "d": "Uplift Games",
-   "l": "[SOON! 🎉] Adopt Me! : créateur",
+   "l": "[DAY 12 🎁] Adopt Me! : créateur",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.genre": {
    "v": "Roleplay & Avatar Sim",
    "d": "Jeu de rôle et avatar",
-   "l": "[SOON! 🎉] Adopt Me! : genre",
+   "l": "[DAY 12 🎁] Adopt Me! : genre",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.var_veille": {
    "v": 0.3433,
    "d": "+34,3 %",
-   "l": "[SOON! 🎉] Adopt Me! : variation de la moyenne par rapport à la veille",
+   "l": "[DAY 12 🎁] Adopt Me! : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.moy_veille": {
    "v": 341674,
    "d": "341 674",
-   "l": "[SOON! 🎉] Adopt Me! : moyenne de la veille",
+   "l": "[DAY 12 🎁] Adopt Me! : moyenne de la veille",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.var_7j": {
    "v": -0.3867,
    "d": "−38,7 %",
-   "l": "[SOON! 🎉] Adopt Me! : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[DAY 12 🎁] Adopt Me! : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.moy_7j": {
    "v": 748372,
    "d": "748 372",
-   "l": "[SOON! 🎉] Adopt Me! : moyenne des 7 jours précédents",
+   "l": "[DAY 12 🎁] Adopt Me! : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.visites_24h": {
    "v": 20082045,
    "d": "20,08 millions",
-   "l": "[SOON! 🎉] Adopt Me! : visites gagnées en 24 h",
+   "l": "[DAY 12 🎁] Adopt Me! : visites gagnées en 24 h",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.visites_total": {
    "v": 45760428747,
    "d": "45,76 milliards",
-   "l": "[SOON! 🎉] Adopt Me! : visites cumulées depuis la création",
+   "l": "[DAY 12 🎁] Adopt Me! : visites cumulées depuis la création",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.note": {
    "v": 0.8646,
    "d": "86,5 %",
-   "l": "[SOON! 🎉] Adopt Me! : part de votes positifs",
+   "l": "[DAY 12 🎁] Adopt Me! : part de votes positifs",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.rang_veille": {
    "v": 3,
    "d": "3e",
-   "l": "[SOON! 🎉] Adopt Me! : rang la veille",
+   "l": "[DAY 12 🎁] Adopt Me! : rang la veille",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.rang_moy": {
    "v": 3,
    "d": "3e",
-   "l": "[SOON! 🎉] Adopt Me! : rang à la moyenne du jour",
+   "l": "[DAY 12 🎁] Adopt Me! : rang à la moyenne du jour",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.releves": {
    "v": 24,
    "d": "24",
-   "l": "[SOON! 🎉] Adopt Me! : relevés où le jeu a été mesuré",
+   "l": "[DAY 12 🎁] Adopt Me! : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[SOON! 🎉] Adopt Me! : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[DAY 12 🎁] Adopt Me! : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.5569032992.nom": {
@@ -2307,111 +2307,111 @@
    "src": "data/jours/2026-12-11.csv#L12"
   },
   "g.5750914919.nom": {
-   "v": "Fisch 🎄 [NOW]",
-   "d": "Fisch 🎄 [NOW]",
-   "l": "Fisch 🎄 [NOW] : nom",
+   "v": "Fisch🎄[FISCHMAS]",
+   "d": "Fisch🎄[FISCHMAS]",
+   "l": "Fisch🎄[FISCHMAS] : nom",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.rang": {
    "v": 12,
    "d": "12e",
-   "l": "Fisch 🎄 [NOW] : rang au pic du jour",
+   "l": "Fisch🎄[FISCHMAS] : rang au pic du jour",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.pic": {
    "v": 111370,
    "d": "111 370",
-   "l": "Fisch 🎄 [NOW] : pic de joueurs simultanés relevé",
+   "l": "Fisch🎄[FISCHMAS] : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.heure_pic": {
    "v": "15:12",
    "d": "15 h 12",
-   "l": "Fisch 🎄 [NOW] : heure (Paris) du pic relevé",
+   "l": "Fisch🎄[FISCHMAS] : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.moy": {
    "v": 86966,
    "d": "86 966",
-   "l": "Fisch 🎄 [NOW] : moyenne des joueurs simultanés sur la journée",
+   "l": "Fisch🎄[FISCHMAS] : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.createur": {
    "v": "Fisching",
    "d": "Fisching",
-   "l": "Fisch 🎄 [NOW] : créateur",
+   "l": "Fisch🎄[FISCHMAS] : créateur",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "Fisch 🎄 [NOW] : genre",
+   "l": "Fisch🎄[FISCHMAS] : genre",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.var_veille": {
    "v": 0.0596,
    "d": "+6,0 %",
-   "l": "Fisch 🎄 [NOW] : variation de la moyenne par rapport à la veille",
+   "l": "Fisch🎄[FISCHMAS] : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.moy_veille": {
    "v": 82071,
    "d": "82 071",
-   "l": "Fisch 🎄 [NOW] : moyenne de la veille",
+   "l": "Fisch🎄[FISCHMAS] : moyenne de la veille",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.var_7j": {
    "v": -0.0442,
    "d": "−4,4 %",
-   "l": "Fisch 🎄 [NOW] : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "Fisch🎄[FISCHMAS] : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.moy_7j": {
    "v": 90989,
    "d": "90 989",
-   "l": "Fisch 🎄 [NOW] : moyenne des 7 jours précédents",
+   "l": "Fisch🎄[FISCHMAS] : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.visites_24h": {
    "v": 5048330,
    "d": "5,05 millions",
-   "l": "Fisch 🎄 [NOW] : visites gagnées en 24 h",
+   "l": "Fisch🎄[FISCHMAS] : visites gagnées en 24 h",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.visites_total": {
    "v": 5248023718,
    "d": "5,25 milliards",
-   "l": "Fisch 🎄 [NOW] : visites cumulées depuis la création",
+   "l": "Fisch🎄[FISCHMAS] : visites cumulées depuis la création",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.note": {
    "v": 0.9093,
    "d": "90,9 %",
-   "l": "Fisch 🎄 [NOW] : part de votes positifs",
+   "l": "Fisch🎄[FISCHMAS] : part de votes positifs",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.rang_veille": {
    "v": 13,
    "d": "13e",
-   "l": "Fisch 🎄 [NOW] : rang la veille",
+   "l": "Fisch🎄[FISCHMAS] : rang la veille",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.rang_moy": {
    "v": 13,
    "d": "13e",
-   "l": "Fisch 🎄 [NOW] : rang à la moyenne du jour",
+   "l": "Fisch🎄[FISCHMAS] : rang à la moyenne du jour",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.releves": {
    "v": 24,
    "d": "24",
-   "l": "Fisch 🎄 [NOW] : relevés où le jeu a été mesuré",
+   "l": "Fisch🎄[FISCHMAS] : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "Fisch 🎄 [NOW] : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "Fisch🎄[FISCHMAS] : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.3508322461.nom": {
@@ -2523,111 +2523,111 @@
    "src": "data/jours/2026-12-11.csv#L14"
   },
   "g.3317771874.nom": {
-   "v": "🎁 [FREE GIFT] Pet Simulator 99! 🎉",
-   "d": "🎁 [FREE GIFT] Pet Simulator 99! 🎉",
-   "l": "🎁 [FREE GIFT] Pet Simulator 99! 🎉 : nom",
+   "v": "🎄 [RNG] Pet Simulator 99! 🎲",
+   "d": "🎄 [RNG] Pet Simulator 99! 🎲",
+   "l": "🎄 [RNG] Pet Simulator 99! 🎲 : nom",
    "src": "data/jours/2026-12-11.csv#L15"
   },
   "g.3317771874.rang": {
    "v": 14,
    "d": "14e",
-   "l": "🎁 [FREE GIFT] Pet Simulator 99! 🎉 : rang au pic du jour",
+   "l": "🎄 [RNG] Pet Simulator 99! 🎲 : rang au pic du jour",
    "src": "data/jours/2026-12-11.csv#L15"
   },
   "g.3317771874.pic": {
    "v": 101833,
    "d": "101 833",
-   "l": "🎁 [FREE GIFT] Pet Simulator 99! 🎉 : pic de joueurs simultanés relevé",
+   "l": "🎄 [RNG] Pet Simulator 99! 🎲 : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-11.csv#L15"
   },
   "g.3317771874.heure_pic": {
    "v": "01:24",
    "d": "1 h 24",
-   "l": "🎁 [FREE GIFT] Pet Simulator 99! 🎉 : heure (Paris) du pic relevé",
+   "l": "🎄 [RNG] Pet Simulator 99! 🎲 : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-11.csv#L15"
   },
   "g.3317771874.moy": {
    "v": 58572,
    "d": "58 572",
-   "l": "🎁 [FREE GIFT] Pet Simulator 99! 🎉 : moyenne des joueurs simultanés sur la journée",
+   "l": "🎄 [RNG] Pet Simulator 99! 🎲 : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-11.csv#L15"
   },
   "g.3317771874.createur": {
    "v": "BIG Games Pets",
    "d": "BIG Games Pets",
-   "l": "🎁 [FREE GIFT] Pet Simulator 99! 🎉 : créateur",
+   "l": "🎄 [RNG] Pet Simulator 99! 🎲 : créateur",
    "src": "data/jours/2026-12-11.csv#L15"
   },
   "g.3317771874.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "🎁 [FREE GIFT] Pet Simulator 99! 🎉 : genre",
+   "l": "🎄 [RNG] Pet Simulator 99! 🎲 : genre",
    "src": "data/jours/2026-12-11.csv#L15"
   },
   "g.3317771874.var_veille": {
    "v": -0.6366,
    "d": "−63,7 %",
-   "l": "🎁 [FREE GIFT] Pet Simulator 99! 🎉 : variation de la moyenne par rapport à la veille",
+   "l": "🎄 [RNG] Pet Simulator 99! 🎲 : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-11.csv#L15"
   },
   "g.3317771874.moy_veille": {
    "v": 161198,
    "d": "161 198",
-   "l": "🎁 [FREE GIFT] Pet Simulator 99! 🎉 : moyenne de la veille",
+   "l": "🎄 [RNG] Pet Simulator 99! 🎲 : moyenne de la veille",
    "src": "data/jours/2026-12-11.csv#L15"
   },
   "g.3317771874.var_7j": {
    "v": -0.6972,
    "d": "−69,7 %",
-   "l": "🎁 [FREE GIFT] Pet Simulator 99! 🎉 : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "🎄 [RNG] Pet Simulator 99! 🎲 : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L15"
   },
   "g.3317771874.moy_7j": {
    "v": 193417,
    "d": "193 417",
-   "l": "🎁 [FREE GIFT] Pet Simulator 99! 🎉 : moyenne des 7 jours précédents",
+   "l": "🎄 [RNG] Pet Simulator 99! 🎲 : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L15"
   },
   "g.3317771874.visites_24h": {
    "v": 9671676,
    "d": "9,67 millions",
-   "l": "🎁 [FREE GIFT] Pet Simulator 99! 🎉 : visites gagnées en 24 h",
+   "l": "🎄 [RNG] Pet Simulator 99! 🎲 : visites gagnées en 24 h",
    "src": "data/jours/2026-12-11.csv#L15"
   },
   "g.3317771874.visites_total": {
    "v": 2792031466,
    "d": "2,79 milliards",
-   "l": "🎁 [FREE GIFT] Pet Simulator 99! 🎉 : visites cumulées depuis la création",
+   "l": "🎄 [RNG] Pet Simulator 99! 🎲 : visites cumulées depuis la création",
    "src": "data/jours/2026-12-11.csv#L15"
   },
   "g.3317771874.note": {
    "v": 0.9473,
    "d": "94,7 %",
-   "l": "🎁 [FREE GIFT] Pet Simulator 99! 🎉 : part de votes positifs",
+   "l": "🎄 [RNG] Pet Simulator 99! 🎲 : part de votes positifs",
    "src": "data/jours/2026-12-11.csv#L15"
   },
   "g.3317771874.rang_veille": {
    "v": 6,
    "d": "6e",
-   "l": "🎁 [FREE GIFT] Pet Simulator 99! 🎉 : rang la veille",
+   "l": "🎄 [RNG] Pet Simulator 99! 🎲 : rang la veille",
    "src": "data/jours/2026-12-11.csv#L15"
   },
   "g.3317771874.rang_moy": {
    "v": 20,
    "d": "20e",
-   "l": "🎁 [FREE GIFT] Pet Simulator 99! 🎉 : rang à la moyenne du jour",
+   "l": "🎄 [RNG] Pet Simulator 99! 🎲 : rang à la moyenne du jour",
    "src": "data/jours/2026-12-11.csv#L15"
   },
   "g.3317771874.releves": {
    "v": 24,
    "d": "24",
-   "l": "🎁 [FREE GIFT] Pet Simulator 99! 🎉 : relevés où le jeu a été mesuré",
+   "l": "🎄 [RNG] Pet Simulator 99! 🎲 : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-11.csv#L15"
   },
   "g.3317771874.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "🎁 [FREE GIFT] Pet Simulator 99! 🎉 : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "🎄 [RNG] Pet Simulator 99! 🎲 : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-11.csv#L15"
   },
   "g.7709344486.nom": {
@@ -2847,111 +2847,111 @@
    "src": "data/jours/2026-12-11.csv#L17"
   },
   "g.4778845442.nom": {
-   "v": "[🎄XMAS] Toilet Tower Defense",
-   "d": "[🎄XMAS] Toilet Tower Defense",
-   "l": "[🎄XMAS] Toilet Tower Defense : nom",
+   "v": "[⌛45 MIN] Toilet Tower Defense",
+   "d": "[⌛45 MIN] Toilet Tower Defense",
+   "l": "[⌛45 MIN] Toilet Tower Defense : nom",
    "src": "data/jours/2026-12-11.csv#L18"
   },
   "g.4778845442.rang": {
    "v": 17,
    "d": "17e",
-   "l": "[🎄XMAS] Toilet Tower Defense : rang au pic du jour",
+   "l": "[⌛45 MIN] Toilet Tower Defense : rang au pic du jour",
    "src": "data/jours/2026-12-11.csv#L18"
   },
   "g.4778845442.pic": {
    "v": 88041,
    "d": "88 041",
-   "l": "[🎄XMAS] Toilet Tower Defense : pic de joueurs simultanés relevé",
+   "l": "[⌛45 MIN] Toilet Tower Defense : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-11.csv#L18"
   },
   "g.4778845442.heure_pic": {
    "v": "15:12",
    "d": "15 h 12",
-   "l": "[🎄XMAS] Toilet Tower Defense : heure (Paris) du pic relevé",
+   "l": "[⌛45 MIN] Toilet Tower Defense : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-11.csv#L18"
   },
   "g.4778845442.moy": {
    "v": 69037,
    "d": "69 037",
-   "l": "[🎄XMAS] Toilet Tower Defense : moyenne des joueurs simultanés sur la journée",
+   "l": "[⌛45 MIN] Toilet Tower Defense : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-11.csv#L18"
   },
   "g.4778845442.createur": {
    "v": "Telanthric Development",
    "d": "Telanthric Development",
-   "l": "[🎄XMAS] Toilet Tower Defense : créateur",
+   "l": "[⌛45 MIN] Toilet Tower Defense : créateur",
    "src": "data/jours/2026-12-11.csv#L18"
   },
   "g.4778845442.genre": {
    "v": "Strategy",
    "d": "Stratégie",
-   "l": "[🎄XMAS] Toilet Tower Defense : genre",
+   "l": "[⌛45 MIN] Toilet Tower Defense : genre",
    "src": "data/jours/2026-12-11.csv#L18"
   },
   "g.4778845442.var_veille": {
    "v": 0.1009,
    "d": "+10,1 %",
-   "l": "[🎄XMAS] Toilet Tower Defense : variation de la moyenne par rapport à la veille",
+   "l": "[⌛45 MIN] Toilet Tower Defense : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-11.csv#L18"
   },
   "g.4778845442.moy_veille": {
    "v": 62710,
    "d": "62 710",
-   "l": "[🎄XMAS] Toilet Tower Defense : moyenne de la veille",
+   "l": "[⌛45 MIN] Toilet Tower Defense : moyenne de la veille",
    "src": "data/jours/2026-12-11.csv#L18"
   },
   "g.4778845442.var_7j": {
    "v": 0.0799,
    "d": "+8,0 %",
-   "l": "[🎄XMAS] Toilet Tower Defense : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[⌛45 MIN] Toilet Tower Defense : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L18"
   },
   "g.4778845442.moy_7j": {
    "v": 63928,
    "d": "63 928",
-   "l": "[🎄XMAS] Toilet Tower Defense : moyenne des 7 jours précédents",
+   "l": "[⌛45 MIN] Toilet Tower Defense : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L18"
   },
   "g.4778845442.visites_24h": {
    "v": 6731102,
    "d": "6,73 millions",
-   "l": "[🎄XMAS] Toilet Tower Defense : visites gagnées en 24 h",
+   "l": "[⌛45 MIN] Toilet Tower Defense : visites gagnées en 24 h",
    "src": "data/jours/2026-12-11.csv#L18"
   },
   "g.4778845442.visites_total": {
    "v": 6336884467,
    "d": "6,34 milliards",
-   "l": "[🎄XMAS] Toilet Tower Defense : visites cumulées depuis la création",
+   "l": "[⌛45 MIN] Toilet Tower Defense : visites cumulées depuis la création",
    "src": "data/jours/2026-12-11.csv#L18"
   },
   "g.4778845442.note": {
    "v": 0.8674,
    "d": "86,7 %",
-   "l": "[🎄XMAS] Toilet Tower Defense : part de votes positifs",
+   "l": "[⌛45 MIN] Toilet Tower Defense : part de votes positifs",
    "src": "data/jours/2026-12-11.csv#L18"
   },
   "g.4778845442.rang_veille": {
    "v": 16,
    "d": "16e",
-   "l": "[🎄XMAS] Toilet Tower Defense : rang la veille",
+   "l": "[⌛45 MIN] Toilet Tower Defense : rang la veille",
    "src": "data/jours/2026-12-11.csv#L18"
   },
   "g.4778845442.rang_moy": {
    "v": 16,
    "d": "16e",
-   "l": "[🎄XMAS] Toilet Tower Defense : rang à la moyenne du jour",
+   "l": "[⌛45 MIN] Toilet Tower Defense : rang à la moyenne du jour",
    "src": "data/jours/2026-12-11.csv#L18"
   },
   "g.4778845442.releves": {
    "v": 24,
    "d": "24",
-   "l": "[🎄XMAS] Toilet Tower Defense : relevés où le jeu a été mesuré",
+   "l": "[⌛45 MIN] Toilet Tower Defense : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-11.csv#L18"
   },
   "g.4778845442.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[🎄XMAS] Toilet Tower Defense : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[⌛45 MIN] Toilet Tower Defense : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-11.csv#L18"
   },
   "g.10775691788.nom": {
@@ -7875,111 +7875,111 @@
    "src": "data/jours/2026-12-11.csv#L64"
   },
   "g.10769419495.nom": {
-   "v": "[⏳ 2H] Ability Craft",
-   "d": "[⏳ 2H] Ability Craft",
-   "l": "[⏳ 2H] Ability Craft : nom",
+   "v": "[⏳ 1H] Ability Craft",
+   "d": "[⏳ 1H] Ability Craft",
+   "l": "[⏳ 1H] Ability Craft : nom",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.rang": {
    "v": 64,
    "d": "64e",
-   "l": "[⏳ 2H] Ability Craft : rang au pic du jour",
+   "l": "[⏳ 1H] Ability Craft : rang au pic du jour",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.pic": {
    "v": 27940,
    "d": "27 940",
-   "l": "[⏳ 2H] Ability Craft : pic de joueurs simultanés relevé",
+   "l": "[⏳ 1H] Ability Craft : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.heure_pic": {
    "v": "14:12",
    "d": "14 h 12",
-   "l": "[⏳ 2H] Ability Craft : heure (Paris) du pic relevé",
+   "l": "[⏳ 1H] Ability Craft : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.moy": {
    "v": 20852,
    "d": "20 852",
-   "l": "[⏳ 2H] Ability Craft : moyenne des joueurs simultanés sur la journée",
+   "l": "[⏳ 1H] Ability Craft : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.createur": {
    "v": "hella aura",
    "d": "hella aura",
-   "l": "[⏳ 2H] Ability Craft : créateur",
+   "l": "[⏳ 1H] Ability Craft : créateur",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.genre": {
    "v": "Action",
    "d": "Action",
-   "l": "[⏳ 2H] Ability Craft : genre",
+   "l": "[⏳ 1H] Ability Craft : genre",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.var_veille": {
    "v": 0.0569,
    "d": "+5,7 %",
-   "l": "[⏳ 2H] Ability Craft : variation de la moyenne par rapport à la veille",
+   "l": "[⏳ 1H] Ability Craft : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.moy_veille": {
    "v": 19729,
    "d": "19 729",
-   "l": "[⏳ 2H] Ability Craft : moyenne de la veille",
+   "l": "[⏳ 1H] Ability Craft : moyenne de la veille",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.var_7j": {
    "v": 0.1099,
    "d": "+11,0 %",
-   "l": "[⏳ 2H] Ability Craft : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[⏳ 1H] Ability Craft : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.moy_7j": {
    "v": 18787,
    "d": "18 787",
-   "l": "[⏳ 2H] Ability Craft : moyenne des 7 jours précédents",
+   "l": "[⏳ 1H] Ability Craft : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.visites_24h": {
    "v": 1887776,
    "d": "1,89 million",
-   "l": "[⏳ 2H] Ability Craft : visites gagnées en 24 h",
+   "l": "[⏳ 1H] Ability Craft : visites gagnées en 24 h",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.visites_total": {
    "v": 12697432,
    "d": "12,7 millions",
-   "l": "[⏳ 2H] Ability Craft : visites cumulées depuis la création",
+   "l": "[⏳ 1H] Ability Craft : visites cumulées depuis la création",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.note": {
    "v": 0.7267,
    "d": "72,7 %",
-   "l": "[⏳ 2H] Ability Craft : part de votes positifs",
+   "l": "[⏳ 1H] Ability Craft : part de votes positifs",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.rang_veille": {
    "v": 60,
    "d": "60e",
-   "l": "[⏳ 2H] Ability Craft : rang la veille",
+   "l": "[⏳ 1H] Ability Craft : rang la veille",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.rang_moy": {
    "v": 59,
    "d": "59e",
-   "l": "[⏳ 2H] Ability Craft : rang à la moyenne du jour",
+   "l": "[⏳ 1H] Ability Craft : rang à la moyenne du jour",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.releves": {
    "v": 24,
    "d": "24",
-   "l": "[⏳ 2H] Ability Craft : relevés où le jeu a été mesuré",
+   "l": "[⏳ 1H] Ability Craft : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[⏳ 2H] Ability Craft : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[⏳ 1H] Ability Craft : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10764627709.nom": {
@@ -9891,111 +9891,111 @@
    "src": "data/jours/2026-12-11.csv#L83"
   },
   "g.10774945867.nom": {
-   "v": "[💧] Flood a House",
-   "d": "[💧] Flood a House",
-   "l": "[💧] Flood a House : nom",
+   "v": "[🏚️CH2] Flood a House",
+   "d": "[🏚️CH2] Flood a House",
+   "l": "[🏚️CH2] Flood a House : nom",
    "src": "data/jours/2026-12-11.csv#L84"
   },
   "g.10774945867.rang": {
    "v": 83,
    "d": "83e",
-   "l": "[💧] Flood a House : rang au pic du jour",
+   "l": "[🏚️CH2] Flood a House : rang au pic du jour",
    "src": "data/jours/2026-12-11.csv#L84"
   },
   "g.10774945867.pic": {
    "v": 23131,
    "d": "23 131",
-   "l": "[💧] Flood a House : pic de joueurs simultanés relevé",
+   "l": "[🏚️CH2] Flood a House : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-11.csv#L84"
   },
   "g.10774945867.heure_pic": {
    "v": "19:12",
    "d": "19 h 12",
-   "l": "[💧] Flood a House : heure (Paris) du pic relevé",
+   "l": "[🏚️CH2] Flood a House : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-11.csv#L84"
   },
   "g.10774945867.moy": {
    "v": 16462,
    "d": "16 462",
-   "l": "[💧] Flood a House : moyenne des joueurs simultanés sur la journée",
+   "l": "[🏚️CH2] Flood a House : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-11.csv#L84"
   },
   "g.10774945867.createur": {
    "v": "Broken Wand Studios",
    "d": "Broken Wand Studios",
-   "l": "[💧] Flood a House : créateur",
+   "l": "[🏚️CH2] Flood a House : créateur",
    "src": "data/jours/2026-12-11.csv#L84"
   },
   "g.10774945867.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[💧] Flood a House : genre",
+   "l": "[🏚️CH2] Flood a House : genre",
    "src": "data/jours/2026-12-11.csv#L84"
   },
   "g.10774945867.var_veille": {
    "v": 0.1836,
    "d": "+18,4 %",
-   "l": "[💧] Flood a House : variation de la moyenne par rapport à la veille",
+   "l": "[🏚️CH2] Flood a House : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-11.csv#L84"
   },
   "g.10774945867.moy_veille": {
    "v": 13909,
    "d": "13 909",
-   "l": "[💧] Flood a House : moyenne de la veille",
+   "l": "[🏚️CH2] Flood a House : moyenne de la veille",
    "src": "data/jours/2026-12-11.csv#L84"
   },
   "g.10774945867.var_7j": {
    "v": 0.2457,
    "d": "+24,6 %",
-   "l": "[💧] Flood a House : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[🏚️CH2] Flood a House : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L84"
   },
   "g.10774945867.moy_7j": {
    "v": 13215,
    "d": "13 215",
-   "l": "[💧] Flood a House : moyenne des 7 jours précédents",
+   "l": "[🏚️CH2] Flood a House : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L84"
   },
   "g.10774945867.visites_24h": {
    "v": 2248060,
    "d": "2,25 millions",
-   "l": "[💧] Flood a House : visites gagnées en 24 h",
+   "l": "[🏚️CH2] Flood a House : visites gagnées en 24 h",
    "src": "data/jours/2026-12-11.csv#L84"
   },
   "g.10774945867.visites_total": {
    "v": 13834995,
    "d": "13,83 millions",
-   "l": "[💧] Flood a House : visites cumulées depuis la création",
+   "l": "[🏚️CH2] Flood a House : visites cumulées depuis la création",
    "src": "data/jours/2026-12-11.csv#L84"
   },
   "g.10774945867.note": {
    "v": 0.962,
    "d": "96,2 %",
-   "l": "[💧] Flood a House : part de votes positifs",
+   "l": "[🏚️CH2] Flood a House : part de votes positifs",
    "src": "data/jours/2026-12-11.csv#L84"
   },
   "g.10774945867.rang_veille": {
    "v": 100,
    "d": "100e",
-   "l": "[💧] Flood a House : rang la veille",
+   "l": "[🏚️CH2] Flood a House : rang la veille",
    "src": "data/jours/2026-12-11.csv#L84"
   },
   "g.10774945867.rang_moy": {
    "v": 74,
    "d": "74e",
-   "l": "[💧] Flood a House : rang à la moyenne du jour",
+   "l": "[🏚️CH2] Flood a House : rang à la moyenne du jour",
    "src": "data/jours/2026-12-11.csv#L84"
   },
   "g.10774945867.releves": {
    "v": 24,
    "d": "24",
-   "l": "[💧] Flood a House : relevés où le jeu a été mesuré",
+   "l": "[🏚️CH2] Flood a House : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-11.csv#L84"
   },
   "g.10774945867.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[💧] Flood a House : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[🏚️CH2] Flood a House : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-11.csv#L84"
   },
   "g.10776249452.nom": {
@@ -10311,111 +10311,111 @@
    "src": "data/jours/2026-12-11.csv#L87"
   },
   "g.9584852943.nom": {
-   "v": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate",
-   "d": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate",
-   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : nom",
+   "v": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate",
+   "d": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate",
+   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : nom",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.rang": {
    "v": 87,
    "d": "87e",
-   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : rang au pic du jour",
+   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : rang au pic du jour",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.pic": {
    "v": 22155,
    "d": "22 155",
-   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : pic de joueurs simultanés relevé",
+   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.heure_pic": {
    "v": "13:12",
    "d": "13 h 12",
-   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : heure (Paris) du pic relevé",
+   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.moy": {
    "v": 14358,
    "d": "14 358",
-   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des joueurs simultanés sur la journée",
+   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.createur": {
    "v": "SecretVerse Studio",
    "d": "SecretVerse Studio",
-   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : créateur",
+   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : créateur",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : genre",
+   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : genre",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.var_veille": {
    "v": 0.0072,
    "d": "+0,7 %",
-   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport à la veille",
+   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.moy_veille": {
    "v": 14256,
    "d": "14 256",
-   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne de la veille",
+   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne de la veille",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.var_7j": {
    "v": -0.2496,
    "d": "−25,0 %",
-   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.moy_7j": {
    "v": 19134,
    "d": "19 134",
-   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des 7 jours précédents",
+   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.visites_24h": {
    "v": 2570842,
    "d": "2,57 millions",
-   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : visites gagnées en 24 h",
+   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : visites gagnées en 24 h",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.visites_total": {
    "v": 6791649188,
    "d": "6,79 milliards",
-   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : visites cumulées depuis la création",
+   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : visites cumulées depuis la création",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.note": {
    "v": 0.9664,
    "d": "96,6 %",
-   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : part de votes positifs",
+   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : part de votes positifs",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.rang_veille": {
    "v": 82,
    "d": "82e",
-   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : rang la veille",
+   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : rang la veille",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.rang_moy": {
    "v": 97,
    "d": "97e",
-   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : rang à la moyenne du jour",
+   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : rang à la moyenne du jour",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.releves": {
    "v": 24,
    "d": "24",
-   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : relevés où le jeu a été mesuré",
+   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[X5] +1 Speed Keyboard Escape | Candy & Chocolate : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.10767440283.nom": {
@@ -12051,8 +12051,8 @@
    "src": "data/jours/2026-12-11.csv#L582"
   },
   "baisse.4.nom": {
-   "v": "🎁 [FREE GIFT] Pet Simulator 99! 🎉",
-   "d": "🎁 [FREE GIFT] Pet Simulator 99! 🎉",
+   "v": "🎄 [RNG] Pet Simulator 99! 🎲",
+   "d": "🎄 [RNG] Pet Simulator 99! 🎲",
    "l": "Baisse n° 4 : nom",
    "src": "data/jours/2026-12-11.csv#L15"
   },
@@ -12443,7 +12443,7 @@
      "valeur": 850743
     },
     {
-     "nom": "[SOON! 🎉] Adopt Me!",
+     "nom": "[DAY 12 🎁] Adopt Me!",
      "valeur": 796002
     },
     {
@@ -12507,7 +12507,7 @@
      "valeur": -0.6191
     },
     {
-     "nom": "🎁 [FREE GIFT] Pet Simulator 99! 🎉",
+     "nom": "🎄 [RNG] Pet Simulator 99! 🎲",
      "valeur": -0.6972
     },
     {
