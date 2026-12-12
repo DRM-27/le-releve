@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-11",
- "genere": "2026-12-12T18:05:39Z",
+ "genere": "2026-12-12T19:05:32Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -2847,111 +2847,111 @@
    "src": "data/jours/2026-12-11.csv#L17"
   },
   "g.4778845442.nom": {
-   "v": "[⌛45 MIN] Toilet Tower Defense",
-   "d": "[⌛45 MIN] Toilet Tower Defense",
-   "l": "[⌛45 MIN] Toilet Tower Defense : nom",
+   "v": "[🔥EP 82] Toilet Tower Defense",
+   "d": "[🔥EP 82] Toilet Tower Defense",
+   "l": "[🔥EP 82] Toilet Tower Defense : nom",
    "src": "data/jours/2026-12-11.csv#L18"
   },
   "g.4778845442.rang": {
    "v": 17,
    "d": "17e",
-   "l": "[⌛45 MIN] Toilet Tower Defense : rang au pic du jour",
+   "l": "[🔥EP 82] Toilet Tower Defense : rang au pic du jour",
    "src": "data/jours/2026-12-11.csv#L18"
   },
   "g.4778845442.pic": {
    "v": 88041,
    "d": "88 041",
-   "l": "[⌛45 MIN] Toilet Tower Defense : pic de joueurs simultanés relevé",
+   "l": "[🔥EP 82] Toilet Tower Defense : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-11.csv#L18"
   },
   "g.4778845442.heure_pic": {
    "v": "15:12",
    "d": "15 h 12",
-   "l": "[⌛45 MIN] Toilet Tower Defense : heure (Paris) du pic relevé",
+   "l": "[🔥EP 82] Toilet Tower Defense : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-11.csv#L18"
   },
   "g.4778845442.moy": {
    "v": 69037,
    "d": "69 037",
-   "l": "[⌛45 MIN] Toilet Tower Defense : moyenne des joueurs simultanés sur la journée",
+   "l": "[🔥EP 82] Toilet Tower Defense : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-11.csv#L18"
   },
   "g.4778845442.createur": {
    "v": "Telanthric Development",
    "d": "Telanthric Development",
-   "l": "[⌛45 MIN] Toilet Tower Defense : créateur",
+   "l": "[🔥EP 82] Toilet Tower Defense : créateur",
    "src": "data/jours/2026-12-11.csv#L18"
   },
   "g.4778845442.genre": {
    "v": "Strategy",
    "d": "Stratégie",
-   "l": "[⌛45 MIN] Toilet Tower Defense : genre",
+   "l": "[🔥EP 82] Toilet Tower Defense : genre",
    "src": "data/jours/2026-12-11.csv#L18"
   },
   "g.4778845442.var_veille": {
    "v": 0.1009,
    "d": "+10,1 %",
-   "l": "[⌛45 MIN] Toilet Tower Defense : variation de la moyenne par rapport à la veille",
+   "l": "[🔥EP 82] Toilet Tower Defense : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-11.csv#L18"
   },
   "g.4778845442.moy_veille": {
    "v": 62710,
    "d": "62 710",
-   "l": "[⌛45 MIN] Toilet Tower Defense : moyenne de la veille",
+   "l": "[🔥EP 82] Toilet Tower Defense : moyenne de la veille",
    "src": "data/jours/2026-12-11.csv#L18"
   },
   "g.4778845442.var_7j": {
    "v": 0.0799,
    "d": "+8,0 %",
-   "l": "[⌛45 MIN] Toilet Tower Defense : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[🔥EP 82] Toilet Tower Defense : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L18"
   },
   "g.4778845442.moy_7j": {
    "v": 63928,
    "d": "63 928",
-   "l": "[⌛45 MIN] Toilet Tower Defense : moyenne des 7 jours précédents",
+   "l": "[🔥EP 82] Toilet Tower Defense : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L18"
   },
   "g.4778845442.visites_24h": {
    "v": 6731102,
    "d": "6,73 millions",
-   "l": "[⌛45 MIN] Toilet Tower Defense : visites gagnées en 24 h",
+   "l": "[🔥EP 82] Toilet Tower Defense : visites gagnées en 24 h",
    "src": "data/jours/2026-12-11.csv#L18"
   },
   "g.4778845442.visites_total": {
    "v": 6336884467,
    "d": "6,34 milliards",
-   "l": "[⌛45 MIN] Toilet Tower Defense : visites cumulées depuis la création",
+   "l": "[🔥EP 82] Toilet Tower Defense : visites cumulées depuis la création",
    "src": "data/jours/2026-12-11.csv#L18"
   },
   "g.4778845442.note": {
    "v": 0.8674,
    "d": "86,7 %",
-   "l": "[⌛45 MIN] Toilet Tower Defense : part de votes positifs",
+   "l": "[🔥EP 82] Toilet Tower Defense : part de votes positifs",
    "src": "data/jours/2026-12-11.csv#L18"
   },
   "g.4778845442.rang_veille": {
    "v": 16,
    "d": "16e",
-   "l": "[⌛45 MIN] Toilet Tower Defense : rang la veille",
+   "l": "[🔥EP 82] Toilet Tower Defense : rang la veille",
    "src": "data/jours/2026-12-11.csv#L18"
   },
   "g.4778845442.rang_moy": {
    "v": 16,
    "d": "16e",
-   "l": "[⌛45 MIN] Toilet Tower Defense : rang à la moyenne du jour",
+   "l": "[🔥EP 82] Toilet Tower Defense : rang à la moyenne du jour",
    "src": "data/jours/2026-12-11.csv#L18"
   },
   "g.4778845442.releves": {
    "v": 24,
    "d": "24",
-   "l": "[⌛45 MIN] Toilet Tower Defense : relevés où le jeu a été mesuré",
+   "l": "[🔥EP 82] Toilet Tower Defense : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-11.csv#L18"
   },
   "g.4778845442.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[⌛45 MIN] Toilet Tower Defense : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[🔥EP 82] Toilet Tower Defense : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-11.csv#L18"
   },
   "g.10775691788.nom": {
@@ -3063,111 +3063,111 @@
    "src": "data/jours/2026-12-11.csv#L19"
   },
   "g.6701277882.nom": {
-   "v": "[☁️UPD] Fish It! 🐟",
-   "d": "[☁️UPD] Fish It! 🐟",
-   "l": "[☁️UPD] Fish It! 🐟 : nom",
+   "v": "[6 HRS] Fish It! 🐟",
+   "d": "[6 HRS] Fish It! 🐟",
+   "l": "[6 HRS] Fish It! 🐟 : nom",
    "src": "data/jours/2026-12-11.csv#L20"
   },
   "g.6701277882.rang": {
    "v": 19,
    "d": "19e",
-   "l": "[☁️UPD] Fish It! 🐟 : rang au pic du jour",
+   "l": "[6 HRS] Fish It! 🐟 : rang au pic du jour",
    "src": "data/jours/2026-12-11.csv#L20"
   },
   "g.6701277882.pic": {
    "v": 81453,
    "d": "81 453",
-   "l": "[☁️UPD] Fish It! 🐟 : pic de joueurs simultanés relevé",
+   "l": "[6 HRS] Fish It! 🐟 : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-11.csv#L20"
   },
   "g.6701277882.heure_pic": {
    "v": "18:12",
    "d": "18 h 12",
-   "l": "[☁️UPD] Fish It! 🐟 : heure (Paris) du pic relevé",
+   "l": "[6 HRS] Fish It! 🐟 : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-11.csv#L20"
   },
   "g.6701277882.moy": {
    "v": 79479,
    "d": "79 479",
-   "l": "[☁️UPD] Fish It! 🐟 : moyenne des joueurs simultanés sur la journée",
+   "l": "[6 HRS] Fish It! 🐟 : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-11.csv#L20"
   },
   "g.6701277882.createur": {
    "v": "Fish Atelier",
    "d": "Fish Atelier",
-   "l": "[☁️UPD] Fish It! 🐟 : créateur",
+   "l": "[6 HRS] Fish It! 🐟 : créateur",
    "src": "data/jours/2026-12-11.csv#L20"
   },
   "g.6701277882.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[☁️UPD] Fish It! 🐟 : genre",
+   "l": "[6 HRS] Fish It! 🐟 : genre",
    "src": "data/jours/2026-12-11.csv#L20"
   },
   "g.6701277882.var_veille": {
    "v": 0.0179,
    "d": "+1,8 %",
-   "l": "[☁️UPD] Fish It! 🐟 : variation de la moyenne par rapport à la veille",
+   "l": "[6 HRS] Fish It! 🐟 : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-11.csv#L20"
   },
   "g.6701277882.moy_veille": {
    "v": 78082,
    "d": "78 082",
-   "l": "[☁️UPD] Fish It! 🐟 : moyenne de la veille",
+   "l": "[6 HRS] Fish It! 🐟 : moyenne de la veille",
    "src": "data/jours/2026-12-11.csv#L20"
   },
   "g.6701277882.var_7j": {
    "v": 0.0108,
    "d": "+1,1 %",
-   "l": "[☁️UPD] Fish It! 🐟 : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[6 HRS] Fish It! 🐟 : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L20"
   },
   "g.6701277882.moy_7j": {
    "v": 78631,
    "d": "78 631",
-   "l": "[☁️UPD] Fish It! 🐟 : moyenne des 7 jours précédents",
+   "l": "[6 HRS] Fish It! 🐟 : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L20"
   },
   "g.6701277882.visites_24h": {
    "v": 1447935,
    "d": "1,45 million",
-   "l": "[☁️UPD] Fish It! 🐟 : visites gagnées en 24 h",
+   "l": "[6 HRS] Fish It! 🐟 : visites gagnées en 24 h",
    "src": "data/jours/2026-12-11.csv#L20"
   },
   "g.6701277882.visites_total": {
    "v": 4862772034,
    "d": "4,86 milliards",
-   "l": "[☁️UPD] Fish It! 🐟 : visites cumulées depuis la création",
+   "l": "[6 HRS] Fish It! 🐟 : visites cumulées depuis la création",
    "src": "data/jours/2026-12-11.csv#L20"
   },
   "g.6701277882.note": {
    "v": 0.8284,
    "d": "82,8 %",
-   "l": "[☁️UPD] Fish It! 🐟 : part de votes positifs",
+   "l": "[6 HRS] Fish It! 🐟 : part de votes positifs",
    "src": "data/jours/2026-12-11.csv#L20"
   },
   "g.6701277882.rang_veille": {
    "v": 17,
    "d": "17e",
-   "l": "[☁️UPD] Fish It! 🐟 : rang la veille",
+   "l": "[6 HRS] Fish It! 🐟 : rang la veille",
    "src": "data/jours/2026-12-11.csv#L20"
   },
   "g.6701277882.rang_moy": {
    "v": 14,
    "d": "14e",
-   "l": "[☁️UPD] Fish It! 🐟 : rang à la moyenne du jour",
+   "l": "[6 HRS] Fish It! 🐟 : rang à la moyenne du jour",
    "src": "data/jours/2026-12-11.csv#L20"
   },
   "g.6701277882.releves": {
    "v": 24,
    "d": "24",
-   "l": "[☁️UPD] Fish It! 🐟 : relevés où le jeu a été mesuré",
+   "l": "[6 HRS] Fish It! 🐟 : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-11.csv#L20"
   },
   "g.6701277882.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[☁️UPD] Fish It! 🐟 : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[6 HRS] Fish It! 🐟 : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-11.csv#L20"
   },
   "g.601130232.nom": {
@@ -6267,111 +6267,111 @@
    "src": "data/jours/2026-12-11.csv#L49"
   },
   "g.10768372261.nom": {
-   "v": "[UPD] Patrol Sim",
-   "d": "[UPD] Patrol Sim",
-   "l": "[UPD] Patrol Sim : nom",
+   "v": "Patrol Sim",
+   "d": "Patrol Sim",
+   "l": "Patrol Sim : nom",
    "src": "data/jours/2026-12-11.csv#L50"
   },
   "g.10768372261.rang": {
    "v": 49,
    "d": "49e",
-   "l": "[UPD] Patrol Sim : rang au pic du jour",
+   "l": "Patrol Sim : rang au pic du jour",
    "src": "data/jours/2026-12-11.csv#L50"
   },
   "g.10768372261.pic": {
    "v": 38178,
    "d": "38 178",
-   "l": "[UPD] Patrol Sim : pic de joueurs simultanés relevé",
+   "l": "Patrol Sim : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-11.csv#L50"
   },
   "g.10768372261.heure_pic": {
    "v": "18:12",
    "d": "18 h 12",
-   "l": "[UPD] Patrol Sim : heure (Paris) du pic relevé",
+   "l": "Patrol Sim : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-11.csv#L50"
   },
   "g.10768372261.moy": {
    "v": 28806,
    "d": "28 806",
-   "l": "[UPD] Patrol Sim : moyenne des joueurs simultanés sur la journée",
+   "l": "Patrol Sim : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-11.csv#L50"
   },
   "g.10768372261.createur": {
    "v": "Blackbox Express",
    "d": "Blackbox Express",
-   "l": "[UPD] Patrol Sim : créateur",
+   "l": "Patrol Sim : créateur",
    "src": "data/jours/2026-12-11.csv#L50"
   },
   "g.10768372261.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[UPD] Patrol Sim : genre",
+   "l": "Patrol Sim : genre",
    "src": "data/jours/2026-12-11.csv#L50"
   },
   "g.10768372261.var_veille": {
    "v": 0.1132,
    "d": "+11,3 %",
-   "l": "[UPD] Patrol Sim : variation de la moyenne par rapport à la veille",
+   "l": "Patrol Sim : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-11.csv#L50"
   },
   "g.10768372261.moy_veille": {
    "v": 25877,
    "d": "25 877",
-   "l": "[UPD] Patrol Sim : moyenne de la veille",
+   "l": "Patrol Sim : moyenne de la veille",
    "src": "data/jours/2026-12-11.csv#L50"
   },
   "g.10768372261.var_7j": {
    "v": 0.7572,
    "d": "+75,7 %",
-   "l": "[UPD] Patrol Sim : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "Patrol Sim : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L50"
   },
   "g.10768372261.moy_7j": {
    "v": 16393,
    "d": "16 393",
-   "l": "[UPD] Patrol Sim : moyenne des 7 jours précédents",
+   "l": "Patrol Sim : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L50"
   },
   "g.10768372261.visites_24h": {
    "v": 2598024,
    "d": "2,6 millions",
-   "l": "[UPD] Patrol Sim : visites gagnées en 24 h",
+   "l": "Patrol Sim : visites gagnées en 24 h",
    "src": "data/jours/2026-12-11.csv#L50"
   },
   "g.10768372261.visites_total": {
    "v": 13656009,
    "d": "13,66 millions",
-   "l": "[UPD] Patrol Sim : visites cumulées depuis la création",
+   "l": "Patrol Sim : visites cumulées depuis la création",
    "src": "data/jours/2026-12-11.csv#L50"
   },
   "g.10768372261.note": {
    "v": 0.9408,
    "d": "94,1 %",
-   "l": "[UPD] Patrol Sim : part de votes positifs",
+   "l": "Patrol Sim : part de votes positifs",
    "src": "data/jours/2026-12-11.csv#L50"
   },
   "g.10768372261.rang_veille": {
    "v": 48,
    "d": "48e",
-   "l": "[UPD] Patrol Sim : rang la veille",
+   "l": "Patrol Sim : rang la veille",
    "src": "data/jours/2026-12-11.csv#L50"
   },
   "g.10768372261.rang_moy": {
    "v": 47,
    "d": "47e",
-   "l": "[UPD] Patrol Sim : rang à la moyenne du jour",
+   "l": "Patrol Sim : rang à la moyenne du jour",
    "src": "data/jours/2026-12-11.csv#L50"
   },
   "g.10768372261.releves": {
    "v": 24,
    "d": "24",
-   "l": "[UPD] Patrol Sim : relevés où le jeu a été mesuré",
+   "l": "Patrol Sim : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-11.csv#L50"
   },
   "g.10768372261.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[UPD] Patrol Sim : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "Patrol Sim : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-11.csv#L50"
   },
   "g.4658598196.nom": {
@@ -7875,111 +7875,111 @@
    "src": "data/jours/2026-12-11.csv#L64"
   },
   "g.10769419495.nom": {
-   "v": "[⏳ 1H] Ability Craft",
-   "d": "[⏳ 1H] Ability Craft",
-   "l": "[⏳ 1H] Ability Craft : nom",
+   "v": "[🔴 LIVE] Ability Craft",
+   "d": "[🔴 LIVE] Ability Craft",
+   "l": "[🔴 LIVE] Ability Craft : nom",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.rang": {
    "v": 64,
    "d": "64e",
-   "l": "[⏳ 1H] Ability Craft : rang au pic du jour",
+   "l": "[🔴 LIVE] Ability Craft : rang au pic du jour",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.pic": {
    "v": 27940,
    "d": "27 940",
-   "l": "[⏳ 1H] Ability Craft : pic de joueurs simultanés relevé",
+   "l": "[🔴 LIVE] Ability Craft : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.heure_pic": {
    "v": "14:12",
    "d": "14 h 12",
-   "l": "[⏳ 1H] Ability Craft : heure (Paris) du pic relevé",
+   "l": "[🔴 LIVE] Ability Craft : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.moy": {
    "v": 20852,
    "d": "20 852",
-   "l": "[⏳ 1H] Ability Craft : moyenne des joueurs simultanés sur la journée",
+   "l": "[🔴 LIVE] Ability Craft : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.createur": {
    "v": "hella aura",
    "d": "hella aura",
-   "l": "[⏳ 1H] Ability Craft : créateur",
+   "l": "[🔴 LIVE] Ability Craft : créateur",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.genre": {
    "v": "Action",
    "d": "Action",
-   "l": "[⏳ 1H] Ability Craft : genre",
+   "l": "[🔴 LIVE] Ability Craft : genre",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.var_veille": {
    "v": 0.0569,
    "d": "+5,7 %",
-   "l": "[⏳ 1H] Ability Craft : variation de la moyenne par rapport à la veille",
+   "l": "[🔴 LIVE] Ability Craft : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.moy_veille": {
    "v": 19729,
    "d": "19 729",
-   "l": "[⏳ 1H] Ability Craft : moyenne de la veille",
+   "l": "[🔴 LIVE] Ability Craft : moyenne de la veille",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.var_7j": {
    "v": 0.1099,
    "d": "+11,0 %",
-   "l": "[⏳ 1H] Ability Craft : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[🔴 LIVE] Ability Craft : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.moy_7j": {
    "v": 18787,
    "d": "18 787",
-   "l": "[⏳ 1H] Ability Craft : moyenne des 7 jours précédents",
+   "l": "[🔴 LIVE] Ability Craft : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.visites_24h": {
    "v": 1887776,
    "d": "1,89 million",
-   "l": "[⏳ 1H] Ability Craft : visites gagnées en 24 h",
+   "l": "[🔴 LIVE] Ability Craft : visites gagnées en 24 h",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.visites_total": {
    "v": 12697432,
    "d": "12,7 millions",
-   "l": "[⏳ 1H] Ability Craft : visites cumulées depuis la création",
+   "l": "[🔴 LIVE] Ability Craft : visites cumulées depuis la création",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.note": {
    "v": 0.7267,
    "d": "72,7 %",
-   "l": "[⏳ 1H] Ability Craft : part de votes positifs",
+   "l": "[🔴 LIVE] Ability Craft : part de votes positifs",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.rang_veille": {
    "v": 60,
    "d": "60e",
-   "l": "[⏳ 1H] Ability Craft : rang la veille",
+   "l": "[🔴 LIVE] Ability Craft : rang la veille",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.rang_moy": {
    "v": 59,
    "d": "59e",
-   "l": "[⏳ 1H] Ability Craft : rang à la moyenne du jour",
+   "l": "[🔴 LIVE] Ability Craft : rang à la moyenne du jour",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.releves": {
    "v": 24,
    "d": "24",
-   "l": "[⏳ 1H] Ability Craft : relevés où le jeu a été mesuré",
+   "l": "[🔴 LIVE] Ability Craft : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[⏳ 1H] Ability Craft : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[🔴 LIVE] Ability Craft : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10764627709.nom": {
@@ -10311,111 +10311,111 @@
    "src": "data/jours/2026-12-11.csv#L87"
   },
   "g.9584852943.nom": {
-   "v": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate",
-   "d": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate",
-   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : nom",
+   "v": "[X25] +1 Speed Keyboard Escape | Candy & Chocolate",
+   "d": "[X25] +1 Speed Keyboard Escape | Candy & Chocolate",
+   "l": "[X25] +1 Speed Keyboard Escape | Candy & Chocolate : nom",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.rang": {
    "v": 87,
    "d": "87e",
-   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : rang au pic du jour",
+   "l": "[X25] +1 Speed Keyboard Escape | Candy & Chocolate : rang au pic du jour",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.pic": {
    "v": 22155,
    "d": "22 155",
-   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : pic de joueurs simultanés relevé",
+   "l": "[X25] +1 Speed Keyboard Escape | Candy & Chocolate : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.heure_pic": {
    "v": "13:12",
    "d": "13 h 12",
-   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : heure (Paris) du pic relevé",
+   "l": "[X25] +1 Speed Keyboard Escape | Candy & Chocolate : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.moy": {
    "v": 14358,
    "d": "14 358",
-   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des joueurs simultanés sur la journée",
+   "l": "[X25] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.createur": {
    "v": "SecretVerse Studio",
    "d": "SecretVerse Studio",
-   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : créateur",
+   "l": "[X25] +1 Speed Keyboard Escape | Candy & Chocolate : créateur",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : genre",
+   "l": "[X25] +1 Speed Keyboard Escape | Candy & Chocolate : genre",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.var_veille": {
    "v": 0.0072,
    "d": "+0,7 %",
-   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport à la veille",
+   "l": "[X25] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.moy_veille": {
    "v": 14256,
    "d": "14 256",
-   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne de la veille",
+   "l": "[X25] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne de la veille",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.var_7j": {
    "v": -0.2496,
    "d": "−25,0 %",
-   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[X25] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.moy_7j": {
    "v": 19134,
    "d": "19 134",
-   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des 7 jours précédents",
+   "l": "[X25] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.visites_24h": {
    "v": 2570842,
    "d": "2,57 millions",
-   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : visites gagnées en 24 h",
+   "l": "[X25] +1 Speed Keyboard Escape | Candy & Chocolate : visites gagnées en 24 h",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.visites_total": {
    "v": 6791649188,
    "d": "6,79 milliards",
-   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : visites cumulées depuis la création",
+   "l": "[X25] +1 Speed Keyboard Escape | Candy & Chocolate : visites cumulées depuis la création",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.note": {
    "v": 0.9664,
    "d": "96,6 %",
-   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : part de votes positifs",
+   "l": "[X25] +1 Speed Keyboard Escape | Candy & Chocolate : part de votes positifs",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.rang_veille": {
    "v": 82,
    "d": "82e",
-   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : rang la veille",
+   "l": "[X25] +1 Speed Keyboard Escape | Candy & Chocolate : rang la veille",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.rang_moy": {
    "v": 97,
    "d": "97e",
-   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : rang à la moyenne du jour",
+   "l": "[X25] +1 Speed Keyboard Escape | Candy & Chocolate : rang à la moyenne du jour",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.releves": {
    "v": 24,
    "d": "24",
-   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : relevés où le jeu a été mesuré",
+   "l": "[X25] +1 Speed Keyboard Escape | Candy & Chocolate : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[X10] +1 Speed Keyboard Escape | Candy & Chocolate : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[X25] +1 Speed Keyboard Escape | Candy & Chocolate : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.10767440283.nom": {
@@ -10587,111 +10587,111 @@
    "src": "data/jours/2026-12-11.csv#L90"
   },
   "g.10774769300.nom": {
-   "v": "[🏞️ UPDATE] River Hunter",
-   "d": "[🏞️ UPDATE] River Hunter",
-   "l": "[🏞️ UPDATE] River Hunter : nom",
+   "v": "[🏆 RANKED] River Hunter",
+   "d": "[🏆 RANKED] River Hunter",
+   "l": "[🏆 RANKED] River Hunter : nom",
    "src": "data/jours/2026-12-11.csv#L91"
   },
   "g.10774769300.rang": {
    "v": 90,
    "d": "90e",
-   "l": "[🏞️ UPDATE] River Hunter : rang au pic du jour",
+   "l": "[🏆 RANKED] River Hunter : rang au pic du jour",
    "src": "data/jours/2026-12-11.csv#L91"
   },
   "g.10774769300.pic": {
    "v": 21970,
    "d": "21 970",
-   "l": "[🏞️ UPDATE] River Hunter : pic de joueurs simultanés relevé",
+   "l": "[🏆 RANKED] River Hunter : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-11.csv#L91"
   },
   "g.10774769300.heure_pic": {
    "v": "14:12",
    "d": "14 h 12",
-   "l": "[🏞️ UPDATE] River Hunter : heure (Paris) du pic relevé",
+   "l": "[🏆 RANKED] River Hunter : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-11.csv#L91"
   },
   "g.10774769300.moy": {
    "v": 8638,
    "d": "8 638",
-   "l": "[🏞️ UPDATE] River Hunter : moyenne des joueurs simultanés sur la journée",
+   "l": "[🏆 RANKED] River Hunter : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-11.csv#L91"
   },
   "g.10774769300.createur": {
    "v": "Mitangsuangchin",
    "d": "Mitangsuangchin",
-   "l": "[🏞️ UPDATE] River Hunter : créateur",
+   "l": "[🏆 RANKED] River Hunter : créateur",
    "src": "data/jours/2026-12-11.csv#L91"
   },
   "g.10774769300.genre": {
    "v": "Adventure",
    "d": "Aventure",
-   "l": "[🏞️ UPDATE] River Hunter : genre",
+   "l": "[🏆 RANKED] River Hunter : genre",
    "src": "data/jours/2026-12-11.csv#L91"
   },
   "g.10774769300.var_veille": {
    "v": -0.2626,
    "d": "−26,3 %",
-   "l": "[🏞️ UPDATE] River Hunter : variation de la moyenne par rapport à la veille",
+   "l": "[🏆 RANKED] River Hunter : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-11.csv#L91"
   },
   "g.10774769300.moy_veille": {
    "v": 11715,
    "d": "11 715",
-   "l": "[🏞️ UPDATE] River Hunter : moyenne de la veille",
+   "l": "[🏆 RANKED] River Hunter : moyenne de la veille",
    "src": "data/jours/2026-12-11.csv#L91"
   },
   "g.10774769300.var_7j": {
    "v": -0.263,
    "d": "−26,3 %",
-   "l": "[🏞️ UPDATE] River Hunter : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[🏆 RANKED] River Hunter : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L91"
   },
   "g.10774769300.moy_7j": {
    "v": 11721,
    "d": "11 721",
-   "l": "[🏞️ UPDATE] River Hunter : moyenne des 7 jours précédents",
+   "l": "[🏆 RANKED] River Hunter : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L91"
   },
   "g.10774769300.visites_24h": {
    "v": 660656,
    "d": "660 656",
-   "l": "[🏞️ UPDATE] River Hunter : visites gagnées en 24 h",
+   "l": "[🏆 RANKED] River Hunter : visites gagnées en 24 h",
    "src": "data/jours/2026-12-11.csv#L91"
   },
   "g.10774769300.visites_total": {
    "v": 16024680,
    "d": "16,02 millions",
-   "l": "[🏞️ UPDATE] River Hunter : visites cumulées depuis la création",
+   "l": "[🏆 RANKED] River Hunter : visites cumulées depuis la création",
    "src": "data/jours/2026-12-11.csv#L91"
   },
   "g.10774769300.note": {
    "v": 0.8967,
    "d": "89,7 %",
-   "l": "[🏞️ UPDATE] River Hunter : part de votes positifs",
+   "l": "[🏆 RANKED] River Hunter : part de votes positifs",
    "src": "data/jours/2026-12-11.csv#L91"
   },
   "g.10774769300.rang_veille": {
    "v": 73,
    "d": "73e",
-   "l": "[🏞️ UPDATE] River Hunter : rang la veille",
+   "l": "[🏆 RANKED] River Hunter : rang la veille",
    "src": "data/jours/2026-12-11.csv#L91"
   },
   "g.10774769300.rang_moy": {
    "v": 166,
    "d": "166e",
-   "l": "[🏞️ UPDATE] River Hunter : rang à la moyenne du jour",
+   "l": "[🏆 RANKED] River Hunter : rang à la moyenne du jour",
    "src": "data/jours/2026-12-11.csv#L91"
   },
   "g.10774769300.releves": {
    "v": 24,
    "d": "24",
-   "l": "[🏞️ UPDATE] River Hunter : relevés où le jeu a été mesuré",
+   "l": "[🏆 RANKED] River Hunter : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-11.csv#L91"
   },
   "g.10774769300.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[🏞️ UPDATE] River Hunter : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[🏆 RANKED] River Hunter : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-11.csv#L91"
   },
   "g.10776415800.nom": {
@@ -11907,8 +11907,8 @@
    "src": "data/jours/2026-12-11.csv#L5"
   },
   "hausse.5.nom": {
-   "v": "[UPD] Patrol Sim",
-   "d": "[UPD] Patrol Sim",
+   "v": "Patrol Sim",
+   "d": "Patrol Sim",
    "l": "Hausse n° 5 : nom",
    "src": "data/jours/2026-12-11.csv#L50"
   },
@@ -12499,7 +12499,7 @@
      "valeur": 0.7878
     },
     {
-     "nom": "[UPD] Patrol Sim",
+     "nom": "Patrol Sim",
      "valeur": 0.7572
     },
     {
