@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-11",
- "genere": "2026-12-12T04:04:23Z",
+ "genere": "2026-12-12T05:04:58Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -3819,75 +3819,75 @@
    "src": "data/jours/2026-12-11.csv#L26"
   },
   "g.8292068736.nom": {
-   "v": "[Game Awards] The Block",
-   "d": "[Game Awards] The Block",
-   "l": "[Game Awards] The Block : nom",
+   "v": "The Block",
+   "d": "The Block",
+   "l": "The Block : nom",
    "src": "data/jours/2026-12-11.csv#L27"
   },
   "g.8292068736.rang": {
    "v": 26,
    "d": "26e",
-   "l": "[Game Awards] The Block : rang au pic du jour",
+   "l": "The Block : rang au pic du jour",
    "src": "data/jours/2026-12-11.csv#L27"
   },
   "g.8292068736.pic": {
    "v": 64818,
    "d": "64 818",
-   "l": "[Game Awards] The Block : pic de joueurs simultanés relevé",
+   "l": "The Block : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-11.csv#L27"
   },
   "g.8292068736.heure_pic": {
    "v": "02:11",
    "d": "2 h 11",
-   "l": "[Game Awards] The Block : heure (Paris) du pic relevé",
+   "l": "The Block : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-11.csv#L27"
   },
   "g.8292068736.moy": {
    "v": 7247,
    "d": "7 247",
-   "l": "[Game Awards] The Block : moyenne des joueurs simultanés sur la journée",
+   "l": "The Block : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-11.csv#L27"
   },
   "g.8292068736.createur": {
    "v": "Live on Roblox",
    "d": "Live on Roblox",
-   "l": "[Game Awards] The Block : créateur",
+   "l": "The Block : créateur",
    "src": "data/jours/2026-12-11.csv#L27"
   },
   "g.8292068736.genre": {
    "v": "Entertainment",
    "d": "Divertissement",
-   "l": "[Game Awards] The Block : genre",
+   "l": "The Block : genre",
    "src": "data/jours/2026-12-11.csv#L27"
   },
   "g.8292068736.visites_total": {
    "v": 169808726,
    "d": "169,81 millions",
-   "l": "[Game Awards] The Block : visites cumulées depuis la création",
+   "l": "The Block : visites cumulées depuis la création",
    "src": "data/jours/2026-12-11.csv#L27"
   },
   "g.8292068736.note": {
    "v": 0.9117,
    "d": "91,2 %",
-   "l": "[Game Awards] The Block : part de votes positifs",
+   "l": "The Block : part de votes positifs",
    "src": "data/jours/2026-12-11.csv#L27"
   },
   "g.8292068736.rang_moy": {
    "v": 191,
    "d": "191e",
-   "l": "[Game Awards] The Block : rang à la moyenne du jour",
+   "l": "The Block : rang à la moyenne du jour",
    "src": "data/jours/2026-12-11.csv#L27"
   },
   "g.8292068736.releves": {
    "v": 23,
    "d": "23",
-   "l": "[Game Awards] The Block : relevés où le jeu a été mesuré",
+   "l": "The Block : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-11.csv#L27"
   },
   "g.8292068736.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[Game Awards] The Block : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "The Block : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-11.csv#L27"
   },
   "g.2711375305.nom": {
