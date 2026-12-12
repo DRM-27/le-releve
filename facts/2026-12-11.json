@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-11",
- "genere": "2026-12-12T15:05:36Z",
+ "genere": "2026-12-12T16:05:23Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -291,8 +291,8 @@
    "src": "data/jours/2026-12-11.csv#L3"
   },
   "top.3.nom": {
-   "v": "[2H🎉] Adopt Me!",
-   "d": "[2H🎉] Adopt Me!",
+   "v": "[1H🎉] Adopt Me!",
+   "d": "[1H🎉] Adopt Me!",
    "l": "N° 3 du jour : nom",
    "src": "data/jours/2026-12-11.csv#L4"
   },
@@ -1359,111 +1359,111 @@
    "src": "data/jours/2026-12-11.csv#L3"
   },
   "g.383310974.nom": {
-   "v": "[2H🎉] Adopt Me!",
-   "d": "[2H🎉] Adopt Me!",
-   "l": "[2H🎉] Adopt Me! : nom",
+   "v": "[1H🎉] Adopt Me!",
+   "d": "[1H🎉] Adopt Me!",
+   "l": "[1H🎉] Adopt Me! : nom",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.rang": {
    "v": 3,
    "d": "3e",
-   "l": "[2H🎉] Adopt Me! : rang au pic du jour",
+   "l": "[1H🎉] Adopt Me! : rang au pic du jour",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.pic": {
    "v": 796002,
    "d": "796 002",
-   "l": "[2H🎉] Adopt Me! : pic de joueurs simultanés relevé",
+   "l": "[1H🎉] Adopt Me! : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.heure_pic": {
    "v": "22:31",
    "d": "22 h 31",
-   "l": "[2H🎉] Adopt Me! : heure (Paris) du pic relevé",
+   "l": "[1H🎉] Adopt Me! : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.moy": {
    "v": 458983,
    "d": "458 983",
-   "l": "[2H🎉] Adopt Me! : moyenne des joueurs simultanés sur la journée",
+   "l": "[1H🎉] Adopt Me! : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.createur": {
    "v": "Uplift Games",
    "d": "Uplift Games",
-   "l": "[2H🎉] Adopt Me! : créateur",
+   "l": "[1H🎉] Adopt Me! : créateur",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.genre": {
    "v": "Roleplay & Avatar Sim",
    "d": "Jeu de rôle et avatar",
-   "l": "[2H🎉] Adopt Me! : genre",
+   "l": "[1H🎉] Adopt Me! : genre",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.var_veille": {
    "v": 0.3433,
    "d": "+34,3 %",
-   "l": "[2H🎉] Adopt Me! : variation de la moyenne par rapport à la veille",
+   "l": "[1H🎉] Adopt Me! : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.moy_veille": {
    "v": 341674,
    "d": "341 674",
-   "l": "[2H🎉] Adopt Me! : moyenne de la veille",
+   "l": "[1H🎉] Adopt Me! : moyenne de la veille",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.var_7j": {
    "v": -0.3867,
    "d": "−38,7 %",
-   "l": "[2H🎉] Adopt Me! : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[1H🎉] Adopt Me! : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.moy_7j": {
    "v": 748372,
    "d": "748 372",
-   "l": "[2H🎉] Adopt Me! : moyenne des 7 jours précédents",
+   "l": "[1H🎉] Adopt Me! : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.visites_24h": {
    "v": 20082045,
    "d": "20,08 millions",
-   "l": "[2H🎉] Adopt Me! : visites gagnées en 24 h",
+   "l": "[1H🎉] Adopt Me! : visites gagnées en 24 h",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.visites_total": {
    "v": 45760428747,
    "d": "45,76 milliards",
-   "l": "[2H🎉] Adopt Me! : visites cumulées depuis la création",
+   "l": "[1H🎉] Adopt Me! : visites cumulées depuis la création",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.note": {
    "v": 0.8646,
    "d": "86,5 %",
-   "l": "[2H🎉] Adopt Me! : part de votes positifs",
+   "l": "[1H🎉] Adopt Me! : part de votes positifs",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.rang_veille": {
    "v": 3,
    "d": "3e",
-   "l": "[2H🎉] Adopt Me! : rang la veille",
+   "l": "[1H🎉] Adopt Me! : rang la veille",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.rang_moy": {
    "v": 3,
    "d": "3e",
-   "l": "[2H🎉] Adopt Me! : rang à la moyenne du jour",
+   "l": "[1H🎉] Adopt Me! : rang à la moyenne du jour",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.releves": {
    "v": 24,
    "d": "24",
-   "l": "[2H🎉] Adopt Me! : relevés où le jeu a été mesuré",
+   "l": "[1H🎉] Adopt Me! : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.383310974.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[2H🎉] Adopt Me! : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[1H🎉] Adopt Me! : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-11.csv#L4"
   },
   "g.5569032992.nom": {
@@ -2307,111 +2307,111 @@
    "src": "data/jours/2026-12-11.csv#L12"
   },
   "g.5750914919.nom": {
-   "v": "Fisch ❄️ [NORTHSTAR CRASH]",
-   "d": "Fisch ❄️ [NORTHSTAR CRASH]",
-   "l": "Fisch ❄️ [NORTHSTAR CRASH] : nom",
+   "v": "Fisch ❄️ [SOON]",
+   "d": "Fisch ❄️ [SOON]",
+   "l": "Fisch ❄️ [SOON] : nom",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.rang": {
    "v": 12,
    "d": "12e",
-   "l": "Fisch ❄️ [NORTHSTAR CRASH] : rang au pic du jour",
+   "l": "Fisch ❄️ [SOON] : rang au pic du jour",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.pic": {
    "v": 111370,
    "d": "111 370",
-   "l": "Fisch ❄️ [NORTHSTAR CRASH] : pic de joueurs simultanés relevé",
+   "l": "Fisch ❄️ [SOON] : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.heure_pic": {
    "v": "15:12",
    "d": "15 h 12",
-   "l": "Fisch ❄️ [NORTHSTAR CRASH] : heure (Paris) du pic relevé",
+   "l": "Fisch ❄️ [SOON] : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.moy": {
    "v": 86966,
    "d": "86 966",
-   "l": "Fisch ❄️ [NORTHSTAR CRASH] : moyenne des joueurs simultanés sur la journée",
+   "l": "Fisch ❄️ [SOON] : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.createur": {
    "v": "Fisching",
    "d": "Fisching",
-   "l": "Fisch ❄️ [NORTHSTAR CRASH] : créateur",
+   "l": "Fisch ❄️ [SOON] : créateur",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "Fisch ❄️ [NORTHSTAR CRASH] : genre",
+   "l": "Fisch ❄️ [SOON] : genre",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.var_veille": {
    "v": 0.0596,
    "d": "+6,0 %",
-   "l": "Fisch ❄️ [NORTHSTAR CRASH] : variation de la moyenne par rapport à la veille",
+   "l": "Fisch ❄️ [SOON] : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.moy_veille": {
    "v": 82071,
    "d": "82 071",
-   "l": "Fisch ❄️ [NORTHSTAR CRASH] : moyenne de la veille",
+   "l": "Fisch ❄️ [SOON] : moyenne de la veille",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.var_7j": {
    "v": -0.0442,
    "d": "−4,4 %",
-   "l": "Fisch ❄️ [NORTHSTAR CRASH] : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "Fisch ❄️ [SOON] : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.moy_7j": {
    "v": 90989,
    "d": "90 989",
-   "l": "Fisch ❄️ [NORTHSTAR CRASH] : moyenne des 7 jours précédents",
+   "l": "Fisch ❄️ [SOON] : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.visites_24h": {
    "v": 5048330,
    "d": "5,05 millions",
-   "l": "Fisch ❄️ [NORTHSTAR CRASH] : visites gagnées en 24 h",
+   "l": "Fisch ❄️ [SOON] : visites gagnées en 24 h",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.visites_total": {
    "v": 5248023718,
    "d": "5,25 milliards",
-   "l": "Fisch ❄️ [NORTHSTAR CRASH] : visites cumulées depuis la création",
+   "l": "Fisch ❄️ [SOON] : visites cumulées depuis la création",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.note": {
    "v": 0.9093,
    "d": "90,9 %",
-   "l": "Fisch ❄️ [NORTHSTAR CRASH] : part de votes positifs",
+   "l": "Fisch ❄️ [SOON] : part de votes positifs",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.rang_veille": {
    "v": 13,
    "d": "13e",
-   "l": "Fisch ❄️ [NORTHSTAR CRASH] : rang la veille",
+   "l": "Fisch ❄️ [SOON] : rang la veille",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.rang_moy": {
    "v": 13,
    "d": "13e",
-   "l": "Fisch ❄️ [NORTHSTAR CRASH] : rang à la moyenne du jour",
+   "l": "Fisch ❄️ [SOON] : rang à la moyenne du jour",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.releves": {
    "v": 24,
    "d": "24",
-   "l": "Fisch ❄️ [NORTHSTAR CRASH] : relevés où le jeu a été mesuré",
+   "l": "Fisch ❄️ [SOON] : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.5750914919.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "Fisch ❄️ [NORTHSTAR CRASH] : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "Fisch ❄️ [SOON] : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-11.csv#L13"
   },
   "g.3508322461.nom": {
@@ -6699,219 +6699,219 @@
    "src": "data/jours/2026-12-11.csv#L53"
   },
   "g.10701622575.nom": {
-   "v": "[NOW] Steal an Anime Pack",
-   "d": "[NOW] Steal an Anime Pack",
-   "l": "[NOW] Steal an Anime Pack : nom",
+   "v": "Steal an Anime Pack",
+   "d": "Steal an Anime Pack",
+   "l": "Steal an Anime Pack : nom",
    "src": "data/jours/2026-12-11.csv#L54"
   },
   "g.10701622575.rang": {
    "v": 53,
    "d": "53e",
-   "l": "[NOW] Steal an Anime Pack : rang au pic du jour",
+   "l": "Steal an Anime Pack : rang au pic du jour",
    "src": "data/jours/2026-12-11.csv#L54"
   },
   "g.10701622575.pic": {
    "v": 35388,
    "d": "35 388",
-   "l": "[NOW] Steal an Anime Pack : pic de joueurs simultanés relevé",
+   "l": "Steal an Anime Pack : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-11.csv#L54"
   },
   "g.10701622575.heure_pic": {
    "v": "17:35",
    "d": "17 h 35",
-   "l": "[NOW] Steal an Anime Pack : heure (Paris) du pic relevé",
+   "l": "Steal an Anime Pack : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-11.csv#L54"
   },
   "g.10701622575.moy": {
    "v": 32973,
    "d": "32 973",
-   "l": "[NOW] Steal an Anime Pack : moyenne des joueurs simultanés sur la journée",
+   "l": "Steal an Anime Pack : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-11.csv#L54"
   },
   "g.10701622575.createur": {
    "v": "Anime Tuff Games",
    "d": "Anime Tuff Games",
-   "l": "[NOW] Steal an Anime Pack : créateur",
+   "l": "Steal an Anime Pack : créateur",
    "src": "data/jours/2026-12-11.csv#L54"
   },
   "g.10701622575.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[NOW] Steal an Anime Pack : genre",
+   "l": "Steal an Anime Pack : genre",
    "src": "data/jours/2026-12-11.csv#L54"
   },
   "g.10701622575.var_veille": {
    "v": 0.0232,
    "d": "+2,3 %",
-   "l": "[NOW] Steal an Anime Pack : variation de la moyenne par rapport à la veille",
+   "l": "Steal an Anime Pack : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-11.csv#L54"
   },
   "g.10701622575.moy_veille": {
    "v": 32225,
    "d": "32 225",
-   "l": "[NOW] Steal an Anime Pack : moyenne de la veille",
+   "l": "Steal an Anime Pack : moyenne de la veille",
    "src": "data/jours/2026-12-11.csv#L54"
   },
   "g.10701622575.var_7j": {
    "v": -0.0323,
    "d": "−3,2 %",
-   "l": "[NOW] Steal an Anime Pack : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "Steal an Anime Pack : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L54"
   },
   "g.10701622575.moy_7j": {
    "v": 34073,
    "d": "34 073",
-   "l": "[NOW] Steal an Anime Pack : moyenne des 7 jours précédents",
+   "l": "Steal an Anime Pack : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L54"
   },
   "g.10701622575.visites_24h": {
    "v": 931643,
    "d": "931 643",
-   "l": "[NOW] Steal an Anime Pack : visites gagnées en 24 h",
+   "l": "Steal an Anime Pack : visites gagnées en 24 h",
    "src": "data/jours/2026-12-11.csv#L54"
   },
   "g.10701622575.visites_total": {
    "v": 42422750,
    "d": "42,42 millions",
-   "l": "[NOW] Steal an Anime Pack : visites cumulées depuis la création",
+   "l": "Steal an Anime Pack : visites cumulées depuis la création",
    "src": "data/jours/2026-12-11.csv#L54"
   },
   "g.10701622575.note": {
    "v": 0.962,
    "d": "96,2 %",
-   "l": "[NOW] Steal an Anime Pack : part de votes positifs",
+   "l": "Steal an Anime Pack : part de votes positifs",
    "src": "data/jours/2026-12-11.csv#L54"
   },
   "g.10701622575.rang_veille": {
    "v": 46,
    "d": "46e",
-   "l": "[NOW] Steal an Anime Pack : rang la veille",
+   "l": "Steal an Anime Pack : rang la veille",
    "src": "data/jours/2026-12-11.csv#L54"
   },
   "g.10701622575.rang_moy": {
    "v": 41,
    "d": "41e",
-   "l": "[NOW] Steal an Anime Pack : rang à la moyenne du jour",
+   "l": "Steal an Anime Pack : rang à la moyenne du jour",
    "src": "data/jours/2026-12-11.csv#L54"
   },
   "g.10701622575.releves": {
    "v": 24,
    "d": "24",
-   "l": "[NOW] Steal an Anime Pack : relevés où le jeu a été mesuré",
+   "l": "Steal an Anime Pack : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-11.csv#L54"
   },
   "g.10701622575.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[NOW] Steal an Anime Pack : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "Steal an Anime Pack : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-11.csv#L54"
   },
   "g.10155360168.nom": {
-   "v": "[WINTER!] Illegal Soccer",
-   "d": "[WINTER!] Illegal Soccer",
-   "l": "[WINTER!] Illegal Soccer : nom",
+   "v": "Illegal Soccer",
+   "d": "Illegal Soccer",
+   "l": "Illegal Soccer : nom",
    "src": "data/jours/2026-12-11.csv#L55"
   },
   "g.10155360168.rang": {
    "v": 54,
    "d": "54e",
-   "l": "[WINTER!] Illegal Soccer : rang au pic du jour",
+   "l": "Illegal Soccer : rang au pic du jour",
    "src": "data/jours/2026-12-11.csv#L55"
   },
   "g.10155360168.pic": {
    "v": 34452,
    "d": "34 452",
-   "l": "[WINTER!] Illegal Soccer : pic de joueurs simultanés relevé",
+   "l": "Illegal Soccer : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-11.csv#L55"
   },
   "g.10155360168.heure_pic": {
    "v": "18:12",
    "d": "18 h 12",
-   "l": "[WINTER!] Illegal Soccer : heure (Paris) du pic relevé",
+   "l": "Illegal Soccer : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-11.csv#L55"
   },
   "g.10155360168.moy": {
    "v": 26469,
    "d": "26 469",
-   "l": "[WINTER!] Illegal Soccer : moyenne des joueurs simultanés sur la journée",
+   "l": "Illegal Soccer : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-11.csv#L55"
   },
   "g.10155360168.createur": {
    "v": "Repotted",
    "d": "Repotted",
-   "l": "[WINTER!] Illegal Soccer : créateur",
+   "l": "Illegal Soccer : créateur",
    "src": "data/jours/2026-12-11.csv#L55"
   },
   "g.10155360168.genre": {
    "v": "Sports & Racing",
    "d": "Sport et course",
-   "l": "[WINTER!] Illegal Soccer : genre",
+   "l": "Illegal Soccer : genre",
    "src": "data/jours/2026-12-11.csv#L55"
   },
   "g.10155360168.var_veille": {
    "v": 0.0515,
    "d": "+5,1 %",
-   "l": "[WINTER!] Illegal Soccer : variation de la moyenne par rapport à la veille",
+   "l": "Illegal Soccer : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-11.csv#L55"
   },
   "g.10155360168.moy_veille": {
    "v": 25173,
    "d": "25 173",
-   "l": "[WINTER!] Illegal Soccer : moyenne de la veille",
+   "l": "Illegal Soccer : moyenne de la veille",
    "src": "data/jours/2026-12-11.csv#L55"
   },
   "g.10155360168.var_7j": {
    "v": -0.0614,
    "d": "−6,1 %",
-   "l": "[WINTER!] Illegal Soccer : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "Illegal Soccer : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L55"
   },
   "g.10155360168.moy_7j": {
    "v": 28200,
    "d": "28 200",
-   "l": "[WINTER!] Illegal Soccer : moyenne des 7 jours précédents",
+   "l": "Illegal Soccer : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L55"
   },
   "g.10155360168.visites_24h": {
    "v": 3285973,
    "d": "3,29 millions",
-   "l": "[WINTER!] Illegal Soccer : visites gagnées en 24 h",
+   "l": "Illegal Soccer : visites gagnées en 24 h",
    "src": "data/jours/2026-12-11.csv#L55"
   },
   "g.10155360168.visites_total": {
    "v": 418918345,
    "d": "418,92 millions",
-   "l": "[WINTER!] Illegal Soccer : visites cumulées depuis la création",
+   "l": "Illegal Soccer : visites cumulées depuis la création",
    "src": "data/jours/2026-12-11.csv#L55"
   },
   "g.10155360168.note": {
    "v": 0.8645,
    "d": "86,5 %",
-   "l": "[WINTER!] Illegal Soccer : part de votes positifs",
+   "l": "Illegal Soccer : part de votes positifs",
    "src": "data/jours/2026-12-11.csv#L55"
   },
   "g.10155360168.rang_veille": {
    "v": 50,
    "d": "50e",
-   "l": "[WINTER!] Illegal Soccer : rang la veille",
+   "l": "Illegal Soccer : rang la veille",
    "src": "data/jours/2026-12-11.csv#L55"
   },
   "g.10155360168.rang_moy": {
    "v": 50,
    "d": "50e",
-   "l": "[WINTER!] Illegal Soccer : rang à la moyenne du jour",
+   "l": "Illegal Soccer : rang à la moyenne du jour",
    "src": "data/jours/2026-12-11.csv#L55"
   },
   "g.10155360168.releves": {
    "v": 24,
    "d": "24",
-   "l": "[WINTER!] Illegal Soccer : relevés où le jeu a été mesuré",
+   "l": "Illegal Soccer : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-11.csv#L55"
   },
   "g.10155360168.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[WINTER!] Illegal Soccer : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "Illegal Soccer : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-11.csv#L55"
   },
   "g.10776408857.nom": {
@@ -7875,111 +7875,111 @@
    "src": "data/jours/2026-12-11.csv#L64"
   },
   "g.10769419495.nom": {
-   "v": "[⏳ 6H] Ability Craft",
-   "d": "[⏳ 6H] Ability Craft",
-   "l": "[⏳ 6H] Ability Craft : nom",
+   "v": "[⏳ 3H] Ability Craft",
+   "d": "[⏳ 3H] Ability Craft",
+   "l": "[⏳ 3H] Ability Craft : nom",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.rang": {
    "v": 64,
    "d": "64e",
-   "l": "[⏳ 6H] Ability Craft : rang au pic du jour",
+   "l": "[⏳ 3H] Ability Craft : rang au pic du jour",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.pic": {
    "v": 27940,
    "d": "27 940",
-   "l": "[⏳ 6H] Ability Craft : pic de joueurs simultanés relevé",
+   "l": "[⏳ 3H] Ability Craft : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.heure_pic": {
    "v": "14:12",
    "d": "14 h 12",
-   "l": "[⏳ 6H] Ability Craft : heure (Paris) du pic relevé",
+   "l": "[⏳ 3H] Ability Craft : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.moy": {
    "v": 20852,
    "d": "20 852",
-   "l": "[⏳ 6H] Ability Craft : moyenne des joueurs simultanés sur la journée",
+   "l": "[⏳ 3H] Ability Craft : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.createur": {
    "v": "hella aura",
    "d": "hella aura",
-   "l": "[⏳ 6H] Ability Craft : créateur",
+   "l": "[⏳ 3H] Ability Craft : créateur",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.genre": {
    "v": "Action",
    "d": "Action",
-   "l": "[⏳ 6H] Ability Craft : genre",
+   "l": "[⏳ 3H] Ability Craft : genre",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.var_veille": {
    "v": 0.0569,
    "d": "+5,7 %",
-   "l": "[⏳ 6H] Ability Craft : variation de la moyenne par rapport à la veille",
+   "l": "[⏳ 3H] Ability Craft : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.moy_veille": {
    "v": 19729,
    "d": "19 729",
-   "l": "[⏳ 6H] Ability Craft : moyenne de la veille",
+   "l": "[⏳ 3H] Ability Craft : moyenne de la veille",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.var_7j": {
    "v": 0.1099,
    "d": "+11,0 %",
-   "l": "[⏳ 6H] Ability Craft : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[⏳ 3H] Ability Craft : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.moy_7j": {
    "v": 18787,
    "d": "18 787",
-   "l": "[⏳ 6H] Ability Craft : moyenne des 7 jours précédents",
+   "l": "[⏳ 3H] Ability Craft : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.visites_24h": {
    "v": 1887776,
    "d": "1,89 million",
-   "l": "[⏳ 6H] Ability Craft : visites gagnées en 24 h",
+   "l": "[⏳ 3H] Ability Craft : visites gagnées en 24 h",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.visites_total": {
    "v": 12697432,
    "d": "12,7 millions",
-   "l": "[⏳ 6H] Ability Craft : visites cumulées depuis la création",
+   "l": "[⏳ 3H] Ability Craft : visites cumulées depuis la création",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.note": {
    "v": 0.7267,
    "d": "72,7 %",
-   "l": "[⏳ 6H] Ability Craft : part de votes positifs",
+   "l": "[⏳ 3H] Ability Craft : part de votes positifs",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.rang_veille": {
    "v": 60,
    "d": "60e",
-   "l": "[⏳ 6H] Ability Craft : rang la veille",
+   "l": "[⏳ 3H] Ability Craft : rang la veille",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.rang_moy": {
    "v": 59,
    "d": "59e",
-   "l": "[⏳ 6H] Ability Craft : rang à la moyenne du jour",
+   "l": "[⏳ 3H] Ability Craft : rang à la moyenne du jour",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.releves": {
    "v": 24,
    "d": "24",
-   "l": "[⏳ 6H] Ability Craft : relevés où le jeu a été mesuré",
+   "l": "[⏳ 3H] Ability Craft : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[⏳ 6H] Ability Craft : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[⏳ 3H] Ability Craft : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10764627709.nom": {
@@ -12443,7 +12443,7 @@
      "valeur": 850743
     },
     {
-     "nom": "[2H🎉] Adopt Me!",
+     "nom": "[1H🎉] Adopt Me!",
      "valeur": 796002
     },
     {
