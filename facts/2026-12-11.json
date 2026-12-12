@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-11",
- "genere": "2026-12-12T12:05:03Z",
+ "genere": "2026-12-12T13:05:13Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -6699,111 +6699,111 @@
    "src": "data/jours/2026-12-11.csv#L53"
   },
   "g.10701622575.nom": {
-   "v": "[❄️] Steal an Anime Pack",
-   "d": "[❄️] Steal an Anime Pack",
-   "l": "[❄️] Steal an Anime Pack : nom",
+   "v": "[⌛] Steal an Anime Pack",
+   "d": "[⌛] Steal an Anime Pack",
+   "l": "[⌛] Steal an Anime Pack : nom",
    "src": "data/jours/2026-12-11.csv#L54"
   },
   "g.10701622575.rang": {
    "v": 53,
    "d": "53e",
-   "l": "[❄️] Steal an Anime Pack : rang au pic du jour",
+   "l": "[⌛] Steal an Anime Pack : rang au pic du jour",
    "src": "data/jours/2026-12-11.csv#L54"
   },
   "g.10701622575.pic": {
    "v": 35388,
    "d": "35 388",
-   "l": "[❄️] Steal an Anime Pack : pic de joueurs simultanés relevé",
+   "l": "[⌛] Steal an Anime Pack : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-11.csv#L54"
   },
   "g.10701622575.heure_pic": {
    "v": "17:35",
    "d": "17 h 35",
-   "l": "[❄️] Steal an Anime Pack : heure (Paris) du pic relevé",
+   "l": "[⌛] Steal an Anime Pack : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-11.csv#L54"
   },
   "g.10701622575.moy": {
    "v": 32973,
    "d": "32 973",
-   "l": "[❄️] Steal an Anime Pack : moyenne des joueurs simultanés sur la journée",
+   "l": "[⌛] Steal an Anime Pack : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-11.csv#L54"
   },
   "g.10701622575.createur": {
    "v": "Anime Tuff Games",
    "d": "Anime Tuff Games",
-   "l": "[❄️] Steal an Anime Pack : créateur",
+   "l": "[⌛] Steal an Anime Pack : créateur",
    "src": "data/jours/2026-12-11.csv#L54"
   },
   "g.10701622575.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[❄️] Steal an Anime Pack : genre",
+   "l": "[⌛] Steal an Anime Pack : genre",
    "src": "data/jours/2026-12-11.csv#L54"
   },
   "g.10701622575.var_veille": {
    "v": 0.0232,
    "d": "+2,3 %",
-   "l": "[❄️] Steal an Anime Pack : variation de la moyenne par rapport à la veille",
+   "l": "[⌛] Steal an Anime Pack : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-11.csv#L54"
   },
   "g.10701622575.moy_veille": {
    "v": 32225,
    "d": "32 225",
-   "l": "[❄️] Steal an Anime Pack : moyenne de la veille",
+   "l": "[⌛] Steal an Anime Pack : moyenne de la veille",
    "src": "data/jours/2026-12-11.csv#L54"
   },
   "g.10701622575.var_7j": {
    "v": -0.0323,
    "d": "−3,2 %",
-   "l": "[❄️] Steal an Anime Pack : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[⌛] Steal an Anime Pack : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L54"
   },
   "g.10701622575.moy_7j": {
    "v": 34073,
    "d": "34 073",
-   "l": "[❄️] Steal an Anime Pack : moyenne des 7 jours précédents",
+   "l": "[⌛] Steal an Anime Pack : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L54"
   },
   "g.10701622575.visites_24h": {
    "v": 931643,
    "d": "931 643",
-   "l": "[❄️] Steal an Anime Pack : visites gagnées en 24 h",
+   "l": "[⌛] Steal an Anime Pack : visites gagnées en 24 h",
    "src": "data/jours/2026-12-11.csv#L54"
   },
   "g.10701622575.visites_total": {
    "v": 42422750,
    "d": "42,42 millions",
-   "l": "[❄️] Steal an Anime Pack : visites cumulées depuis la création",
+   "l": "[⌛] Steal an Anime Pack : visites cumulées depuis la création",
    "src": "data/jours/2026-12-11.csv#L54"
   },
   "g.10701622575.note": {
    "v": 0.962,
    "d": "96,2 %",
-   "l": "[❄️] Steal an Anime Pack : part de votes positifs",
+   "l": "[⌛] Steal an Anime Pack : part de votes positifs",
    "src": "data/jours/2026-12-11.csv#L54"
   },
   "g.10701622575.rang_veille": {
    "v": 46,
    "d": "46e",
-   "l": "[❄️] Steal an Anime Pack : rang la veille",
+   "l": "[⌛] Steal an Anime Pack : rang la veille",
    "src": "data/jours/2026-12-11.csv#L54"
   },
   "g.10701622575.rang_moy": {
    "v": 41,
    "d": "41e",
-   "l": "[❄️] Steal an Anime Pack : rang à la moyenne du jour",
+   "l": "[⌛] Steal an Anime Pack : rang à la moyenne du jour",
    "src": "data/jours/2026-12-11.csv#L54"
   },
   "g.10701622575.releves": {
    "v": 24,
    "d": "24",
-   "l": "[❄️] Steal an Anime Pack : relevés où le jeu a été mesuré",
+   "l": "[⌛] Steal an Anime Pack : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-11.csv#L54"
   },
   "g.10701622575.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[❄️] Steal an Anime Pack : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[⌛] Steal an Anime Pack : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-11.csv#L54"
   },
   "g.10155360168.nom": {
@@ -7875,111 +7875,111 @@
    "src": "data/jours/2026-12-11.csv#L64"
   },
   "g.10769419495.nom": {
-   "v": "[⏳ 12H] Ability Craft",
-   "d": "[⏳ 12H] Ability Craft",
-   "l": "[⏳ 12H] Ability Craft : nom",
+   "v": "[⏳ 6H] Ability Craft",
+   "d": "[⏳ 6H] Ability Craft",
+   "l": "[⏳ 6H] Ability Craft : nom",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.rang": {
    "v": 64,
    "d": "64e",
-   "l": "[⏳ 12H] Ability Craft : rang au pic du jour",
+   "l": "[⏳ 6H] Ability Craft : rang au pic du jour",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.pic": {
    "v": 27940,
    "d": "27 940",
-   "l": "[⏳ 12H] Ability Craft : pic de joueurs simultanés relevé",
+   "l": "[⏳ 6H] Ability Craft : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.heure_pic": {
    "v": "14:12",
    "d": "14 h 12",
-   "l": "[⏳ 12H] Ability Craft : heure (Paris) du pic relevé",
+   "l": "[⏳ 6H] Ability Craft : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.moy": {
    "v": 20852,
    "d": "20 852",
-   "l": "[⏳ 12H] Ability Craft : moyenne des joueurs simultanés sur la journée",
+   "l": "[⏳ 6H] Ability Craft : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.createur": {
    "v": "hella aura",
    "d": "hella aura",
-   "l": "[⏳ 12H] Ability Craft : créateur",
+   "l": "[⏳ 6H] Ability Craft : créateur",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.genre": {
    "v": "Action",
    "d": "Action",
-   "l": "[⏳ 12H] Ability Craft : genre",
+   "l": "[⏳ 6H] Ability Craft : genre",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.var_veille": {
    "v": 0.0569,
    "d": "+5,7 %",
-   "l": "[⏳ 12H] Ability Craft : variation de la moyenne par rapport à la veille",
+   "l": "[⏳ 6H] Ability Craft : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.moy_veille": {
    "v": 19729,
    "d": "19 729",
-   "l": "[⏳ 12H] Ability Craft : moyenne de la veille",
+   "l": "[⏳ 6H] Ability Craft : moyenne de la veille",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.var_7j": {
    "v": 0.1099,
    "d": "+11,0 %",
-   "l": "[⏳ 12H] Ability Craft : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[⏳ 6H] Ability Craft : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.moy_7j": {
    "v": 18787,
    "d": "18 787",
-   "l": "[⏳ 12H] Ability Craft : moyenne des 7 jours précédents",
+   "l": "[⏳ 6H] Ability Craft : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.visites_24h": {
    "v": 1887776,
    "d": "1,89 million",
-   "l": "[⏳ 12H] Ability Craft : visites gagnées en 24 h",
+   "l": "[⏳ 6H] Ability Craft : visites gagnées en 24 h",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.visites_total": {
    "v": 12697432,
    "d": "12,7 millions",
-   "l": "[⏳ 12H] Ability Craft : visites cumulées depuis la création",
+   "l": "[⏳ 6H] Ability Craft : visites cumulées depuis la création",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.note": {
    "v": 0.7267,
    "d": "72,7 %",
-   "l": "[⏳ 12H] Ability Craft : part de votes positifs",
+   "l": "[⏳ 6H] Ability Craft : part de votes positifs",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.rang_veille": {
    "v": 60,
    "d": "60e",
-   "l": "[⏳ 12H] Ability Craft : rang la veille",
+   "l": "[⏳ 6H] Ability Craft : rang la veille",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.rang_moy": {
    "v": 59,
    "d": "59e",
-   "l": "[⏳ 12H] Ability Craft : rang à la moyenne du jour",
+   "l": "[⏳ 6H] Ability Craft : rang à la moyenne du jour",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.releves": {
    "v": 24,
    "d": "24",
-   "l": "[⏳ 12H] Ability Craft : relevés où le jeu a été mesuré",
+   "l": "[⏳ 6H] Ability Craft : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10769419495.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[⏳ 12H] Ability Craft : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[⏳ 6H] Ability Craft : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-11.csv#L65"
   },
   "g.10764627709.nom": {
