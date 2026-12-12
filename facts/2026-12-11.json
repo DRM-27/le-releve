@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-11",
- "genere": "2026-12-12T03:04:19Z",
+ "genere": "2026-12-12T04:04:23Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -4107,111 +4107,111 @@
    "src": "data/jours/2026-12-11.csv#L29"
   },
   "g.5203828273.nom": {
-   "v": "Dress To Impress ⭐",
-   "d": "Dress To Impress ⭐",
-   "l": "Dress To Impress ⭐ : nom",
+   "v": "[⏳] Dress To Impress",
+   "d": "[⏳] Dress To Impress",
+   "l": "[⏳] Dress To Impress : nom",
    "src": "data/jours/2026-12-11.csv#L30"
   },
   "g.5203828273.rang": {
    "v": 29,
    "d": "29e",
-   "l": "Dress To Impress ⭐ : rang au pic du jour",
+   "l": "[⏳] Dress To Impress : rang au pic du jour",
    "src": "data/jours/2026-12-11.csv#L30"
   },
   "g.5203828273.pic": {
    "v": 62998,
    "d": "62 998",
-   "l": "Dress To Impress ⭐ : pic de joueurs simultanés relevé",
+   "l": "[⏳] Dress To Impress : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-11.csv#L30"
   },
   "g.5203828273.heure_pic": {
    "v": "19:12",
    "d": "19 h 12",
-   "l": "Dress To Impress ⭐ : heure (Paris) du pic relevé",
+   "l": "[⏳] Dress To Impress : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-11.csv#L30"
   },
   "g.5203828273.moy": {
    "v": 44347,
    "d": "44 347",
-   "l": "Dress To Impress ⭐ : moyenne des joueurs simultanés sur la journée",
+   "l": "[⏳] Dress To Impress : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-11.csv#L30"
   },
   "g.5203828273.createur": {
    "v": "Dress To Impress Group",
    "d": "Dress To Impress Group",
-   "l": "Dress To Impress ⭐ : créateur",
+   "l": "[⏳] Dress To Impress : créateur",
    "src": "data/jours/2026-12-11.csv#L30"
   },
   "g.5203828273.genre": {
    "v": "Roleplay & Avatar Sim",
    "d": "Jeu de rôle et avatar",
-   "l": "Dress To Impress ⭐ : genre",
+   "l": "[⏳] Dress To Impress : genre",
    "src": "data/jours/2026-12-11.csv#L30"
   },
   "g.5203828273.var_veille": {
    "v": 0.1517,
    "d": "+15,2 %",
-   "l": "Dress To Impress ⭐ : variation de la moyenne par rapport à la veille",
+   "l": "[⏳] Dress To Impress : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-11.csv#L30"
   },
   "g.5203828273.moy_veille": {
    "v": 38505,
    "d": "38 505",
-   "l": "Dress To Impress ⭐ : moyenne de la veille",
+   "l": "[⏳] Dress To Impress : moyenne de la veille",
    "src": "data/jours/2026-12-11.csv#L30"
   },
   "g.5203828273.var_7j": {
    "v": -0.0115,
    "d": "−1,1 %",
-   "l": "Dress To Impress ⭐ : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[⏳] Dress To Impress : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L30"
   },
   "g.5203828273.moy_7j": {
    "v": 44861,
    "d": "44 861",
-   "l": "Dress To Impress ⭐ : moyenne des 7 jours précédents",
+   "l": "[⏳] Dress To Impress : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L30"
   },
   "g.5203828273.visites_24h": {
    "v": 4081993,
    "d": "4,08 millions",
-   "l": "Dress To Impress ⭐ : visites gagnées en 24 h",
+   "l": "[⏳] Dress To Impress : visites gagnées en 24 h",
    "src": "data/jours/2026-12-11.csv#L30"
   },
   "g.5203828273.visites_total": {
    "v": 11470073988,
    "d": "11,47 milliards",
-   "l": "Dress To Impress ⭐ : visites cumulées depuis la création",
+   "l": "[⏳] Dress To Impress : visites cumulées depuis la création",
    "src": "data/jours/2026-12-11.csv#L30"
   },
   "g.5203828273.note": {
    "v": 0.9054,
    "d": "90,5 %",
-   "l": "Dress To Impress ⭐ : part de votes positifs",
+   "l": "[⏳] Dress To Impress : part de votes positifs",
    "src": "data/jours/2026-12-11.csv#L30"
   },
   "g.5203828273.rang_veille": {
    "v": 29,
    "d": "29e",
-   "l": "Dress To Impress ⭐ : rang la veille",
+   "l": "[⏳] Dress To Impress : rang la veille",
    "src": "data/jours/2026-12-11.csv#L30"
   },
   "g.5203828273.rang_moy": {
    "v": 28,
    "d": "28e",
-   "l": "Dress To Impress ⭐ : rang à la moyenne du jour",
+   "l": "[⏳] Dress To Impress : rang à la moyenne du jour",
    "src": "data/jours/2026-12-11.csv#L30"
   },
   "g.5203828273.releves": {
    "v": 24,
    "d": "24",
-   "l": "Dress To Impress ⭐ : relevés où le jeu a été mesuré",
+   "l": "[⏳] Dress To Impress : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-11.csv#L30"
   },
   "g.5203828273.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "Dress To Impress ⭐ : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[⏳] Dress To Impress : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-11.csv#L30"
   },
   "g.10323282681.nom": {
