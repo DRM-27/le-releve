@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-11",
- "genere": "2026-12-11T23:14:05Z",
+ "genere": "2026-12-12T00:17:07Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -5619,111 +5619,111 @@
    "src": "data/jours/2026-12-11.csv#L43"
   },
   "g.6331902150.nom": {
-   "v": "Forsaken",
-   "d": "Forsaken",
-   "l": "Forsaken : nom",
+   "v": "[❄️UPD] Forsaken",
+   "d": "[❄️UPD] Forsaken",
+   "l": "[❄️UPD] Forsaken : nom",
    "src": "data/jours/2026-12-11.csv#L44"
   },
   "g.6331902150.rang": {
    "v": 43,
    "d": "43e",
-   "l": "Forsaken : rang au pic du jour",
+   "l": "[❄️UPD] Forsaken : rang au pic du jour",
    "src": "data/jours/2026-12-11.csv#L44"
   },
   "g.6331902150.pic": {
    "v": 45114,
    "d": "45 114",
-   "l": "Forsaken : pic de joueurs simultanés relevé",
+   "l": "[❄️UPD] Forsaken : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-11.csv#L44"
   },
   "g.6331902150.heure_pic": {
    "v": "15:12",
    "d": "15 h 12",
-   "l": "Forsaken : heure (Paris) du pic relevé",
+   "l": "[❄️UPD] Forsaken : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-11.csv#L44"
   },
   "g.6331902150.moy": {
    "v": 35279,
    "d": "35 279",
-   "l": "Forsaken : moyenne des joueurs simultanés sur la journée",
+   "l": "[❄️UPD] Forsaken : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-11.csv#L44"
   },
   "g.6331902150.createur": {
    "v": "Forsaken Dev Team",
    "d": "Forsaken Dev Team",
-   "l": "Forsaken : créateur",
+   "l": "[❄️UPD] Forsaken : créateur",
    "src": "data/jours/2026-12-11.csv#L44"
   },
   "g.6331902150.genre": {
    "v": "Survival",
    "d": "Survie",
-   "l": "Forsaken : genre",
+   "l": "[❄️UPD] Forsaken : genre",
    "src": "data/jours/2026-12-11.csv#L44"
   },
   "g.6331902150.var_veille": {
    "v": 0.1393,
    "d": "+13,9 %",
-   "l": "Forsaken : variation de la moyenne par rapport à la veille",
+   "l": "[❄️UPD] Forsaken : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-11.csv#L44"
   },
   "g.6331902150.moy_veille": {
    "v": 30965,
    "d": "30 965",
-   "l": "Forsaken : moyenne de la veille",
+   "l": "[❄️UPD] Forsaken : moyenne de la veille",
    "src": "data/jours/2026-12-11.csv#L44"
   },
   "g.6331902150.var_7j": {
    "v": -0.0847,
    "d": "−8,5 %",
-   "l": "Forsaken : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[❄️UPD] Forsaken : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L44"
   },
   "g.6331902150.moy_7j": {
    "v": 38545,
    "d": "38 545",
-   "l": "Forsaken : moyenne des 7 jours précédents",
+   "l": "[❄️UPD] Forsaken : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L44"
   },
   "g.6331902150.visites_24h": {
    "v": 2889180,
    "d": "2,89 millions",
-   "l": "Forsaken : visites gagnées en 24 h",
+   "l": "[❄️UPD] Forsaken : visites gagnées en 24 h",
    "src": "data/jours/2026-12-11.csv#L44"
   },
   "g.6331902150.visites_total": {
    "v": 6034165450,
    "d": "6,03 milliards",
-   "l": "Forsaken : visites cumulées depuis la création",
+   "l": "[❄️UPD] Forsaken : visites cumulées depuis la création",
    "src": "data/jours/2026-12-11.csv#L44"
   },
   "g.6331902150.note": {
    "v": 0.8434,
    "d": "84,3 %",
-   "l": "Forsaken : part de votes positifs",
+   "l": "[❄️UPD] Forsaken : part de votes positifs",
    "src": "data/jours/2026-12-11.csv#L44"
   },
   "g.6331902150.rang_veille": {
    "v": 42,
    "d": "42e",
-   "l": "Forsaken : rang la veille",
+   "l": "[❄️UPD] Forsaken : rang la veille",
    "src": "data/jours/2026-12-11.csv#L44"
   },
   "g.6331902150.rang_moy": {
    "v": 36,
    "d": "36e",
-   "l": "Forsaken : rang à la moyenne du jour",
+   "l": "[❄️UPD] Forsaken : rang à la moyenne du jour",
    "src": "data/jours/2026-12-11.csv#L44"
   },
   "g.6331902150.releves": {
    "v": 24,
    "d": "24",
-   "l": "Forsaken : relevés où le jeu a été mesuré",
+   "l": "[❄️UPD] Forsaken : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-11.csv#L44"
   },
   "g.6331902150.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "Forsaken : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[❄️UPD] Forsaken : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-11.csv#L44"
   },
   "g.2668101271.nom": {
@@ -10311,111 +10311,111 @@
    "src": "data/jours/2026-12-11.csv#L87"
   },
   "g.9584852943.nom": {
-   "v": "+1 Speed Keyboard Escape | Candy & Chocolate",
-   "d": "+1 Speed Keyboard Escape | Candy & Chocolate",
-   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : nom",
+   "v": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate",
+   "d": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : nom",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.rang": {
    "v": 87,
    "d": "87e",
-   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : rang au pic du jour",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : rang au pic du jour",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.pic": {
    "v": 22155,
    "d": "22 155",
-   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : pic de joueurs simultanés relevé",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.heure_pic": {
    "v": "13:12",
    "d": "13 h 12",
-   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : heure (Paris) du pic relevé",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.moy": {
    "v": 14358,
    "d": "14 358",
-   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : moyenne des joueurs simultanés sur la journée",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.createur": {
    "v": "SecretVerse Studio",
    "d": "SecretVerse Studio",
-   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : créateur",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : créateur",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : genre",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : genre",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.var_veille": {
    "v": 0.0072,
    "d": "+0,7 %",
-   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport à la veille",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.moy_veille": {
    "v": 14256,
    "d": "14 256",
-   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : moyenne de la veille",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne de la veille",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.var_7j": {
    "v": -0.2496,
    "d": "−25,0 %",
-   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.moy_7j": {
    "v": 19134,
    "d": "19 134",
-   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : moyenne des 7 jours précédents",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.visites_24h": {
    "v": 2570842,
    "d": "2,57 millions",
-   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : visites gagnées en 24 h",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : visites gagnées en 24 h",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.visites_total": {
    "v": 6791649188,
    "d": "6,79 milliards",
-   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : visites cumulées depuis la création",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : visites cumulées depuis la création",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.note": {
    "v": 0.9664,
    "d": "96,6 %",
-   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : part de votes positifs",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : part de votes positifs",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.rang_veille": {
    "v": 82,
    "d": "82e",
-   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : rang la veille",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : rang la veille",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.rang_moy": {
    "v": 97,
    "d": "97e",
-   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : rang à la moyenne du jour",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : rang à la moyenne du jour",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.releves": {
    "v": 24,
    "d": "24",
-   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : relevés où le jeu a été mesuré",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.9584852943.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "+1 Speed Keyboard Escape | Candy & Chocolate : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-11.csv#L88"
   },
   "g.10767440283.nom": {
@@ -11115,111 +11115,111 @@
    "src": "data/jours/2026-12-11.csv#L95"
   },
   "g.2619619496.nom": {
-   "v": "[🚨SOON] BedWars",
-   "d": "[🚨SOON] BedWars",
-   "l": "[🚨SOON] BedWars : nom",
+   "v": "[☃️S18] BedWars",
+   "d": "[☃️S18] BedWars",
+   "l": "[☃️S18] BedWars : nom",
    "src": "data/jours/2026-12-11.csv#L96"
   },
   "g.2619619496.rang": {
    "v": 95,
    "d": "95e",
-   "l": "[🚨SOON] BedWars : rang au pic du jour",
+   "l": "[☃️S18] BedWars : rang au pic du jour",
    "src": "data/jours/2026-12-11.csv#L96"
   },
   "g.2619619496.pic": {
    "v": 20607,
    "d": "20 607",
-   "l": "[🚨SOON] BedWars : pic de joueurs simultanés relevé",
+   "l": "[☃️S18] BedWars : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-11.csv#L96"
   },
   "g.2619619496.heure_pic": {
    "v": "23:13",
    "d": "23 h 13",
-   "l": "[🚨SOON] BedWars : heure (Paris) du pic relevé",
+   "l": "[☃️S18] BedWars : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-11.csv#L96"
   },
   "g.2619619496.moy": {
    "v": 15985,
    "d": "15 985",
-   "l": "[🚨SOON] BedWars : moyenne des joueurs simultanés sur la journée",
+   "l": "[☃️S18] BedWars : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-11.csv#L96"
   },
   "g.2619619496.createur": {
    "v": "[ Content Deleted 5774246 ]",
    "d": "[ Content Deleted 5774246 ]",
-   "l": "[🚨SOON] BedWars : créateur",
+   "l": "[☃️S18] BedWars : créateur",
    "src": "data/jours/2026-12-11.csv#L96"
   },
   "g.2619619496.genre": {
    "v": "Action",
    "d": "Action",
-   "l": "[🚨SOON] BedWars : genre",
+   "l": "[☃️S18] BedWars : genre",
    "src": "data/jours/2026-12-11.csv#L96"
   },
   "g.2619619496.var_veille": {
    "v": 0.1216,
    "d": "+12,2 %",
-   "l": "[🚨SOON] BedWars : variation de la moyenne par rapport à la veille",
+   "l": "[☃️S18] BedWars : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-11.csv#L96"
   },
   "g.2619619496.moy_veille": {
    "v": 14252,
    "d": "14 252",
-   "l": "[🚨SOON] BedWars : moyenne de la veille",
+   "l": "[☃️S18] BedWars : moyenne de la veille",
    "src": "data/jours/2026-12-11.csv#L96"
   },
   "g.2619619496.var_7j": {
    "v": -0.1368,
    "d": "−13,7 %",
-   "l": "[🚨SOON] BedWars : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[☃️S18] BedWars : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L96"
   },
   "g.2619619496.moy_7j": {
    "v": 18518,
    "d": "18 518",
-   "l": "[🚨SOON] BedWars : moyenne des 7 jours précédents",
+   "l": "[☃️S18] BedWars : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L96"
   },
   "g.2619619496.visites_24h": {
    "v": 1791765,
    "d": "1,79 million",
-   "l": "[🚨SOON] BedWars : visites gagnées en 24 h",
+   "l": "[☃️S18] BedWars : visites gagnées en 24 h",
    "src": "data/jours/2026-12-11.csv#L96"
   },
   "g.2619619496.visites_total": {
    "v": 11898785780,
    "d": "11,9 milliards",
-   "l": "[🚨SOON] BedWars : visites cumulées depuis la création",
+   "l": "[☃️S18] BedWars : visites cumulées depuis la création",
    "src": "data/jours/2026-12-11.csv#L96"
   },
   "g.2619619496.note": {
    "v": 0.8232,
    "d": "82,3 %",
-   "l": "[🚨SOON] BedWars : part de votes positifs",
+   "l": "[☃️S18] BedWars : part de votes positifs",
    "src": "data/jours/2026-12-11.csv#L96"
   },
   "g.2619619496.rang_veille": {
    "v": 90,
    "d": "90e",
-   "l": "[🚨SOON] BedWars : rang la veille",
+   "l": "[☃️S18] BedWars : rang la veille",
    "src": "data/jours/2026-12-11.csv#L96"
   },
   "g.2619619496.rang_moy": {
    "v": 79,
    "d": "79e",
-   "l": "[🚨SOON] BedWars : rang à la moyenne du jour",
+   "l": "[☃️S18] BedWars : rang à la moyenne du jour",
    "src": "data/jours/2026-12-11.csv#L96"
   },
   "g.2619619496.releves": {
    "v": 24,
    "d": "24",
-   "l": "[🚨SOON] BedWars : relevés où le jeu a été mesuré",
+   "l": "[☃️S18] BedWars : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-11.csv#L96"
   },
   "g.2619619496.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[🚨SOON] BedWars : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[☃️S18] BedWars : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-11.csv#L96"
   },
   "g.8178086002.nom": {

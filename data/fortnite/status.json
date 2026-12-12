@@ -1,13 +1,16 @@
 {
- "dailyAt": "2026-12-11T00:11Z",
- "lastRunAt": "2026-12-11T23:14Z",
+ "dailyAt": "2026-12-12T00:14Z",
+ "lastRunAt": "2026-12-12T00:14Z",
  "dernier": {
   "ecosysteme_nouvelles_heures": 1,
   "genres": 13,
   "classements_ecrits": 1,
-  "nouvelles_iles": 9
+  "nouvelles_iles": 3,
+  "jours_ecrits": 1
  },
- "erreurs": [],
- "nbErreurs": 0,
- "ilesSuivies": 10949
+ "erreurs": [
+  "429 /islands/7553-9126-8566/metrics/day"
+ ],
+ "nbErreurs": 1,
+ "ilesSuivies": 10952
 }
