@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-11",
- "genere": "2026-12-12T01:14:15Z",
+ "genere": "2026-12-12T02:14:21Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -1035,8 +1035,8 @@
    "src": "data/jours/2026-12-11.csv#L10"
   },
   "top.10.nom": {
-   "v": "RIVALS",
-   "d": "RIVALS",
+   "v": "[🎄] RIVALS",
+   "d": "[🎄] RIVALS",
    "l": "N° 10 du jour : nom",
    "src": "data/jours/2026-12-11.csv#L11"
   },
@@ -2103,111 +2103,111 @@
    "src": "data/jours/2026-12-11.csv#L10"
   },
   "g.6035872082.nom": {
-   "v": "RIVALS",
-   "d": "RIVALS",
-   "l": "RIVALS : nom",
+   "v": "[🎄] RIVALS",
+   "d": "[🎄] RIVALS",
+   "l": "[🎄] RIVALS : nom",
    "src": "data/jours/2026-12-11.csv#L11"
   },
   "g.6035872082.rang": {
    "v": 10,
    "d": "10e",
-   "l": "RIVALS : rang au pic du jour",
+   "l": "[🎄] RIVALS : rang au pic du jour",
    "src": "data/jours/2026-12-11.csv#L11"
   },
   "g.6035872082.pic": {
    "v": 181208,
    "d": "181 208",
-   "l": "RIVALS : pic de joueurs simultanés relevé",
+   "l": "[🎄] RIVALS : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-11.csv#L11"
   },
   "g.6035872082.heure_pic": {
    "v": "14:12",
    "d": "14 h 12",
-   "l": "RIVALS : heure (Paris) du pic relevé",
+   "l": "[🎄] RIVALS : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-11.csv#L11"
   },
   "g.6035872082.moy": {
    "v": 132019,
    "d": "132 019",
-   "l": "RIVALS : moyenne des joueurs simultanés sur la journée",
+   "l": "[🎄] RIVALS : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-11.csv#L11"
   },
   "g.6035872082.createur": {
    "v": "Nosniy Games",
    "d": "Nosniy Games",
-   "l": "RIVALS : créateur",
+   "l": "[🎄] RIVALS : créateur",
    "src": "data/jours/2026-12-11.csv#L11"
   },
   "g.6035872082.genre": {
    "v": "Shooter",
    "d": "Tir",
-   "l": "RIVALS : genre",
+   "l": "[🎄] RIVALS : genre",
    "src": "data/jours/2026-12-11.csv#L11"
   },
   "g.6035872082.var_veille": {
    "v": 0.1562,
    "d": "+15,6 %",
-   "l": "RIVALS : variation de la moyenne par rapport à la veille",
+   "l": "[🎄] RIVALS : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-11.csv#L11"
   },
   "g.6035872082.moy_veille": {
    "v": 114186,
    "d": "114 186",
-   "l": "RIVALS : moyenne de la veille",
+   "l": "[🎄] RIVALS : moyenne de la veille",
    "src": "data/jours/2026-12-11.csv#L11"
   },
   "g.6035872082.var_7j": {
    "v": -0.006,
    "d": "−0,6 %",
-   "l": "RIVALS : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[🎄] RIVALS : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L11"
   },
   "g.6035872082.moy_7j": {
    "v": 132814,
    "d": "132 814",
-   "l": "RIVALS : moyenne des 7 jours précédents",
+   "l": "[🎄] RIVALS : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L11"
   },
   "g.6035872082.visites_24h": {
    "v": 16069182,
    "d": "16,07 millions",
-   "l": "RIVALS : visites gagnées en 24 h",
+   "l": "[🎄] RIVALS : visites gagnées en 24 h",
    "src": "data/jours/2026-12-11.csv#L11"
   },
   "g.6035872082.visites_total": {
    "v": 19735282517,
    "d": "19,74 milliards",
-   "l": "RIVALS : visites cumulées depuis la création",
+   "l": "[🎄] RIVALS : visites cumulées depuis la création",
    "src": "data/jours/2026-12-11.csv#L11"
   },
   "g.6035872082.note": {
    "v": 0.9356,
    "d": "93,6 %",
-   "l": "RIVALS : part de votes positifs",
+   "l": "[🎄] RIVALS : part de votes positifs",
    "src": "data/jours/2026-12-11.csv#L11"
   },
   "g.6035872082.rang_veille": {
    "v": 10,
    "d": "10e",
-   "l": "RIVALS : rang la veille",
+   "l": "[🎄] RIVALS : rang la veille",
    "src": "data/jours/2026-12-11.csv#L11"
   },
   "g.6035872082.rang_moy": {
    "v": 9,
    "d": "9e",
-   "l": "RIVALS : rang à la moyenne du jour",
+   "l": "[🎄] RIVALS : rang à la moyenne du jour",
    "src": "data/jours/2026-12-11.csv#L11"
   },
   "g.6035872082.releves": {
    "v": 24,
    "d": "24",
-   "l": "RIVALS : relevés où le jeu a été mesuré",
+   "l": "[🎄] RIVALS : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-11.csv#L11"
   },
   "g.6035872082.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "RIVALS : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[🎄] RIVALS : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-11.csv#L11"
   },
   "g.10773618503.nom": {
@@ -12471,7 +12471,7 @@
      "valeur": 212516
     },
     {
-     "nom": "RIVALS",
+     "nom": "[🎄] RIVALS",
      "valeur": 181208
     }
    ],
