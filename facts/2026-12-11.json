@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-11",
- "genere": "2026-12-12T05:04:58Z",
+ "genere": "2026-12-12T06:04:37Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -9363,111 +9363,111 @@
    "src": "data/jours/2026-12-11.csv#L78"
   },
   "g.7436755782.nom": {
-   "v": "[🎄] Grow a Garden 🌶️",
-   "d": "[🎄] Grow a Garden 🌶️",
-   "l": "[🎄] Grow a Garden 🌶️ : nom",
+   "v": "[🎅] Grow a Garden 🌶️",
+   "d": "[🎅] Grow a Garden 🌶️",
+   "l": "[🎅] Grow a Garden 🌶️ : nom",
    "src": "data/jours/2026-12-11.csv#L79"
   },
   "g.7436755782.rang": {
    "v": 78,
    "d": "78e",
-   "l": "[🎄] Grow a Garden 🌶️ : rang au pic du jour",
+   "l": "[🎅] Grow a Garden 🌶️ : rang au pic du jour",
    "src": "data/jours/2026-12-11.csv#L79"
   },
   "g.7436755782.pic": {
    "v": 24274,
    "d": "24 274",
-   "l": "[🎄] Grow a Garden 🌶️ : pic de joueurs simultanés relevé",
+   "l": "[🎅] Grow a Garden 🌶️ : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-11.csv#L79"
   },
   "g.7436755782.heure_pic": {
    "v": "14:12",
    "d": "14 h 12",
-   "l": "[🎄] Grow a Garden 🌶️ : heure (Paris) du pic relevé",
+   "l": "[🎅] Grow a Garden 🌶️ : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-11.csv#L79"
   },
   "g.7436755782.moy": {
    "v": 19646,
    "d": "19 646",
-   "l": "[🎄] Grow a Garden 🌶️ : moyenne des joueurs simultanés sur la journée",
+   "l": "[🎅] Grow a Garden 🌶️ : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-11.csv#L79"
   },
   "g.7436755782.createur": {
    "v": "The Garden Game",
    "d": "The Garden Game",
-   "l": "[🎄] Grow a Garden 🌶️ : créateur",
+   "l": "[🎅] Grow a Garden 🌶️ : créateur",
    "src": "data/jours/2026-12-11.csv#L79"
   },
   "g.7436755782.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[🎄] Grow a Garden 🌶️ : genre",
+   "l": "[🎅] Grow a Garden 🌶️ : genre",
    "src": "data/jours/2026-12-11.csv#L79"
   },
   "g.7436755782.var_veille": {
    "v": 0.0156,
    "d": "+1,6 %",
-   "l": "[🎄] Grow a Garden 🌶️ : variation de la moyenne par rapport à la veille",
+   "l": "[🎅] Grow a Garden 🌶️ : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-11.csv#L79"
   },
   "g.7436755782.moy_veille": {
    "v": 19345,
    "d": "19 345",
-   "l": "[🎄] Grow a Garden 🌶️ : moyenne de la veille",
+   "l": "[🎅] Grow a Garden 🌶️ : moyenne de la veille",
    "src": "data/jours/2026-12-11.csv#L79"
   },
   "g.7436755782.var_7j": {
    "v": -0.1086,
    "d": "−10,9 %",
-   "l": "[🎄] Grow a Garden 🌶️ : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[🎅] Grow a Garden 🌶️ : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L79"
   },
   "g.7436755782.moy_7j": {
    "v": 22040,
    "d": "22 040",
-   "l": "[🎄] Grow a Garden 🌶️ : moyenne des 7 jours précédents",
+   "l": "[🎅] Grow a Garden 🌶️ : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-11.csv#L79"
   },
   "g.7436755782.visites_24h": {
    "v": 1503751,
    "d": "1,5 million",
-   "l": "[🎄] Grow a Garden 🌶️ : visites gagnées en 24 h",
+   "l": "[🎅] Grow a Garden 🌶️ : visites gagnées en 24 h",
    "src": "data/jours/2026-12-11.csv#L79"
   },
   "g.7436755782.visites_total": {
    "v": 36056015944,
    "d": "36,06 milliards",
-   "l": "[🎄] Grow a Garden 🌶️ : visites cumulées depuis la création",
+   "l": "[🎅] Grow a Garden 🌶️ : visites cumulées depuis la création",
    "src": "data/jours/2026-12-11.csv#L79"
   },
   "g.7436755782.note": {
    "v": 0.8994,
    "d": "89,9 %",
-   "l": "[🎄] Grow a Garden 🌶️ : part de votes positifs",
+   "l": "[🎅] Grow a Garden 🌶️ : part de votes positifs",
    "src": "data/jours/2026-12-11.csv#L79"
   },
   "g.7436755782.rang_veille": {
    "v": 72,
    "d": "72e",
-   "l": "[🎄] Grow a Garden 🌶️ : rang la veille",
+   "l": "[🎅] Grow a Garden 🌶️ : rang la veille",
    "src": "data/jours/2026-12-11.csv#L79"
   },
   "g.7436755782.rang_moy": {
    "v": 66,
    "d": "66e",
-   "l": "[🎄] Grow a Garden 🌶️ : rang à la moyenne du jour",
+   "l": "[🎅] Grow a Garden 🌶️ : rang à la moyenne du jour",
    "src": "data/jours/2026-12-11.csv#L79"
   },
   "g.7436755782.releves": {
    "v": 24,
    "d": "24",
-   "l": "[🎄] Grow a Garden 🌶️ : relevés où le jeu a été mesuré",
+   "l": "[🎅] Grow a Garden 🌶️ : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-11.csv#L79"
   },
   "g.7436755782.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[🎄] Grow a Garden 🌶️ : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[🎅] Grow a Garden 🌶️ : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-11.csv#L79"
   },
   "g.372226183.nom": {
