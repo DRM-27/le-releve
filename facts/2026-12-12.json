@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-12",
- "genere": "2026-12-12T23:06:09Z",
+ "genere": "2026-12-13T00:08:33Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -2343,111 +2343,111 @@
    "src": "data/jours/2026-12-12.csv#L12"
   },
   "g.5569032992.nom": {
-   "v": "🎁 Dandy's World [1.0]",
-   "d": "🎁 Dandy's World [1.0]",
-   "l": "🎁 Dandy's World [1.0] : nom",
+   "v": "🎁 Dandy's World [Christmas]",
+   "d": "🎁 Dandy's World [Christmas]",
+   "l": "🎁 Dandy's World [Christmas] : nom",
    "src": "data/jours/2026-12-12.csv#L13"
   },
   "g.5569032992.rang": {
    "v": 12,
    "d": "12e",
-   "l": "🎁 Dandy's World [1.0] : rang au pic du jour",
+   "l": "🎁 Dandy's World [Christmas] : rang au pic du jour",
    "src": "data/jours/2026-12-12.csv#L13"
   },
   "g.5569032992.pic": {
    "v": 352813,
    "d": "352 813",
-   "l": "🎁 Dandy's World [1.0] : pic de joueurs simultanés relevé",
+   "l": "🎁 Dandy's World [Christmas] : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-12.csv#L13"
   },
   "g.5569032992.heure_pic": {
    "v": "00:13",
    "d": "0 h 13",
-   "l": "🎁 Dandy's World [1.0] : heure (Paris) du pic relevé",
+   "l": "🎁 Dandy's World [Christmas] : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-12.csv#L13"
   },
   "g.5569032992.moy": {
    "v": 272251,
    "d": "272 251",
-   "l": "🎁 Dandy's World [1.0] : moyenne des joueurs simultanés sur la journée",
+   "l": "🎁 Dandy's World [Christmas] : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-12.csv#L13"
   },
   "g.5569032992.createur": {
    "v": "BlushCrunch Studio",
    "d": "BlushCrunch Studio",
-   "l": "🎁 Dandy's World [1.0] : créateur",
+   "l": "🎁 Dandy's World [Christmas] : créateur",
    "src": "data/jours/2026-12-12.csv#L13"
   },
   "g.5569032992.genre": {
    "v": "Survival",
    "d": "Survie",
-   "l": "🎁 Dandy's World [1.0] : genre",
+   "l": "🎁 Dandy's World [Christmas] : genre",
    "src": "data/jours/2026-12-12.csv#L13"
   },
   "g.5569032992.var_veille": {
    "v": 1.2803,
    "d": "+128,0 %",
-   "l": "🎁 Dandy's World [1.0] : variation de la moyenne par rapport à la veille",
+   "l": "🎁 Dandy's World [Christmas] : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-12.csv#L13"
   },
   "g.5569032992.moy_veille": {
    "v": 119392,
    "d": "119 392",
-   "l": "🎁 Dandy's World [1.0] : moyenne de la veille",
+   "l": "🎁 Dandy's World [Christmas] : moyenne de la veille",
    "src": "data/jours/2026-12-12.csv#L13"
   },
   "g.5569032992.var_7j": {
    "v": 2.6441,
    "d": "+264,4 %",
-   "l": "🎁 Dandy's World [1.0] : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "🎁 Dandy's World [Christmas] : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-12.csv#L13"
   },
   "g.5569032992.moy_7j": {
    "v": 74711,
    "d": "74 711",
-   "l": "🎁 Dandy's World [1.0] : moyenne des 7 jours précédents",
+   "l": "🎁 Dandy's World [Christmas] : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-12.csv#L13"
   },
   "g.5569032992.visites_24h": {
    "v": 26178829,
    "d": "26,18 millions",
-   "l": "🎁 Dandy's World [1.0] : visites gagnées en 24 h",
+   "l": "🎁 Dandy's World [Christmas] : visites gagnées en 24 h",
    "src": "data/jours/2026-12-12.csv#L13"
   },
   "g.5569032992.visites_total": {
    "v": 8214072195,
    "d": "8,21 milliards",
-   "l": "🎁 Dandy's World [1.0] : visites cumulées depuis la création",
+   "l": "🎁 Dandy's World [Christmas] : visites cumulées depuis la création",
    "src": "data/jours/2026-12-12.csv#L13"
   },
   "g.5569032992.note": {
    "v": 0.8934,
    "d": "89,3 %",
-   "l": "🎁 Dandy's World [1.0] : part de votes positifs",
+   "l": "🎁 Dandy's World [Christmas] : part de votes positifs",
    "src": "data/jours/2026-12-12.csv#L13"
   },
   "g.5569032992.rang_veille": {
    "v": 4,
    "d": "4e",
-   "l": "🎁 Dandy's World [1.0] : rang la veille",
+   "l": "🎁 Dandy's World [Christmas] : rang la veille",
    "src": "data/jours/2026-12-12.csv#L13"
   },
   "g.5569032992.rang_moy": {
    "v": 8,
    "d": "8e",
-   "l": "🎁 Dandy's World [1.0] : rang à la moyenne du jour",
+   "l": "🎁 Dandy's World [Christmas] : rang à la moyenne du jour",
    "src": "data/jours/2026-12-12.csv#L13"
   },
   "g.5569032992.releves": {
    "v": 24,
    "d": "24",
-   "l": "🎁 Dandy's World [1.0] : relevés où le jeu a été mesuré",
+   "l": "🎁 Dandy's World [Christmas] : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-12.csv#L13"
   },
   "g.5569032992.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "🎁 Dandy's World [1.0] : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "🎁 Dandy's World [Christmas] : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-12.csv#L13"
   },
   "g.9584852943.nom": {
@@ -3627,111 +3627,111 @@
    "src": "data/jours/2026-12-12.csv#L24"
   },
   "g.6701277882.nom": {
-   "v": "[3 HRS] Fish It! 🐟",
-   "d": "[3 HRS] Fish It! 🐟",
-   "l": "[3 HRS] Fish It! 🐟 : nom",
+   "v": "[2 HRS] Fish It! 🐟",
+   "d": "[2 HRS] Fish It! 🐟",
+   "l": "[2 HRS] Fish It! 🐟 : nom",
    "src": "data/jours/2026-12-12.csv#L25"
   },
   "g.6701277882.rang": {
    "v": 24,
    "d": "24e",
-   "l": "[3 HRS] Fish It! 🐟 : rang au pic du jour",
+   "l": "[2 HRS] Fish It! 🐟 : rang au pic du jour",
    "src": "data/jours/2026-12-12.csv#L25"
   },
   "g.6701277882.pic": {
    "v": 106227,
    "d": "106 227",
-   "l": "[3 HRS] Fish It! 🐟 : pic de joueurs simultanés relevé",
+   "l": "[2 HRS] Fish It! 🐟 : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-12.csv#L25"
   },
   "g.6701277882.heure_pic": {
    "v": "18:04",
    "d": "18 h 04",
-   "l": "[3 HRS] Fish It! 🐟 : heure (Paris) du pic relevé",
+   "l": "[2 HRS] Fish It! 🐟 : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-12.csv#L25"
   },
   "g.6701277882.moy": {
    "v": 96027,
    "d": "96 027",
-   "l": "[3 HRS] Fish It! 🐟 : moyenne des joueurs simultanés sur la journée",
+   "l": "[2 HRS] Fish It! 🐟 : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-12.csv#L25"
   },
   "g.6701277882.createur": {
    "v": "Fish Atelier",
    "d": "Fish Atelier",
-   "l": "[3 HRS] Fish It! 🐟 : créateur",
+   "l": "[2 HRS] Fish It! 🐟 : créateur",
    "src": "data/jours/2026-12-12.csv#L25"
   },
   "g.6701277882.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[3 HRS] Fish It! 🐟 : genre",
+   "l": "[2 HRS] Fish It! 🐟 : genre",
    "src": "data/jours/2026-12-12.csv#L25"
   },
   "g.6701277882.var_veille": {
    "v": 0.2082,
    "d": "+20,8 %",
-   "l": "[3 HRS] Fish It! 🐟 : variation de la moyenne par rapport à la veille",
+   "l": "[2 HRS] Fish It! 🐟 : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-12.csv#L25"
   },
   "g.6701277882.moy_veille": {
    "v": 79479,
    "d": "79 479",
-   "l": "[3 HRS] Fish It! 🐟 : moyenne de la veille",
+   "l": "[2 HRS] Fish It! 🐟 : moyenne de la veille",
    "src": "data/jours/2026-12-12.csv#L25"
   },
   "g.6701277882.var_7j": {
    "v": 0.2087,
    "d": "+20,9 %",
-   "l": "[3 HRS] Fish It! 🐟 : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[2 HRS] Fish It! 🐟 : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-12.csv#L25"
   },
   "g.6701277882.moy_7j": {
    "v": 79449,
    "d": "79 449",
-   "l": "[3 HRS] Fish It! 🐟 : moyenne des 7 jours précédents",
+   "l": "[2 HRS] Fish It! 🐟 : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-12.csv#L25"
   },
   "g.6701277882.visites_24h": {
    "v": 1571920,
    "d": "1,57 million",
-   "l": "[3 HRS] Fish It! 🐟 : visites gagnées en 24 h",
+   "l": "[2 HRS] Fish It! 🐟 : visites gagnées en 24 h",
    "src": "data/jours/2026-12-12.csv#L25"
   },
   "g.6701277882.visites_total": {
    "v": 4864343954,
    "d": "4,86 milliards",
-   "l": "[3 HRS] Fish It! 🐟 : visites cumulées depuis la création",
+   "l": "[2 HRS] Fish It! 🐟 : visites cumulées depuis la création",
    "src": "data/jours/2026-12-12.csv#L25"
   },
   "g.6701277882.note": {
    "v": 0.8284,
    "d": "82,8 %",
-   "l": "[3 HRS] Fish It! 🐟 : part de votes positifs",
+   "l": "[2 HRS] Fish It! 🐟 : part de votes positifs",
    "src": "data/jours/2026-12-12.csv#L25"
   },
   "g.6701277882.rang_veille": {
    "v": 19,
    "d": "19e",
-   "l": "[3 HRS] Fish It! 🐟 : rang la veille",
+   "l": "[2 HRS] Fish It! 🐟 : rang la veille",
    "src": "data/jours/2026-12-12.csv#L25"
   },
   "g.6701277882.rang_moy": {
    "v": 17,
    "d": "17e",
-   "l": "[3 HRS] Fish It! 🐟 : rang à la moyenne du jour",
+   "l": "[2 HRS] Fish It! 🐟 : rang à la moyenne du jour",
    "src": "data/jours/2026-12-12.csv#L25"
   },
   "g.6701277882.releves": {
    "v": 24,
    "d": "24",
-   "l": "[3 HRS] Fish It! 🐟 : relevés où le jeu a été mesuré",
+   "l": "[2 HRS] Fish It! 🐟 : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-12.csv#L25"
   },
   "g.6701277882.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[3 HRS] Fish It! 🐟 : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[2 HRS] Fish It! 🐟 : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-12.csv#L25"
   },
   "g.5361032378.nom": {
@@ -5895,111 +5895,111 @@
    "src": "data/jours/2026-12-12.csv#L45"
   },
   "g.3647333358.nom": {
-   "v": "Evade",
-   "d": "Evade",
-   "l": "Evade : nom",
+   "v": "[🎄SOON] Evade",
+   "d": "[🎄SOON] Evade",
+   "l": "[🎄SOON] Evade : nom",
    "src": "data/jours/2026-12-12.csv#L46"
   },
   "g.3647333358.rang": {
    "v": 45,
    "d": "45e",
-   "l": "Evade : rang au pic du jour",
+   "l": "[🎄SOON] Evade : rang au pic du jour",
    "src": "data/jours/2026-12-12.csv#L46"
   },
   "g.3647333358.pic": {
    "v": 61897,
    "d": "61 897",
-   "l": "Evade : pic de joueurs simultanés relevé",
+   "l": "[🎄SOON] Evade : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-12.csv#L46"
   },
   "g.3647333358.heure_pic": {
    "v": "14:04",
    "d": "14 h 04",
-   "l": "Evade : heure (Paris) du pic relevé",
+   "l": "[🎄SOON] Evade : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-12.csv#L46"
   },
   "g.3647333358.moy": {
    "v": 47256,
    "d": "47 256",
-   "l": "Evade : moyenne des joueurs simultanés sur la journée",
+   "l": "[🎄SOON] Evade : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-12.csv#L46"
   },
   "g.3647333358.createur": {
    "v": "Hexagon Development Community",
    "d": "Hexagon Development Community",
-   "l": "Evade : créateur",
+   "l": "[🎄SOON] Evade : créateur",
    "src": "data/jours/2026-12-12.csv#L46"
   },
   "g.3647333358.genre": {
    "v": "Survival",
    "d": "Survie",
-   "l": "Evade : genre",
+   "l": "[🎄SOON] Evade : genre",
    "src": "data/jours/2026-12-12.csv#L46"
   },
   "g.3647333358.var_veille": {
    "v": 0.2357,
    "d": "+23,6 %",
-   "l": "Evade : variation de la moyenne par rapport à la veille",
+   "l": "[🎄SOON] Evade : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-12.csv#L46"
   },
   "g.3647333358.moy_veille": {
    "v": 38243,
    "d": "38 243",
-   "l": "Evade : moyenne de la veille",
+   "l": "[🎄SOON] Evade : moyenne de la veille",
    "src": "data/jours/2026-12-12.csv#L46"
   },
   "g.3647333358.var_7j": {
    "v": 0.1735,
    "d": "+17,3 %",
-   "l": "Evade : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[🎄SOON] Evade : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-12.csv#L46"
   },
   "g.3647333358.moy_7j": {
    "v": 40270,
    "d": "40 270",
-   "l": "Evade : moyenne des 7 jours précédents",
+   "l": "[🎄SOON] Evade : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-12.csv#L46"
   },
   "g.3647333358.visites_24h": {
    "v": 6159845,
    "d": "6,16 millions",
-   "l": "Evade : visites gagnées en 24 h",
+   "l": "[🎄SOON] Evade : visites gagnées en 24 h",
    "src": "data/jours/2026-12-12.csv#L46"
   },
   "g.3647333358.visites_total": {
    "v": 9612435520,
    "d": "9,61 milliards",
-   "l": "Evade : visites cumulées depuis la création",
+   "l": "[🎄SOON] Evade : visites cumulées depuis la création",
    "src": "data/jours/2026-12-12.csv#L46"
   },
   "g.3647333358.note": {
    "v": 0.9391,
    "d": "93,9 %",
-   "l": "Evade : part de votes positifs",
+   "l": "[🎄SOON] Evade : part de votes positifs",
    "src": "data/jours/2026-12-12.csv#L46"
   },
   "g.3647333358.rang_veille": {
    "v": 38,
    "d": "38e",
-   "l": "Evade : rang la veille",
+   "l": "[🎄SOON] Evade : rang la veille",
    "src": "data/jours/2026-12-12.csv#L46"
   },
   "g.3647333358.rang_moy": {
    "v": 36,
    "d": "36e",
-   "l": "Evade : rang à la moyenne du jour",
+   "l": "[🎄SOON] Evade : rang à la moyenne du jour",
    "src": "data/jours/2026-12-12.csv#L46"
   },
   "g.3647333358.releves": {
    "v": 24,
    "d": "24",
-   "l": "Evade : relevés où le jeu a été mesuré",
+   "l": "[🎄SOON] Evade : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-12.csv#L46"
   },
   "g.3647333358.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "Evade : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[🎄SOON] Evade : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-12.csv#L46"
   },
   "g.6325068386.nom": {
@@ -11895,8 +11895,8 @@
    "src": "data/jours/2026-12-12.csv"
   },
   "hausse.1.nom": {
-   "v": "🎁 Dandy's World [1.0]",
-   "d": "🎁 Dandy's World [1.0]",
+   "v": "🎁 Dandy's World [Christmas]",
+   "d": "🎁 Dandy's World [Christmas]",
    "l": "Hausse n° 1 : nom",
    "src": "data/jours/2026-12-12.csv#L13"
   },
@@ -12777,7 +12777,7 @@
    "reference": "les 7 jours précédents",
    "rows": [
     {
-     "nom": "🎁 Dandy's World [1.0]",
+     "nom": "🎁 Dandy's World [Christmas]",
      "valeur": 2.6441
     },
     {
