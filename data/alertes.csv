@@ -2452,3 +2452,4 @@ ts_utc,type,universe_id,nom,avant,maintenant,variation,rang,rang_avant,releve
 2026-12-13T01:20:15Z,forte_hausse,10648820673,[🍲] Karinderya!,1351,2145,0.5877,488,542,data/snapshots/2026/12/13/01.csv
 2026-12-13T02:05:18Z,forte_hausse,9141743926,[NOW] Catch a Monster,3112,5316,0.7082,298,412,data/snapshots/2026/12/13/02.csv
 2026-12-13T07:05:41Z,forte_hausse,2992873140,Emergency Hamburg,3498,6733,0.9248,228,361,data/snapshots/2026/12/13/07.csv
+2026-12-13T08:05:56Z,forte_hausse,1393178180,[☃️EVENT] Polish Car Driving,871,2382,1.7348,443,577,data/snapshots/2026/12/13/08.csv
