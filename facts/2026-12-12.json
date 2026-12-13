@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-12",
- "genere": "2026-12-13T04:06:26Z",
+ "genere": "2026-12-13T05:06:41Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -2451,111 +2451,111 @@
    "src": "data/jours/2026-12-12.csv#L13"
   },
   "g.9584852943.nom": {
-   "v": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate",
-   "d": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate",
-   "l": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate : nom",
+   "v": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate",
+   "d": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : nom",
    "src": "data/jours/2026-12-12.csv#L14"
   },
   "g.9584852943.rang": {
    "v": 13,
    "d": "13e",
-   "l": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate : rang au pic du jour",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : rang au pic du jour",
    "src": "data/jours/2026-12-12.csv#L14"
   },
   "g.9584852943.pic": {
    "v": 267889,
    "d": "267 889",
-   "l": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate : pic de joueurs simultanés relevé",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-12.csv#L14"
   },
   "g.9584852943.heure_pic": {
    "v": "20:04",
    "d": "20 h 04",
-   "l": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate : heure (Paris) du pic relevé",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-12.csv#L14"
   },
   "g.9584852943.moy": {
    "v": 36018,
    "d": "36 018",
-   "l": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des joueurs simultanés sur la journée",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-12.csv#L14"
   },
   "g.9584852943.createur": {
    "v": "SecretVerse Studio",
    "d": "SecretVerse Studio",
-   "l": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate : créateur",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : créateur",
    "src": "data/jours/2026-12-12.csv#L14"
   },
   "g.9584852943.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate : genre",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : genre",
    "src": "data/jours/2026-12-12.csv#L14"
   },
   "g.9584852943.var_veille": {
    "v": 1.5085,
    "d": "+150,8 %",
-   "l": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport à la veille",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-12.csv#L14"
   },
   "g.9584852943.moy_veille": {
    "v": 14358,
    "d": "14 358",
-   "l": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne de la veille",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne de la veille",
    "src": "data/jours/2026-12-12.csv#L14"
   },
   "g.9584852943.var_7j": {
    "v": 0.9048,
    "d": "+90,5 %",
-   "l": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-12.csv#L14"
   },
   "g.9584852943.moy_7j": {
    "v": 18908,
    "d": "18 908",
-   "l": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des 7 jours précédents",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-12.csv#L14"
   },
   "g.9584852943.visites_24h": {
    "v": 5088227,
    "d": "5,09 millions",
-   "l": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate : visites gagnées en 24 h",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : visites gagnées en 24 h",
    "src": "data/jours/2026-12-12.csv#L14"
   },
   "g.9584852943.visites_total": {
    "v": 6796737415,
    "d": "6,8 milliards",
-   "l": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate : visites cumulées depuis la création",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : visites cumulées depuis la création",
    "src": "data/jours/2026-12-12.csv#L14"
   },
   "g.9584852943.note": {
    "v": 0.9664,
    "d": "96,6 %",
-   "l": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate : part de votes positifs",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : part de votes positifs",
    "src": "data/jours/2026-12-12.csv#L14"
   },
   "g.9584852943.rang_veille": {
    "v": 87,
    "d": "87e",
-   "l": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate : rang la veille",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : rang la veille",
    "src": "data/jours/2026-12-12.csv#L14"
   },
   "g.9584852943.rang_moy": {
    "v": 48,
    "d": "48e",
-   "l": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate : rang à la moyenne du jour",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : rang à la moyenne du jour",
    "src": "data/jours/2026-12-12.csv#L14"
   },
   "g.9584852943.releves": {
    "v": 24,
    "d": "24",
-   "l": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate : relevés où le jeu a été mesuré",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-12.csv#L14"
   },
   "g.9584852943.pic_isole": {
    "v": true,
    "d": "oui",
-   "l": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-12.csv#L14"
   },
   "g.5203828273.nom": {
@@ -12261,8 +12261,8 @@
    "src": "data/jours/2026-12-12.csv"
   },
   "entree.1.nom": {
-   "v": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate",
-   "d": "[X50] +1 Speed Keyboard Escape | Candy & Chocolate",
+   "v": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate",
+   "d": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate",
    "l": "Entrée n° 1 : nom",
    "src": "data/jours/2026-12-12.csv#L14"
   },
