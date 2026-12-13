@@ -2455,3 +2455,5 @@ ts_utc,type,universe_id,nom,avant,maintenant,variation,rang,rang_avant,releve
 2026-12-13T08:05:56Z,forte_hausse,1393178180,[☃️EVENT] Polish Car Driving,871,2382,1.7348,443,577,data/snapshots/2026/12/13/08.csv
 2026-12-13T09:05:57Z,forte_hausse,3183403065,[⏰UPDATE📖] Anime Adventures,4,9195,2297.75,175,728,data/snapshots/2026/12/13/09.csv
 2026-12-13T09:05:57Z,forte_hausse,10422038064,Launch a Lucky Block,1362,2358,0.7313,442,534,data/snapshots/2026/12/13/09.csv
+2026-12-13T10:05:59Z,forte_hausse,5125369493,Driving Simulator,3295,5242,0.5909,282,371,data/snapshots/2026/12/13/10.csv
+2026-12-13T10:05:59Z,forte_hausse,4260784961,Napoleonic Wars,961,3484,2.6254,369,569,data/snapshots/2026/12/13/10.csv
