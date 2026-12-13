@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-12",
- "genere": "2026-12-13T08:06:59Z",
+ "genere": "2026-12-13T09:06:48Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -4275,111 +4275,111 @@
    "src": "data/jours/2026-12-12.csv#L30"
   },
   "g.3183403065.nom": {
-   "v": "[🩷UPD 21.5⛩️] Anime Adventures",
-   "d": "[🩷UPD 21.5⛩️] Anime Adventures",
-   "l": "[🩷UPD 21.5⛩️] Anime Adventures : nom",
+   "v": "[⏰UPDATE📖] Anime Adventures",
+   "d": "[⏰UPDATE📖] Anime Adventures",
+   "l": "[⏰UPDATE📖] Anime Adventures : nom",
    "src": "data/jours/2026-12-12.csv#L31"
   },
   "g.3183403065.rang": {
    "v": 30,
    "d": "30e",
-   "l": "[🩷UPD 21.5⛩️] Anime Adventures : rang au pic du jour",
+   "l": "[⏰UPDATE📖] Anime Adventures : rang au pic du jour",
    "src": "data/jours/2026-12-12.csv#L31"
   },
   "g.3183403065.pic": {
    "v": 80672,
    "d": "80 672",
-   "l": "[🩷UPD 21.5⛩️] Anime Adventures : pic de joueurs simultanés relevé",
+   "l": "[⏰UPDATE📖] Anime Adventures : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-12.csv#L31"
   },
   "g.3183403065.heure_pic": {
    "v": "17:04",
    "d": "17 h 04",
-   "l": "[🩷UPD 21.5⛩️] Anime Adventures : heure (Paris) du pic relevé",
+   "l": "[⏰UPDATE📖] Anime Adventures : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-12.csv#L31"
   },
   "g.3183403065.moy": {
    "v": 69152,
    "d": "69 152",
-   "l": "[🩷UPD 21.5⛩️] Anime Adventures : moyenne des joueurs simultanés sur la journée",
+   "l": "[⏰UPDATE📖] Anime Adventures : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-12.csv#L31"
   },
   "g.3183403065.createur": {
    "v": "Gomu",
    "d": "Gomu",
-   "l": "[🩷UPD 21.5⛩️] Anime Adventures : créateur",
+   "l": "[⏰UPDATE📖] Anime Adventures : créateur",
    "src": "data/jours/2026-12-12.csv#L31"
   },
   "g.3183403065.genre": {
    "v": "Strategy",
    "d": "Stratégie",
-   "l": "[🩷UPD 21.5⛩️] Anime Adventures : genre",
+   "l": "[⏰UPDATE📖] Anime Adventures : genre",
    "src": "data/jours/2026-12-12.csv#L31"
   },
   "g.3183403065.var_veille": {
    "v": 0.2938,
    "d": "+29,4 %",
-   "l": "[🩷UPD 21.5⛩️] Anime Adventures : variation de la moyenne par rapport à la veille",
+   "l": "[⏰UPDATE📖] Anime Adventures : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-12.csv#L31"
   },
   "g.3183403065.moy_veille": {
    "v": 53449,
    "d": "53 449",
-   "l": "[🩷UPD 21.5⛩️] Anime Adventures : moyenne de la veille",
+   "l": "[⏰UPDATE📖] Anime Adventures : moyenne de la veille",
    "src": "data/jours/2026-12-12.csv#L31"
   },
   "g.3183403065.var_7j": {
    "v": 0.0741,
    "d": "+7,4 %",
-   "l": "[🩷UPD 21.5⛩️] Anime Adventures : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[⏰UPDATE📖] Anime Adventures : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-12.csv#L31"
   },
   "g.3183403065.moy_7j": {
    "v": 64379,
    "d": "64 379",
-   "l": "[🩷UPD 21.5⛩️] Anime Adventures : moyenne des 7 jours précédents",
+   "l": "[⏰UPDATE📖] Anime Adventures : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-12.csv#L31"
   },
   "g.3183403065.visites_24h": {
    "v": 3669664,
    "d": "3,67 millions",
-   "l": "[🩷UPD 21.5⛩️] Anime Adventures : visites gagnées en 24 h",
+   "l": "[⏰UPDATE📖] Anime Adventures : visites gagnées en 24 h",
    "src": "data/jours/2026-12-12.csv#L31"
   },
   "g.3183403065.visites_total": {
    "v": 2754579659,
    "d": "2,75 milliards",
-   "l": "[🩷UPD 21.5⛩️] Anime Adventures : visites cumulées depuis la création",
+   "l": "[⏰UPDATE📖] Anime Adventures : visites cumulées depuis la création",
    "src": "data/jours/2026-12-12.csv#L31"
   },
   "g.3183403065.note": {
    "v": 0.9205,
    "d": "92,0 %",
-   "l": "[🩷UPD 21.5⛩️] Anime Adventures : part de votes positifs",
+   "l": "[⏰UPDATE📖] Anime Adventures : part de votes positifs",
    "src": "data/jours/2026-12-12.csv#L31"
   },
   "g.3183403065.rang_veille": {
    "v": 25,
    "d": "25e",
-   "l": "[🩷UPD 21.5⛩️] Anime Adventures : rang la veille",
+   "l": "[⏰UPDATE📖] Anime Adventures : rang la veille",
    "src": "data/jours/2026-12-12.csv#L31"
   },
   "g.3183403065.rang_moy": {
    "v": 25,
    "d": "25e",
-   "l": "[🩷UPD 21.5⛩️] Anime Adventures : rang à la moyenne du jour",
+   "l": "[⏰UPDATE📖] Anime Adventures : rang à la moyenne du jour",
    "src": "data/jours/2026-12-12.csv#L31"
   },
   "g.3183403065.releves": {
    "v": 24,
    "d": "24",
-   "l": "[🩷UPD 21.5⛩️] Anime Adventures : relevés où le jeu a été mesuré",
+   "l": "[⏰UPDATE📖] Anime Adventures : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-12.csv#L31"
   },
   "g.3183403065.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[🩷UPD 21.5⛩️] Anime Adventures : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[⏰UPDATE📖] Anime Adventures : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-12.csv#L31"
   },
   "g.10776505075.nom": {
