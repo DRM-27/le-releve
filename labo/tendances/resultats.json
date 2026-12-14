@@ -1,49 +1,49 @@
 {
- "date": "2026-11-30T17:22Z",
+ "date": "2026-12-14T22:50Z",
  "source": "Google Trends via pytrends, 5 ans, hebdo ; Wikimedia pageviews",
  "trends": [
   {
    "pays": "FR",
    "mot": "facture électronique",
    "trends": {
-    "niveau_3m": 36.0,
-    "an_dernier_3m": 13.6,
-    "evol_1an_pct": 164,
-    "vs_moyenne_5ans": 3.45,
+    "niveau_3m": 30.4,
+    "an_dernier_3m": 14.6,
+    "evol_1an_pct": 108,
+    "vs_moyenne_5ans": 2.84,
     "pic": 100
    },
    "requetes_en_hausse": [
     {
-     "query": "facture électronique gratuite",
-     "value": 389400
-    },
-    {
-     "query": "plateforme facture electronique",
-     "value": 302250
-    },
-    {
-     "query": "pdp",
-     "value": 255850
-    },
-    {
-     "query": "facturation électronique 2026",
-     "value": 240650
-    },
-    {
-     "query": "annuaire facture électronique",
-     "value": 234900
+     "query": "tiime facture électronique",
+     "value": 345450
     },
     {
      "query": "plateforme facture électronique gratuite",
-     "value": 226700
+     "value": 238200
+    },
+    {
+     "query": "annuaire facture électronique",
+     "value": 230850
+    },
+    {
+     "query": "henrri facture électronique",
+     "value": 126000
+    },
+    {
+     "query": "report facture électronique",
+     "value": 101850
+    },
+    {
+     "query": "facture électronique gratuite",
+     "value": 600
     },
     {
      "query": "facture électronique 2024",
-     "value": 203850
+     "value": 450
     },
     {
-     "query": "pennylane",
-     "value": 149550
+     "query": "facture électronique auto entrepreneur",
+     "value": 450
     }
    ]
   },
@@ -51,29 +51,61 @@
    "pays": "FR",
    "mot": "plateforme agréée",
    "trends": {
-    "niveau_3m": 33.5,
-    "an_dernier_3m": 5.8,
-    "evol_1an_pct": 480,
-    "vs_moyenne_5ans": 4.52,
+    "niveau_3m": 28.6,
+    "an_dernier_3m": 8.6,
+    "evol_1an_pct": 232,
+    "vs_moyenne_5ans": 3.84,
     "pic": 100
    },
-   "requetes_en_hausse": []
+   "requetes_en_hausse": [
+    {
+     "query": "facturation électronique plateforme agréée",
+     "value": 3935850
+    },
+    {
+     "query": "plateforme agréée facturation électronique gratuite",
+     "value": 837850
+    },
+    {
+     "query": "annuaire plateforme agréée",
+     "value": 713900
+    },
+    {
+     "query": "plateforme agréée facture electronique",
+     "value": 531450
+    },
+    {
+     "query": "liste plateforme agréée facturation électronique",
+     "value": 417650
+    },
+    {
+     "query": "indy plateforme agréée",
+     "value": 417100
+    },
+    {
+     "query": "pennylane plateforme agréée",
+     "value": 343500
+    },
+    {
+     "query": "plateforme de facturation électronique agréée gratuite",
+     "value": 236350
+    }
+   ]
   },
   {
    "pays": "FR",
    "mot": "accessibilité numérique",
-   "erreur": "The request failed: Google returned a response with code 429",
    "trends": {
-    "niveau_3m": 16.1,
-    "an_dernier_3m": 41.4,
-    "evol_1an_pct": -61,
-    "vs_moyenne_5ans": 0.67,
+    "niveau_3m": 19.5,
+    "an_dernier_3m": 27.5,
+    "evol_1an_pct": -29,
+    "vs_moyenne_5ans": 0.99,
     "pic": 100
    },
    "requetes_en_hausse": [
     {
      "query": "loi accessibilité numérique 2025",
-     "value": 223100
+     "value": 263100
     }
    ]
   },
@@ -81,16 +113,16 @@
    "pays": "FR",
    "mot": "RGAA",
    "trends": {
-    "niveau_3m": 63.9,
-    "an_dernier_3m": 68.5,
-    "evol_1an_pct": -7,
-    "vs_moyenne_5ans": 1.48,
+    "niveau_3m": 59.3,
+    "an_dernier_3m": 69.5,
+    "evol_1an_pct": -15,
+    "vs_moyenne_5ans": 1.39,
     "pic": 100
    },
    "requetes_en_hausse": [
     {
      "query": "rgaa c'est quoi",
-     "value": 300
+     "value": 200
     }
    ]
   },
@@ -98,44 +130,44 @@
    "pays": "FR",
    "mot": "AI Act",
    "trends": {
-    "niveau_3m": 13.5,
-    "an_dernier_3m": 44.1,
-    "evol_1an_pct": -69,
-    "vs_moyenne_5ans": 0.93,
+    "niveau_3m": 12.8,
+    "an_dernier_3m": 57.2,
+    "evol_1an_pct": -78,
+    "vs_moyenne_5ans": 0.86,
     "pic": 100
    },
    "requetes_en_hausse": [
     {
      "query": "ai act 2024",
-     "value": 1949150
+     "value": 2003800
+    },
+    {
+     "query": "ai act pdf",
+     "value": 913700
     },
     {
      "query": "eu ai act news",
-     "value": 843800
+     "value": 853200
     },
     {
      "query": "ai act 2023",
-     "value": 714200
+     "value": 717750
+    },
+    {
+     "query": "ai act europe",
+     "value": 604800
+    },
+    {
+     "query": "ai act european commission",
+     "value": 564850
     },
     {
      "query": "ai act text",
-     "value": 464100
+     "value": 471500
     },
     {
      "query": "ai act regulation",
-     "value": 434750
-    },
-    {
-     "query": "eu ai act pdf",
-     "value": 366300
-    },
-    {
-     "query": "eu ai act text",
-     "value": 207050
-    },
-    {
-     "query": "gdpr",
-     "value": 178550
+     "value": 439800
     }
    ]
   },
@@ -144,39 +176,43 @@
    "mot": "NIS2",
    "trends": {
     "niveau_3m": 53.8,
-    "an_dernier_3m": 54.5,
-    "evol_1an_pct": -1,
-    "vs_moyenne_5ans": 1.96,
+    "an_dernier_3m": 57.2,
+    "evol_1an_pct": -6,
+    "vs_moyenne_5ans": 1.9,
     "pic": 100
    },
    "requetes_en_hausse": [
     {
      "query": "dora",
-     "value": 488400
+     "value": 491500
     },
     {
-     "query": "nis 2",
-     "value": 466700
+     "query": "eu nis2",
+     "value": 327300
     },
     {
-     "query": "nis2 pdf",
-     "value": 331500
+     "query": "nis2 date",
+     "value": 255550
+    },
+    {
+     "query": "what is nis2",
+     "value": 220600
+    },
+    {
+     "query": "nis2 compliance",
+     "value": 194100
     },
     {
      "query": "nis2 requirements",
-     "value": 174200
+     "value": 169100
+    },
+    {
+     "query": "enisa nis2",
+     "value": 163000
     },
     {
      "query": "enisa",
-     "value": 159650
-    },
-    {
-     "query": "iso 27001",
-     "value": 125700
-    },
-    {
-     "query": "cra",
-     "value": 87750
+     "value": 152200
     }
    ]
   },
@@ -185,35 +221,31 @@
    "mot": "bilan carbone",
    "trends": {
     "niveau_3m": 25.5,
-    "an_dernier_3m": 33.3,
-    "evol_1an_pct": -23,
+    "an_dernier_3m": 33.5,
+    "evol_1an_pct": -24,
     "vs_moyenne_5ans": 0.62,
     "pic": 100
    },
    "requetes_en_hausse": [
     {
-     "query": "scope 1 2 3 bilan carbone",
-     "value": 130
+     "query": "bilan carbone scope 1 2 3",
+     "value": 160
+    },
+    {
+     "query": "scope 3 bilan carbone",
+     "value": 150
     },
     {
      "query": "bilan carbone individuel",
      "value": 130
     },
     {
-     "query": "calcul bilan carbone individuel",
-     "value": 120
-    },
-    {
-     "query": "scope bilan carbone",
-     "value": 100
-    },
-    {
      "query": "mon bilan carbone",
-     "value": 80
+     "value": 70
     },
     {
      "query": "formation bilan carbone",
-     "value": 40
+     "value": 50
     }
    ]
   },
@@ -221,44 +253,44 @@
    "pays": "FR",
    "mot": "DPE",
    "trends": {
-    "niveau_3m": 49.9,
-    "an_dernier_3m": 53.2,
-    "evol_1an_pct": -6,
-    "vs_moyenne_5ans": 1.06,
+    "niveau_3m": 49.8,
+    "an_dernier_3m": 53.6,
+    "evol_1an_pct": -7,
+    "vs_moyenne_5ans": 1.04,
     "pic": 100
    },
    "requetes_en_hausse": [
     {
-     "query": "ademe dpe 2026",
-     "value": 21600
-    },
-    {
      "query": "dpe 2026",
-     "value": 11900
+     "value": 157600
     },
     {
      "query": "simulateur diagnostic dpe habitats durables",
-     "value": 7250
+     "value": 7200
     },
     {
      "query": "ademe nouveau dpe",
-     "value": 2700
-    },
-    {
-     "query": "nouveau dpe 2023",
-     "value": 1550
+     "value": 1750
     },
     {
      "query": "interdiction location dpe e",
-     "value": 1250
+     "value": 1650
     },
     {
      "query": "dpe e location",
-     "value": 1100
+     "value": 1250
     },
     {
-     "query": "loi climat et résilience dpe",
+     "query": "ademe dpe 2026",
+     "value": 1150
+    },
+    {
+     "query": "nouvelle étiquette dpe",
      "value": 1000
+    },
+    {
+     "query": "nouveau dpe 2022",
+     "value": 850
     }
    ]
   },
@@ -266,44 +298,44 @@
    "pays": "FR",
    "mot": "audit énergétique",
    "trends": {
-    "niveau_3m": 17.3,
-    "an_dernier_3m": 26.4,
+    "niveau_3m": 17.0,
+    "an_dernier_3m": 25.8,
     "evol_1an_pct": -34,
-    "vs_moyenne_5ans": 0.66,
+    "vs_moyenne_5ans": 0.67,
     "pic": 100
    },
    "requetes_en_hausse": [
     {
-     "query": "audit énergétique avril 2023",
-     "value": 149300
-    },
-    {
-     "query": "audit énergétique obligatoire 2023",
-     "value": 72250
-    },
-    {
-     "query": "audit énergétique 1er janvier 2025",
-     "value": 37900
+     "query": "audit énergétique obligatoire vente",
+     "value": 155950
     },
     {
      "query": "audit énergétique 1er avril 2023",
-     "value": 950
+     "value": 121250
     },
     {
-     "query": "audit énergétique obligatoire vente",
-     "value": 500
+     "query": "audit énergétique obligatoire 2023",
+     "value": 71250
+    },
+    {
+     "query": "combien coute un audit énergétique",
+     "value": 49300
+    },
+    {
+     "query": "audit énergétique 1er janvier 2025",
+     "value": 40600
+    },
+    {
+     "query": "audit énergétique avril 2023",
+     "value": 1400
     },
     {
      "query": "audit énergétique appartement",
      "value": 250
     },
     {
-     "query": "audit énergétique obligatoire",
-     "value": 60
-    },
-    {
-     "query": "audit énergétique prix",
-     "value": 40
+     "query": "audit énergétique tarif",
+     "value": 200
     }
    ]
   },
@@ -311,44 +343,44 @@
    "pays": "FR",
    "mot": "MaPrimeRénov",
    "trends": {
-    "niveau_3m": 23.9,
-    "an_dernier_3m": 28.2,
-    "evol_1an_pct": -15,
-    "vs_moyenne_5ans": 0.8,
+    "niveau_3m": 22.2,
+    "an_dernier_3m": 37.9,
+    "evol_1an_pct": -42,
+    "vs_moyenne_5ans": 0.73,
     "pic": 100
    },
    "requetes_en_hausse": [
     {
-     "query": "maprimerénov 2026",
-     "value": 1176500
+     "query": "maprimerénov 2024",
+     "value": 586500
     },
     {
      "query": "maprimerénov 2023",
-     "value": 398250
+     "value": 391100
     },
     {
      "query": "maprimerénov suspension",
-     "value": 57250
+     "value": 59200
     },
     {
-     "query": "maprimerénov 2024",
-     "value": 7200
+     "query": "maprimerénov 2026",
+     "value": 16500
     },
     {
      "query": "maprimerénov 2022",
-     "value": 1650
-    },
-    {
-     "query": "maprimerénov conditions",
-     "value": 750
+     "value": 2050
     },
     {
      "query": "maprimerénov sérénité",
-     "value": 700
+     "value": 1050
+    },
+    {
+     "query": "maprimerénov conditions",
+     "value": 450
     },
     {
      "query": "maprimerénov contact",
-     "value": 300
+     "value": 350
     }
    ]
   },
@@ -356,36 +388,36 @@
    "pays": "FR",
    "mot": "LMNP",
    "trends": {
-    "niveau_3m": 43.1,
-    "an_dernier_3m": 45.2,
-    "evol_1an_pct": -5,
-    "vs_moyenne_5ans": 0.97,
+    "niveau_3m": 45.1,
+    "an_dernier_3m": 47.0,
+    "evol_1an_pct": -4,
+    "vs_moyenne_5ans": 1.0,
     "pic": 100
    },
    "requetes_en_hausse": [
     {
-     "query": "lmnp 2025",
-     "value": 354750
+     "query": "lmnp 2026",
+     "value": 229150
     },
     {
      "query": "lmnp 2024",
-     "value": 209850
+     "value": 214300
+    },
+    {
+     "query": "lmnp 2025",
+     "value": 44450
     },
     {
      "query": "inpi lmnp",
-     "value": 201450
-    },
-    {
-     "query": "lmnp 2026",
-     "value": 47750
-    },
-    {
-     "query": "lmnp facture ou ticket de caisse",
-     "value": 7750
+     "value": 36950
     },
     {
      "query": "lmnp loi de finance 2025",
-     "value": 3700
+     "value": 17000
+    },
+    {
+     "query": "lmnp facture ou ticket de caisse",
+     "value": 9150
     },
     {
      "query": "lmnp c'est quoi",
@@ -393,7 +425,7 @@
     },
     {
      "query": "déclaration lmnp en ligne",
-     "value": 150
+     "value": 170
     }
    ]
   },
@@ -401,44 +433,24 @@
    "pays": "FR",
    "mot": "agent IA",
    "trends": {
-    "niveau_3m": 54.8,
-    "an_dernier_3m": 21.2,
-    "evol_1an_pct": 158,
-    "vs_moyenne_5ans": 4.36,
+    "niveau_3m": 57.0,
+    "an_dernier_3m": 22.2,
+    "evol_1an_pct": 156,
+    "vs_moyenne_5ans": 4.35,
     "pic": 100
    },
    "requetes_en_hausse": [
     {
-     "query": "agent claude",
-     "value": 626500
+     "query": "agent ia claude",
+     "value": 629200
     },
     {
-     "query": "claude",
-     "value": 622350
+     "query": "agent ia c'est quoi",
+     "value": 180300
     },
     {
-     "query": "claude ia",
-     "value": 620350
-    },
-    {
-     "query": "agent ia chatgpt",
-     "value": 314650
-    },
-    {
-     "query": "hermes",
-     "value": 252050
-    },
-    {
-     "query": "hermes agent",
-     "value": 251800
-    },
-    {
-     "query": "hermes ia",
-     "value": 251100
-    },
-    {
-     "query": "github",
-     "value": 205850
+     "query": "comment créer un agent ia",
+     "value": 136650
     }
    ]
   },
@@ -446,45 +458,94 @@
    "pays": "FR",
    "mot": "n8n",
    "trends": {
-    "niveau_3m": 23.2,
-    "an_dernier_3m": 70.8,
-    "evol_1an_pct": -67,
-    "vs_moyenne_5ans": 1.12,
+    "niveau_3m": 22.5,
+    "an_dernier_3m": 76.6,
+    "evol_1an_pct": -71,
+    "vs_moyenne_5ans": 1.08,
     "pic": 100
    },
-   "requetes_en_hausse": []
+   "requetes_en_hausse": [
+    {
+     "query": "n8n agent",
+     "value": 373350
+    },
+    {
+     "query": "n8n price",
+     "value": 348350
+    },
+    {
+     "query": "n8n free",
+     "value": 255200
+    },
+    {
+     "query": "n8n news",
+     "value": 239800
+    },
+    {
+     "query": "n8n documentation",
+     "value": 236850
+    },
+    {
+     "query": "make",
+     "value": 227650
+    },
+    {
+     "query": "claude",
+     "value": 209750
+    },
+    {
+     "query": "n8n cloud",
+     "value": 207800
+    }
+   ]
   },
   {
    "pays": "FR",
    "mot": "automatisation",
-   "erreur": "The request failed: Google returned a response with code 429"
+   "trends": {
+    "niveau_3m": 62.2,
+    "an_dernier_3m": 64.6,
+    "evol_1an_pct": -4,
+    "vs_moyenne_5ans": 1.21,
+    "pic": 100
+   },
+   "requetes_en_hausse": [
+    {
+     "query": "automatisation pour la maison du futur",
+     "value": 5300
+    },
+    {
+     "query": "youtube automatisation",
+     "value": 120
+    },
+    {
+     "query": "automatisation iphone",
+     "value": 110
+    },
+    {
+     "query": "automatisation marketing",
+     "value": 60
+    }
+   ]
   },
   {
    "pays": "FR",
    "mot": "formation IA",
    "trends": {
-    "niveau_3m": 31.2,
-    "an_dernier_3m": 20.5,
-    "evol_1an_pct": 52,
-    "vs_moyenne_5ans": 2.5,
+    "niveau_3m": 30.5,
+    "an_dernier_3m": 21.1,
+    "evol_1an_pct": 45,
+    "vs_moyenne_5ans": 2.43,
     "pic": 100
    },
    "requetes_en_hausse": [
     {
      "query": "formation ia comundi",
-     "value": 1263400
-    },
-    {
-     "query": "formation claude ia",
-     "value": 219200
-    },
-    {
-     "query": "formation ia cpf",
-     "value": 200
+     "value": 5550
     },
     {
      "query": "formation agent ia",
-     "value": 100
+     "value": 180
     }
    ]
   },
@@ -492,10 +553,10 @@
    "pays": "FR",
    "mot": "ChatGPT entreprise",
    "trends": {
-    "niveau_3m": 40.5,
-    "an_dernier_3m": 83.4,
-    "evol_1an_pct": -51,
-    "vs_moyenne_5ans": 1.08,
+    "niveau_3m": 39.8,
+    "an_dernier_3m": 91.5,
+    "evol_1an_pct": -56,
+    "vs_moyenne_5ans": 1.02,
     "pic": 100
    },
    "requetes_en_hausse": []
@@ -504,44 +565,44 @@
    "pays": "FR",
    "mot": "marchés publics",
    "trends": {
-    "niveau_3m": 63.2,
-    "an_dernier_3m": 73.9,
-    "evol_1an_pct": -15,
-    "vs_moyenne_5ans": 0.9,
+    "niveau_3m": 61.8,
+    "an_dernier_3m": 75.2,
+    "evol_1an_pct": -18,
+    "vs_moyenne_5ans": 0.88,
     "pic": 100
    },
    "requetes_en_hausse": [
     {
      "query": "seuils marchés publics 2024",
-     "value": 91550
+     "value": 89550
     },
     {
      "query": "seuils marchés publics 2023",
-     "value": 71700
+     "value": 68900
     },
     {
      "query": "seuils marchés publics 2026",
-     "value": 67600
+     "value": 68450
     },
     {
      "query": "seuil marchés publics 2024",
-     "value": 52700
+     "value": 53550
     },
     {
      "query": "mon assistant marchés publics",
-     "value": 43500
-    },
-    {
-     "query": "code des marchés publics 2022",
-     "value": 31800
+     "value": 43250
     },
     {
      "query": "code des marchés publics 2023",
-     "value": 24600
+     "value": 23850
     },
     {
      "query": "seuil des marchés publics 2023",
-     "value": 17350
+     "value": 17950
+    },
+    {
+     "query": "tableau seuils marchés publics 2022",
+     "value": 11500
     }
    ]
   },
@@ -549,10 +610,10 @@
    "pays": "FR",
    "mot": "appel d'offres",
    "trends": {
-    "niveau_3m": 68.4,
-    "an_dernier_3m": 80.5,
-    "evol_1an_pct": -15,
-    "vs_moyenne_5ans": 1.1,
+    "niveau_3m": 64.2,
+    "an_dernier_3m": 78.3,
+    "evol_1an_pct": -18,
+    "vs_moyenne_5ans": 1.07,
     "pic": 100
    },
    "requetes_en_hausse": []
@@ -560,30 +621,33 @@
   {
    "pays": "FR",
    "mot": "création entreprise",
-   "erreur": "The request failed: Google returned a response with code 429",
    "trends": {
-    "niveau_3m": 63.5,
-    "an_dernier_3m": 78.2,
-    "evol_1an_pct": -19,
-    "vs_moyenne_5ans": 0.87,
+    "niveau_3m": 60.2,
+    "an_dernier_3m": 80.8,
+    "evol_1an_pct": -26,
+    "vs_moyenne_5ans": 0.82,
     "pic": 100
    },
    "requetes_en_hausse": [
     {
      "query": "création micro entreprise inpi",
-     "value": 3750
+     "value": 7250
     },
     {
      "query": "les 5 étapes de la création d'une entreprise",
-     "value": 600
+     "value": 400
     },
     {
-     "query": "urssaf création micro entreprise",
-     "value": 100
+     "query": "urssaf création entreprise",
+     "value": 80
     },
     {
      "query": "création de micro entreprise",
-     "value": 70
+     "value": 50
+    },
+    {
+     "query": "création micro entreprise",
+     "value": 50
     }
    ]
   },
@@ -591,10 +655,10 @@
    "pays": "FR",
    "mot": "micro-entreprise",
    "trends": {
-    "niveau_3m": 43.8,
-    "an_dernier_3m": 43.8,
-    "evol_1an_pct": 0,
-    "vs_moyenne_5ans": 1.18,
+    "niveau_3m": 41.9,
+    "an_dernier_3m": 49.9,
+    "evol_1an_pct": -16,
+    "vs_moyenne_5ans": 1.1,
     "pic": 100
    },
    "requetes_en_hausse": []
@@ -603,57 +667,52 @@
    "pays": "FR",
    "mot": "Jesmonite",
    "trends": {
-    "niveau_3m": 28.1,
-    "an_dernier_3m": 44.8,
-    "evol_1an_pct": -37,
-    "vs_moyenne_5ans": 0.97,
+    "niveau_3m": 33.1,
+    "an_dernier_3m": 46.8,
+    "evol_1an_pct": -29,
+    "vs_moyenne_5ans": 1.1,
     "pic": 100
    },
    "requetes_en_hausse": [
     {
-     "query": "jesmonite cultura",
-     "value": 658100
+     "query": "jesmonite ac730",
+     "value": 112800
+    },
+    {
+     "query": "jesmonite zodio",
+     "value": 130
     },
     {
      "query": "jesmonite c'est quoi",
-     "value": 194800
+     "value": 70
     },
     {
-     "query": "jesmonite calculator",
-     "value": 82100
-    },
-    {
-     "query": "kit jesmonite",
-     "value": 90
-    },
-    {
-     "query": "moule jesmonite",
-     "value": 90
+     "query": "jesmonite moule",
+     "value": 50
     }
    ]
   },
   {
    "pays": "FR",
    "mot": "moule silicone",
-   "erreur": "The request failed: Google returned a response with code 429",
    "trends": {
-    "niveau_3m": 57.5,
-    "an_dernier_3m": 57.5,
-    "evol_1an_pct": 0,
-    "vs_moyenne_5ans": 1.2,
+    "niveau_3m": 61.0,
+    "an_dernier_3m": 58.7,
+    "evol_1an_pct": 4,
+    "vs_moyenne_5ans": 1.38,
     "pic": 100
    },
    "requetes_en_hausse": [
     {
      "query": "moule silicone air fryer",
-     "value": 247050
+     "value": 253250
     },
     {
      "query": "moule silicone air fryer action",
-     "value": 26550
+     "value": 27100
     },
     {
-     "query": "moule silicone bougie",
+     "query": "moule bougie silicone",
      "value": 200
     },
     {
@@ -661,20 +720,20 @@
      "value": 200
     },
     {
-     "query": "temps de cuisson cannelés moule silicone",
-     "value": 110
+     "query": "moule a glace en silicone",
+     "value": 120
     },
     {
      "query": "moule silicone pour resine epoxy",
-     "value": 110
+     "value": 100
     },
     {
      "query": "moule a muffin en silicone",
      "value": 100
     },
     {
-     "query": "moule à bûche silicone",
-     "value": 80
+     "query": "moule a charlotte silicone",
+     "value": 100
     }
    ]
   },
@@ -682,10 +741,10 @@
    "pays": "FR",
    "mot": "impression 3D",
    "trends": {
-    "niveau_3m": 82.7,
-    "an_dernier_3m": 64.9,
-    "evol_1an_pct": 27,
-    "vs_moyenne_5ans": 1.54,
+    "niveau_3m": 80.1,
+    "an_dernier_3m": 62.7,
+    "evol_1an_pct": 28,
+    "vs_moyenne_5ans": 1.6,
     "pic": 100
    },
    "requetes_en_hausse": [
@@ -695,14 +754,10 @@
     },
     {
      "query": "site impression 3d gratuit",
-     "value": 140
+     "value": 120
     },
     {
      "query": "impression 3d gratuit",
-     "value": 90
-    },
-    {
-     "query": "modèle impression 3d",
      "value": 80
     },
     {
@@ -710,8 +765,12 @@
      "value": 80
     },
     {
-     "query": "impression 3d resine",
+     "query": "impression 3d modèle",
      "value": 70
+    },
+    {
+     "query": "impression 3d resine",
+     "value": 60
     }
    ]
   },
@@ -719,10 +778,10 @@
    "pays": "FR",
    "mot": "statue plâtre",
    "trends": {
-    "niveau_3m": 1.5,
+    "niveau_3m": 1.4,
     "an_dernier_3m": 0.0,
     "evol_1an_pct": null,
-    "vs_moyenne_5ans": 0.74,
+    "vs_moyenne_5ans": 0.61,
     "pic": 100
    },
    "requetes_en_hausse": []
@@ -731,44 +790,44 @@
    "pays": "FR",
    "mot": "reconditionné",
    "trends": {
-    "niveau_3m": 64.4,
-    "an_dernier_3m": 54.2,
-    "evol_1an_pct": 19,
-    "vs_moyenne_5ans": 1.43,
+    "niveau_3m": 65.5,
+    "an_dernier_3m": 55.9,
+    "evol_1an_pct": 17,
+    "vs_moyenne_5ans": 1.41,
     "pic": 100
    },
    "requetes_en_hausse": [
     {
+     "query": "iphone 15 pro max reconditionné",
+     "value": 60550
+    },
+    {
      "query": "iphone 14 pro max reconditionné",
-     "value": 29400
+     "value": 29850
     },
     {
      "query": "iphone 14 pro reconditionné",
-     "value": 28800
-    },
-    {
-     "query": "iphone 15 pro max reconditionné",
-     "value": 25200
-    },
-    {
-     "query": "iphone 17 pro reconditionné",
-     "value": 21900
+     "value": 28450
     },
     {
      "query": "iphone 15 pro reconditionné",
-     "value": 21600
+     "value": 21850
     },
     {
-     "query": "iphone 16 pro",
-     "value": 18000
+     "query": "iphone 17 pro reconditionné",
+     "value": 19150
     },
     {
      "query": "iphone 16 pro reconditionné",
-     "value": 15300
+     "value": 16500
     },
     {
-     "query": "iphone 14 reconditionné",
-     "value": 8450
+     "query": "steam deck reconditionné",
+     "value": 15950
+    },
+    {
+     "query": "iphone 16 pro max reconditionné",
+     "value": 13450
     }
    ]
   },
@@ -776,44 +835,44 @@
    "pays": "FR",
    "mot": "seconde main",
    "trends": {
-    "niveau_3m": 81.2,
-    "an_dernier_3m": 77.5,
-    "evol_1an_pct": 5,
-    "vs_moyenne_5ans": 1.17,
+    "niveau_3m": 81.4,
+    "an_dernier_3m": 76.5,
+    "evol_1an_pct": 6,
+    "vs_moyenne_5ans": 1.18,
     "pic": 100
    },
    "requetes_en_hausse": [
     {
+     "query": "seconde main trelissac",
+     "value": 62350
+    },
+    {
      "query": "la seconde main trelissac",
-     "value": 34050
+     "value": 34100
     },
     {
      "query": "smala seconde main",
-     "value": 33900
-    },
-    {
-     "query": "seconde main cluses",
-     "value": 15850
-    },
-    {
-     "query": "seconde main trelissac",
-     "value": 3200
-    },
-    {
-     "query": "magasin seconde main autour de moi",
-     "value": 1050
-    },
-    {
-     "query": "paradigme seconde main",
-     "value": 950
+     "value": 33850
     },
     {
      "query": "gerard darel seconde main",
-     "value": 850
+     "value": 20550
     },
     {
-     "query": "maje seconde main",
-     "value": 700
+     "query": "magasin seconde main autour de moi",
+     "value": 16400
+    },
+    {
+     "query": "seconde main cluses",
+     "value": 16200
+    },
+    {
+     "query": "paradigme seconde main",
+     "value": 1850
+    },
+    {
+     "query": "bash seconde main",
+     "value": 1300
     }
    ]
   },
@@ -821,44 +880,44 @@
    "pays": "FR",
    "mot": "complément alimentaire",
    "trends": {
-    "niveau_3m": 82.5,
-    "an_dernier_3m": 84.1,
-    "evol_1an_pct": -2,
-    "vs_moyenne_5ans": 1.13,
+    "niveau_3m": 81.4,
+    "an_dernier_3m": 84.2,
+    "evol_1an_pct": -3,
+    "vs_moyenne_5ans": 1.09,
     "pic": 100
    },
    "requetes_en_hausse": [
     {
      "query": "complément alimentaire pour baisser le cortisol",
-     "value": 2350
-    },
-    {
-     "query": "nutripure",
-     "value": 600
-    },
-    {
-     "query": "ashwagandha",
-     "value": 500
+     "value": 1350
     },
     {
      "query": "top 10 marque de complément alimentaire",
-     "value": 300
-    },
-    {
-     "query": "cuure",
-     "value": 250
-    },
-    {
-     "query": "bulk",
-     "value": 200
-    },
-    {
-     "query": "aroma zone",
-     "value": 190
+     "value": 350
     },
     {
      "query": "safran complément alimentaire",
      "value": 160
+    },
+    {
+     "query": "nac complément alimentaire",
+     "value": 140
+    },
+    {
+     "query": "quel complément alimentaire",
+     "value": 110
+    },
+    {
+     "query": "complément alimentaire cholestérol",
+     "value": 100
+    },
+    {
+     "query": "complément alimentaire hyperprotéiné pharmacie",
+     "value": 100
+    },
+    {
+     "query": "complément alimentaire anti inflammatoire",
+     "value": 100
     }
    ]
   },
@@ -866,86 +925,88 @@
    "pays": "FR",
    "mot": "GLP-1",
    "trends": {
-    "niveau_3m": 17.9,
-    "an_dernier_3m": 43.9,
-    "evol_1an_pct": -59,
-    "vs_moyenne_5ans": 1.38,
+    "niveau_3m": 16.7,
+    "an_dernier_3m": 50.8,
+    "evol_1an_pct": -67,
+    "vs_moyenne_5ans": 1.24,
     "pic": 100
    },
    "requetes_en_hausse": [
     {
      "query": "glp-1 news",
-     "value": 1172300
+     "value": 1150900
     },
     {
      "query": "what is glp-1",
-     "value": 903300
+     "value": 876950
+    },
+    {
+     "query": "glp-1 weight loss",
+     "value": 806650
     },
     {
      "query": "tirzepatide",
-     "value": 506750
+     "value": 499700
     },
     {
-     "query": "mounjaro",
-     "value": 303550
+     "query": "wegovy",
+     "value": 393500
     },
     {
      "query": "glp-1 what is it",
-     "value": 291850
+     "value": 284350
+    },
+    {
+     "query": "glp-1 medications",
+     "value": 223950
     },
     {
      "query": "glp-1 side effects",
-     "value": 181650
-    },
-    {
-     "query": "glp-1 patch",
-     "value": 120550
-    },
-    {
-     "query": "rybelsus",
-     "value": 60950
+     "value": 173700
     }
    ]
   },
   {
    "pays": "FR",
    "mot": "mutuelle chien",
-   "erreur": "The request failed: Google returned a response with code 429",
    "trends": {
-    "niveau_3m": 69.8,
-    "an_dernier_3m": 51.4,
-    "evol_1an_pct": 36,
-    "vs_moyenne_5ans": 1.17,
+    "niveau_3m": 70.5,
+    "an_dernier_3m": 49.7,
+    "evol_1an_pct": 42,
+    "vs_moyenne_5ans": 1.23,
     "pic": 100
    },
    "requetes_en_hausse": [
     {
      "query": "comparateur mutuelle chien flexmind",
-     "value": 300750
+     "value": 290400
     },
     {
      "query": "agria mutuelle chien",
      "value": 450
     },
     {
-     "query": "mutuelle pour chien tarif",
-     "value": 60
+     "query": "mutuelle chien tarif",
+     "value": 70
     },
     {
      "query": "meilleure mutuelle chien",
      "value": 60
+    },
+    {
+     "query": "mutuelle pour chien tarif",
+     "value": 50
     }
    ]
   },
   {
    "pays": "FR",
    "mot": "pompe à chaleur",
-   "erreur": "The request failed: Google returned a response with code 429",
    "trends": {
-    "niveau_3m": 76.8,
-    "an_dernier_3m": 51.3,
-    "evol_1an_pct": 50,
-    "vs_moyenne_5ans": 1.63,
+    "niveau_3m": 78.0,
+    "an_dernier_3m": 51.5,
+    "evol_1an_pct": 52,
+    "vs_moyenne_5ans": 1.68,
     "pic": 100
    },
    "requetes_en_hausse": [
@@ -955,27 +1016,27 @@
     },
     {
      "query": "aide pompe à chaleur 2024",
-     "value": 4900
+     "value": 20250
     },
     {
      "query": "aide pompe à chaleur 2022",
-     "value": 1150
+     "value": 950
     },
     {
      "query": "prix pompe à chaleur maison 150m2",
-     "value": 250
+     "value": 300
     },
     {
      "query": "prix pompe à chaleur maison 120m2",
-     "value": 200
-    },
-    {
-     "query": "combien coûte une pompe à chaleur",
-     "value": 130
+     "value": 140
     },
     {
      "query": "pompe à chaleur lg",
      "value": 130
+    },
+    {
+     "query": "combien coûte une pompe à chaleur",
+     "value": 120
     },
     {
      "query": "cache pompe à chaleur extérieur",
@@ -987,44 +1048,44 @@
    "pays": "FR",
    "mot": "panneaux solaires",
    "trends": {
-    "niveau_3m": 61.9,
-    "an_dernier_3m": 45.1,
-    "evol_1an_pct": 37,
-    "vs_moyenne_5ans": 1.14,
+    "niveau_3m": 59.8,
+    "an_dernier_3m": 44.4,
+    "evol_1an_pct": 35,
+    "vs_moyenne_5ans": 1.09,
     "pic": 100
    },
    "requetes_en_hausse": [
     {
-     "query": "123 panneaux solaires",
-     "value": 31650
-    },
-    {
      "query": "carteborne.fr panneaux solaires",
-     "value": 20900
-    },
-    {
-     "query": "groupe verlaine panneaux solaires",
-     "value": 20450
-    },
-    {
-     "query": "panneaux solaires plug and play",
-     "value": 9600
-    },
-    {
-     "query": "ecosunenergy.fr panneaux solaires",
-     "value": 2050
-    },
-    {
-     "query": "batterie virtuelle panneaux solaires",
-     "value": 1850
+     "value": 20750
     },
     {
      "query": "aides panneaux solaires 2024",
-     "value": 1800
+     "value": 18950
     },
     {
-     "query": "beem panneaux solaires",
-     "value": 500
+     "query": "ecosunenergy.fr panneaux solaires",
+     "value": 17050
+    },
+    {
+     "query": "panneaux solaires plug and play",
+     "value": 6200
+    },
+    {
+     "query": "123 panneaux solaires",
+     "value": 3600
+    },
+    {
+     "query": "batterie virtuelle panneaux solaires",
+     "value": 1300
+    },
+    {
+     "query": "groupe verlaine panneaux solaires",
+     "value": 1150
+    },
+    {
+     "query": "aides panneaux solaires 2022",
+     "value": 950
     }
    ]
   },
@@ -1032,10 +1093,10 @@
    "pays": "FR",
    "mot": "batterie domestique",
    "trends": {
-    "niveau_3m": 41.8,
-    "an_dernier_3m": 10.5,
-    "evol_1an_pct": 296,
-    "vs_moyenne_5ans": 3.2,
+    "niveau_3m": 58.8,
+    "an_dernier_3m": 31.8,
+    "evol_1an_pct": 85,
+    "vs_moyenne_5ans": 2.76,
     "pic": 100
    },
    "requetes_en_hausse": []
@@ -1044,10 +1105,10 @@
    "pays": "FR",
    "mot": "cybersécurité PME",
    "trends": {
-    "niveau_3m": 2.5,
-    "an_dernier_3m": 7.7,
-    "evol_1an_pct": -68,
-    "vs_moyenne_5ans": 2.83,
+    "niveau_3m": 2.6,
+    "an_dernier_3m": 7.5,
+    "evol_1an_pct": -65,
+    "vs_moyenne_5ans": 1.65,
     "pic": 100
    },
    "requetes_en_hausse": []
@@ -1056,36 +1117,36 @@
    "pays": "FR",
    "mot": "RGPD",
    "trends": {
-    "niveau_3m": 73.3,
-    "an_dernier_3m": 81.8,
-    "evol_1an_pct": -10,
+    "niveau_3m": 73.4,
+    "an_dernier_3m": 84.5,
+    "evol_1an_pct": -13,
     "vs_moyenne_5ans": 0.99,
     "pic": 100
    },
    "requetes_en_hausse": [
     {
      "query": "c'est quoi le rgpd",
-     "value": 190
+     "value": 200
+    },
+    {
+     "query": "article 15 rgpd",
+     "value": 180
     },
     {
      "query": "def rgpd",
      "value": 170
     },
     {
-     "query": "article 15 rgpd",
-     "value": 170
+     "query": "que signifie rgpd",
+     "value": 160
     },
     {
      "query": "rgpd c'est quoi",
-     "value": 170
+     "value": 160
     },
     {
      "query": "dpa rgpd",
-     "value": 170
-    },
-    {
-     "query": "que signifie rgpd",
-     "value": 160
+     "value": 150
     },
     {
      "query": "article 5 rgpd",
@@ -1101,103 +1162,134 @@
    "pays": "monde",
    "mot": "AI agent",
    "trends": {
-    "niveau_3m": 27.7,
-    "an_dernier_3m": 29.6,
-    "evol_1an_pct": -6,
-    "vs_moyenne_5ans": 1.89,
+    "niveau_3m": 25.5,
+    "an_dernier_3m": 35.2,
+    "evol_1an_pct": -28,
+    "vs_moyenne_5ans": 1.72,
     "pic": 100
    },
    "requetes_en_hausse": [
     {
      "query": "best ai agent",
-     "value": 1217750
+     "value": 1352150
     },
     {
      "query": "ai news",
-     "value": 760750
+     "value": 763400
     },
     {
      "query": "what is ai agent",
-     "value": 724350
+     "value": 726900
     },
     {
      "query": "github ai agent",
-     "value": 608050
+     "value": 605000
     },
     {
      "query": "claude agent",
-     "value": 483750
+     "value": 477650
+    },
+    {
+     "query": "claude ai",
+     "value": 476800
     },
     {
      "query": "claude ai agent",
-     "value": 483200
+     "value": 474600
     },
     {
-     "query": "claude",
-     "value": 482350
-    },
-    {
-     "query": "openclaw ai agent",
-     "value": 348700
+     "query": "n8n ai agent",
+     "value": 396200
     }
    ]
   },
   {
    "pays": "monde",
    "mot": "n8n",
-   "erreur": "The request failed: Google returned a response with code 429",
    "trends": {
-    "niveau_3m": 23.1,
-    "an_dernier_3m": 70.8,
-    "evol_1an_pct": -67,
-    "vs_moyenne_5ans": 1.11,
+    "niveau_3m": 22.5,
+    "an_dernier_3m": 76.6,
+    "evol_1an_pct": -71,
+    "vs_moyenne_5ans": 1.08,
     "pic": 100
    },
-   "requetes_en_hausse": []
+   "requetes_en_hausse": [
+    {
+     "query": "n8n agent",
+     "value": 373350
+    },
+    {
+     "query": "n8n price",
+     "value": 348350
+    },
+    {
+     "query": "n8n free",
+     "value": 255200
+    },
+    {
+     "query": "n8n news",
+     "value": 239800
+    },
+    {
+     "query": "github",
+     "value": 238400
+    },
+    {
+     "query": "github n8n",
+     "value": 238400
+    },
+    {
+     "query": "n8n documentation",
+     "value": 236850
+    },
+    {
+     "query": "make",
+     "value": 227650
+    }
+   ]
   },
   {
    "pays": "monde",
    "mot": "vibe coding",
-   "erreur": "The request failed: Google returned a response with code 429",
    "trends": {
-    "niveau_3m": 29.2,
-    "an_dernier_3m": 19.7,
-    "evol_1an_pct": 48,
-    "vs_moyenne_5ans": 3.52,
+    "niveau_3m": 25.0,
+    "an_dernier_3m": 20.5,
+    "evol_1an_pct": 22,
+    "vs_moyenne_5ans": 3.01,
     "pic": 100
    },
    "requetes_en_hausse": [
     {
      "query": "vibe coding ai",
-     "value": 994200
+     "value": 987050
     },
     {
      "query": "vibe code",
-     "value": 741700
+     "value": 734250
     },
     {
      "query": "claude vibe coding",
-     "value": 504300
-    },
-    {
-     "query": "claude",
-     "value": 501050
+     "value": 510700
     },
     {
      "query": "what is vibe coding",
-     "value": 419250
+     "value": 421100
     },
     {
-     "query": "vibe coding google",
-     "value": 403600
+     "query": "google vibe coding",
+     "value": 409900
     },
     {
      "query": "vibe coding app",
-     "value": 399600
+     "value": 407300
     },
     {
      "query": "vibe coding meaning",
-     "value": 326300
+     "value": 326550
+    },
+    {
+     "query": "cursor vibe coding",
+     "value": 295100
     }
    ]
   },
@@ -1217,16 +1309,16 @@
    "pays": "monde",
    "mot": "European Accessibility Act",
    "trends": {
-    "niveau_3m": 6.5,
+    "niveau_3m": 0.6,
     "an_dernier_3m": 0.0,
     "evol_1an_pct": null,
-    "vs_moyenne_5ans": 4.94,
+    "vs_moyenne_5ans": 0.43,
     "pic": 100
    },
    "requetes_en_hausse": [
     {
      "query": "european accessibility act 2025",
-     "value": 4049450
+     "value": 4325250
     }
    ]
   },
@@ -1234,27 +1326,22 @@
    "pays": "monde",
    "mot": "e-invoicing",
    "trends": {
-    "niveau_3m": 11.3,
-    "an_dernier_3m": 23.0,
-    "evol_1an_pct": -51,
-    "vs_moyenne_5ans": 1.14,
+    "niveau_3m": 9.1,
+    "an_dernier_3m": 31.8,
+    "evol_1an_pct": -71,
+    "vs_moyenne_5ans": 0.94,
     "pic": 100
    },
    "requetes_en_hausse": [
     {
-     "query": "peppol e-invoicing",
-     "value": 504650
-    },
-    {
-     "query": "peppol",
-     "value": 100
+     "query": "pagero e-invoicing",
+     "value": 77250
     }
    ]
   }
  ],
  "wikipedia": {
   "fr:Facturation électronique": {
-   "202410": 0,
    "202411": 2,
    "202412": 4,
    "202501": 9,
@@ -1279,10 +1366,9 @@
    "202608": 36,
    "202609": 19,
    "202610": 5,
-   "202611": 0
+   "202611": 19
   },
   "fr:Accessibilité du web": {
-   "202410": 526,
    "202411": 676,
    "202412": 498,
    "202501": 631,
@@ -1307,7 +1393,8 @@
    "202608": 151,
    "202609": 948,
    "202610": 403,
-   "202611": 5
+   "202611": 364,
+   "202612": 3
   },
   "fr:Règlement sur l'intelligence artificielle": {
    "202511": 351,
@@ -1322,10 +1409,10 @@
    "202608": 561,
    "202609": 878,
    "202610": 622,
-   "202611": 5
+   "202611": 581,
+   "202612": 42
   },
   "fr:Diagnostic de performance énergétique": {
-   "202410": 1317,
    "202411": 1294,
    "202412": 1511,
    "202501": 2412,
@@ -1350,10 +1437,10 @@
    "202608": 1019,
    "202609": 1332,
    "202610": 847,
-   "202611": 15
+   "202611": 898,
+   "202612": 37
   },
   "en:Jesmonite": {
-   "202410": 2374,
    "202411": 2773,
    "202412": 2477,
    "202501": 2304,
@@ -1378,7 +1465,8 @@
    "202608": 976,
    "202609": 1226,
    "202610": 1082,
-   "202611": 21
+   "202611": 956,
+   "202612": 31
   },
   "en:N8n": {
    "202508": 0,
@@ -1396,10 +1484,10 @@
    "202608": 9901,
    "202609": 10651,
    "202610": 10564,
-   "202611": 224
+   "202611": 10300,
+   "202612": 406
   },
   "fr:Impression 3D": {
-   "202410": 3162,
    "202411": 3458,
    "202412": 3152,
    "202501": 3249,
@@ -1424,7 +1512,8 @@
    "202608": 996,
    "202609": 1664,
    "202610": 1736,
-   "202611": 36
+   "202611": 1379,
+   "202612": 52
   },
   "fr:Directive NIS 2": {
    "202601": 577,
@@ -1437,7 +1526,8 @@
    "202608": 488,
    "202609": 74,
    "202610": 113,
-   "202611": 0
+   "202611": 383,
+   "202612": 22
   },
   "en:Vibe coding": {
    "202503": 407695,
@@ -1460,7 +1550,8 @@
    "202608": 35281,
    "202609": 40987,
    "202610": 64916,
-   "202611": 1544
+   "202611": 51439,
+   "202612": 1790
   }
  }
 }
