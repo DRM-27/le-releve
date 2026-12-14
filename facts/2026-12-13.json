@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-13",
- "genere": "2026-12-14T14:09:19Z",
+ "genere": "2026-12-14T15:09:30Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -11775,111 +11775,111 @@
    "src": "data/jours/2026-12-13.csv#L100"
   },
   "g.10776249452.nom": {
-   "v": "[UPD🚁] Lifeguard Sim🌊",
-   "d": "[UPD🚁] Lifeguard Sim🌊",
-   "l": "[UPD🚁] Lifeguard Sim🌊 : nom",
+   "v": "Lifeguard Sim🌊",
+   "d": "Lifeguard Sim🌊",
+   "l": "Lifeguard Sim🌊 : nom",
    "src": "data/jours/2026-12-13.csv#L101"
   },
   "g.10776249452.rang": {
    "v": 100,
    "d": "100e",
-   "l": "[UPD🚁] Lifeguard Sim🌊 : rang au pic du jour",
+   "l": "Lifeguard Sim🌊 : rang au pic du jour",
    "src": "data/jours/2026-12-13.csv#L101"
   },
   "g.10776249452.pic": {
    "v": 24665,
    "d": "24 665",
-   "l": "[UPD🚁] Lifeguard Sim🌊 : pic de joueurs simultanés relevé",
+   "l": "Lifeguard Sim🌊 : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-13.csv#L101"
   },
   "g.10776249452.heure_pic": {
    "v": "18:06",
    "d": "18 h 06",
-   "l": "[UPD🚁] Lifeguard Sim🌊 : heure (Paris) du pic relevé",
+   "l": "Lifeguard Sim🌊 : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-13.csv#L101"
   },
   "g.10776249452.moy": {
    "v": 17906,
    "d": "17 906",
-   "l": "[UPD🚁] Lifeguard Sim🌊 : moyenne des joueurs simultanés sur la journée",
+   "l": "Lifeguard Sim🌊 : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-13.csv#L101"
   },
   "g.10776249452.createur": {
    "v": "Palmside Games",
    "d": "Palmside Games",
-   "l": "[UPD🚁] Lifeguard Sim🌊 : créateur",
+   "l": "Lifeguard Sim🌊 : créateur",
    "src": "data/jours/2026-12-13.csv#L101"
   },
   "g.10776249452.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[UPD🚁] Lifeguard Sim🌊 : genre",
+   "l": "Lifeguard Sim🌊 : genre",
    "src": "data/jours/2026-12-13.csv#L101"
   },
   "g.10776249452.var_veille": {
    "v": -0.061,
    "d": "−6,1 %",
-   "l": "[UPD🚁] Lifeguard Sim🌊 : variation de la moyenne par rapport à la veille",
+   "l": "Lifeguard Sim🌊 : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-13.csv#L101"
   },
   "g.10776249452.moy_veille": {
    "v": 19068,
    "d": "19 068",
-   "l": "[UPD🚁] Lifeguard Sim🌊 : moyenne de la veille",
+   "l": "Lifeguard Sim🌊 : moyenne de la veille",
    "src": "data/jours/2026-12-13.csv#L101"
   },
   "g.10776249452.var_7j": {
    "v": -0.0681,
    "d": "−6,8 %",
-   "l": "[UPD🚁] Lifeguard Sim🌊 : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "Lifeguard Sim🌊 : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-13.csv#L101"
   },
   "g.10776249452.moy_7j": {
    "v": 19214,
    "d": "19 214",
-   "l": "[UPD🚁] Lifeguard Sim🌊 : moyenne des 7 jours précédents",
+   "l": "Lifeguard Sim🌊 : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-13.csv#L101"
   },
   "g.10776249452.visites_24h": {
    "v": 2147063,
    "d": "2,15 millions",
-   "l": "[UPD🚁] Lifeguard Sim🌊 : visites gagnées en 24 h",
+   "l": "Lifeguard Sim🌊 : visites gagnées en 24 h",
    "src": "data/jours/2026-12-13.csv#L101"
   },
   "g.10776249452.visites_total": {
    "v": 38270308,
    "d": "38,27 millions",
-   "l": "[UPD🚁] Lifeguard Sim🌊 : visites cumulées depuis la création",
+   "l": "Lifeguard Sim🌊 : visites cumulées depuis la création",
    "src": "data/jours/2026-12-13.csv#L101"
   },
   "g.10776249452.note": {
    "v": 0.8692,
    "d": "86,9 %",
-   "l": "[UPD🚁] Lifeguard Sim🌊 : part de votes positifs",
+   "l": "Lifeguard Sim🌊 : part de votes positifs",
    "src": "data/jours/2026-12-13.csv#L101"
   },
   "g.10776249452.rang_veille": {
    "v": 105,
    "d": "105e",
-   "l": "[UPD🚁] Lifeguard Sim🌊 : rang la veille",
+   "l": "Lifeguard Sim🌊 : rang la veille",
    "src": "data/jours/2026-12-13.csv#L101"
   },
   "g.10776249452.rang_moy": {
    "v": 104,
    "d": "104e",
-   "l": "[UPD🚁] Lifeguard Sim🌊 : rang à la moyenne du jour",
+   "l": "Lifeguard Sim🌊 : rang à la moyenne du jour",
    "src": "data/jours/2026-12-13.csv#L101"
   },
   "g.10776249452.releves": {
    "v": 24,
    "d": "24",
-   "l": "[UPD🚁] Lifeguard Sim🌊 : relevés où le jeu a été mesuré",
+   "l": "Lifeguard Sim🌊 : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-13.csv#L101"
   },
   "g.10776249452.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[UPD🚁] Lifeguard Sim🌊 : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "Lifeguard Sim🌊 : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-13.csv#L101"
   },
   "mouv.reference": {
