@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-14",
- "genere": "2026-12-15T15:11:46Z",
+ "genere": "2026-12-15T16:11:52Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -291,8 +291,8 @@
    "src": "data/jours/2026-12-14.csv#L3"
   },
   "top.3.nom": {
-   "v": "[DAY 14 🎁] Adopt Me!",
-   "d": "[DAY 14 🎁] Adopt Me!",
+   "v": "[✏️2D TUESDAY] Adopt Me!",
+   "d": "[✏️2D TUESDAY] Adopt Me!",
    "l": "N° 3 du jour : nom",
    "src": "data/jours/2026-12-14.csv#L4"
   },
@@ -1371,111 +1371,111 @@
    "src": "data/jours/2026-12-14.csv#L3"
   },
   "g.383310974.nom": {
-   "v": "[DAY 14 🎁] Adopt Me!",
-   "d": "[DAY 14 🎁] Adopt Me!",
-   "l": "[DAY 14 🎁] Adopt Me! : nom",
+   "v": "[✏️2D TUESDAY] Adopt Me!",
+   "d": "[✏️2D TUESDAY] Adopt Me!",
+   "l": "[✏️2D TUESDAY] Adopt Me! : nom",
    "src": "data/jours/2026-12-14.csv#L4"
   },
   "g.383310974.rang": {
    "v": 3,
    "d": "3e",
-   "l": "[DAY 14 🎁] Adopt Me! : rang au pic du jour",
+   "l": "[✏️2D TUESDAY] Adopt Me! : rang au pic du jour",
    "src": "data/jours/2026-12-14.csv#L4"
   },
   "g.383310974.pic": {
    "v": 475386,
    "d": "475 386",
-   "l": "[DAY 14 🎁] Adopt Me! : pic de joueurs simultanés relevé",
+   "l": "[✏️2D TUESDAY] Adopt Me! : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-14.csv#L4"
   },
   "g.383310974.heure_pic": {
    "v": "00:07",
    "d": "0 h 07",
-   "l": "[DAY 14 🎁] Adopt Me! : heure (Paris) du pic relevé",
+   "l": "[✏️2D TUESDAY] Adopt Me! : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-14.csv#L4"
   },
   "g.383310974.moy": {
    "v": 339924,
    "d": "339 924",
-   "l": "[DAY 14 🎁] Adopt Me! : moyenne des joueurs simultanés sur la journée",
+   "l": "[✏️2D TUESDAY] Adopt Me! : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-14.csv#L4"
   },
   "g.383310974.createur": {
    "v": "Uplift Games",
    "d": "Uplift Games",
-   "l": "[DAY 14 🎁] Adopt Me! : créateur",
+   "l": "[✏️2D TUESDAY] Adopt Me! : créateur",
    "src": "data/jours/2026-12-14.csv#L4"
   },
   "g.383310974.genre": {
    "v": "Roleplay & Avatar Sim",
    "d": "Jeu de rôle et avatar",
-   "l": "[DAY 14 🎁] Adopt Me! : genre",
+   "l": "[✏️2D TUESDAY] Adopt Me! : genre",
    "src": "data/jours/2026-12-14.csv#L4"
   },
   "g.383310974.var_veille": {
    "v": -0.3667,
    "d": "−36,7 %",
-   "l": "[DAY 14 🎁] Adopt Me! : variation de la moyenne par rapport à la veille",
+   "l": "[✏️2D TUESDAY] Adopt Me! : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-14.csv#L4"
   },
   "g.383310974.moy_veille": {
    "v": 536777,
    "d": "536 777",
-   "l": "[DAY 14 🎁] Adopt Me! : moyenne de la veille",
+   "l": "[✏️2D TUESDAY] Adopt Me! : moyenne de la veille",
    "src": "data/jours/2026-12-14.csv#L4"
   },
   "g.383310974.var_7j": {
    "v": -0.3452,
    "d": "−34,5 %",
-   "l": "[DAY 14 🎁] Adopt Me! : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[✏️2D TUESDAY] Adopt Me! : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-14.csv#L4"
   },
   "g.383310974.moy_7j": {
    "v": 519120,
    "d": "519 120",
-   "l": "[DAY 14 🎁] Adopt Me! : moyenne des 7 jours précédents",
+   "l": "[✏️2D TUESDAY] Adopt Me! : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-14.csv#L4"
   },
   "g.383310974.visites_24h": {
    "v": 13227504,
    "d": "13,23 millions",
-   "l": "[DAY 14 🎁] Adopt Me! : visites gagnées en 24 h",
+   "l": "[✏️2D TUESDAY] Adopt Me! : visites gagnées en 24 h",
    "src": "data/jours/2026-12-14.csv#L4"
   },
   "g.383310974.visites_total": {
    "v": 45816732876,
    "d": "45,82 milliards",
-   "l": "[DAY 14 🎁] Adopt Me! : visites cumulées depuis la création",
+   "l": "[✏️2D TUESDAY] Adopt Me! : visites cumulées depuis la création",
    "src": "data/jours/2026-12-14.csv#L4"
   },
   "g.383310974.note": {
    "v": 0.8647,
    "d": "86,5 %",
-   "l": "[DAY 14 🎁] Adopt Me! : part de votes positifs",
+   "l": "[✏️2D TUESDAY] Adopt Me! : part de votes positifs",
    "src": "data/jours/2026-12-14.csv#L4"
   },
   "g.383310974.rang_veille": {
    "v": 4,
    "d": "4e",
-   "l": "[DAY 14 🎁] Adopt Me! : rang la veille",
+   "l": "[✏️2D TUESDAY] Adopt Me! : rang la veille",
    "src": "data/jours/2026-12-14.csv#L4"
   },
   "g.383310974.rang_moy": {
    "v": 4,
    "d": "4e",
-   "l": "[DAY 14 🎁] Adopt Me! : rang à la moyenne du jour",
+   "l": "[✏️2D TUESDAY] Adopt Me! : rang à la moyenne du jour",
    "src": "data/jours/2026-12-14.csv#L4"
   },
   "g.383310974.releves": {
    "v": 24,
    "d": "24",
-   "l": "[DAY 14 🎁] Adopt Me! : relevés où le jeu a été mesuré",
+   "l": "[✏️2D TUESDAY] Adopt Me! : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-14.csv#L4"
   },
   "g.383310974.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[DAY 14 🎁] Adopt Me! : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[✏️2D TUESDAY] Adopt Me! : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-14.csv#L4"
   },
   "g.1686885941.nom": {
@@ -5463,111 +5463,111 @@
    "src": "data/jours/2026-12-14.csv#L41"
   },
   "g.10777305926.nom": {
-   "v": "[ASYLUM] untitled monkey game",
-   "d": "[ASYLUM] untitled monkey game",
-   "l": "[ASYLUM] untitled monkey game : nom",
+   "v": "untitled monkey game",
+   "d": "untitled monkey game",
+   "l": "untitled monkey game : nom",
    "src": "data/jours/2026-12-14.csv#L42"
   },
   "g.10777305926.rang": {
    "v": 41,
    "d": "41e",
-   "l": "[ASYLUM] untitled monkey game : rang au pic du jour",
+   "l": "untitled monkey game : rang au pic du jour",
    "src": "data/jours/2026-12-14.csv#L42"
   },
   "g.10777305926.pic": {
    "v": 44936,
    "d": "44 936",
-   "l": "[ASYLUM] untitled monkey game : pic de joueurs simultanés relevé",
+   "l": "untitled monkey game : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-14.csv#L42"
   },
   "g.10777305926.heure_pic": {
    "v": "02:07",
    "d": "2 h 07",
-   "l": "[ASYLUM] untitled monkey game : heure (Paris) du pic relevé",
+   "l": "untitled monkey game : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-14.csv#L42"
   },
   "g.10777305926.moy": {
    "v": 32744,
    "d": "32 744",
-   "l": "[ASYLUM] untitled monkey game : moyenne des joueurs simultanés sur la journée",
+   "l": "untitled monkey game : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-14.csv#L42"
   },
   "g.10777305926.createur": {
    "v": "The Real Verity",
    "d": "The Real Verity",
-   "l": "[ASYLUM] untitled monkey game : créateur",
+   "l": "untitled monkey game : créateur",
    "src": "data/jours/2026-12-14.csv#L42"
   },
   "g.10777305926.genre": {
    "v": "Survival",
    "d": "Survie",
-   "l": "[ASYLUM] untitled monkey game : genre",
+   "l": "untitled monkey game : genre",
    "src": "data/jours/2026-12-14.csv#L42"
   },
   "g.10777305926.var_veille": {
    "v": -0.2788,
    "d": "−27,9 %",
-   "l": "[ASYLUM] untitled monkey game : variation de la moyenne par rapport à la veille",
+   "l": "untitled monkey game : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-14.csv#L42"
   },
   "g.10777305926.moy_veille": {
    "v": 45403,
    "d": "45 403",
-   "l": "[ASYLUM] untitled monkey game : moyenne de la veille",
+   "l": "untitled monkey game : moyenne de la veille",
    "src": "data/jours/2026-12-14.csv#L42"
   },
   "g.10777305926.var_7j": {
    "v": -0.094,
    "d": "−9,4 %",
-   "l": "[ASYLUM] untitled monkey game : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "untitled monkey game : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-14.csv#L42"
   },
   "g.10777305926.moy_7j": {
    "v": 36140,
    "d": "36 140",
-   "l": "[ASYLUM] untitled monkey game : moyenne des 7 jours précédents",
+   "l": "untitled monkey game : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-14.csv#L42"
   },
   "g.10777305926.visites_24h": {
    "v": 4333747,
    "d": "4,33 millions",
-   "l": "[ASYLUM] untitled monkey game : visites gagnées en 24 h",
+   "l": "untitled monkey game : visites gagnées en 24 h",
    "src": "data/jours/2026-12-14.csv#L42"
   },
   "g.10777305926.visites_total": {
    "v": 92077108,
    "d": "92,08 millions",
-   "l": "[ASYLUM] untitled monkey game : visites cumulées depuis la création",
+   "l": "untitled monkey game : visites cumulées depuis la création",
    "src": "data/jours/2026-12-14.csv#L42"
   },
   "g.10777305926.note": {
    "v": 0.8432,
    "d": "84,3 %",
-   "l": "[ASYLUM] untitled monkey game : part de votes positifs",
+   "l": "untitled monkey game : part de votes positifs",
    "src": "data/jours/2026-12-14.csv#L42"
   },
   "g.10777305926.rang_veille": {
    "v": 40,
    "d": "40e",
-   "l": "[ASYLUM] untitled monkey game : rang la veille",
+   "l": "untitled monkey game : rang la veille",
    "src": "data/jours/2026-12-14.csv#L42"
   },
   "g.10777305926.rang_moy": {
    "v": 39,
    "d": "39e",
-   "l": "[ASYLUM] untitled monkey game : rang à la moyenne du jour",
+   "l": "untitled monkey game : rang à la moyenne du jour",
    "src": "data/jours/2026-12-14.csv#L42"
   },
   "g.10777305926.releves": {
    "v": 24,
    "d": "24",
-   "l": "[ASYLUM] untitled monkey game : relevés où le jeu a été mesuré",
+   "l": "untitled monkey game : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-14.csv#L42"
   },
   "g.10777305926.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[ASYLUM] untitled monkey game : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "untitled monkey game : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-14.csv#L42"
   },
   "g.5361032378.nom": {
@@ -7695,99 +7695,99 @@
    "src": "data/jours/2026-12-14.csv#L62"
   },
   "g.10780320827.nom": {
-   "v": " Ragdoll Prison",
-   "d": " Ragdoll Prison",
-   "l": " Ragdoll Prison : nom",
+   "v": "Ragdoll Prison",
+   "d": "Ragdoll Prison",
+   "l": "Ragdoll Prison : nom",
    "src": "data/jours/2026-12-14.csv#L63"
   },
   "g.10780320827.rang": {
    "v": 62,
    "d": "62e",
-   "l": " Ragdoll Prison : rang au pic du jour",
+   "l": "Ragdoll Prison : rang au pic du jour",
    "src": "data/jours/2026-12-14.csv#L63"
   },
   "g.10780320827.pic": {
    "v": 26854,
    "d": "26 854",
-   "l": " Ragdoll Prison : pic de joueurs simultanés relevé",
+   "l": "Ragdoll Prison : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-14.csv#L63"
   },
   "g.10780320827.heure_pic": {
    "v": "15:08",
    "d": "15 h 08",
-   "l": " Ragdoll Prison : heure (Paris) du pic relevé",
+   "l": "Ragdoll Prison : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-14.csv#L63"
   },
   "g.10780320827.moy": {
    "v": 17908,
    "d": "17 908",
-   "l": " Ragdoll Prison : moyenne des joueurs simultanés sur la journée",
+   "l": "Ragdoll Prison : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-14.csv#L63"
   },
   "g.10780320827.createur": {
    "v": "Ragdoll Prison Game",
    "d": "Ragdoll Prison Game",
-   "l": " Ragdoll Prison : créateur",
+   "l": "Ragdoll Prison : créateur",
    "src": "data/jours/2026-12-14.csv#L63"
   },
   "g.10780320827.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": " Ragdoll Prison : genre",
+   "l": "Ragdoll Prison : genre",
    "src": "data/jours/2026-12-14.csv#L63"
   },
   "g.10780320827.var_veille": {
    "v": 0.5131,
    "d": "+51,3 %",
-   "l": " Ragdoll Prison : variation de la moyenne par rapport à la veille",
+   "l": "Ragdoll Prison : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-14.csv#L63"
   },
   "g.10780320827.moy_veille": {
    "v": 11835,
    "d": "11 835",
-   "l": " Ragdoll Prison : moyenne de la veille",
+   "l": "Ragdoll Prison : moyenne de la veille",
    "src": "data/jours/2026-12-14.csv#L63"
   },
   "g.10780320827.visites_24h": {
    "v": 1598557,
    "d": "1,6 million",
-   "l": " Ragdoll Prison : visites gagnées en 24 h",
+   "l": "Ragdoll Prison : visites gagnées en 24 h",
    "src": "data/jours/2026-12-14.csv#L63"
   },
   "g.10780320827.visites_total": {
    "v": 4037071,
    "d": "4,04 millions",
-   "l": " Ragdoll Prison : visites cumulées depuis la création",
+   "l": "Ragdoll Prison : visites cumulées depuis la création",
    "src": "data/jours/2026-12-14.csv#L63"
   },
   "g.10780320827.note": {
    "v": 0.5814,
    "d": "58,1 %",
-   "l": " Ragdoll Prison : part de votes positifs",
+   "l": "Ragdoll Prison : part de votes positifs",
    "src": "data/jours/2026-12-14.csv#L63"
   },
   "g.10780320827.rang_veille": {
    "v": 151,
    "d": "151e",
-   "l": " Ragdoll Prison : rang la veille",
+   "l": "Ragdoll Prison : rang la veille",
    "src": "data/jours/2026-12-14.csv#L63"
   },
   "g.10780320827.rang_moy": {
    "v": 67,
    "d": "67e",
-   "l": " Ragdoll Prison : rang à la moyenne du jour",
+   "l": "Ragdoll Prison : rang à la moyenne du jour",
    "src": "data/jours/2026-12-14.csv#L63"
   },
   "g.10780320827.releves": {
    "v": 24,
    "d": "24",
-   "l": " Ragdoll Prison : relevés où le jeu a été mesuré",
+   "l": "Ragdoll Prison : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-14.csv#L63"
   },
   "g.10780320827.pic_isole": {
    "v": false,
    "d": "non",
-   "l": " Ragdoll Prison : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "Ragdoll Prison : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-14.csv#L63"
   },
   "g.372226183.nom": {
@@ -12551,7 +12551,7 @@
      "valeur": 885055
     },
     {
-     "nom": "[DAY 14 🎁] Adopt Me!",
+     "nom": "[✏️2D TUESDAY] Adopt Me!",
      "valeur": 475386
     },
     {
