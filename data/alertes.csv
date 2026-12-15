@@ -2519,3 +2519,6 @@ ts_utc,type,universe_id,nom,avant,maintenant,variation,rang,rang_avant,releve
 2026-12-15T03:09:57Z,forte_hausse,10648820673,[🍲] Karinderya!,2563,4111,0.604,285,407,data/snapshots/2026/12/15/03.csv
 2026-12-15T06:09:55Z,forte_hausse,2992873140,Emergency Hamburg,1370,2418,0.765,355,496,data/snapshots/2026/12/15/06.csv
 2026-12-15T06:09:55Z,forte_hausse,10769149947,صيد الضبّان,1406,2130,0.5149,374,491,data/snapshots/2026/12/15/06.csv
+2026-12-15T10:10:13Z,forte_hausse,10778296594,Real Physics Destruction,4730,7962,0.6833,129,194,data/snapshots/2026/12/15/10.csv
+2026-12-15T10:10:13Z,forte_hausse,5125369493,Driving Simulator,4029,6065,0.5053,174,232,data/snapshots/2026/12/15/10.csv
+2026-12-15T10:10:13Z,forte_hausse,10648820673,[🍲] Karinderya!,3015,4566,0.5144,223,286,data/snapshots/2026/12/15/10.csv
