@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-15",
- "genere": "2026-12-16T07:12:55Z",
+ "genere": "2026-12-16T08:13:03Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -8895,111 +8895,111 @@
    "src": "data/jours/2026-12-15.csv#L73"
   },
   "g.10777508357.nom": {
-   "v": "Survive the Liminal Train",
-   "d": "Survive the Liminal Train",
-   "l": "Survive the Liminal Train : nom",
+   "v": "[UPDATE] Survive the Liminal Train",
+   "d": "[UPDATE] Survive the Liminal Train",
+   "l": "[UPDATE] Survive the Liminal Train : nom",
    "src": "data/jours/2026-12-15.csv#L74"
   },
   "g.10777508357.rang": {
    "v": 73,
    "d": "73e",
-   "l": "Survive the Liminal Train : rang au pic du jour",
+   "l": "[UPDATE] Survive the Liminal Train : rang au pic du jour",
    "src": "data/jours/2026-12-15.csv#L74"
   },
   "g.10777508357.pic": {
    "v": 22824,
    "d": "22 824",
-   "l": "Survive the Liminal Train : pic de joueurs simultanés relevé",
+   "l": "[UPDATE] Survive the Liminal Train : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-15.csv#L74"
   },
   "g.10777508357.heure_pic": {
    "v": "15:10",
    "d": "15 h 10",
-   "l": "Survive the Liminal Train : heure (Paris) du pic relevé",
+   "l": "[UPDATE] Survive the Liminal Train : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-15.csv#L74"
   },
   "g.10777508357.moy": {
    "v": 18156,
    "d": "18 156",
-   "l": "Survive the Liminal Train : moyenne des joueurs simultanés sur la journée",
+   "l": "[UPDATE] Survive the Liminal Train : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-15.csv#L74"
   },
   "g.10777508357.createur": {
    "v": "Lemonal Studios",
    "d": "Lemonal Studios",
-   "l": "Survive the Liminal Train : créateur",
+   "l": "[UPDATE] Survive the Liminal Train : créateur",
    "src": "data/jours/2026-12-15.csv#L74"
   },
   "g.10777508357.genre": {
    "v": "Party & Casual",
    "d": "Party games",
-   "l": "Survive the Liminal Train : genre",
+   "l": "[UPDATE] Survive the Liminal Train : genre",
    "src": "data/jours/2026-12-15.csv#L74"
   },
   "g.10777508357.var_veille": {
    "v": 0.0307,
    "d": "+3,1 %",
-   "l": "Survive the Liminal Train : variation de la moyenne par rapport à la veille",
+   "l": "[UPDATE] Survive the Liminal Train : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-15.csv#L74"
   },
   "g.10777508357.moy_veille": {
    "v": 17615,
    "d": "17 615",
-   "l": "Survive the Liminal Train : moyenne de la veille",
+   "l": "[UPDATE] Survive the Liminal Train : moyenne de la veille",
    "src": "data/jours/2026-12-15.csv#L74"
   },
   "g.10777508357.var_7j": {
    "v": 0.0263,
    "d": "+2,6 %",
-   "l": "Survive the Liminal Train : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[UPDATE] Survive the Liminal Train : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-15.csv#L74"
   },
   "g.10777508357.moy_7j": {
    "v": 17691,
    "d": "17 691",
-   "l": "Survive the Liminal Train : moyenne des 7 jours précédents",
+   "l": "[UPDATE] Survive the Liminal Train : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-15.csv#L74"
   },
   "g.10777508357.visites_24h": {
    "v": 2024654,
    "d": "2,02 millions",
-   "l": "Survive the Liminal Train : visites gagnées en 24 h",
+   "l": "[UPDATE] Survive the Liminal Train : visites gagnées en 24 h",
    "src": "data/jours/2026-12-15.csv#L74"
   },
   "g.10777508357.visites_total": {
    "v": 16141245,
    "d": "16,14 millions",
-   "l": "Survive the Liminal Train : visites cumulées depuis la création",
+   "l": "[UPDATE] Survive the Liminal Train : visites cumulées depuis la création",
    "src": "data/jours/2026-12-15.csv#L74"
   },
   "g.10777508357.note": {
    "v": 0.9113,
    "d": "91,1 %",
-   "l": "Survive the Liminal Train : part de votes positifs",
+   "l": "[UPDATE] Survive the Liminal Train : part de votes positifs",
    "src": "data/jours/2026-12-15.csv#L74"
   },
   "g.10777508357.rang_veille": {
    "v": 80,
    "d": "80e",
-   "l": "Survive the Liminal Train : rang la veille",
+   "l": "[UPDATE] Survive the Liminal Train : rang la veille",
    "src": "data/jours/2026-12-15.csv#L74"
   },
   "g.10777508357.rang_moy": {
    "v": 65,
    "d": "65e",
-   "l": "Survive the Liminal Train : rang à la moyenne du jour",
+   "l": "[UPDATE] Survive the Liminal Train : rang à la moyenne du jour",
    "src": "data/jours/2026-12-15.csv#L74"
   },
   "g.10777508357.releves": {
    "v": 24,
    "d": "24",
-   "l": "Survive the Liminal Train : relevés où le jeu a été mesuré",
+   "l": "[UPDATE] Survive the Liminal Train : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-15.csv#L74"
   },
   "g.10777508357.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "Survive the Liminal Train : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[UPDATE] Survive the Liminal Train : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-15.csv#L74"
   },
   "g.2619619496.nom": {
