@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-15",
- "genere": "2026-12-16T20:14:04Z",
+ "genere": "2026-12-16T21:14:03Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -2883,111 +2883,111 @@
    "src": "data/jours/2026-12-15.csv#L17"
   },
   "g.5203828273.nom": {
-   "v": "[DAY 4 🎁] Dress To Impress",
-   "d": "[DAY 4 🎁] Dress To Impress",
-   "l": "[DAY 4 🎁] Dress To Impress : nom",
+   "v": "[DAY 5🎁] Dress To Impress",
+   "d": "[DAY 5🎁] Dress To Impress",
+   "l": "[DAY 5🎁] Dress To Impress : nom",
    "src": "data/jours/2026-12-15.csv#L18"
   },
   "g.5203828273.rang": {
    "v": 17,
    "d": "17e",
-   "l": "[DAY 4 🎁] Dress To Impress : rang au pic du jour",
+   "l": "[DAY 5🎁] Dress To Impress : rang au pic du jour",
    "src": "data/jours/2026-12-15.csv#L18"
   },
   "g.5203828273.pic": {
    "v": 95708,
    "d": "95 708",
-   "l": "[DAY 4 🎁] Dress To Impress : pic de joueurs simultanés relevé",
+   "l": "[DAY 5🎁] Dress To Impress : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-15.csv#L18"
   },
   "g.5203828273.heure_pic": {
    "v": "20:11",
    "d": "20 h 11",
-   "l": "[DAY 4 🎁] Dress To Impress : heure (Paris) du pic relevé",
+   "l": "[DAY 5🎁] Dress To Impress : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-15.csv#L18"
   },
   "g.5203828273.moy": {
    "v": 59335,
    "d": "59 335",
-   "l": "[DAY 4 🎁] Dress To Impress : moyenne des joueurs simultanés sur la journée",
+   "l": "[DAY 5🎁] Dress To Impress : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-15.csv#L18"
   },
   "g.5203828273.createur": {
    "v": "Dress To Impress Group",
    "d": "Dress To Impress Group",
-   "l": "[DAY 4 🎁] Dress To Impress : créateur",
+   "l": "[DAY 5🎁] Dress To Impress : créateur",
    "src": "data/jours/2026-12-15.csv#L18"
   },
   "g.5203828273.genre": {
    "v": "Roleplay & Avatar Sim",
    "d": "Jeu de rôle et avatar",
-   "l": "[DAY 4 🎁] Dress To Impress : genre",
+   "l": "[DAY 5🎁] Dress To Impress : genre",
    "src": "data/jours/2026-12-15.csv#L18"
   },
   "g.5203828273.var_veille": {
    "v": -0.1042,
    "d": "−10,4 %",
-   "l": "[DAY 4 🎁] Dress To Impress : variation de la moyenne par rapport à la veille",
+   "l": "[DAY 5🎁] Dress To Impress : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-15.csv#L18"
   },
   "g.5203828273.moy_veille": {
    "v": 66233,
    "d": "66 233",
-   "l": "[DAY 4 🎁] Dress To Impress : moyenne de la veille",
+   "l": "[DAY 5🎁] Dress To Impress : moyenne de la veille",
    "src": "data/jours/2026-12-15.csv#L18"
   },
   "g.5203828273.var_7j": {
    "v": 0.0037,
    "d": "+0,4 %",
-   "l": "[DAY 4 🎁] Dress To Impress : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[DAY 5🎁] Dress To Impress : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-15.csv#L18"
   },
   "g.5203828273.moy_7j": {
    "v": 59117,
    "d": "59 117",
-   "l": "[DAY 4 🎁] Dress To Impress : moyenne des 7 jours précédents",
+   "l": "[DAY 5🎁] Dress To Impress : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-15.csv#L18"
   },
   "g.5203828273.visites_24h": {
    "v": 6074737,
    "d": "6,07 millions",
-   "l": "[DAY 4 🎁] Dress To Impress : visites gagnées en 24 h",
+   "l": "[DAY 5🎁] Dress To Impress : visites gagnées en 24 h",
    "src": "data/jours/2026-12-15.csv#L18"
   },
   "g.5203828273.visites_total": {
    "v": 11501814762,
    "d": "11,5 milliards",
-   "l": "[DAY 4 🎁] Dress To Impress : visites cumulées depuis la création",
+   "l": "[DAY 5🎁] Dress To Impress : visites cumulées depuis la création",
    "src": "data/jours/2026-12-15.csv#L18"
   },
   "g.5203828273.note": {
    "v": 0.9054,
    "d": "90,5 %",
-   "l": "[DAY 4 🎁] Dress To Impress : part de votes positifs",
+   "l": "[DAY 5🎁] Dress To Impress : part de votes positifs",
    "src": "data/jours/2026-12-15.csv#L18"
   },
   "g.5203828273.rang_veille": {
    "v": 16,
    "d": "16e",
-   "l": "[DAY 4 🎁] Dress To Impress : rang la veille",
+   "l": "[DAY 5🎁] Dress To Impress : rang la veille",
    "src": "data/jours/2026-12-15.csv#L18"
   },
   "g.5203828273.rang_moy": {
    "v": 21,
    "d": "21e",
-   "l": "[DAY 4 🎁] Dress To Impress : rang à la moyenne du jour",
+   "l": "[DAY 5🎁] Dress To Impress : rang à la moyenne du jour",
    "src": "data/jours/2026-12-15.csv#L18"
   },
   "g.5203828273.releves": {
    "v": 24,
    "d": "24",
-   "l": "[DAY 4 🎁] Dress To Impress : relevés où le jeu a été mesuré",
+   "l": "[DAY 5🎁] Dress To Impress : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-15.csv#L18"
   },
   "g.5203828273.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[DAY 4 🎁] Dress To Impress : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[DAY 5🎁] Dress To Impress : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-15.csv#L18"
   },
   "g.601130232.nom": {
@@ -5019,111 +5019,111 @@
    "src": "data/jours/2026-12-15.csv#L37"
   },
   "g.10701622575.nom": {
-   "v": "[🌟X2 EVENT] Steal an Anime Pack",
-   "d": "[🌟X2 EVENT] Steal an Anime Pack",
-   "l": "[🌟X2 EVENT] Steal an Anime Pack : nom",
+   "v": "Steal an Anime Pack",
+   "d": "Steal an Anime Pack",
+   "l": "Steal an Anime Pack : nom",
    "src": "data/jours/2026-12-15.csv#L38"
   },
   "g.10701622575.rang": {
    "v": 37,
    "d": "37e",
-   "l": "[🌟X2 EVENT] Steal an Anime Pack : rang au pic du jour",
+   "l": "Steal an Anime Pack : rang au pic du jour",
    "src": "data/jours/2026-12-15.csv#L38"
   },
   "g.10701622575.pic": {
    "v": 49501,
    "d": "49 501",
-   "l": "[🌟X2 EVENT] Steal an Anime Pack : pic de joueurs simultanés relevé",
+   "l": "Steal an Anime Pack : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-15.csv#L38"
   },
   "g.10701622575.heure_pic": {
    "v": "18:10",
    "d": "18 h 10",
-   "l": "[🌟X2 EVENT] Steal an Anime Pack : heure (Paris) du pic relevé",
+   "l": "Steal an Anime Pack : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-15.csv#L38"
   },
   "g.10701622575.moy": {
    "v": 44857,
    "d": "44 857",
-   "l": "[🌟X2 EVENT] Steal an Anime Pack : moyenne des joueurs simultanés sur la journée",
+   "l": "Steal an Anime Pack : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-15.csv#L38"
   },
   "g.10701622575.createur": {
    "v": "Anime Tuff Games",
    "d": "Anime Tuff Games",
-   "l": "[🌟X2 EVENT] Steal an Anime Pack : créateur",
+   "l": "Steal an Anime Pack : créateur",
    "src": "data/jours/2026-12-15.csv#L38"
   },
   "g.10701622575.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[🌟X2 EVENT] Steal an Anime Pack : genre",
+   "l": "Steal an Anime Pack : genre",
    "src": "data/jours/2026-12-15.csv#L38"
   },
   "g.10701622575.var_veille": {
    "v": -0.0376,
    "d": "−3,8 %",
-   "l": "[🌟X2 EVENT] Steal an Anime Pack : variation de la moyenne par rapport à la veille",
+   "l": "Steal an Anime Pack : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-15.csv#L38"
   },
   "g.10701622575.moy_veille": {
    "v": 46609,
    "d": "46 609",
-   "l": "[🌟X2 EVENT] Steal an Anime Pack : moyenne de la veille",
+   "l": "Steal an Anime Pack : moyenne de la veille",
    "src": "data/jours/2026-12-15.csv#L38"
   },
   "g.10701622575.var_7j": {
    "v": 0.1664,
    "d": "+16,6 %",
-   "l": "[🌟X2 EVENT] Steal an Anime Pack : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "Steal an Anime Pack : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-15.csv#L38"
   },
   "g.10701622575.moy_7j": {
    "v": 38458,
    "d": "38 458",
-   "l": "[🌟X2 EVENT] Steal an Anime Pack : moyenne des 7 jours précédents",
+   "l": "Steal an Anime Pack : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-15.csv#L38"
   },
   "g.10701622575.visites_24h": {
    "v": 1172520,
    "d": "1,17 million",
-   "l": "[🌟X2 EVENT] Steal an Anime Pack : visites gagnées en 24 h",
+   "l": "Steal an Anime Pack : visites gagnées en 24 h",
    "src": "data/jours/2026-12-15.csv#L38"
   },
   "g.10701622575.visites_total": {
    "v": 47755314,
    "d": "47,76 millions",
-   "l": "[🌟X2 EVENT] Steal an Anime Pack : visites cumulées depuis la création",
+   "l": "Steal an Anime Pack : visites cumulées depuis la création",
    "src": "data/jours/2026-12-15.csv#L38"
   },
   "g.10701622575.note": {
    "v": 0.9616,
    "d": "96,2 %",
-   "l": "[🌟X2 EVENT] Steal an Anime Pack : part de votes positifs",
+   "l": "Steal an Anime Pack : part de votes positifs",
    "src": "data/jours/2026-12-15.csv#L38"
   },
   "g.10701622575.rang_veille": {
    "v": 37,
    "d": "37e",
-   "l": "[🌟X2 EVENT] Steal an Anime Pack : rang la veille",
+   "l": "Steal an Anime Pack : rang la veille",
    "src": "data/jours/2026-12-15.csv#L38"
   },
   "g.10701622575.rang_moy": {
    "v": 30,
    "d": "30e",
-   "l": "[🌟X2 EVENT] Steal an Anime Pack : rang à la moyenne du jour",
+   "l": "Steal an Anime Pack : rang à la moyenne du jour",
    "src": "data/jours/2026-12-15.csv#L38"
   },
   "g.10701622575.releves": {
    "v": 24,
    "d": "24",
-   "l": "[🌟X2 EVENT] Steal an Anime Pack : relevés où le jeu a été mesuré",
+   "l": "Steal an Anime Pack : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-15.csv#L38"
   },
   "g.10701622575.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[🌟X2 EVENT] Steal an Anime Pack : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "Steal an Anime Pack : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-15.csv#L38"
   },
   "g.9469309118.nom": {
