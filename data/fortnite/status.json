@@ -1,11 +1,11 @@
 {
  "dailyAt": "2026-12-17T00:04Z",
- "lastRunAt": "2026-12-17T21:33Z",
+ "lastRunAt": "2026-12-17T22:06Z",
  "dernier": {
-  "ecosysteme_nouvelles_heures": 0,
+  "ecosysteme_nouvelles_heures": 1,
   "genres": 13,
   "classements_ecrits": 1,
-  "nouvelles_iles": 6
+  "nouvelles_iles": 2
  },
  "erreurs": [],
  "nbErreurs": 0,
