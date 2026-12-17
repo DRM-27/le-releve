@@ -1,35 +1,13 @@
 {
  "dailyAt": "2026-12-17T00:04Z",
- "lastRunAt": "2026-12-17T00:04Z",
+ "lastRunAt": "2026-12-17T01:04Z",
  "dernier": {
   "ecosysteme_nouvelles_heures": 1,
   "genres": 13,
-  "classements_ecrits": 1,
-  "nouvelles_iles": 0,
-  "jours_ecrits": 1
+  "classements_ecrits": 2,
+  "nouvelles_iles": 4
  },
- "erreurs": [
-  "429 /islands/0238-7347-7680/metrics/day",
-  "429 /islands/0235-8623-3183/metrics/day",
-  "429 /islands/0153-2053-1968/metrics/hour/peak-ccu",
-  "429 /islands/0388-3793-2157/metrics/hour/peak-ccu",
-  "429 /islands/0235-8623-3183/metrics/hour/peak-ccu",
-  "429 /islands/1314-6986-8879/metrics/day",
-  "429 /islands/2058-2606-2161/metrics/day",
-  "429 /islands/2081-1655-4296/metrics/hour/peak-ccu",
-  "429 /islands/2328-4188-1583/metrics/hour/peak-ccu",
-  "429 /islands/2656-1343-6557/metrics/day",
-  "429 /islands/3375-3385-7438/metrics/hour/peak-ccu",
-  "429 /islands/2656-1343-6557/metrics/hour/peak-ccu",
-  "429 /islands/4352-2918-7427/metrics/day",
-  "429 /islands/4629-0476-6911/metrics/day",
-  "429 /islands/4791-5596-1353/metrics/day",
-  "429 /islands/4937-5433-7568/metrics/day",
-  "429 /islands/4859-7673-2109/metrics/hour/peak-ccu",
-  "429 /islands/6013-7804-4824/metrics/hour/peak-ccu",
-  "429 /islands/6155-1398-4059/metrics/hour/peak-ccu",
-  "429 /islands/6351-9562-0264/metrics/day"
- ],
- "nbErreurs": 26,
- "ilesSuivies": 11411
+ "erreurs": [],
+ "nbErreurs": 0,
+ "ilesSuivies": 11413
 }
