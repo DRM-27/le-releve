@@ -1,7 +1,7 @@
 {
  "echecsConsecutifs": 0,
- "dernierSucces": "2026-12-17T19:05:08Z",
- "lastRunAt": "2026-12-17T19:05:08Z",
+ "dernierSucces": "2026-12-17T20:05:14Z",
+ "lastRunAt": "2026-12-17T20:05:14Z",
  "ok": true,
  "sorts": {
   "top-trending": 98,
@@ -10,15 +10,15 @@
   "fun-with-friends": 97,
   "top-revisited": 89
  },
- "gamesTracked": 779,
- "gamesMeasured": 748,
+ "gamesTracked": 777,
+ "gamesMeasured": 745,
  "jeuxNonMesures": {
   "nb": 0,
   "part": 0.0,
   "ids": []
  },
  "jeuxIndisponibles": {
-  "nb": 31,
+  "nb": 32,
   "ids": [
    "10765869892",
    "10770703729",
@@ -32,6 +32,7 @@
    "10774906546",
    "10774938124",
    "10775166914",
+   "10775647403",
    "10776308441",
    "10776424638",
    "10776983802",
