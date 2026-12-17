@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-16",
- "genere": "2026-12-16T23:14:12Z",
+ "genere": "2026-12-17T00:06:58Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -10923,111 +10923,111 @@
    "src": "data/jours/2026-12-16.csv#L92"
   },
   "g.7633926880.nom": {
-   "v": "[UPD 🎂] BloxStrike",
-   "d": "[UPD 🎂] BloxStrike",
-   "l": "[UPD 🎂] BloxStrike : nom",
+   "v": "[🎂] BloxStrike",
+   "d": "[🎂] BloxStrike",
+   "l": "[🎂] BloxStrike : nom",
    "src": "data/jours/2026-12-16.csv#L93"
   },
   "g.7633926880.rang": {
    "v": 92,
    "d": "92e",
-   "l": "[UPD 🎂] BloxStrike : rang au pic du jour",
+   "l": "[🎂] BloxStrike : rang au pic du jour",
    "src": "data/jours/2026-12-16.csv#L93"
   },
   "g.7633926880.pic": {
    "v": 18489,
    "d": "18 489",
-   "l": "[UPD 🎂] BloxStrike : pic de joueurs simultanés relevé",
+   "l": "[🎂] BloxStrike : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-16.csv#L93"
   },
   "g.7633926880.heure_pic": {
    "v": "16:12",
    "d": "16 h 12",
-   "l": "[UPD 🎂] BloxStrike : heure (Paris) du pic relevé",
+   "l": "[🎂] BloxStrike : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-16.csv#L93"
   },
   "g.7633926880.moy": {
    "v": 11313,
    "d": "11 313",
-   "l": "[UPD 🎂] BloxStrike : moyenne des joueurs simultanés sur la journée",
+   "l": "[🎂] BloxStrike : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-16.csv#L93"
   },
   "g.7633926880.createur": {
    "v": "BloxStrike",
    "d": "BloxStrike",
-   "l": "[UPD 🎂] BloxStrike : créateur",
+   "l": "[🎂] BloxStrike : créateur",
    "src": "data/jours/2026-12-16.csv#L93"
   },
   "g.7633926880.genre": {
    "v": "Shooter",
    "d": "Tir",
-   "l": "[UPD 🎂] BloxStrike : genre",
+   "l": "[🎂] BloxStrike : genre",
    "src": "data/jours/2026-12-16.csv#L93"
   },
   "g.7633926880.var_veille": {
    "v": 0.0533,
    "d": "+5,3 %",
-   "l": "[UPD 🎂] BloxStrike : variation de la moyenne par rapport à la veille",
+   "l": "[🎂] BloxStrike : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-16.csv#L93"
   },
   "g.7633926880.moy_veille": {
    "v": 10741,
    "d": "10 741",
-   "l": "[UPD 🎂] BloxStrike : moyenne de la veille",
+   "l": "[🎂] BloxStrike : moyenne de la veille",
    "src": "data/jours/2026-12-16.csv#L93"
   },
   "g.7633926880.var_7j": {
    "v": -0.0157,
    "d": "−1,6 %",
-   "l": "[UPD 🎂] BloxStrike : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[🎂] BloxStrike : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-16.csv#L93"
   },
   "g.7633926880.moy_7j": {
    "v": 11494,
    "d": "11 494",
-   "l": "[UPD 🎂] BloxStrike : moyenne des 7 jours précédents",
+   "l": "[🎂] BloxStrike : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-16.csv#L93"
   },
   "g.7633926880.visites_24h": {
    "v": 1271774,
    "d": "1,27 million",
-   "l": "[UPD 🎂] BloxStrike : visites gagnées en 24 h",
+   "l": "[🎂] BloxStrike : visites gagnées en 24 h",
    "src": "data/jours/2026-12-16.csv#L93"
   },
   "g.7633926880.visites_total": {
    "v": 380590668,
    "d": "380,59 millions",
-   "l": "[UPD 🎂] BloxStrike : visites cumulées depuis la création",
+   "l": "[🎂] BloxStrike : visites cumulées depuis la création",
    "src": "data/jours/2026-12-16.csv#L93"
   },
   "g.7633926880.note": {
    "v": 0.9457,
    "d": "94,6 %",
-   "l": "[UPD 🎂] BloxStrike : part de votes positifs",
+   "l": "[🎂] BloxStrike : part de votes positifs",
    "src": "data/jours/2026-12-16.csv#L93"
   },
   "g.7633926880.rang_veille": {
    "v": 93,
    "d": "93e",
-   "l": "[UPD 🎂] BloxStrike : rang la veille",
+   "l": "[🎂] BloxStrike : rang la veille",
    "src": "data/jours/2026-12-16.csv#L93"
   },
   "g.7633926880.rang_moy": {
    "v": 112,
    "d": "112e",
-   "l": "[UPD 🎂] BloxStrike : rang à la moyenne du jour",
+   "l": "[🎂] BloxStrike : rang à la moyenne du jour",
    "src": "data/jours/2026-12-16.csv#L93"
   },
   "g.7633926880.releves": {
    "v": 24,
    "d": "24",
-   "l": "[UPD 🎂] BloxStrike : relevés où le jeu a été mesuré",
+   "l": "[🎂] BloxStrike : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-16.csv#L93"
   },
   "g.7633926880.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[UPD 🎂] BloxStrike : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[🎂] BloxStrike : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-16.csv#L93"
   },
   "g.10774963532.nom": {
