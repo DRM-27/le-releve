@@ -4,6 +4,7 @@ chapo: À l’approche du 31 octobre, les jeux les plus joués se mettent à l�
 jour: 2026-10-21-17h
 type: analyse
 publie: 2026-10-21T18:33
+couverture_sous: jeux du top 100 affichent la citrouille
 ---
 Sur Roblox, les mises à jour saisonnières se voient d’abord dans les titres. Au relevé du {{releve.date}} à {{releve.heure}}, **{{theme.halloween.nb}} des {{n.top100}} jeux** les plus joués parmi ceux que nous suivons affichaient Halloween dans leur nom : une citrouille 🎃, le mot « Halloween » ou l’abréviation « HLWN ».
 

@@ -4,6 +4,7 @@ chapo: Créé cet été, {{theme.oeufs.1.nom}} rassemble à lui seul {{theme.oeu
 jour: 2026-10-21-17h
 type: analyse
 publie: 2026-10-21T18:35
+couverture_sous: des joueurs du top 100 à lui seul
 ---
 Au relevé du {{releve.date}} à {{releve.heure}}, **{{theme.oeufs.1.nom}}** occupe la première place des jeux que nous suivons, avec {{theme.oeufs.1.joueurs}} joueurs en ligne. C’est {{theme.oeufs.1.part}} de tous les joueurs du top 100. Derrière lui viennent {{top.2.nom}} ({{top.2.joueurs}}) et {{top.3.nom}} ({{top.3.joueurs}}).
 

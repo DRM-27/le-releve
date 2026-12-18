@@ -4,6 +4,29 @@ La clé est le texte français exact passé à i18n.t(). Les {accolades} sont de
 Pour trouver les textes encore sans traduction : python tools/build.py --missing
 """
 TR = {
+    # ---- couvertures d'articles (tools/og.py › article_cover)
+    "En hausse": ("Rising", "En alza", "Em alta"),
+    "En baisse": ("Falling", "A la baja", "Em queda"),
+    "Nouveau n° 1": ("New No. 1", "Nuevo n.º 1", "Novo nº 1"),
+    "N° 1 du jour": ("Today’s No. 1", "N.º 1 del día", "Nº 1 do dia"),
+    "Entrée dans le top 50": ("New in the top 50", "Entra en el top 50", "Entra no top 50"),
+    "Retour dans le top 50": ("Back in the top 50", "Vuelve al top 50", "Volta ao top 50"),
+    "joueurs en moyenne, contre les 7 jours précédents": ("average players, vs. the previous 7 days", "jugadores de media, frente a los 7 días anteriores", "jogadores em média, contra os 7 dias anteriores"),
+    "7 jours avant": ("7 days before", "7 días antes", "7 dias antes"),
+    "place au pic du jour": ("place at the day’s peak", "puesto en el pico del día", "posição no pico do dia"),
+    "joueurs au pic du jour": ("players at the day’s peak", "jugadores en el pico del día", "jogadores no pico do dia"),
+    "joueurs en moyenne sur la semaine": ("average players over the week", "jugadores de media en la semana", "jogadores em média na semana"),
+    "joueurs en moyenne sur le mois": ("average players over the month", "jugadores de media en el mes", "jogadores em média no mês"),
+    "T2 2025": ("Q2 2025", "T2 2025", "T2 2025"),
+    "T2 2026": ("Q2 2026", "T2 2026", "T2 2026"),
+    "Revenus de Roblox Corporation, sur un an": ("Roblox Corporation revenue, year over year", "Ingresos de Roblox Corporation, en un año", "Receita da Roblox Corporation, em um ano"),
+    "jeux du top 100 ont moins d’un an": ("top 100 games are less than a year old", "juegos del top 100 tienen menos de un año", "jogos do top 100 têm menos de um ano"),
+    "jeux du top 100 affichent la citrouille": ("top 100 games show the pumpkin", "juegos del top 100 lucen la calabaza", "jogos do top 100 exibem a abóbora"),
+    "des joueurs du top 100 pour le numéro un": ("of top 100 players go to the No. 1", "de los jugadores del top 100 son del n.º 1", "dos jogadores do top 100 são do nº 1"),
+    "des joueurs du top 100 à lui seul": ("of all top 100 players, on its own", "de los jugadores del top 100, él solo", "dos jogadores do top 100, sozinho"),
+    "Juillet 2025": ("July 2025", "Julio de 2025", "Julho de 2025"),
+    "Août 2025": ("August 2025", "Agosto de 2025", "Agosto de 2025"),
+    "joueurs connectés en même temps, record de Roblox": ("concurrent players, a Roblox record", "jugadores conectados a la vez, récord de Roblox", "jogadores conectados ao mesmo tempo, recorde do Roblox"),
     # ---- marque, navigation, gabarit
     "L’économie de Roblox, en chiffres vérifiables": ("The Roblox economy, in verifiable numbers", "La economía de Roblox, en cifras verificables", "A economia do Roblox, em números verificáveis"),
     "Média de données indépendant sur Roblox : classements, tendances et analyses calculés à partir de relevés publics, avec chaque chiffre relié à sa source.":

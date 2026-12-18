@@ -4,6 +4,7 @@ chapo: Les jeux créés en 2026 rassemblent {{age.2026.part}} des joueurs du top
 jour: 2026-10-21-17h
 type: analyse
 publie: 2026-10-21T18:32
+couverture_sous: jeux du top 100 ont moins d’un an
 ---
 Sur Roblox, le classement se renouvelle vite. Au relevé du {{releve.date}} à {{releve.heure}}, **{{age.2026.nb}} des {{n.top100}} jeux** les plus joués parmi ceux que nous suivons ont été créés en 2026. Ils réunissent {{age.2026.part}} des joueurs du top 100.
 

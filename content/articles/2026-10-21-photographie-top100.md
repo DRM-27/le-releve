@@ -4,6 +4,7 @@ chapo: Concentration, genres, poids des nouveautés : ce que montre une heure de
 jour: 2026-10-21-17h
 type: analyse
 publie: 2026-10-21T18:31
+couverture_sous: des joueurs du top 100 pour le numéro un
 ---
 Le {{releve.date}} à {{releve.heure}}, les {{n.top100}} jeux les plus joués parmi ceux que nous suivons réunissaient **{{top100.joueurs}} joueurs en ligne**. Voici comment ils se répartissaient.
 

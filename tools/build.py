@@ -365,7 +365,7 @@ def article_page(a, prefix="articles", related=()):
 </article>{related_html(related)}"""
     ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": a["title"], "description": a["chapo"],
           "datePublished": a["pub"].isoformat(), "inLanguage": META[i18n.CUR]["html"], "isAccessibleForFree": True,
-          "mainEntityOfPage": abs_url(f"{prefix}/{a['slug']}/"), "image": [abs_url(f"og/couvertures/{a['slug']}.jpg"), abs_url(f"og/articles/{a['slug']}.png")], "author": org(), "publisher": org(),
+          "mainEntityOfPage": abs_url(f"{prefix}/{a['slug']}/"), "image": [abs_url(cover_rel(a)), abs_url(f"og/articles/{a['slug']}.png")], "author": org(), "publisher": org(),
           "isBasedOn": [s if s.startswith("http") else github_blob(s) for s in sources][:20]}
     alts = ["fr"] if prefix == "brouillons" else ARTICLE_LANGS.get(a["slug"], [i18n.CUR])
     return page(a["title"], body, a["chapo"], f"{prefix}/{a['slug']}/", og_type="article", ld=ld, og_image=f"og/articles/{a['slug']}.png",
@@ -418,14 +418,108 @@ def badge(a):
     return f'<span class="tag">{esc(t(BADGES.get(a["meta"]["type"], "Article")))}</span>'
 
 
+def cover_rel(a):
+    """Chemin de la couverture générée : une image par langue, car elle porte des chiffres mis en forme."""
+    return f"og/couvertures/{i18n.CUR}/{a['slug']}.jpg"
+
+
 def cover_src(a):
     """Image de couverture : celle de l'en-tête si elle existe, sinon celle générée par og.article_cover."""
-    return a["meta"].get("image") or url(f"og/couvertures/{a['slug']}.jpg")
+    return a["meta"].get("image") or url(cover_rel(a))
+
+
+FR_META = {}
+NUMERIC = lambda f: isinstance(f.get("v"), (int, float)) and not isinstance(f.get("v"), bool)
+
+
+def _short_date(d):
+    return re.sub(r",? (de )?\d{4}$", "", fr_date(d, weekday=False))
+
+
+def _game(day, key):
+    f = fact_for(day, key)
+    name = str(f["d"])
+    slug = GAME_PAGES.get(name)
+    return {"name": name, "icon": ICONS_BY_SLUG.get(slug) if slug else None}
+
+
+def _rows(day, gid, n=5):
+    fx = load_facts(day) or {}
+    g = (fx.get("graphiques") or {}).get(gid) or {}
+    out = []
+    for r in (g.get("rows") or [])[:n]:
+        slug = GAME_PAGES.get(r["nom"])
+        out.append({"v": r["valeur"], "txt": fr_int(r["valeur"]), "icon": ICONS_BY_SLUG.get(slug) if slug else None})
+    return out
+
+
+def cover_spec(a):
+    """Ce que la couverture doit dire, tiré des jetons du titre (puis du chapô) et des faits du jour.
+
+    Quotidien : hausse/baisse = avant/après ; n° 1 = podium du jour ; entrée/retour = place dans le top 50.
+    Hebdo/mensuel : podium. Analyse : grille de 100 cases. Résultats et dossiers : en-tête « couverture: duo | clé | libellé | clé | libellé ».
+    """
+    meta = {**FR_META.get(a["slug"], {}), **a["meta"]}
+    day, kind, angle = meta["jour"], meta.get("type", ""), meta.get("angle", "")
+    toks = [(m.group(1) or day, m.group(2)) for m in TOKEN.finditer(meta.get("titre", ""))]
+    toks_all = toks + [(m.group(1) or day, m.group(2)) for m in TOKEN.finditer(meta.get("chapo", ""))]
+    nums = [(d, k) for d, k in toks_all if NUMERIC(fact_for(d, k))]
+    names = [(d, k) for d, k in toks if k.endswith(".nom") and k.split(".")[0] not in ("genre", "theme")]
+    names += [(d, k) for d, k in toks if k.startswith("theme.") and k.endswith(".nom")]
+    try:
+        shown = fr_date(datetime.fromisoformat(day[:10]).date(), weekday=False)
+    except ValueError:
+        shown = fr_date(a["pub"].date(), weekday=False)
+    spec = {"kicker": t(TYPES.get(kind, "Article")), "date": shown, "tone": None, "game": None,
+            "big": None, "sub": None, "visual": {"kind": "logo"}}
+    if names:
+        spec["game"] = _game(*names[0])
+    if nums:
+        spec["big"] = loc_fact(nums[0][1], fact_for(*nums[0]))
+    fx = load_facts(day) or {"faits": {}}
+    F = fx["faits"]
+    if kind == "quotidien" and names:
+        pre = names[0][1].rsplit(".", 1)[0]
+        if angle in ("hausse", "baisse") and f"{pre}.moy_avant" in F:
+            up = F[f"{pre}.var"]["v"] >= 0
+            spec.update(tone="up" if up else "down", kicker=t("En hausse") if up else t("En baisse"),
+                        big=loc_fact(f"{pre}.var", F[f"{pre}.var"]),
+                        sub=t("joueurs en moyenne, contre les 7 jours précédents"),
+                        visual={"kind": "duo", "avant": {"v": F[f"{pre}.moy_avant"]["v"], "txt": loc_fact(f"{pre}.moy_avant", F[f"{pre}.moy_avant"]), "lab": t("7 jours avant")},
+                                "apres": {"v": F[f"{pre}.moy"]["v"], "txt": loc_fact(f"{pre}.moy", F[f"{pre}.moy"]),
+                                          "lab": _short_date(datetime.fromisoformat(day[:10]).date())}})
+        elif angle in ("entree", "retour") and f"{pre}.rang" in F:
+            spec.update(tone="up", kicker=t("Entrée dans le top 50") if angle == "entree" else t("Retour dans le top 50"),
+                        big=loc_fact(f"{pre}.rang", F[f"{pre}.rang"]), sub=t("place au pic du jour"),
+                        visual={"kind": "ladder", "n": 50, "rang": int(F[f"{pre}.rang"]["v"])})
+        elif "top.1.pic" in F:
+            spec.update(kicker=t("Nouveau n° 1") if angle == "nouveau_n1" else t("N° 1 du jour"), game=_game(day, "top.1.nom"),
+                        big=loc_fact("top.1.pic", F["top.1.pic"]), sub=t("joueurs au pic du jour"),
+                        visual={"kind": "podium", "rows": _rows(day, "top10")})
+    elif kind in ("hebdo", "mensuel") and "top.1.moy" in F:
+        spec.update(game=_game(day, "top.1.nom"), big=loc_fact("top.1.moy", F["top.1.moy"]),
+                    sub=t("joueurs en moyenne sur la semaine") if kind == "hebdo" else t("joueurs en moyenne sur le mois"),
+                    visual={"kind": "podium", "rows": _rows(day, "top10")})
+    elif kind == "analyse" and nums:
+        f = fact_for(*nums[0])
+        v = f["v"]
+        on = v * 100 if isinstance(v, float) and 0 <= v <= 1 else (v if 0 <= v <= 100 else None)
+        if on is not None:
+            spec["visual"] = {"kind": "waffle", "on": on}
+    duo = [x.strip() for x in meta.get("couverture", "").split("|")]
+    if len(duo) == 5 and duo[0] == "duo":
+        fa, fb = fact_for(day, duo[1]), fact_for(day, duo[3])
+        spec["visual"] = {"kind": "duo", "avant": {"v": fa["v"], "txt": loc_fact(duo[1], fa), "lab": t(duo[2])},
+                          "apres": {"v": fb["v"], "txt": loc_fact(duo[3], fb), "lab": t(duo[4])}}
+        spec["tone"] = "up" if fb["v"] >= fa["v"] else "down"
+    if meta.get("couverture_sous"):
+        spec["sub"] = t(meta["couverture_sous"])
+    return spec
 
 
 def cover(a, eager=False):
     """Couverture 16:9 (1600 × 900) ; repli sur une composition CSS des icônes si l'image n'a pas été générée."""
-    if a["meta"].get("image") or (OUT / "og" / "couvertures" / f"{a['slug']}.jpg").exists():
+    if a["meta"].get("image") or (OUT / cover_rel(a)).exists():
         load = 'fetchpriority="high"' if eager else 'loading="lazy"'
         return f'<div class="cover"><img src="{esc(cover_src(a))}" alt="" width="1600" height="900" {load} decoding="async"></div>'
     slugs = []
@@ -787,18 +881,23 @@ def build(drafts=False):
             ARTICLE_LANGS.setdefault(a["slug"], []).append(l)
     (OUT / "og" / "articles").mkdir(parents=True, exist_ok=True)
     (OUT / "og" / "jeux").mkdir(parents=True, exist_ok=True)
-    (OUT / "og" / "couvertures").mkdir(parents=True, exist_ok=True)
     og.site_card(OUT / "og" / "site.png", CONFIG["tagline"])
     arts_fr = arts_by_lang["fr"]
+    FR_META.update({a["slug"]: a["meta"] for a in arts_fr})
+
+    def make_cover(a):
+        if a["meta"].get("image"):
+            return
+        try:
+            og.article_cover(OUT / cover_rel(a), cover_spec(a))
+        except Exception as e:      # une couverture ratée ne bloque jamais la publication : repli CSS
+            print(f"  ⚠ couverture {i18n.CUR}/{a['slug']} : {e}")
 
     def og_article(a):
         slugs = [m.group(1) for m in re.finditer(r'jeux/([^/"]+)/', a["html"])]
         icons = [ICONS_BY_SLUG.get(sl) for sl in dict.fromkeys(slugs) if ICONS_BY_SLUG.get(sl)]
         og.article_card(OUT / "og" / "articles" / f"{a['slug']}.png", BADGES.get(a["meta"]["type"], "Article"), a["title"],
                         fr_date(a["pub"].date(), weekday=False), icons)
-        cov_path = OUT / "og" / "couvertures" / f"{a['slug']}.jpg"
-        if not a["meta"].get("image") and not cov_path.exists():
-            og.article_cover(cov_path, a["slug"], icons)
 
     for a in arts_fr:
         og_article(a)
@@ -831,10 +930,12 @@ def build(drafts=False):
                 og_path = OUT / "og" / "articles" / f"{a['slug']}.png"
                 if not og_path.exists():
                     og_article(a)
+            make_cover(a)
             write(f"articles/{a['slug']}/index.html", article_page(a, related=pick_related(a, arts)))
         if drafts and lang == "fr":
             for a in load_articles(ROOT / "drafts", strict=False):
                 og_article(a)
+                make_cover(a)
                 write(f"brouillons/{a['slug']}/index.html", article_page(a, "brouillons"), shared=True)
 
         # accueil

@@ -148,58 +148,205 @@ def _seed(key):
     return int(hashlib.sha1(key.encode()).hexdigest()[:8], 16)
 
 
-def article_cover(path, key, icons=()):
-    """Couverture 16:9 sans texte autre que la marque (la même image sert aux 4 langues) : fond bleu nuit, barres vertes
-    de la marque et icônes des jeux cités. Même article, même image ; aucune donnée tapée à la main."""
+GREEN_C, RED_C, SLATE, WHITE = (60, 196, 110), (239, 83, 80), (71, 85, 105), (248, 250, 252)
+
+
+def _clean(name):
+    """Nom de jeu lisible sur l'image : sans balises [UPDATE] ni émojis que la police n'a pas."""
+    import re
+    n = re.sub(r"[\[\(【][^\]\)】]*[\]\)】]", " ", name)
+    n = "".join(ch for ch in n if ord(ch) < 0x2000 or ch in "’–—")
+    return " ".join(n.split()) or name
+
+
+def _fit(d, text, size, width, weight="ExtraBold", min_size=40):
+    while size > min_size and d.textlength(text, font=font(size, weight)) > width:
+        size -= 4
+    return font(size, weight)
+
+
+def _logo(d, x0, y0, s):
+    d.rounded_rectangle((x0, y0, x0 + s, y0 + s), radius=s // 4.5, fill=NAVY + (255,))
+    k = s / 32
+    for bx, by, bh in ((7, 16, 10), (13.5, 6, 20), (20, 11, 15)):
+        d.rounded_rectangle((x0 + bx * k, y0 + by * k, x0 + (bx + 5) * k, y0 + (by + bh) * k), radius=max(2, s // 20), fill=BRAND + (255,))
+
+
+def _paste_icon(im, url, size, xy):
+    ic = get_icon(url, size) if url else None
+    if not ic:
+        return False
+    x, y = xy
+    _shadow(im, (x, y, x + size, y + size), size // 5, blur=18, alpha=130)
+    ImageDraw.Draw(im, "RGBA").rounded_rectangle((x - 4, y - 4, x + size + 4, y + size + 4), radius=size // 5 + 4, fill=(248, 250, 252, 45))
+    im.paste(ic, (x, y), ic)
+    return True
+
+
+def _vis_duo(im, d, v, box):
+    """Deux colonnes : moyenne des 7 jours précédents, puis moyenne du jour."""
+    x0, y0, x1, y1 = box
+    a, b = v["avant"], v["apres"]
+    top = max(a["v"], b["v"]) or 1
+    bw, gap = 210, 120
+    bx = x0 + (x1 - x0 - 2 * bw - gap) // 2
+    base = y1 - 70
+    hmax = base - y0 - 150
+    col = GREEN_C if b["v"] >= a["v"] else RED_C
+    for i, (it, c) in enumerate(((a, SLATE), (b, col))):
+        h = max(12, int(hmax * it["v"] / top))
+        x = bx + i * (bw + gap)
+        d.rounded_rectangle((x, base - h, x + bw, base), radius=18, fill=c + (255,))
+        f = _fit(d, it["txt"], 56, bw + 110, min_size=44)
+        lines = wrap(d, it["txt"], f, bw + 110, 2) if d.textlength(it["txt"], font=f) > bw + 110 else [it["txt"]]
+        for j, ln in enumerate(reversed(lines)):
+            d.text((x + bw / 2, base - h - 16 - j * (f.size + 6)), ln, font=f, fill=WHITE, anchor="md")
+        d.text((x + bw / 2, base + 22), it["lab"], font=font(28, "Medium"), fill=(148, 163, 184), anchor="ma")
+    # flèche entre les deux colonnes
+    ax, ay = bx + bw + gap / 2, base - hmax * 0.35
+    d.line([(ax - 38, ay), (ax + 30, ay)], fill=col + (255,), width=10)
+    d.polygon([(ax + 46, ay), (ax + 18, ay - 22), (ax + 18, ay + 22)], fill=col + (255,))
+
+
+def _vis_podium(im, d, v, box):
+    """Classement horizontal : icône, barre proportionnelle, valeur."""
+    x0, y0, x1, y1 = box
+    rows = v["rows"][:5]
+    top = max(r["v"] for r in rows) or 1
+    rh = min(118, (y1 - y0) // max(1, len(rows)))
+    for i, r in enumerate(rows):
+        y = y0 + i * rh
+        ic = 84
+        d.text((x0, y + ic / 2), str(i + 1), font=font(40, "ExtraBold"), fill=(148, 163, 184), anchor="lm")
+        has = _paste_icon(im, r.get("icon"), ic, (x0 + 50, y))
+        d = ImageDraw.Draw(im, "RGBA")
+        if not has:
+            d.rounded_rectangle((x0 + 50, y, x0 + 50 + ic, y + ic), radius=ic // 5, fill=NAVY + (255,))
+        bx = x0 + 160
+        w = int((x1 - bx - 10) * (0.18 + 0.82 * r["v"] / top))
+        c = GREEN_C if i == 0 else (51, 65, 85)
+        d.rounded_rectangle((bx, y + 14, bx + w, y + ic - 14), radius=12, fill=c + (255,))
+        f = font(34, "Bold")
+        tw = d.textlength(r["txt"], font=f)
+        if tw + 40 < w:
+            d.text((bx + w - 20, y + ic / 2), r["txt"], font=f, fill=NAVY_DEEP if i == 0 else WHITE, anchor="rm")
+        else:
+            d.text((bx + w + 16, y + ic / 2), r["txt"], font=f, fill=WHITE, anchor="lm")
+    return d
+
+
+def _vis_ladder(im, d, v, box):
+    """Les 50 places du classement ; celle du jeu est allumée."""
+    x0, y0, x1, y1 = box
+    n, pos = v["n"], v["rang"]
+    cols, rows = 10, (n + 9) // 10
+    cw = (x1 - x0) / cols
+    ch = min(120, (y1 - y0) / rows)
+    for k in range(n):
+        r, c = divmod(k, cols)
+        x, y = x0 + c * cw, y0 + r * ch
+        on = (k + 1) == pos
+        d.rounded_rectangle((x + 8, y + 8, x + cw - 8, y + ch - 8), radius=12,
+                            fill=(GREEN_C + (255,)) if on else ((51, 65, 85, 255) if k + 1 < pos else (30, 41, 59, 255)))
+        if on or (k + 1) in (1, 10, 20, 30, 40, 50):
+            d.text((x + cw / 2, y + ch / 2), str(k + 1), font=font(30 if not on else 38, "ExtraBold"),
+                   fill=NAVY_DEEP if on else (148, 163, 184), anchor="mm")
+
+
+def _vis_waffle(im, d, v, box):
+    """Grille de 100 cases : la part dont parle l'article est allumée."""
+    x0, y0, x1, y1 = box
+    k = max(0, min(100, int(round(v["on"]))))
+    side = min((x1 - x0), (y1 - y0))
+    cs = side / 10
+    gx = x0 + (x1 - x0 - side) / 2
+    for i in range(100):
+        r, c = divmod(i, 10)
+        x, y = gx + c * cs, y0 + r * cs
+        d.rounded_rectangle((x + 5, y + 5, x + cs - 5, y + cs - 5), radius=8,
+                            fill=(GREEN_C + (255,)) if i < k else (30, 41, 59, 255))
+
+
+def _vis_bars(im, d, v, box):
+    """Motif de la marque : barres montantes (décor, pas des données)."""
+    x0, y0, x1, y1 = box
+    r = _seed(v.get("key", "x"))
+    n, gap = 7, 28
+    bw = (x1 - x0 - (n - 1) * gap) / n
+    for i in range(n):
+        h = (y1 - y0) * (0.25 + 0.75 * i / (n - 1)) + ((r >> (i * 3)) % 5 - 2) * 14
+        a = 70 + int(150 * i / (n - 1))
+        x = x0 + i * (bw + gap)
+        d.rounded_rectangle((x, y1 - h, x + bw, y1), radius=16, fill=BRAND + (a,))
+
+
+def _vis_logo(im, d, v, box):
+    x0, y0, x1, y1 = box
+    sz = min(x1 - x0, y1 - y0) - 80
+    _logo(d, int(x0 + (x1 - x0 - sz) / 2), int(y0 + (y1 - y0 - sz) / 2), int(sz))
+
+
+VISUALS = {"logo": _vis_logo, "duo": _vis_duo, "podium": _vis_podium, "ladder": _vis_ladder, "waffle": _vis_waffle, "bars": _vis_bars}
+
+
+def article_cover(path, spec):
+    """Couverture 16:9 (1600 × 900) qui dit le fait de l'article : étiquette, jeu, grand chiffre, visuel du type.
+
+    spec : {kicker, big, tone ("up" | "down" | None), game: {name, icon} | None, sub, date, visual: {kind, ...}}.
+    Tous les textes et chiffres viennent de build.py (jetons des faits, déjà mis en forme dans la langue de la page)."""
     global _BG
     if _BG is None:
         _BG = _gradient()
     im = _BG.copy()
     d = ImageDraw.Draw(im, "RGBA")
     for x in range(0, CW, 50):
-        d.line([(x, 0), (x, CH)], fill=(148, 163, 184, 10))
+        d.line([(x, 0), (x, CH)], fill=(148, 163, 184, 9))
     for y in range(0, CH, 50):
-        d.line([(0, y), (CW, y)], fill=(148, 163, 184, 10))
-    # barres de la marque, en relief discret, hauteur propre à chaque article
-    r = _seed(key)
-    n, bw, gap, base_y = 9, 92, 34, CH - 90
-    x = CW - 80 - n * bw - (n - 1) * gap
-    for i in range(n):
-        h = int(150 + (i / (n - 1)) * 470 + ((r >> (i * 3)) % 7 - 3) * 22)
-        a = 40 + int(i / (n - 1) * 70)
-        d.rounded_rectangle((x, base_y - h, x + bw, base_y), radius=14, fill=BRAND + (a,))
-        x += bw + gap
-    d.line([(80, base_y + 1), (CW - 80, base_y + 1)], fill=BRAND + (120,), width=3)
-    # icônes des jeux cités : la première en grand, les suivantes en éventail
-    ics = [u for u in icons if u][:4]
-    sizes = [320, 230, 200, 170]
-    spots = [(160, 230), (560, 380), (860, 250), (1140, 420)]
-    placed = 0
-    for url, size, (px_, py_) in zip(ics, sizes, spots):
-        ic = get_icon(url, size)
-        if not ic:
-            continue
-        _shadow(im, (px_, py_, px_ + size, py_ + size), size // 5)
+        d.line([(0, y), (CW, y)], fill=(148, 163, 184, 9))
+    L, R = 80, 760
+    # étiquette
+    f = font(32, "Bold")
+    lab = spec["kicker"].upper()
+    w = d.textlength(lab, font=f)
+    tone = spec.get("tone")
+    pill = RED_C if tone == "down" else BRAND
+    d.rounded_rectangle((L, 72, L + w + 44, 126), radius=10, fill=pill + (255,))
+    d.text((L + 22, 99), lab, font=f, fill=NAVY_DEEP, anchor="lm")
+    y = 172
+    g = spec.get("game")
+    if g:
+        has = _paste_icon(im, g.get("icon"), 150, (L, y))
         d = ImageDraw.Draw(im, "RGBA")
-        d.rounded_rectangle((px_ - 6, py_ - 6, px_ + size + 6, py_ + size + 6), radius=size // 5 + 6, fill=(248, 250, 252, 40))
-        im.paste(ic, (px_, py_), ic)
-        placed += 1
-    d = ImageDraw.Draw(im, "RGBA")
-    if not placed:
-        # pas d'icône : grand logo au centre gauche
-        x0, y0, s = 170, 220, 400
-        d.rounded_rectangle((x0, y0, x0 + s, y0 + s), radius=80, fill=NAVY + (255,))
-        k = s / 32
-        for bx, by, bh in ((7, 16, 10), (13.5, 6, 20), (20, 11, 15)):
-            d.rounded_rectangle((x0 + bx * k, y0 + by * k, x0 + (bx + 5) * k, y0 + (by + bh) * k), radius=14, fill=BRAND + (255,))
-    # marque, en bas à gauche
-    x0, y0, s = 80, CH - 66, 40
-    d.rounded_rectangle((x0, y0, x0 + s, y0 + s), radius=9, fill=NAVY + (255,))
-    k = s / 32
-    for bx, by, bh in ((7, 16, 10), (13.5, 6, 20), (20, 11, 15)):
-        d.rounded_rectangle((x0 + bx * k, y0 + by * k, x0 + (bx + 5) * k, y0 + (by + bh) * k), radius=2, fill=BRAND + (255,))
-    d.text((132, y0 + 3), "PlayLedgers", font=font(30, "ExtraBold"), fill=(248, 250, 252, 230))
-    im.convert("RGB").save(path, "JPEG", quality=84, optimize=True, progressive=True)
+        tx = L + (180 if has else 0)
+        lines = wrap(d, _clean(g["name"]), font(48, "ExtraBold"), R - tx, 2)
+        ty = y + 75 - (len(lines) * 56) / 2
+        for ln in lines:
+            d.text((tx, ty), ln, font=font(48, "ExtraBold"), fill=WHITE)
+            ty += 56
+        y += 190
+    else:
+        y += 20
+    big = spec.get("big")
+    if big:
+        col = GREEN_C if tone == "up" else (RED_C if tone == "down" else WHITE)
+        fb = _fit(d, big, 190 if g else 230, R - L, min_size=80)
+        d.text((L - 6, y), big, font=fb, fill=col)
+        y += fb.size + 30
+    if spec.get("sub"):
+        for ln in wrap(d, spec["sub"], font(36, "Medium"), R - L, 3):
+            d.text((L, y), ln, font=font(36, "Medium"), fill=(148, 163, 184))
+            y += 46
+    vis = spec.get("visual") or {"kind": "logo"}
+    out = VISUALS[vis["kind"]](im, d, vis, (840, 120, CW - 80, CH - 110))
+    d = out or ImageDraw.Draw(im, "RGBA")
+    # pied : marque et date
+    d.line([(L, CH - 92), (CW - 80, CH - 92)], fill=(148, 163, 184, 40), width=2)
+    _logo(d, L, CH - 70, 40)
+    d.text((L + 52, CH - 50), "PlayLedgers", font=font(30, "ExtraBold"), fill=WHITE + (230,), anchor="lm")
+    if spec.get("date"):
+        d.text((CW - 80, CH - 50), spec["date"], font=font(28, "Medium"), fill=(148, 163, 184), anchor="rm")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    im.convert("RGB").save(path, "JPEG", quality=85, optimize=True, progressive=True)
 
 
 def game_card(path, name, icon_url, players, rank, values, var=None):
