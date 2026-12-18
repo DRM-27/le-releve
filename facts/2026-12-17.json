@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-17",
- "genere": "2026-12-18T15:08:13Z",
+ "genere": "2026-12-18T16:08:14Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -399,8 +399,8 @@
    "src": "data/jours/2026-12-17.csv#L4"
   },
   "top.4.nom": {
-   "v": "[DAY 17 🎁] Adopt Me!",
-   "d": "[DAY 17 🎁] Adopt Me!",
+   "v": "[DAY 18 🎁] Adopt Me!",
+   "d": "[DAY 18 🎁] Adopt Me!",
    "l": "N° 4 du jour : nom",
    "src": "data/jours/2026-12-17.csv#L5"
   },
@@ -1479,111 +1479,111 @@
    "src": "data/jours/2026-12-17.csv#L4"
   },
   "g.383310974.nom": {
-   "v": "[DAY 17 🎁] Adopt Me!",
-   "d": "[DAY 17 🎁] Adopt Me!",
-   "l": "[DAY 17 🎁] Adopt Me! : nom",
+   "v": "[DAY 18 🎁] Adopt Me!",
+   "d": "[DAY 18 🎁] Adopt Me!",
+   "l": "[DAY 18 🎁] Adopt Me! : nom",
    "src": "data/jours/2026-12-17.csv#L5"
   },
   "g.383310974.rang": {
    "v": 4,
    "d": "4e",
-   "l": "[DAY 17 🎁] Adopt Me! : rang au pic du jour",
+   "l": "[DAY 18 🎁] Adopt Me! : rang au pic du jour",
    "src": "data/jours/2026-12-17.csv#L5"
   },
   "g.383310974.pic": {
    "v": 458565,
    "d": "458 565",
-   "l": "[DAY 17 🎁] Adopt Me! : pic de joueurs simultanés relevé",
+   "l": "[DAY 18 🎁] Adopt Me! : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-17.csv#L5"
   },
   "g.383310974.heure_pic": {
    "v": "17:58",
    "d": "17 h 58",
-   "l": "[DAY 17 🎁] Adopt Me! : heure (Paris) du pic relevé",
+   "l": "[DAY 18 🎁] Adopt Me! : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-17.csv#L5"
   },
   "g.383310974.moy": {
    "v": 400660,
    "d": "400 660",
-   "l": "[DAY 17 🎁] Adopt Me! : moyenne des joueurs simultanés sur la journée",
+   "l": "[DAY 18 🎁] Adopt Me! : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-17.csv#L5"
   },
   "g.383310974.createur": {
    "v": "Uplift Games",
    "d": "Uplift Games",
-   "l": "[DAY 17 🎁] Adopt Me! : créateur",
+   "l": "[DAY 18 🎁] Adopt Me! : créateur",
    "src": "data/jours/2026-12-17.csv#L5"
   },
   "g.383310974.genre": {
    "v": "Roleplay & Avatar Sim",
    "d": "Jeu de rôle et avatar",
-   "l": "[DAY 17 🎁] Adopt Me! : genre",
+   "l": "[DAY 18 🎁] Adopt Me! : genre",
    "src": "data/jours/2026-12-17.csv#L5"
   },
   "g.383310974.var_veille": {
    "v": 0.0306,
    "d": "+3,1 %",
-   "l": "[DAY 17 🎁] Adopt Me! : variation de la moyenne par rapport à la veille",
+   "l": "[DAY 18 🎁] Adopt Me! : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-17.csv#L5"
   },
   "g.383310974.moy_veille": {
    "v": 388776,
    "d": "388 776",
-   "l": "[DAY 17 🎁] Adopt Me! : moyenne de la veille",
+   "l": "[DAY 18 🎁] Adopt Me! : moyenne de la veille",
    "src": "data/jours/2026-12-17.csv#L5"
   },
   "g.383310974.var_7j": {
    "v": -0.0343,
    "d": "−3,4 %",
-   "l": "[DAY 17 🎁] Adopt Me! : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[DAY 18 🎁] Adopt Me! : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-17.csv#L5"
   },
   "g.383310974.moy_7j": {
    "v": 414885,
    "d": "414 885",
-   "l": "[DAY 17 🎁] Adopt Me! : moyenne des 7 jours précédents",
+   "l": "[DAY 18 🎁] Adopt Me! : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-17.csv#L5"
   },
   "g.383310974.visites_24h": {
    "v": 14583506,
    "d": "14,58 millions",
-   "l": "[DAY 17 🎁] Adopt Me! : visites gagnées en 24 h",
+   "l": "[DAY 18 🎁] Adopt Me! : visites gagnées en 24 h",
    "src": "data/jours/2026-12-17.csv#L5"
   },
   "g.383310974.visites_total": {
    "v": 45859456106,
    "d": "45,86 milliards",
-   "l": "[DAY 17 🎁] Adopt Me! : visites cumulées depuis la création",
+   "l": "[DAY 18 🎁] Adopt Me! : visites cumulées depuis la création",
    "src": "data/jours/2026-12-17.csv#L5"
   },
   "g.383310974.note": {
    "v": 0.8648,
    "d": "86,5 %",
-   "l": "[DAY 17 🎁] Adopt Me! : part de votes positifs",
+   "l": "[DAY 18 🎁] Adopt Me! : part de votes positifs",
    "src": "data/jours/2026-12-17.csv#L5"
   },
   "g.383310974.rang_veille": {
    "v": 4,
    "d": "4e",
-   "l": "[DAY 17 🎁] Adopt Me! : rang la veille",
+   "l": "[DAY 18 🎁] Adopt Me! : rang la veille",
    "src": "data/jours/2026-12-17.csv#L5"
   },
   "g.383310974.rang_moy": {
    "v": 3,
    "d": "3e",
-   "l": "[DAY 17 🎁] Adopt Me! : rang à la moyenne du jour",
+   "l": "[DAY 18 🎁] Adopt Me! : rang à la moyenne du jour",
    "src": "data/jours/2026-12-17.csv#L5"
   },
   "g.383310974.releves": {
    "v": 24,
    "d": "24",
-   "l": "[DAY 17 🎁] Adopt Me! : relevés où le jeu a été mesuré",
+   "l": "[DAY 18 🎁] Adopt Me! : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-17.csv#L5"
   },
   "g.383310974.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[DAY 17 🎁] Adopt Me! : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[DAY 18 🎁] Adopt Me! : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-17.csv#L5"
   },
   "g.994732206.nom": {
@@ -5571,111 +5571,111 @@
    "src": "data/jours/2026-12-17.csv#L42"
   },
   "g.7660436108.nom": {
-   "v": "[❄️ CHRISTMAS 🎁 ] Anime Crusaders X",
-   "d": "[❄️ CHRISTMAS 🎁 ] Anime Crusaders X",
-   "l": "[❄️ CHRISTMAS 🎁 ] Anime Crusaders X : nom",
+   "v": "[❄️CHRISTMAS🎁] Anime Crusaders X",
+   "d": "[❄️CHRISTMAS🎁] Anime Crusaders X",
+   "l": "[❄️CHRISTMAS🎁] Anime Crusaders X : nom",
    "src": "data/jours/2026-12-17.csv#L43"
   },
   "g.7660436108.rang": {
    "v": 42,
    "d": "42e",
-   "l": "[❄️ CHRISTMAS 🎁 ] Anime Crusaders X : rang au pic du jour",
+   "l": "[❄️CHRISTMAS🎁] Anime Crusaders X : rang au pic du jour",
    "src": "data/jours/2026-12-17.csv#L43"
   },
   "g.7660436108.pic": {
    "v": 40860,
    "d": "40 860",
-   "l": "[❄️ CHRISTMAS 🎁 ] Anime Crusaders X : pic de joueurs simultanés relevé",
+   "l": "[❄️CHRISTMAS🎁] Anime Crusaders X : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-17.csv#L43"
   },
   "g.7660436108.heure_pic": {
    "v": "16:54",
    "d": "16 h 54",
-   "l": "[❄️ CHRISTMAS 🎁 ] Anime Crusaders X : heure (Paris) du pic relevé",
+   "l": "[❄️CHRISTMAS🎁] Anime Crusaders X : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-17.csv#L43"
   },
   "g.7660436108.moy": {
    "v": 38352,
    "d": "38 352",
-   "l": "[❄️ CHRISTMAS 🎁 ] Anime Crusaders X : moyenne des joueurs simultanés sur la journée",
+   "l": "[❄️CHRISTMAS🎁] Anime Crusaders X : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-17.csv#L43"
   },
   "g.7660436108.createur": {
    "v": "32x",
    "d": "32x",
-   "l": "[❄️ CHRISTMAS 🎁 ] Anime Crusaders X : créateur",
+   "l": "[❄️CHRISTMAS🎁] Anime Crusaders X : créateur",
    "src": "data/jours/2026-12-17.csv#L43"
   },
   "g.7660436108.genre": {
    "v": "Strategy",
    "d": "Stratégie",
-   "l": "[❄️ CHRISTMAS 🎁 ] Anime Crusaders X : genre",
+   "l": "[❄️CHRISTMAS🎁] Anime Crusaders X : genre",
    "src": "data/jours/2026-12-17.csv#L43"
   },
   "g.7660436108.var_veille": {
    "v": -0.1272,
    "d": "−12,7 %",
-   "l": "[❄️ CHRISTMAS 🎁 ] Anime Crusaders X : variation de la moyenne par rapport à la veille",
+   "l": "[❄️CHRISTMAS🎁] Anime Crusaders X : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-17.csv#L43"
   },
   "g.7660436108.moy_veille": {
    "v": 43941,
    "d": "43 941",
-   "l": "[❄️ CHRISTMAS 🎁 ] Anime Crusaders X : moyenne de la veille",
+   "l": "[❄️CHRISTMAS🎁] Anime Crusaders X : moyenne de la veille",
    "src": "data/jours/2026-12-17.csv#L43"
   },
   "g.7660436108.var_7j": {
    "v": -0.2191,
    "d": "−21,9 %",
-   "l": "[❄️ CHRISTMAS 🎁 ] Anime Crusaders X : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[❄️CHRISTMAS🎁] Anime Crusaders X : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-17.csv#L43"
   },
   "g.7660436108.moy_7j": {
    "v": 49112,
    "d": "49 112",
-   "l": "[❄️ CHRISTMAS 🎁 ] Anime Crusaders X : moyenne des 7 jours précédents",
+   "l": "[❄️CHRISTMAS🎁] Anime Crusaders X : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-17.csv#L43"
   },
   "g.7660436108.visites_24h": {
    "v": 1176353,
    "d": "1,18 million",
-   "l": "[❄️ CHRISTMAS 🎁 ] Anime Crusaders X : visites gagnées en 24 h",
+   "l": "[❄️CHRISTMAS🎁] Anime Crusaders X : visites gagnées en 24 h",
    "src": "data/jours/2026-12-17.csv#L43"
   },
   "g.7660436108.visites_total": {
    "v": 206971513,
    "d": "206,97 millions",
-   "l": "[❄️ CHRISTMAS 🎁 ] Anime Crusaders X : visites cumulées depuis la création",
+   "l": "[❄️CHRISTMAS🎁] Anime Crusaders X : visites cumulées depuis la création",
    "src": "data/jours/2026-12-17.csv#L43"
   },
   "g.7660436108.note": {
    "v": 0.9799,
    "d": "98,0 %",
-   "l": "[❄️ CHRISTMAS 🎁 ] Anime Crusaders X : part de votes positifs",
+   "l": "[❄️CHRISTMAS🎁] Anime Crusaders X : part de votes positifs",
    "src": "data/jours/2026-12-17.csv#L43"
   },
   "g.7660436108.rang_veille": {
    "v": 38,
    "d": "38e",
-   "l": "[❄️ CHRISTMAS 🎁 ] Anime Crusaders X : rang la veille",
+   "l": "[❄️CHRISTMAS🎁] Anime Crusaders X : rang la veille",
    "src": "data/jours/2026-12-17.csv#L43"
   },
   "g.7660436108.rang_moy": {
    "v": 34,
    "d": "34e",
-   "l": "[❄️ CHRISTMAS 🎁 ] Anime Crusaders X : rang à la moyenne du jour",
+   "l": "[❄️CHRISTMAS🎁] Anime Crusaders X : rang à la moyenne du jour",
    "src": "data/jours/2026-12-17.csv#L43"
   },
   "g.7660436108.releves": {
    "v": 24,
    "d": "24",
-   "l": "[❄️ CHRISTMAS 🎁 ] Anime Crusaders X : relevés où le jeu a été mesuré",
+   "l": "[❄️CHRISTMAS🎁] Anime Crusaders X : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-17.csv#L43"
   },
   "g.7660436108.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[❄️ CHRISTMAS 🎁 ] Anime Crusaders X : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[❄️CHRISTMAS🎁] Anime Crusaders X : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-17.csv#L43"
   },
   "g.7018190066.nom": {
@@ -12411,7 +12411,7 @@
      "valeur": 478611
     },
     {
-     "nom": "[DAY 17 🎁] Adopt Me!",
+     "nom": "[DAY 18 🎁] Adopt Me!",
      "valeur": 458565
     },
     {
