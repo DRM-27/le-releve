@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-17",
- "genere": "2026-12-18T06:49:01Z",
+ "genere": "2026-12-18T07:07:11Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -12105,8 +12105,8 @@
    "src": "data/jours/2026-12-17.csv#L730"
   },
   "baisse.5.nom": {
-   "v": "Farm Egg Evolution",
-   "d": "Farm Egg Evolution",
+   "v": "[5x WEEKEND] Farm Egg Evolution",
+   "d": "[5x WEEKEND] Farm Egg Evolution",
    "l": "Baisse n° 5 : nom",
    "src": "data/jours/2026-12-17.csv#L743"
   },
@@ -12467,7 +12467,7 @@
      "valeur": 0.5499
     },
     {
-     "nom": "Farm Egg Evolution",
+     "nom": "[5x WEEKEND] Farm Egg Evolution",
      "valeur": -0.9891
     },
     {
