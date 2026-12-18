@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-17",
- "genere": "2026-12-18T19:21:09Z",
+ "genere": "2026-12-18T20:18:50Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -4395,111 +4395,111 @@
    "src": "data/jours/2026-12-17.csv#L31"
   },
   "g.10770730129.nom": {
-   "v": "Ragdoll Soccer",
-   "d": "Ragdoll Soccer",
-   "l": "Ragdoll Soccer : nom",
+   "v": "[❄️] Ragdoll Soccer",
+   "d": "[❄️] Ragdoll Soccer",
+   "l": "[❄️] Ragdoll Soccer : nom",
    "src": "data/jours/2026-12-17.csv#L32"
   },
   "g.10770730129.rang": {
    "v": 31,
    "d": "31e",
-   "l": "Ragdoll Soccer : rang au pic du jour",
+   "l": "[❄️] Ragdoll Soccer : rang au pic du jour",
    "src": "data/jours/2026-12-17.csv#L32"
   },
   "g.10770730129.pic": {
    "v": 55677,
    "d": "55 677",
-   "l": "Ragdoll Soccer : pic de joueurs simultanés relevé",
+   "l": "[❄️] Ragdoll Soccer : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-17.csv#L32"
   },
   "g.10770730129.heure_pic": {
    "v": "20:05",
    "d": "20 h 05",
-   "l": "Ragdoll Soccer : heure (Paris) du pic relevé",
+   "l": "[❄️] Ragdoll Soccer : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-17.csv#L32"
   },
   "g.10770730129.moy": {
    "v": 35376,
    "d": "35 376",
-   "l": "Ragdoll Soccer : moyenne des joueurs simultanés sur la journée",
+   "l": "[❄️] Ragdoll Soccer : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-17.csv#L32"
   },
   "g.10770730129.createur": {
    "v": "Ragdoll Athletics",
    "d": "Ragdoll Athletics",
-   "l": "Ragdoll Soccer : créateur",
+   "l": "[❄️] Ragdoll Soccer : créateur",
    "src": "data/jours/2026-12-17.csv#L32"
   },
   "g.10770730129.genre": {
    "v": "Sports & Racing",
    "d": "Sport et course",
-   "l": "Ragdoll Soccer : genre",
+   "l": "[❄️] Ragdoll Soccer : genre",
    "src": "data/jours/2026-12-17.csv#L32"
   },
   "g.10770730129.var_veille": {
    "v": -0.0025,
    "d": "−0,2 %",
-   "l": "Ragdoll Soccer : variation de la moyenne par rapport à la veille",
+   "l": "[❄️] Ragdoll Soccer : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-17.csv#L32"
   },
   "g.10770730129.moy_veille": {
    "v": 35465,
    "d": "35 465",
-   "l": "Ragdoll Soccer : moyenne de la veille",
+   "l": "[❄️] Ragdoll Soccer : moyenne de la veille",
    "src": "data/jours/2026-12-17.csv#L32"
   },
   "g.10770730129.var_7j": {
    "v": -0.0143,
    "d": "−1,4 %",
-   "l": "Ragdoll Soccer : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[❄️] Ragdoll Soccer : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-17.csv#L32"
   },
   "g.10770730129.moy_7j": {
    "v": 35891,
    "d": "35 891",
-   "l": "Ragdoll Soccer : moyenne des 7 jours précédents",
+   "l": "[❄️] Ragdoll Soccer : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-17.csv#L32"
   },
   "g.10770730129.visites_24h": {
    "v": 5699564,
    "d": "5,7 millions",
-   "l": "Ragdoll Soccer : visites gagnées en 24 h",
+   "l": "[❄️] Ragdoll Soccer : visites gagnées en 24 h",
    "src": "data/jours/2026-12-17.csv#L32"
   },
   "g.10770730129.visites_total": {
    "v": 192112749,
    "d": "192,11 millions",
-   "l": "Ragdoll Soccer : visites cumulées depuis la création",
+   "l": "[❄️] Ragdoll Soccer : visites cumulées depuis la création",
    "src": "data/jours/2026-12-17.csv#L32"
   },
   "g.10770730129.note": {
    "v": 0.788,
    "d": "78,8 %",
-   "l": "Ragdoll Soccer : part de votes positifs",
+   "l": "[❄️] Ragdoll Soccer : part de votes positifs",
    "src": "data/jours/2026-12-17.csv#L32"
   },
   "g.10770730129.rang_veille": {
    "v": 34,
    "d": "34e",
-   "l": "Ragdoll Soccer : rang la veille",
+   "l": "[❄️] Ragdoll Soccer : rang la veille",
    "src": "data/jours/2026-12-17.csv#L32"
   },
   "g.10770730129.rang_moy": {
    "v": 37,
    "d": "37e",
-   "l": "Ragdoll Soccer : rang à la moyenne du jour",
+   "l": "[❄️] Ragdoll Soccer : rang à la moyenne du jour",
    "src": "data/jours/2026-12-17.csv#L32"
   },
   "g.10770730129.releves": {
    "v": 24,
    "d": "24",
-   "l": "Ragdoll Soccer : relevés où le jeu a été mesuré",
+   "l": "[❄️] Ragdoll Soccer : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-17.csv#L32"
   },
   "g.10770730129.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "Ragdoll Soccer : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[❄️] Ragdoll Soccer : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-17.csv#L32"
   },
   "g.6931042565.nom": {
