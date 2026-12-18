@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-17",
- "genere": "2026-12-18T16:08:14Z",
+ "genere": "2026-12-18T17:08:31Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -7287,111 +7287,111 @@
    "src": "data/jours/2026-12-17.csv#L58"
   },
   "g.10774617307.nom": {
-   "v": "[🚂] Hideout",
-   "d": "[🚂] Hideout",
-   "l": "[🚂] Hideout : nom",
+   "v": "[🎄ENDLESS] Hideout",
+   "d": "[🎄ENDLESS] Hideout",
+   "l": "[🎄ENDLESS] Hideout : nom",
    "src": "data/jours/2026-12-17.csv#L59"
   },
   "g.10774617307.rang": {
    "v": 58,
    "d": "58e",
-   "l": "[🚂] Hideout : rang au pic du jour",
+   "l": "[🎄ENDLESS] Hideout : rang au pic du jour",
    "src": "data/jours/2026-12-17.csv#L59"
   },
   "g.10774617307.pic": {
    "v": 27734,
    "d": "27 734",
-   "l": "[🚂] Hideout : pic de joueurs simultanés relevé",
+   "l": "[🎄ENDLESS] Hideout : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-17.csv#L59"
   },
   "g.10774617307.heure_pic": {
    "v": "16:54",
    "d": "16 h 54",
-   "l": "[🚂] Hideout : heure (Paris) du pic relevé",
+   "l": "[🎄ENDLESS] Hideout : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-17.csv#L59"
   },
   "g.10774617307.moy": {
    "v": 21726,
    "d": "21 726",
-   "l": "[🚂] Hideout : moyenne des joueurs simultanés sur la journée",
+   "l": "[🎄ENDLESS] Hideout : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-17.csv#L59"
   },
   "g.10774617307.createur": {
    "v": "SleepyGiant Games",
    "d": "SleepyGiant Games",
-   "l": "[🚂] Hideout : créateur",
+   "l": "[🎄ENDLESS] Hideout : créateur",
    "src": "data/jours/2026-12-17.csv#L59"
   },
   "g.10774617307.genre": {
    "v": "Adventure",
    "d": "Aventure",
-   "l": "[🚂] Hideout : genre",
+   "l": "[🎄ENDLESS] Hideout : genre",
    "src": "data/jours/2026-12-17.csv#L59"
   },
   "g.10774617307.var_veille": {
    "v": 0.075,
    "d": "+7,5 %",
-   "l": "[🚂] Hideout : variation de la moyenne par rapport à la veille",
+   "l": "[🎄ENDLESS] Hideout : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-17.csv#L59"
   },
   "g.10774617307.moy_veille": {
    "v": 20211,
    "d": "20 211",
-   "l": "[🚂] Hideout : moyenne de la veille",
+   "l": "[🎄ENDLESS] Hideout : moyenne de la veille",
    "src": "data/jours/2026-12-17.csv#L59"
   },
   "g.10774617307.var_7j": {
    "v": 0.0183,
    "d": "+1,8 %",
-   "l": "[🚂] Hideout : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[🎄ENDLESS] Hideout : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-17.csv#L59"
   },
   "g.10774617307.moy_7j": {
    "v": 21335,
    "d": "21 335",
-   "l": "[🚂] Hideout : moyenne des 7 jours précédents",
+   "l": "[🎄ENDLESS] Hideout : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-17.csv#L59"
   },
   "g.10774617307.visites_24h": {
    "v": 1407299,
    "d": "1,41 million",
-   "l": "[🚂] Hideout : visites gagnées en 24 h",
+   "l": "[🎄ENDLESS] Hideout : visites gagnées en 24 h",
    "src": "data/jours/2026-12-17.csv#L59"
   },
   "g.10774617307.visites_total": {
    "v": 19314752,
    "d": "19,31 millions",
-   "l": "[🚂] Hideout : visites cumulées depuis la création",
+   "l": "[🎄ENDLESS] Hideout : visites cumulées depuis la création",
    "src": "data/jours/2026-12-17.csv#L59"
   },
   "g.10774617307.note": {
    "v": 0.8797,
    "d": "88,0 %",
-   "l": "[🚂] Hideout : part de votes positifs",
+   "l": "[🎄ENDLESS] Hideout : part de votes positifs",
    "src": "data/jours/2026-12-17.csv#L59"
   },
   "g.10774617307.rang_veille": {
    "v": 62,
    "d": "62e",
-   "l": "[🚂] Hideout : rang la veille",
+   "l": "[🎄ENDLESS] Hideout : rang la veille",
    "src": "data/jours/2026-12-17.csv#L59"
   },
   "g.10774617307.rang_moy": {
    "v": 58,
    "d": "58e",
-   "l": "[🚂] Hideout : rang à la moyenne du jour",
+   "l": "[🎄ENDLESS] Hideout : rang à la moyenne du jour",
    "src": "data/jours/2026-12-17.csv#L59"
   },
   "g.10774617307.releves": {
    "v": 24,
    "d": "24",
-   "l": "[🚂] Hideout : relevés où le jeu a été mesuré",
+   "l": "[🎄ENDLESS] Hideout : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-17.csv#L59"
   },
   "g.10774617307.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[🚂] Hideout : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[🎄ENDLESS] Hideout : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-17.csv#L59"
   },
   "g.10776404377.nom": {
