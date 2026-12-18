@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-17",
- "genere": "2026-12-18T22:10:09Z",
+ "genere": "2026-12-18T22:55:36Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -3099,111 +3099,111 @@
    "src": "data/jours/2026-12-17.csv#L19"
   },
   "g.5203828273.nom": {
-   "v": "[DAY 6🎁] Dress To Impress",
-   "d": "[DAY 6🎁] Dress To Impress",
-   "l": "[DAY 6🎁] Dress To Impress : nom",
+   "v": "[DAY 7🎁] Dress To Impress",
+   "d": "[DAY 7🎁] Dress To Impress",
+   "l": "[DAY 7🎁] Dress To Impress : nom",
    "src": "data/jours/2026-12-17.csv#L20"
   },
   "g.5203828273.rang": {
    "v": 19,
    "d": "19e",
-   "l": "[DAY 6🎁] Dress To Impress : rang au pic du jour",
+   "l": "[DAY 7🎁] Dress To Impress : rang au pic du jour",
    "src": "data/jours/2026-12-17.csv#L20"
   },
   "g.5203828273.pic": {
    "v": 88671,
    "d": "88 671",
-   "l": "[DAY 6🎁] Dress To Impress : pic de joueurs simultanés relevé",
+   "l": "[DAY 7🎁] Dress To Impress : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-17.csv#L20"
   },
   "g.5203828273.heure_pic": {
    "v": "20:05",
    "d": "20 h 05",
-   "l": "[DAY 6🎁] Dress To Impress : heure (Paris) du pic relevé",
+   "l": "[DAY 7🎁] Dress To Impress : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-17.csv#L20"
   },
   "g.5203828273.moy": {
    "v": 55428,
    "d": "55 428",
-   "l": "[DAY 6🎁] Dress To Impress : moyenne des joueurs simultanés sur la journée",
+   "l": "[DAY 7🎁] Dress To Impress : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-17.csv#L20"
   },
   "g.5203828273.createur": {
    "v": "Dress To Impress Group",
    "d": "Dress To Impress Group",
-   "l": "[DAY 6🎁] Dress To Impress : créateur",
+   "l": "[DAY 7🎁] Dress To Impress : créateur",
    "src": "data/jours/2026-12-17.csv#L20"
   },
   "g.5203828273.genre": {
    "v": "Roleplay & Avatar Sim",
    "d": "Jeu de rôle et avatar",
-   "l": "[DAY 6🎁] Dress To Impress : genre",
+   "l": "[DAY 7🎁] Dress To Impress : genre",
    "src": "data/jours/2026-12-17.csv#L20"
   },
   "g.5203828273.var_veille": {
    "v": -0.0291,
    "d": "−2,9 %",
-   "l": "[DAY 6🎁] Dress To Impress : variation de la moyenne par rapport à la veille",
+   "l": "[DAY 7🎁] Dress To Impress : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-17.csv#L20"
   },
   "g.5203828273.moy_veille": {
    "v": 57088,
    "d": "57 088",
-   "l": "[DAY 6🎁] Dress To Impress : moyenne de la veille",
+   "l": "[DAY 7🎁] Dress To Impress : moyenne de la veille",
    "src": "data/jours/2026-12-17.csv#L20"
   },
   "g.5203828273.var_7j": {
    "v": -0.1457,
    "d": "−14,6 %",
-   "l": "[DAY 6🎁] Dress To Impress : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[DAY 7🎁] Dress To Impress : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-17.csv#L20"
   },
   "g.5203828273.moy_7j": {
    "v": 64882,
    "d": "64 882",
-   "l": "[DAY 6🎁] Dress To Impress : moyenne des 7 jours précédents",
+   "l": "[DAY 7🎁] Dress To Impress : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-17.csv#L20"
   },
   "g.5203828273.visites_24h": {
    "v": 5942358,
    "d": "5,94 millions",
-   "l": "[DAY 6🎁] Dress To Impress : visites gagnées en 24 h",
+   "l": "[DAY 7🎁] Dress To Impress : visites gagnées en 24 h",
    "src": "data/jours/2026-12-17.csv#L20"
   },
   "g.5203828273.visites_total": {
    "v": 11513784398,
    "d": "11,51 milliards",
-   "l": "[DAY 6🎁] Dress To Impress : visites cumulées depuis la création",
+   "l": "[DAY 7🎁] Dress To Impress : visites cumulées depuis la création",
    "src": "data/jours/2026-12-17.csv#L20"
   },
   "g.5203828273.note": {
    "v": 0.9053,
    "d": "90,5 %",
-   "l": "[DAY 6🎁] Dress To Impress : part de votes positifs",
+   "l": "[DAY 7🎁] Dress To Impress : part de votes positifs",
    "src": "data/jours/2026-12-17.csv#L20"
   },
   "g.5203828273.rang_veille": {
    "v": 21,
    "d": "21e",
-   "l": "[DAY 6🎁] Dress To Impress : rang la veille",
+   "l": "[DAY 7🎁] Dress To Impress : rang la veille",
    "src": "data/jours/2026-12-17.csv#L20"
   },
   "g.5203828273.rang_moy": {
    "v": 24,
    "d": "24e",
-   "l": "[DAY 6🎁] Dress To Impress : rang à la moyenne du jour",
+   "l": "[DAY 7🎁] Dress To Impress : rang à la moyenne du jour",
    "src": "data/jours/2026-12-17.csv#L20"
   },
   "g.5203828273.releves": {
    "v": 24,
    "d": "24",
-   "l": "[DAY 6🎁] Dress To Impress : relevés où le jeu a été mesuré",
+   "l": "[DAY 7🎁] Dress To Impress : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-17.csv#L20"
   },
   "g.5203828273.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[DAY 6🎁] Dress To Impress : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[DAY 7🎁] Dress To Impress : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-17.csv#L20"
   },
   "g.6701277882.nom": {
@@ -4287,111 +4287,111 @@
    "src": "data/jours/2026-12-17.csv#L30"
   },
   "g.3647333358.nom": {
-   "v": "[🎄SOON] Evade",
-   "d": "[🎄SOON] Evade",
-   "l": "[🎄SOON] Evade : nom",
+   "v": "🎄Evade🎁",
+   "d": "🎄Evade🎁",
+   "l": "🎄Evade🎁 : nom",
    "src": "data/jours/2026-12-17.csv#L31"
   },
   "g.3647333358.rang": {
    "v": 30,
    "d": "30e",
-   "l": "[🎄SOON] Evade : rang au pic du jour",
+   "l": "🎄Evade🎁 : rang au pic du jour",
    "src": "data/jours/2026-12-17.csv#L31"
   },
   "g.3647333358.pic": {
    "v": 55709,
    "d": "55 709",
-   "l": "[🎄SOON] Evade : pic de joueurs simultanés relevé",
+   "l": "🎄Evade🎁 : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-17.csv#L31"
   },
   "g.3647333358.heure_pic": {
    "v": "15:04",
    "d": "15 h 04",
-   "l": "[🎄SOON] Evade : heure (Paris) du pic relevé",
+   "l": "🎄Evade🎁 : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-17.csv#L31"
   },
   "g.3647333358.moy": {
    "v": 40339,
    "d": "40 339",
-   "l": "[🎄SOON] Evade : moyenne des joueurs simultanés sur la journée",
+   "l": "🎄Evade🎁 : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-17.csv#L31"
   },
   "g.3647333358.createur": {
    "v": "Hexagon Development Community",
    "d": "Hexagon Development Community",
-   "l": "[🎄SOON] Evade : créateur",
+   "l": "🎄Evade🎁 : créateur",
    "src": "data/jours/2026-12-17.csv#L31"
   },
   "g.3647333358.genre": {
    "v": "Survival",
    "d": "Survie",
-   "l": "[🎄SOON] Evade : genre",
+   "l": "🎄Evade🎁 : genre",
    "src": "data/jours/2026-12-17.csv#L31"
   },
   "g.3647333358.var_veille": {
    "v": -0.0029,
    "d": "−0,3 %",
-   "l": "[🎄SOON] Evade : variation de la moyenne par rapport à la veille",
+   "l": "🎄Evade🎁 : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-17.csv#L31"
   },
   "g.3647333358.moy_veille": {
    "v": 40454,
    "d": "40 454",
-   "l": "[🎄SOON] Evade : moyenne de la veille",
+   "l": "🎄Evade🎁 : moyenne de la veille",
    "src": "data/jours/2026-12-17.csv#L31"
   },
   "g.3647333358.var_7j": {
    "v": -0.0188,
    "d": "−1,9 %",
-   "l": "[🎄SOON] Evade : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "🎄Evade🎁 : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-17.csv#L31"
   },
   "g.3647333358.moy_7j": {
    "v": 41110,
    "d": "41 110",
-   "l": "[🎄SOON] Evade : moyenne des 7 jours précédents",
+   "l": "🎄Evade🎁 : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-17.csv#L31"
   },
   "g.3647333358.visites_24h": {
    "v": 5257256,
    "d": "5,26 millions",
-   "l": "[🎄SOON] Evade : visites gagnées en 24 h",
+   "l": "🎄Evade🎁 : visites gagnées en 24 h",
    "src": "data/jours/2026-12-17.csv#L31"
   },
   "g.3647333358.visites_total": {
    "v": 9639288844,
    "d": "9,64 milliards",
-   "l": "[🎄SOON] Evade : visites cumulées depuis la création",
+   "l": "🎄Evade🎁 : visites cumulées depuis la création",
    "src": "data/jours/2026-12-17.csv#L31"
   },
   "g.3647333358.note": {
    "v": 0.9392,
    "d": "93,9 %",
-   "l": "[🎄SOON] Evade : part de votes positifs",
+   "l": "🎄Evade🎁 : part de votes positifs",
    "src": "data/jours/2026-12-17.csv#L31"
   },
   "g.3647333358.rang_veille": {
    "v": 33,
    "d": "33e",
-   "l": "[🎄SOON] Evade : rang la veille",
+   "l": "🎄Evade🎁 : rang la veille",
    "src": "data/jours/2026-12-17.csv#L31"
   },
   "g.3647333358.rang_moy": {
    "v": 32,
    "d": "32e",
-   "l": "[🎄SOON] Evade : rang à la moyenne du jour",
+   "l": "🎄Evade🎁 : rang à la moyenne du jour",
    "src": "data/jours/2026-12-17.csv#L31"
   },
   "g.3647333358.releves": {
    "v": 24,
    "d": "24",
-   "l": "[🎄SOON] Evade : relevés où le jeu a été mesuré",
+   "l": "🎄Evade🎁 : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-17.csv#L31"
   },
   "g.3647333358.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[🎄SOON] Evade : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "🎄Evade🎁 : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-17.csv#L31"
   },
   "g.10770730129.nom": {
@@ -11943,8 +11943,8 @@
    "src": "data/jours/2026-12-17.csv#L68"
   },
   "hausse.5.nom": {
-   "v": "Proof: Cryptid Cam [SOCIETIES]",
-   "d": "Proof: Cryptid Cam [SOCIETIES]",
+   "v": "Proof: Cryptid Cam [❄️ SNOW MAP]",
+   "d": "Proof: Cryptid Cam [❄️ SNOW MAP]",
    "l": "Hausse n° 5 : nom",
    "src": "data/jours/2026-12-17.csv#L317"
   },
@@ -12009,8 +12009,8 @@
    "src": "data/jours/2026-12-17.csv#L750"
   },
   "baisse.2.nom": {
-   "v": "ended...",
-   "d": "ended...",
+   "v": "Final Hour TD (⏰the countdown⏰)",
+   "d": "Final Hour TD (⏰the countdown⏰)",
    "l": "Baisse n° 2 : nom",
    "src": "data/jours/2026-12-17.csv#L752"
   },
@@ -12463,7 +12463,7 @@
      "valeur": 0.5676
     },
     {
-     "nom": "Proof: Cryptid Cam [SOCIETIES]",
+     "nom": "Proof: Cryptid Cam [❄️ SNOW MAP]",
      "valeur": 0.5499
     },
     {
@@ -12479,7 +12479,7 @@
      "valeur": -1.0
     },
     {
-     "nom": "ended...",
+     "nom": "Final Hour TD (⏰the countdown⏰)",
      "valeur": -1.0
     },
     {
