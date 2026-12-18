@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-17",
- "genere": "2026-12-17T23:06:52Z",
+ "genere": "2026-12-18T00:09:23Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -8331,81 +8331,81 @@
    "src": "data/jours/2026-12-17.csv#L68"
   },
   "g.10778051662.nom": {
-   "v": "Flip for Profit [🚤]",
-   "d": "Flip for Profit [🚤]",
-   "l": "Flip for Profit [🚤] : nom",
+   "v": "Flip for Profit [X-MAS 🎄]",
+   "d": "Flip for Profit [X-MAS 🎄]",
+   "l": "Flip for Profit [X-MAS 🎄] : nom",
    "src": "data/jours/2026-12-17.csv#L69"
   },
   "g.10778051662.rang": {
    "v": 68,
    "d": "68e",
-   "l": "Flip for Profit [🚤] : rang au pic du jour",
+   "l": "Flip for Profit [X-MAS 🎄] : rang au pic du jour",
    "src": "data/jours/2026-12-17.csv#L69"
   },
   "g.10778051662.pic": {
    "v": 24073,
    "d": "24 073",
-   "l": "Flip for Profit [🚤] : pic de joueurs simultanés relevé",
+   "l": "Flip for Profit [X-MAS 🎄] : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-17.csv#L69"
   },
   "g.10778051662.heure_pic": {
    "v": "23:05",
    "d": "23 h 05",
-   "l": "Flip for Profit [🚤] : heure (Paris) du pic relevé",
+   "l": "Flip for Profit [X-MAS 🎄] : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-17.csv#L69"
   },
   "g.10778051662.moy": {
    "v": 9916,
    "d": "9 916",
-   "l": "Flip for Profit [🚤] : moyenne des joueurs simultanés sur la journée",
+   "l": "Flip for Profit [X-MAS 🎄] : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-17.csv#L69"
   },
   "g.10778051662.createur": {
    "v": "Marketplace Flipper",
    "d": "Marketplace Flipper",
-   "l": "Flip for Profit [🚤] : créateur",
+   "l": "Flip for Profit [X-MAS 🎄] : créateur",
    "src": "data/jours/2026-12-17.csv#L69"
   },
   "g.10778051662.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "Flip for Profit [🚤] : genre",
+   "l": "Flip for Profit [X-MAS 🎄] : genre",
    "src": "data/jours/2026-12-17.csv#L69"
   },
   "g.10778051662.visites_24h": {
    "v": 834638,
    "d": "834 638",
-   "l": "Flip for Profit [🚤] : visites gagnées en 24 h",
+   "l": "Flip for Profit [X-MAS 🎄] : visites gagnées en 24 h",
    "src": "data/jours/2026-12-17.csv#L69"
   },
   "g.10778051662.visites_total": {
    "v": 1497526,
    "d": "1,5 million",
-   "l": "Flip for Profit [🚤] : visites cumulées depuis la création",
+   "l": "Flip for Profit [X-MAS 🎄] : visites cumulées depuis la création",
    "src": "data/jours/2026-12-17.csv#L69"
   },
   "g.10778051662.note": {
    "v": 0.8179,
    "d": "81,8 %",
-   "l": "Flip for Profit [🚤] : part de votes positifs",
+   "l": "Flip for Profit [X-MAS 🎄] : part de votes positifs",
    "src": "data/jours/2026-12-17.csv#L69"
   },
   "g.10778051662.rang_moy": {
    "v": 134,
    "d": "134e",
-   "l": "Flip for Profit [🚤] : rang à la moyenne du jour",
+   "l": "Flip for Profit [X-MAS 🎄] : rang à la moyenne du jour",
    "src": "data/jours/2026-12-17.csv#L69"
   },
   "g.10778051662.releves": {
    "v": 24,
    "d": "24",
-   "l": "Flip for Profit [🚤] : relevés où le jeu a été mesuré",
+   "l": "Flip for Profit [X-MAS 🎄] : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-17.csv#L69"
   },
   "g.10778051662.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "Flip for Profit [🚤] : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "Flip for Profit [X-MAS 🎄] : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-17.csv#L69"
   },
   "g.1831550657.nom": {
