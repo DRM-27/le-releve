@@ -349,6 +349,7 @@ def article_page(a, prefix="articles", related=()):
   {byline(a)}
   <p class="dateline">{esc((kind + when + ". " + pub).replace(".. ", ". ").replace("..", "."))}</p>
 </header>
+<figure class="article-cover">{cover(a, eager=True)}</figure>
 <div class="prose">
 {a['html']}
 </div>
@@ -364,7 +365,7 @@ def article_page(a, prefix="articles", related=()):
 </article>{related_html(related)}"""
     ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": a["title"], "description": a["chapo"],
           "datePublished": a["pub"].isoformat(), "inLanguage": META[i18n.CUR]["html"], "isAccessibleForFree": True,
-          "mainEntityOfPage": abs_url(f"{prefix}/{a['slug']}/"), "author": org(), "publisher": org(),
+          "mainEntityOfPage": abs_url(f"{prefix}/{a['slug']}/"), "image": [abs_url(f"og/couvertures/{a['slug']}.jpg"), abs_url(f"og/articles/{a['slug']}.png")], "author": org(), "publisher": org(),
           "isBasedOn": [s if s.startswith("http") else github_blob(s) for s in sources][:20]}
     alts = ["fr"] if prefix == "brouillons" else ARTICLE_LANGS.get(a["slug"], [i18n.CUR])
     return page(a["title"], body, a["chapo"], f"{prefix}/{a['slug']}/", og_type="article", ld=ld, og_image=f"og/articles/{a['slug']}.png",
@@ -417,10 +418,16 @@ def badge(a):
     return f'<span class="tag">{esc(t(BADGES.get(a["meta"]["type"], "Article")))}</span>'
 
 
-def cover(a):
-    """Couverture 16:9 : l'image de l'en-tête si elle existe, sinon une composition des icônes des jeux cités."""
-    if a["meta"].get("image"):
-        return f'<div class="cover"><img src="{esc(a["meta"]["image"])}" alt="" loading="lazy"></div>'
+def cover_src(a):
+    """Image de couverture : celle de l'en-tête si elle existe, sinon celle générée par og.article_cover."""
+    return a["meta"].get("image") or url(f"og/couvertures/{a['slug']}.jpg")
+
+
+def cover(a, eager=False):
+    """Couverture 16:9 (1600 × 900) ; repli sur une composition CSS des icônes si l'image n'a pas été générée."""
+    if a["meta"].get("image") or (OUT / "og" / "couvertures" / f"{a['slug']}.jpg").exists():
+        load = 'fetchpriority="high"' if eager else 'loading="lazy"'
+        return f'<div class="cover"><img src="{esc(cover_src(a))}" alt="" width="1600" height="900" {load} decoding="async"></div>'
     slugs = []
     for m in re.finditer(r'jeux/([^/"]+)/', a["html"]):
         if m.group(1) not in slugs and ICONS_BY_SLUG.get(m.group(1)):
@@ -430,12 +437,12 @@ def cover(a):
             f'<span class="cover-icons">{icons}</span><span class="cover-mark"><span class="mark"></span>{esc(NAME)}</span></div>')
 
 
-def card(a, lead=False):
+def card(a, lead=False, thumb=False):
     href = url("articles/" + a["slug"] + "/")
     if lead:
-        return (f'<article class="hero-card"><a href="{href}">{cover(a)}<div class="hero-body">{badge(a)}<h2>{esc(a["title"])}</h2>'
+        return (f'<article class="hero-card"><a href="{href}">{cover(a, eager=True)}<div class="hero-body">{badge(a)}<h2>{esc(a["title"])}</h2>'
                 f'<p>{esc(a["chapo"])}</p><span class="meta">{esc(fr_date(a["pub"].date(), weekday=False))}</span>{byline(a)}</div></a></article>')
-    return (f'<li class="card"><a href="{href}">{badge(a)}<h3>{esc(a["title"])}</h3>'
+    return (f'<li class="card{" has-thumb" if thumb else ""}"><a href="{href}">{cover(a) if thumb else ""}{badge(a)}<h3>{esc(a["title"])}</h3>'
             f'<p>{esc(a["chapo"])}</p><span class="meta">{esc(fr_date(a["pub"].date(), weekday=False))} · {reading_time(a)} min</span></a></li>')
 
 
@@ -780,6 +787,7 @@ def build(drafts=False):
             ARTICLE_LANGS.setdefault(a["slug"], []).append(l)
     (OUT / "og" / "articles").mkdir(parents=True, exist_ok=True)
     (OUT / "og" / "jeux").mkdir(parents=True, exist_ok=True)
+    (OUT / "og" / "couvertures").mkdir(parents=True, exist_ok=True)
     og.site_card(OUT / "og" / "site.png", CONFIG["tagline"])
     arts_fr = arts_by_lang["fr"]
 
@@ -788,6 +796,9 @@ def build(drafts=False):
         icons = [ICONS_BY_SLUG.get(sl) for sl in dict.fromkeys(slugs) if ICONS_BY_SLUG.get(sl)]
         og.article_card(OUT / "og" / "articles" / f"{a['slug']}.png", BADGES.get(a["meta"]["type"], "Article"), a["title"],
                         fr_date(a["pub"].date(), weekday=False), icons)
+        cov_path = OUT / "og" / "couvertures" / f"{a['slug']}.jpg"
+        if not a["meta"].get("image") and not cov_path.exists():
+            og.article_cover(cov_path, a["slug"], icons)
 
     for a in arts_fr:
         og_article(a)
@@ -843,7 +854,7 @@ def build(drafts=False):
         if arts:
             lead, _ = headline_pick(arts)
             rest = [a for a in arts if a is not lead]
-            feed = (rapport_banner(lang) + card(lead, lead=True) + pulse_m + f'<ol class="cards grid2">{"".join(card(a) for a in rest[:4])}</ol>'
+            feed = (rapport_banner(lang) + card(lead, lead=True) + pulse_m + f'<ol class="cards grid2">{"".join(card(a, thumb=True) for a in rest[:4])}</ol>'
                     + (f'<h2 class="sec-title">{t("Plus d’articles")}</h2><ol class="cards list">{"".join(card(a) for a in rest[4:14])}</ol>' if len(rest) > 4 else "")
                     + (f'<p class="more"><a href="{url("articles/")}">{t("Tous les articles")}</a></p>' if len(rest) > 14 else ""))
         else:

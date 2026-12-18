@@ -111,6 +111,97 @@ def article_card(path, kind, title, date_txt, icons=()):
     im.save(path, "PNG", optimize=True)
 
 
+# ---------------------------------------------------------------- couvertures d'articles (1600 × 900)
+CW, CH = 1600, 900
+NAVY, NAVY_DEEP, BRAND = (27, 42, 65), (11, 17, 28), (60, 196, 110)
+
+
+def _gradient():
+    """Fond bleu nuit de la marque, plus clair en haut à droite."""
+    im = Image.new("RGB", (CW, CH), NAVY_DEEP)
+    px = im.load()
+    for y in range(0, CH, 2):
+        for x in range(0, CW, 2):
+            t = max(0.0, 1 - (((x - CW * 0.85) / CW) ** 2 + ((y + CH * 0.1) / CH) ** 2) ** 0.5 / 1.05)
+            c = tuple(int(NAVY_DEEP[i] + (NAVY[i] - NAVY_DEEP[i]) * t) for i in range(3))
+            px[x, y] = c
+            if x + 1 < CW: px[x + 1, y] = c
+            if y + 1 < CH:
+                px[x, y + 1] = c
+                if x + 1 < CW: px[x + 1, y + 1] = c
+    return im
+
+
+_BG = None
+
+
+def _shadow(im, box, radius, blur=28, alpha=150):
+    from PIL import ImageFilter
+    sh = Image.new("L", im.size, 0)
+    x0, y0, x1, y1 = box
+    ImageDraw.Draw(sh).rounded_rectangle((x0, y0 + 18, x1, y1 + 18), radius=radius, fill=alpha)
+    sh = sh.filter(ImageFilter.GaussianBlur(blur))
+    im.paste(Image.new("RGB", im.size, (3, 6, 12)), (0, 0), sh)
+
+
+def _seed(key):
+    return int(hashlib.sha1(key.encode()).hexdigest()[:8], 16)
+
+
+def article_cover(path, key, icons=()):
+    """Couverture 16:9 sans texte autre que la marque (la même image sert aux 4 langues) : fond bleu nuit, barres vertes
+    de la marque et icônes des jeux cités. Même article, même image ; aucune donnée tapée à la main."""
+    global _BG
+    if _BG is None:
+        _BG = _gradient()
+    im = _BG.copy()
+    d = ImageDraw.Draw(im, "RGBA")
+    for x in range(0, CW, 50):
+        d.line([(x, 0), (x, CH)], fill=(148, 163, 184, 10))
+    for y in range(0, CH, 50):
+        d.line([(0, y), (CW, y)], fill=(148, 163, 184, 10))
+    # barres de la marque, en relief discret, hauteur propre à chaque article
+    r = _seed(key)
+    n, bw, gap, base_y = 9, 92, 34, CH - 90
+    x = CW - 80 - n * bw - (n - 1) * gap
+    for i in range(n):
+        h = int(150 + (i / (n - 1)) * 470 + ((r >> (i * 3)) % 7 - 3) * 22)
+        a = 40 + int(i / (n - 1) * 70)
+        d.rounded_rectangle((x, base_y - h, x + bw, base_y), radius=14, fill=BRAND + (a,))
+        x += bw + gap
+    d.line([(80, base_y + 1), (CW - 80, base_y + 1)], fill=BRAND + (120,), width=3)
+    # icônes des jeux cités : la première en grand, les suivantes en éventail
+    ics = [u for u in icons if u][:4]
+    sizes = [320, 230, 200, 170]
+    spots = [(160, 230), (560, 380), (860, 250), (1140, 420)]
+    placed = 0
+    for url, size, (px_, py_) in zip(ics, sizes, spots):
+        ic = get_icon(url, size)
+        if not ic:
+            continue
+        _shadow(im, (px_, py_, px_ + size, py_ + size), size // 5)
+        d = ImageDraw.Draw(im, "RGBA")
+        d.rounded_rectangle((px_ - 6, py_ - 6, px_ + size + 6, py_ + size + 6), radius=size // 5 + 6, fill=(248, 250, 252, 40))
+        im.paste(ic, (px_, py_), ic)
+        placed += 1
+    d = ImageDraw.Draw(im, "RGBA")
+    if not placed:
+        # pas d'icône : grand logo au centre gauche
+        x0, y0, s = 170, 220, 400
+        d.rounded_rectangle((x0, y0, x0 + s, y0 + s), radius=80, fill=NAVY + (255,))
+        k = s / 32
+        for bx, by, bh in ((7, 16, 10), (13.5, 6, 20), (20, 11, 15)):
+            d.rounded_rectangle((x0 + bx * k, y0 + by * k, x0 + (bx + 5) * k, y0 + (by + bh) * k), radius=14, fill=BRAND + (255,))
+    # marque, en bas à gauche
+    x0, y0, s = 80, CH - 66, 40
+    d.rounded_rectangle((x0, y0, x0 + s, y0 + s), radius=9, fill=NAVY + (255,))
+    k = s / 32
+    for bx, by, bh in ((7, 16, 10), (13.5, 6, 20), (20, 11, 15)):
+        d.rounded_rectangle((x0 + bx * k, y0 + by * k, x0 + (bx + 5) * k, y0 + (by + bh) * k), radius=2, fill=BRAND + (255,))
+    d.text((132, y0 + 3), "PlayLedgers", font=font(30, "ExtraBold"), fill=(248, 250, 252, 230))
+    im.convert("RGB").save(path, "JPEG", quality=84, optimize=True, progressive=True)
+
+
 def game_card(path, name, icon_url, players, rank, values, var=None):
     im, d = base()
     ic = get_icon(icon_url, 150)

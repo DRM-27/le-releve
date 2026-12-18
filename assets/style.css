@@ -1061,3 +1061,9 @@ html:not([lang="fr"]) * { font-variant-numeric: normal !important; }
 .src-table tbody tr:hover { background: rgba(96, 165, 250, .06); }
 .src-table tr.is-cited { background: rgba(37, 99, 235, .22); }
 .src-table tr.is-cited td, .src-table tr.is-cited th { color: var(--ink, #f1f5f9); }
+
+/* couvertures d'articles (og/couvertures/<slug>.jpg, 1600 × 900, générées par tools/og.py) */
+.article-cover { margin: 0 0 1.6rem; }
+.article-cover .cover { margin: 0; border-radius: 12px; }
+.card.has-thumb .cover { margin: -16px -16px 12px; border-radius: 8px 8px 0 0; }
+.cover img { height: auto; aspect-ratio: 16 / 9; }
