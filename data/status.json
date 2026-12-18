@@ -1,12 +1,12 @@
 {
  "echecsConsecutifs": 0,
- "dernierSucces": "2026-12-18T06:06:12Z",
- "lastRunAt": "2026-12-18T06:06:12Z",
+ "dernierSucces": "2026-12-18T06:47:58Z",
+ "lastRunAt": "2026-12-18T06:47:58Z",
  "ok": true,
  "sorts": {
   "top-trending": 98,
   "up-and-coming": 96,
-  "top-playing-now": 98,
+  "top-playing-now": 99,
   "fun-with-friends": 97,
   "top-revisited": 92
  },
