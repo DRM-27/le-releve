@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-17",
- "genere": "2026-12-18T12:07:54Z",
+ "genere": "2026-12-18T13:08:07Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -5571,111 +5571,111 @@
    "src": "data/jours/2026-12-17.csv#L42"
   },
   "g.7660436108.nom": {
-   "v": "[UPDATE SOON] Anime Crusaders X",
-   "d": "[UPDATE SOON] Anime Crusaders X",
-   "l": "[UPDATE SOON] Anime Crusaders X : nom",
+   "v": "[❄️ CHRISTMAS 🎁 ] Anime Crusaders X",
+   "d": "[❄️ CHRISTMAS 🎁 ] Anime Crusaders X",
+   "l": "[❄️ CHRISTMAS 🎁 ] Anime Crusaders X : nom",
    "src": "data/jours/2026-12-17.csv#L43"
   },
   "g.7660436108.rang": {
    "v": 42,
    "d": "42e",
-   "l": "[UPDATE SOON] Anime Crusaders X : rang au pic du jour",
+   "l": "[❄️ CHRISTMAS 🎁 ] Anime Crusaders X : rang au pic du jour",
    "src": "data/jours/2026-12-17.csv#L43"
   },
   "g.7660436108.pic": {
    "v": 40860,
    "d": "40 860",
-   "l": "[UPDATE SOON] Anime Crusaders X : pic de joueurs simultanés relevé",
+   "l": "[❄️ CHRISTMAS 🎁 ] Anime Crusaders X : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-17.csv#L43"
   },
   "g.7660436108.heure_pic": {
    "v": "16:54",
    "d": "16 h 54",
-   "l": "[UPDATE SOON] Anime Crusaders X : heure (Paris) du pic relevé",
+   "l": "[❄️ CHRISTMAS 🎁 ] Anime Crusaders X : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-17.csv#L43"
   },
   "g.7660436108.moy": {
    "v": 38352,
    "d": "38 352",
-   "l": "[UPDATE SOON] Anime Crusaders X : moyenne des joueurs simultanés sur la journée",
+   "l": "[❄️ CHRISTMAS 🎁 ] Anime Crusaders X : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-17.csv#L43"
   },
   "g.7660436108.createur": {
    "v": "32x",
    "d": "32x",
-   "l": "[UPDATE SOON] Anime Crusaders X : créateur",
+   "l": "[❄️ CHRISTMAS 🎁 ] Anime Crusaders X : créateur",
    "src": "data/jours/2026-12-17.csv#L43"
   },
   "g.7660436108.genre": {
    "v": "Strategy",
    "d": "Stratégie",
-   "l": "[UPDATE SOON] Anime Crusaders X : genre",
+   "l": "[❄️ CHRISTMAS 🎁 ] Anime Crusaders X : genre",
    "src": "data/jours/2026-12-17.csv#L43"
   },
   "g.7660436108.var_veille": {
    "v": -0.1272,
    "d": "−12,7 %",
-   "l": "[UPDATE SOON] Anime Crusaders X : variation de la moyenne par rapport à la veille",
+   "l": "[❄️ CHRISTMAS 🎁 ] Anime Crusaders X : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-17.csv#L43"
   },
   "g.7660436108.moy_veille": {
    "v": 43941,
    "d": "43 941",
-   "l": "[UPDATE SOON] Anime Crusaders X : moyenne de la veille",
+   "l": "[❄️ CHRISTMAS 🎁 ] Anime Crusaders X : moyenne de la veille",
    "src": "data/jours/2026-12-17.csv#L43"
   },
   "g.7660436108.var_7j": {
    "v": -0.2191,
    "d": "−21,9 %",
-   "l": "[UPDATE SOON] Anime Crusaders X : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[❄️ CHRISTMAS 🎁 ] Anime Crusaders X : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-17.csv#L43"
   },
   "g.7660436108.moy_7j": {
    "v": 49112,
    "d": "49 112",
-   "l": "[UPDATE SOON] Anime Crusaders X : moyenne des 7 jours précédents",
+   "l": "[❄️ CHRISTMAS 🎁 ] Anime Crusaders X : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-17.csv#L43"
   },
   "g.7660436108.visites_24h": {
    "v": 1176353,
    "d": "1,18 million",
-   "l": "[UPDATE SOON] Anime Crusaders X : visites gagnées en 24 h",
+   "l": "[❄️ CHRISTMAS 🎁 ] Anime Crusaders X : visites gagnées en 24 h",
    "src": "data/jours/2026-12-17.csv#L43"
   },
   "g.7660436108.visites_total": {
    "v": 206971513,
    "d": "206,97 millions",
-   "l": "[UPDATE SOON] Anime Crusaders X : visites cumulées depuis la création",
+   "l": "[❄️ CHRISTMAS 🎁 ] Anime Crusaders X : visites cumulées depuis la création",
    "src": "data/jours/2026-12-17.csv#L43"
   },
   "g.7660436108.note": {
    "v": 0.9799,
    "d": "98,0 %",
-   "l": "[UPDATE SOON] Anime Crusaders X : part de votes positifs",
+   "l": "[❄️ CHRISTMAS 🎁 ] Anime Crusaders X : part de votes positifs",
    "src": "data/jours/2026-12-17.csv#L43"
   },
   "g.7660436108.rang_veille": {
    "v": 38,
    "d": "38e",
-   "l": "[UPDATE SOON] Anime Crusaders X : rang la veille",
+   "l": "[❄️ CHRISTMAS 🎁 ] Anime Crusaders X : rang la veille",
    "src": "data/jours/2026-12-17.csv#L43"
   },
   "g.7660436108.rang_moy": {
    "v": 34,
    "d": "34e",
-   "l": "[UPDATE SOON] Anime Crusaders X : rang à la moyenne du jour",
+   "l": "[❄️ CHRISTMAS 🎁 ] Anime Crusaders X : rang à la moyenne du jour",
    "src": "data/jours/2026-12-17.csv#L43"
   },
   "g.7660436108.releves": {
    "v": 24,
    "d": "24",
-   "l": "[UPDATE SOON] Anime Crusaders X : relevés où le jeu a été mesuré",
+   "l": "[❄️ CHRISTMAS 🎁 ] Anime Crusaders X : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-17.csv#L43"
   },
   "g.7660436108.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[UPDATE SOON] Anime Crusaders X : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[❄️ CHRISTMAS 🎁 ] Anime Crusaders X : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-17.csv#L43"
   },
   "g.7018190066.nom": {
@@ -6867,99 +6867,99 @@
    "src": "data/jours/2026-12-17.csv#L54"
   },
   "g.10780320827.nom": {
-   "v": "Ragdoll Prison",
-   "d": "Ragdoll Prison",
-   "l": "Ragdoll Prison : nom",
+   "v": "[MULTIPLAYER] Ragdoll Prison",
+   "d": "[MULTIPLAYER] Ragdoll Prison",
+   "l": "[MULTIPLAYER] Ragdoll Prison : nom",
    "src": "data/jours/2026-12-17.csv#L55"
   },
   "g.10780320827.rang": {
    "v": 54,
    "d": "54e",
-   "l": "Ragdoll Prison : rang au pic du jour",
+   "l": "[MULTIPLAYER] Ragdoll Prison : rang au pic du jour",
    "src": "data/jours/2026-12-17.csv#L55"
   },
   "g.10780320827.pic": {
    "v": 30234,
    "d": "30 234",
-   "l": "Ragdoll Prison : pic de joueurs simultanés relevé",
+   "l": "[MULTIPLAYER] Ragdoll Prison : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-17.csv#L55"
   },
   "g.10780320827.heure_pic": {
    "v": "19:05",
    "d": "19 h 05",
-   "l": "Ragdoll Prison : heure (Paris) du pic relevé",
+   "l": "[MULTIPLAYER] Ragdoll Prison : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-17.csv#L55"
   },
   "g.10780320827.moy": {
    "v": 22464,
    "d": "22 464",
-   "l": "Ragdoll Prison : moyenne des joueurs simultanés sur la journée",
+   "l": "[MULTIPLAYER] Ragdoll Prison : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-17.csv#L55"
   },
   "g.10780320827.createur": {
    "v": "Ragdoll Prison Game",
    "d": "Ragdoll Prison Game",
-   "l": "Ragdoll Prison : créateur",
+   "l": "[MULTIPLAYER] Ragdoll Prison : créateur",
    "src": "data/jours/2026-12-17.csv#L55"
   },
   "g.10780320827.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "Ragdoll Prison : genre",
+   "l": "[MULTIPLAYER] Ragdoll Prison : genre",
    "src": "data/jours/2026-12-17.csv#L55"
   },
   "g.10780320827.var_veille": {
    "v": 0.0042,
    "d": "+0,4 %",
-   "l": "Ragdoll Prison : variation de la moyenne par rapport à la veille",
+   "l": "[MULTIPLAYER] Ragdoll Prison : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-17.csv#L55"
   },
   "g.10780320827.moy_veille": {
    "v": 22369,
    "d": "22 369",
-   "l": "Ragdoll Prison : moyenne de la veille",
+   "l": "[MULTIPLAYER] Ragdoll Prison : moyenne de la veille",
    "src": "data/jours/2026-12-17.csv#L55"
   },
   "g.10780320827.visites_24h": {
    "v": 2118457,
    "d": "2,12 millions",
-   "l": "Ragdoll Prison : visites gagnées en 24 h",
+   "l": "[MULTIPLAYER] Ragdoll Prison : visites gagnées en 24 h",
    "src": "data/jours/2026-12-17.csv#L55"
   },
   "g.10780320827.visites_total": {
    "v": 10172681,
    "d": "10,17 millions",
-   "l": "Ragdoll Prison : visites cumulées depuis la création",
+   "l": "[MULTIPLAYER] Ragdoll Prison : visites cumulées depuis la création",
    "src": "data/jours/2026-12-17.csv#L55"
   },
   "g.10780320827.note": {
    "v": 0.5957,
    "d": "59,6 %",
-   "l": "Ragdoll Prison : part de votes positifs",
+   "l": "[MULTIPLAYER] Ragdoll Prison : part de votes positifs",
    "src": "data/jours/2026-12-17.csv#L55"
   },
   "g.10780320827.rang_veille": {
    "v": 61,
    "d": "61e",
-   "l": "Ragdoll Prison : rang la veille",
+   "l": "[MULTIPLAYER] Ragdoll Prison : rang la veille",
    "src": "data/jours/2026-12-17.csv#L55"
   },
   "g.10780320827.rang_moy": {
    "v": 54,
    "d": "54e",
-   "l": "Ragdoll Prison : rang à la moyenne du jour",
+   "l": "[MULTIPLAYER] Ragdoll Prison : rang à la moyenne du jour",
    "src": "data/jours/2026-12-17.csv#L55"
   },
   "g.10780320827.releves": {
    "v": 24,
    "d": "24",
-   "l": "Ragdoll Prison : relevés où le jeu a été mesuré",
+   "l": "[MULTIPLAYER] Ragdoll Prison : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-17.csv#L55"
   },
   "g.10780320827.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "Ragdoll Prison : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[MULTIPLAYER] Ragdoll Prison : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-17.csv#L55"
   },
   "g.4658598196.nom": {
