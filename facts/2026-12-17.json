@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-17",
- "genere": "2026-12-18T18:08:34Z",
+ "genere": "2026-12-18T19:04:52Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -6759,111 +6759,111 @@
    "src": "data/jours/2026-12-17.csv#L53"
   },
   "g.1202096104.nom": {
-   "v": "Driving Empire [AIR UPDATE ✈️🚁]",
-   "d": "Driving Empire [AIR UPDATE ✈️🚁]",
-   "l": "Driving Empire [AIR UPDATE ✈️🚁] : nom",
+   "v": "Driving Empire [🎁WINTERFEST EVENT🎄]",
+   "d": "Driving Empire [🎁WINTERFEST EVENT🎄]",
+   "l": "Driving Empire [🎁WINTERFEST EVENT🎄] : nom",
    "src": "data/jours/2026-12-17.csv#L54"
   },
   "g.1202096104.rang": {
    "v": 53,
    "d": "53e",
-   "l": "Driving Empire [AIR UPDATE ✈️🚁] : rang au pic du jour",
+   "l": "Driving Empire [🎁WINTERFEST EVENT🎄] : rang au pic du jour",
    "src": "data/jours/2026-12-17.csv#L54"
   },
   "g.1202096104.pic": {
    "v": 32040,
    "d": "32 040",
-   "l": "Driving Empire [AIR UPDATE ✈️🚁] : pic de joueurs simultanés relevé",
+   "l": "Driving Empire [🎁WINTERFEST EVENT🎄] : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-17.csv#L54"
   },
   "g.1202096104.heure_pic": {
    "v": "17:58",
    "d": "17 h 58",
-   "l": "Driving Empire [AIR UPDATE ✈️🚁] : heure (Paris) du pic relevé",
+   "l": "Driving Empire [🎁WINTERFEST EVENT🎄] : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-17.csv#L54"
   },
   "g.1202096104.moy": {
    "v": 24620,
    "d": "24 620",
-   "l": "Driving Empire [AIR UPDATE ✈️🚁] : moyenne des joueurs simultanés sur la journée",
+   "l": "Driving Empire [🎁WINTERFEST EVENT🎄] : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-17.csv#L54"
   },
   "g.1202096104.createur": {
    "v": "Driving Empire by Voldex",
    "d": "Driving Empire by Voldex",
-   "l": "Driving Empire [AIR UPDATE ✈️🚁] : créateur",
+   "l": "Driving Empire [🎁WINTERFEST EVENT🎄] : créateur",
    "src": "data/jours/2026-12-17.csv#L54"
   },
   "g.1202096104.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "Driving Empire [AIR UPDATE ✈️🚁] : genre",
+   "l": "Driving Empire [🎁WINTERFEST EVENT🎄] : genre",
    "src": "data/jours/2026-12-17.csv#L54"
   },
   "g.1202096104.var_veille": {
    "v": -0.0255,
    "d": "−2,5 %",
-   "l": "Driving Empire [AIR UPDATE ✈️🚁] : variation de la moyenne par rapport à la veille",
+   "l": "Driving Empire [🎁WINTERFEST EVENT🎄] : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-17.csv#L54"
   },
   "g.1202096104.moy_veille": {
    "v": 25264,
    "d": "25 264",
-   "l": "Driving Empire [AIR UPDATE ✈️🚁] : moyenne de la veille",
+   "l": "Driving Empire [🎁WINTERFEST EVENT🎄] : moyenne de la veille",
    "src": "data/jours/2026-12-17.csv#L54"
   },
   "g.1202096104.var_7j": {
    "v": -0.209,
    "d": "−20,9 %",
-   "l": "Driving Empire [AIR UPDATE ✈️🚁] : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "Driving Empire [🎁WINTERFEST EVENT🎄] : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-17.csv#L54"
   },
   "g.1202096104.moy_7j": {
    "v": 31126,
    "d": "31 126",
-   "l": "Driving Empire [AIR UPDATE ✈️🚁] : moyenne des 7 jours précédents",
+   "l": "Driving Empire [🎁WINTERFEST EVENT🎄] : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-17.csv#L54"
   },
   "g.1202096104.visites_24h": {
    "v": 2712408,
    "d": "2,71 millions",
-   "l": "Driving Empire [AIR UPDATE ✈️🚁] : visites gagnées en 24 h",
+   "l": "Driving Empire [🎁WINTERFEST EVENT🎄] : visites gagnées en 24 h",
    "src": "data/jours/2026-12-17.csv#L54"
   },
   "g.1202096104.visites_total": {
    "v": 3537672709,
    "d": "3,54 milliards",
-   "l": "Driving Empire [AIR UPDATE ✈️🚁] : visites cumulées depuis la création",
+   "l": "Driving Empire [🎁WINTERFEST EVENT🎄] : visites cumulées depuis la création",
    "src": "data/jours/2026-12-17.csv#L54"
   },
   "g.1202096104.note": {
    "v": 0.9294,
    "d": "92,9 %",
-   "l": "Driving Empire [AIR UPDATE ✈️🚁] : part de votes positifs",
+   "l": "Driving Empire [🎁WINTERFEST EVENT🎄] : part de votes positifs",
    "src": "data/jours/2026-12-17.csv#L54"
   },
   "g.1202096104.rang_veille": {
    "v": 53,
    "d": "53e",
-   "l": "Driving Empire [AIR UPDATE ✈️🚁] : rang la veille",
+   "l": "Driving Empire [🎁WINTERFEST EVENT🎄] : rang la veille",
    "src": "data/jours/2026-12-17.csv#L54"
   },
   "g.1202096104.rang_moy": {
    "v": 50,
    "d": "50e",
-   "l": "Driving Empire [AIR UPDATE ✈️🚁] : rang à la moyenne du jour",
+   "l": "Driving Empire [🎁WINTERFEST EVENT🎄] : rang à la moyenne du jour",
    "src": "data/jours/2026-12-17.csv#L54"
   },
   "g.1202096104.releves": {
    "v": 24,
    "d": "24",
-   "l": "Driving Empire [AIR UPDATE ✈️🚁] : relevés où le jeu a été mesuré",
+   "l": "Driving Empire [🎁WINTERFEST EVENT🎄] : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-17.csv#L54"
   },
   "g.1202096104.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "Driving Empire [AIR UPDATE ✈️🚁] : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "Driving Empire [🎁WINTERFEST EVENT🎄] : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-17.csv#L54"
   },
   "g.10780320827.nom": {
@@ -11139,111 +11139,111 @@
    "src": "data/jours/2026-12-17.csv#L95"
   },
   "g.10638886777.nom": {
-   "v": "[🎄] 🧈 Stack A Butter Squishy [ASMR]",
-   "d": "[🎄] 🧈 Stack A Butter Squishy [ASMR]",
-   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : nom",
+   "v": "[⏳ 24H] 🧈 Stack A Butter Squishy [ASMR]",
+   "d": "[⏳ 24H] 🧈 Stack A Butter Squishy [ASMR]",
+   "l": "[⏳ 24H] 🧈 Stack A Butter Squishy [ASMR] : nom",
    "src": "data/jours/2026-12-17.csv#L96"
   },
   "g.10638886777.rang": {
    "v": 95,
    "d": "95e",
-   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : rang au pic du jour",
+   "l": "[⏳ 24H] 🧈 Stack A Butter Squishy [ASMR] : rang au pic du jour",
    "src": "data/jours/2026-12-17.csv#L96"
   },
   "g.10638886777.pic": {
    "v": 18996,
    "d": "18 996",
-   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : pic de joueurs simultanés relevé",
+   "l": "[⏳ 24H] 🧈 Stack A Butter Squishy [ASMR] : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-17.csv#L96"
   },
   "g.10638886777.heure_pic": {
    "v": "02:28",
    "d": "2 h 28",
-   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : heure (Paris) du pic relevé",
+   "l": "[⏳ 24H] 🧈 Stack A Butter Squishy [ASMR] : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-17.csv#L96"
   },
   "g.10638886777.moy": {
    "v": 10906,
    "d": "10 906",
-   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : moyenne des joueurs simultanés sur la journée",
+   "l": "[⏳ 24H] 🧈 Stack A Butter Squishy [ASMR] : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-17.csv#L96"
   },
   "g.10638886777.createur": {
    "v": "Team Lychee!",
    "d": "Team Lychee!",
-   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : créateur",
+   "l": "[⏳ 24H] 🧈 Stack A Butter Squishy [ASMR] : créateur",
    "src": "data/jours/2026-12-17.csv#L96"
   },
   "g.10638886777.genre": {
    "v": "Simulation",
    "d": "Simulation",
-   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : genre",
+   "l": "[⏳ 24H] 🧈 Stack A Butter Squishy [ASMR] : genre",
    "src": "data/jours/2026-12-17.csv#L96"
   },
   "g.10638886777.var_veille": {
    "v": -0.0689,
    "d": "−6,9 %",
-   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : variation de la moyenne par rapport à la veille",
+   "l": "[⏳ 24H] 🧈 Stack A Butter Squishy [ASMR] : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-17.csv#L96"
   },
   "g.10638886777.moy_veille": {
    "v": 11713,
    "d": "11 713",
-   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : moyenne de la veille",
+   "l": "[⏳ 24H] 🧈 Stack A Butter Squishy [ASMR] : moyenne de la veille",
    "src": "data/jours/2026-12-17.csv#L96"
   },
   "g.10638886777.var_7j": {
    "v": -0.187,
    "d": "−18,7 %",
-   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[⏳ 24H] 🧈 Stack A Butter Squishy [ASMR] : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-17.csv#L96"
   },
   "g.10638886777.moy_7j": {
    "v": 13415,
    "d": "13 415",
-   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : moyenne des 7 jours précédents",
+   "l": "[⏳ 24H] 🧈 Stack A Butter Squishy [ASMR] : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-17.csv#L96"
   },
   "g.10638886777.visites_24h": {
    "v": 1251596,
    "d": "1,25 million",
-   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : visites gagnées en 24 h",
+   "l": "[⏳ 24H] 🧈 Stack A Butter Squishy [ASMR] : visites gagnées en 24 h",
    "src": "data/jours/2026-12-17.csv#L96"
   },
   "g.10638886777.visites_total": {
    "v": 94174974,
    "d": "94,17 millions",
-   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : visites cumulées depuis la création",
+   "l": "[⏳ 24H] 🧈 Stack A Butter Squishy [ASMR] : visites cumulées depuis la création",
    "src": "data/jours/2026-12-17.csv#L96"
   },
   "g.10638886777.note": {
    "v": 0.8997,
    "d": "90,0 %",
-   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : part de votes positifs",
+   "l": "[⏳ 24H] 🧈 Stack A Butter Squishy [ASMR] : part de votes positifs",
    "src": "data/jours/2026-12-17.csv#L96"
   },
   "g.10638886777.rang_veille": {
    "v": 121,
    "d": "121e",
-   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : rang la veille",
+   "l": "[⏳ 24H] 🧈 Stack A Butter Squishy [ASMR] : rang la veille",
    "src": "data/jours/2026-12-17.csv#L96"
   },
   "g.10638886777.rang_moy": {
    "v": 117,
    "d": "117e",
-   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : rang à la moyenne du jour",
+   "l": "[⏳ 24H] 🧈 Stack A Butter Squishy [ASMR] : rang à la moyenne du jour",
    "src": "data/jours/2026-12-17.csv#L96"
   },
   "g.10638886777.releves": {
    "v": 24,
    "d": "24",
-   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : relevés où le jeu a été mesuré",
+   "l": "[⏳ 24H] 🧈 Stack A Butter Squishy [ASMR] : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-17.csv#L96"
   },
   "g.10638886777.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[🎄] 🧈 Stack A Butter Squishy [ASMR] : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[⏳ 24H] 🧈 Stack A Butter Squishy [ASMR] : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-17.csv#L96"
   },
   "g.9584852943.nom": {
