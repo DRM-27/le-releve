@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-18",
- "genere": "2026-12-19T00:12:01Z",
+ "genere": "2026-12-19T01:09:21Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -5775,111 +5775,111 @@
    "src": "data/jours/2026-12-18.csv#L44"
   },
   "g.7529591378.nom": {
-   "v": "[ALPHA] Practical Basketball",
-   "d": "[ALPHA] Practical Basketball",
-   "l": "[ALPHA] Practical Basketball : nom",
+   "v": "[CHRISTMAS!] Practical Basketball",
+   "d": "[CHRISTMAS!] Practical Basketball",
+   "l": "[CHRISTMAS!] Practical Basketball : nom",
    "src": "data/jours/2026-12-18.csv#L45"
   },
   "g.7529591378.rang": {
    "v": 44,
    "d": "44e",
-   "l": "[ALPHA] Practical Basketball : rang au pic du jour",
+   "l": "[CHRISTMAS!] Practical Basketball : rang au pic du jour",
    "src": "data/jours/2026-12-18.csv#L45"
   },
   "g.7529591378.pic": {
    "v": 51723,
    "d": "51 723",
-   "l": "[ALPHA] Practical Basketball : pic de joueurs simultanés relevé",
+   "l": "[CHRISTMAS!] Practical Basketball : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-18.csv#L45"
   },
   "g.7529591378.heure_pic": {
    "v": "23:54",
    "d": "23 h 54",
-   "l": "[ALPHA] Practical Basketball : heure (Paris) du pic relevé",
+   "l": "[CHRISTMAS!] Practical Basketball : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-18.csv#L45"
   },
   "g.7529591378.moy": {
    "v": 26645,
    "d": "26 645",
-   "l": "[ALPHA] Practical Basketball : moyenne des joueurs simultanés sur la journée",
+   "l": "[CHRISTMAS!] Practical Basketball : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-18.csv#L45"
   },
   "g.7529591378.createur": {
    "v": "Practical's Games",
    "d": "Practical's Games",
-   "l": "[ALPHA] Practical Basketball : créateur",
+   "l": "[CHRISTMAS!] Practical Basketball : créateur",
    "src": "data/jours/2026-12-18.csv#L45"
   },
   "g.7529591378.genre": {
    "v": "Sports & Racing",
    "d": "Sport et course",
-   "l": "[ALPHA] Practical Basketball : genre",
+   "l": "[CHRISTMAS!] Practical Basketball : genre",
    "src": "data/jours/2026-12-18.csv#L45"
   },
   "g.7529591378.var_veille": {
    "v": 0.2006,
    "d": "+20,1 %",
-   "l": "[ALPHA] Practical Basketball : variation de la moyenne par rapport à la veille",
+   "l": "[CHRISTMAS!] Practical Basketball : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-18.csv#L45"
   },
   "g.7529591378.moy_veille": {
    "v": 22192,
    "d": "22 192",
-   "l": "[ALPHA] Practical Basketball : moyenne de la veille",
+   "l": "[CHRISTMAS!] Practical Basketball : moyenne de la veille",
    "src": "data/jours/2026-12-18.csv#L45"
   },
   "g.7529591378.var_7j": {
    "v": -0.0069,
    "d": "−0,7 %",
-   "l": "[ALPHA] Practical Basketball : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[CHRISTMAS!] Practical Basketball : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-18.csv#L45"
   },
   "g.7529591378.moy_7j": {
    "v": 26830,
    "d": "26 830",
-   "l": "[ALPHA] Practical Basketball : moyenne des 7 jours précédents",
+   "l": "[CHRISTMAS!] Practical Basketball : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-18.csv#L45"
   },
   "g.7529591378.visites_24h": {
    "v": 1849890,
    "d": "1,85 million",
-   "l": "[ALPHA] Practical Basketball : visites gagnées en 24 h",
+   "l": "[CHRISTMAS!] Practical Basketball : visites gagnées en 24 h",
    "src": "data/jours/2026-12-18.csv#L45"
   },
   "g.7529591378.visites_total": {
    "v": 204304882,
    "d": "204,3 millions",
-   "l": "[ALPHA] Practical Basketball : visites cumulées depuis la création",
+   "l": "[CHRISTMAS!] Practical Basketball : visites cumulées depuis la création",
    "src": "data/jours/2026-12-18.csv#L45"
   },
   "g.7529591378.note": {
    "v": 0.9238,
    "d": "92,4 %",
-   "l": "[ALPHA] Practical Basketball : part de votes positifs",
+   "l": "[CHRISTMAS!] Practical Basketball : part de votes positifs",
    "src": "data/jours/2026-12-18.csv#L45"
   },
   "g.7529591378.rang_veille": {
    "v": 36,
    "d": "36e",
-   "l": "[ALPHA] Practical Basketball : rang la veille",
+   "l": "[CHRISTMAS!] Practical Basketball : rang la veille",
    "src": "data/jours/2026-12-18.csv#L45"
   },
   "g.7529591378.rang_moy": {
    "v": 56,
    "d": "56e",
-   "l": "[ALPHA] Practical Basketball : rang à la moyenne du jour",
+   "l": "[CHRISTMAS!] Practical Basketball : rang à la moyenne du jour",
    "src": "data/jours/2026-12-18.csv#L45"
   },
   "g.7529591378.releves": {
    "v": 24,
    "d": "24",
-   "l": "[ALPHA] Practical Basketball : relevés où le jeu a été mesuré",
+   "l": "[CHRISTMAS!] Practical Basketball : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-18.csv#L45"
   },
   "g.7529591378.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "[ALPHA] Practical Basketball : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[CHRISTMAS!] Practical Basketball : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-18.csv#L45"
   },
   "g.10777305926.nom": {
@@ -11355,111 +11355,111 @@
    "src": "data/jours/2026-12-18.csv#L97"
   },
   "g.8178086002.nom": {
-   "v": "Lethal Ape Experience",
-   "d": "Lethal Ape Experience",
-   "l": "Lethal Ape Experience : nom",
+   "v": "[🪨 CAVES] Lethal Ape Experience",
+   "d": "[🪨 CAVES] Lethal Ape Experience",
+   "l": "[🪨 CAVES] Lethal Ape Experience : nom",
    "src": "data/jours/2026-12-18.csv#L98"
   },
   "g.8178086002.rang": {
    "v": 97,
    "d": "97e",
-   "l": "Lethal Ape Experience : rang au pic du jour",
+   "l": "[🪨 CAVES] Lethal Ape Experience : rang au pic du jour",
    "src": "data/jours/2026-12-18.csv#L98"
   },
   "g.8178086002.pic": {
    "v": 22200,
    "d": "22 200",
-   "l": "Lethal Ape Experience : pic de joueurs simultanés relevé",
+   "l": "[🪨 CAVES] Lethal Ape Experience : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-18.csv#L98"
   },
   "g.8178086002.heure_pic": {
    "v": "14:07",
    "d": "14 h 07",
-   "l": "Lethal Ape Experience : heure (Paris) du pic relevé",
+   "l": "[🪨 CAVES] Lethal Ape Experience : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-18.csv#L98"
   },
   "g.8178086002.moy": {
    "v": 18273,
    "d": "18 273",
-   "l": "Lethal Ape Experience : moyenne des joueurs simultanés sur la journée",
+   "l": "[🪨 CAVES] Lethal Ape Experience : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-18.csv#L98"
   },
   "g.8178086002.createur": {
    "v": "Breet Studios",
    "d": "Breet Studios",
-   "l": "Lethal Ape Experience : créateur",
+   "l": "[🪨 CAVES] Lethal Ape Experience : créateur",
    "src": "data/jours/2026-12-18.csv#L98"
   },
   "g.8178086002.genre": {
    "v": "Survival",
    "d": "Survie",
-   "l": "Lethal Ape Experience : genre",
+   "l": "[🪨 CAVES] Lethal Ape Experience : genre",
    "src": "data/jours/2026-12-18.csv#L98"
   },
   "g.8178086002.var_veille": {
    "v": 0.0723,
    "d": "+7,2 %",
-   "l": "Lethal Ape Experience : variation de la moyenne par rapport à la veille",
+   "l": "[🪨 CAVES] Lethal Ape Experience : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-18.csv#L98"
   },
   "g.8178086002.moy_veille": {
    "v": 17041,
    "d": "17 041",
-   "l": "Lethal Ape Experience : moyenne de la veille",
+   "l": "[🪨 CAVES] Lethal Ape Experience : moyenne de la veille",
    "src": "data/jours/2026-12-18.csv#L98"
   },
   "g.8178086002.var_7j": {
    "v": 0.045,
    "d": "+4,5 %",
-   "l": "Lethal Ape Experience : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "[🪨 CAVES] Lethal Ape Experience : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-18.csv#L98"
   },
   "g.8178086002.moy_7j": {
    "v": 17486,
    "d": "17 486",
-   "l": "Lethal Ape Experience : moyenne des 7 jours précédents",
+   "l": "[🪨 CAVES] Lethal Ape Experience : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-18.csv#L98"
   },
   "g.8178086002.visites_24h": {
    "v": 2191413,
    "d": "2,19 millions",
-   "l": "Lethal Ape Experience : visites gagnées en 24 h",
+   "l": "[🪨 CAVES] Lethal Ape Experience : visites gagnées en 24 h",
    "src": "data/jours/2026-12-18.csv#L98"
   },
   "g.8178086002.visites_total": {
    "v": 249467933,
    "d": "249,47 millions",
-   "l": "Lethal Ape Experience : visites cumulées depuis la création",
+   "l": "[🪨 CAVES] Lethal Ape Experience : visites cumulées depuis la création",
    "src": "data/jours/2026-12-18.csv#L98"
   },
   "g.8178086002.note": {
    "v": 0.9348,
    "d": "93,5 %",
-   "l": "Lethal Ape Experience : part de votes positifs",
+   "l": "[🪨 CAVES] Lethal Ape Experience : part de votes positifs",
    "src": "data/jours/2026-12-18.csv#L98"
   },
   "g.8178086002.rang_veille": {
    "v": 86,
    "d": "86e",
-   "l": "Lethal Ape Experience : rang la veille",
+   "l": "[🪨 CAVES] Lethal Ape Experience : rang la veille",
    "src": "data/jours/2026-12-18.csv#L98"
   },
   "g.8178086002.rang_moy": {
    "v": 77,
    "d": "77e",
-   "l": "Lethal Ape Experience : rang à la moyenne du jour",
+   "l": "[🪨 CAVES] Lethal Ape Experience : rang à la moyenne du jour",
    "src": "data/jours/2026-12-18.csv#L98"
   },
   "g.8178086002.releves": {
    "v": 24,
    "d": "24",
-   "l": "Lethal Ape Experience : relevés où le jeu a été mesuré",
+   "l": "[🪨 CAVES] Lethal Ape Experience : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-18.csv#L98"
   },
   "g.8178086002.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "Lethal Ape Experience : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "[🪨 CAVES] Lethal Ape Experience : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-18.csv#L98"
   },
   "g.5254920366.nom": {
