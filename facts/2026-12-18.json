@@ -1,6 +1,6 @@
 {
  "jour": "2026-12-18",
- "genere": "2026-12-19T04:09:55Z",
+ "genere": "2026-12-19T05:10:08Z",
  "couverture": {
   "releves": 24,
   "attendus": 24
@@ -11535,111 +11535,111 @@
    "src": "data/jours/2026-12-18.csv#L99"
   },
   "g.9978329815.nom": {
-   "v": "Mukbang Game [Testing]🍜🍧!",
-   "d": "Mukbang Game [Testing]🍜🍧!",
-   "l": "Mukbang Game [Testing]🍜🍧! : nom",
+   "v": "Mukbang Game [Home]🏠🎄!",
+   "d": "Mukbang Game [Home]🏠🎄!",
+   "l": "Mukbang Game [Home]🏠🎄! : nom",
    "src": "data/jours/2026-12-18.csv#L100"
   },
   "g.9978329815.rang": {
    "v": 99,
    "d": "99e",
-   "l": "Mukbang Game [Testing]🍜🍧! : rang au pic du jour",
+   "l": "Mukbang Game [Home]🏠🎄! : rang au pic du jour",
    "src": "data/jours/2026-12-18.csv#L100"
   },
   "g.9978329815.pic": {
    "v": 21845,
    "d": "21 845",
-   "l": "Mukbang Game [Testing]🍜🍧! : pic de joueurs simultanés relevé",
+   "l": "Mukbang Game [Home]🏠🎄! : pic de joueurs simultanés relevé",
    "src": "data/jours/2026-12-18.csv#L100"
   },
   "g.9978329815.heure_pic": {
    "v": "15:28",
    "d": "15 h 28",
-   "l": "Mukbang Game [Testing]🍜🍧! : heure (Paris) du pic relevé",
+   "l": "Mukbang Game [Home]🏠🎄! : heure (Paris) du pic relevé",
    "src": "data/jours/2026-12-18.csv#L100"
   },
   "g.9978329815.moy": {
    "v": 17061,
    "d": "17 061",
-   "l": "Mukbang Game [Testing]🍜🍧! : moyenne des joueurs simultanés sur la journée",
+   "l": "Mukbang Game [Home]🏠🎄! : moyenne des joueurs simultanés sur la journée",
    "src": "data/jours/2026-12-18.csv#L100"
   },
   "g.9978329815.createur": {
    "v": "sorynn22",
    "d": "sorynn22",
-   "l": "Mukbang Game [Testing]🍜🍧! : créateur",
+   "l": "Mukbang Game [Home]🏠🎄! : créateur",
    "src": "data/jours/2026-12-18.csv#L100"
   },
   "g.9978329815.genre": {
    "v": "Roleplay & Avatar Sim",
    "d": "Jeu de rôle et avatar",
-   "l": "Mukbang Game [Testing]🍜🍧! : genre",
+   "l": "Mukbang Game [Home]🏠🎄! : genre",
    "src": "data/jours/2026-12-18.csv#L100"
   },
   "g.9978329815.var_veille": {
    "v": 0.1443,
    "d": "+14,4 %",
-   "l": "Mukbang Game [Testing]🍜🍧! : variation de la moyenne par rapport à la veille",
+   "l": "Mukbang Game [Home]🏠🎄! : variation de la moyenne par rapport à la veille",
    "src": "data/jours/2026-12-18.csv#L100"
   },
   "g.9978329815.moy_veille": {
    "v": 14910,
    "d": "14 910",
-   "l": "Mukbang Game [Testing]🍜🍧! : moyenne de la veille",
+   "l": "Mukbang Game [Home]🏠🎄! : moyenne de la veille",
    "src": "data/jours/2026-12-18.csv#L100"
   },
   "g.9978329815.var_7j": {
    "v": 0.0171,
    "d": "+1,7 %",
-   "l": "Mukbang Game [Testing]🍜🍧! : variation de la moyenne par rapport aux 7 jours précédents",
+   "l": "Mukbang Game [Home]🏠🎄! : variation de la moyenne par rapport aux 7 jours précédents",
    "src": "data/jours/2026-12-18.csv#L100"
   },
   "g.9978329815.moy_7j": {
    "v": 16775,
    "d": "16 775",
-   "l": "Mukbang Game [Testing]🍜🍧! : moyenne des 7 jours précédents",
+   "l": "Mukbang Game [Home]🏠🎄! : moyenne des 7 jours précédents",
    "src": "data/jours/2026-12-18.csv#L100"
   },
   "g.9978329815.visites_24h": {
    "v": 2050186,
    "d": "2,05 millions",
-   "l": "Mukbang Game [Testing]🍜🍧! : visites gagnées en 24 h",
+   "l": "Mukbang Game [Home]🏠🎄! : visites gagnées en 24 h",
    "src": "data/jours/2026-12-18.csv#L100"
   },
   "g.9978329815.visites_total": {
    "v": 651406078,
    "d": "651,41 millions",
-   "l": "Mukbang Game [Testing]🍜🍧! : visites cumulées depuis la création",
+   "l": "Mukbang Game [Home]🏠🎄! : visites cumulées depuis la création",
    "src": "data/jours/2026-12-18.csv#L100"
   },
   "g.9978329815.note": {
    "v": 0.9243,
    "d": "92,4 %",
-   "l": "Mukbang Game [Testing]🍜🍧! : part de votes positifs",
+   "l": "Mukbang Game [Home]🏠🎄! : part de votes positifs",
    "src": "data/jours/2026-12-18.csv#L100"
   },
   "g.9978329815.rang_veille": {
    "v": 94,
    "d": "94e",
-   "l": "Mukbang Game [Testing]🍜🍧! : rang la veille",
+   "l": "Mukbang Game [Home]🏠🎄! : rang la veille",
    "src": "data/jours/2026-12-18.csv#L100"
   },
   "g.9978329815.rang_moy": {
    "v": 84,
    "d": "84e",
-   "l": "Mukbang Game [Testing]🍜🍧! : rang à la moyenne du jour",
+   "l": "Mukbang Game [Home]🏠🎄! : rang à la moyenne du jour",
    "src": "data/jours/2026-12-18.csv#L100"
   },
   "g.9978329815.releves": {
    "v": 24,
    "d": "24",
-   "l": "Mukbang Game [Testing]🍜🍧! : relevés où le jeu a été mesuré",
+   "l": "Mukbang Game [Home]🏠🎄! : relevés où le jeu a été mesuré",
    "src": "data/jours/2026-12-18.csv#L100"
   },
   "g.9978329815.pic_isole": {
    "v": false,
    "d": "non",
-   "l": "Mukbang Game [Testing]🍜🍧! : pic ponctuel (plus de 3 fois les relevés voisins)",
+   "l": "Mukbang Game [Home]🏠🎄! : pic ponctuel (plus de 3 fois les relevés voisins)",
    "src": "data/jours/2026-12-18.csv#L100"
   },
   "g.1451439645.nom": {
